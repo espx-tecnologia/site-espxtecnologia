@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#4E1819">
+<meta name="theme-color" content="#2B1110">
 <title>Dellipet Cozinha Animal · protótipo ESPX</title>
 <meta name="description" content="Comida natural para cães e gatos feita em Niterói (RJ) desde 2017. Refeições congeladas e petiscos sem corantes nem conservantes, com cardápio elaborado por veterinário.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +24,7 @@
   --f-txt: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --f-cit: 'Fraunces', Georgia, serif;
   --r: 14px; --sombra: 0 1px 2px rgba(78,24,25,.06), 0 6px 20px -8px rgba(78,24,25,.18);
+  --bd: 46px;
   color-scheme: light;
 }
 * { box-sizing: border-box; }
@@ -98,21 +99,14 @@ input[type=range] { width: 100%; accent-color: var(--bordo); height: 28px; }
 @keyframes entra { from { transform: translateX(40px); opacity: 0; } }
 
 /* ---------------- toasts e dock ---------------- */
-.toasts { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(76px + env(safe-area-inset-bottom, 0px)); z-index: 90; display: flex; flex-direction: column; gap: 8px; align-items: flex-end; pointer-events: none; max-width: min(380px, calc(100vw - 32px)); }
-.toast { display: flex; gap: 10px; align-items: flex-start; background: var(--tinta); color: var(--creme-claro); padding: 11px 15px; border-radius: 12px; font-size: 14px; font-weight: 600; box-shadow: 0 10px 30px -10px rgba(0,0,0,.4); animation: sobe .35s cubic-bezier(.2,1.3,.4,1); }
+.toasts { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); z-index: 90; display: flex; flex-direction: column; gap: 8px; align-items: flex-end; pointer-events: none; max-width: min(380px, calc(100vw - 32px)); }
+.toast { pointer-events: auto; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: flex-start; background: var(--tinta); color: var(--creme-claro); padding: 11px 15px; border-radius: 12px; font-size: 14px; font-weight: 600; box-shadow: 0 10px 30px -10px rgba(0,0,0,.4); animation: sobe .35s cubic-bezier(.2,1.3,.4,1); }
 .toast .ic { margin-top: 1px; }
+.toast > span { flex: 1; min-width: 0; }
+.toast-ir { display: inline-flex; align-items: center; gap: 4px; margin-left: 28px; padding: 5px 11px; border-radius: 99px; background: var(--oliva); color: var(--bordo); font-weight: 800; font-size: 13px; }
+.toast-ir:hover { background: var(--creme-claro); }
 .t-ok .ic { color: var(--oliva); } .t-aviso .ic { color: #F2B65A; } .t-erro { background: var(--erro); } .t-pedido { background: var(--musgo); }
 @keyframes sobe { from { transform: translateY(12px) scale(.96); opacity: 0; } }
-.dock { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); z-index: 80; display: flex; align-items: center; gap: 2px; background: rgba(43,17,16,.92); color: var(--creme-claro); padding: 5px; border-radius: 99px; box-shadow: 0 12px 30px -8px rgba(0,0,0,.45); backdrop-filter: blur(8px); }
-.dock-r { font-size: 10.5px; text-transform: uppercase; letter-spacing: .12em; padding: 0 8px 0 12px; opacity: .6; font-weight: 800; }
-.dock button { display: flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 99px; font-size: 13.5px; font-weight: 700; }
-.dock button:hover { background: rgba(255,255,255,.1); }
-.dock button.on { background: var(--oliva); color: var(--bordo); }
-.dock .dock-reset { padding: 8px 10px; opacity: .8; }
-.dock .dock-reset.sim { background: var(--terracota); opacity: 1; padding: 8px 14px; }
-@media (max-width: 560px) { .dock button span, .dock-r { display: none; } .dock button { padding: 10px 13px; } }
-@media (min-width: 861px) { .v-gestao .dock-r { display: none; } .v-gestao .dock { left: 12px; transform: none; } .v-gestao .dock button span { display: none; } .v-gestao .dock button { padding: 9px 12px; } }
-
 /* ---------------- logo e saquinho ---------------- */
 .logo { flex: none; display: block; }
 .bag { display: block; overflow: visible; }
@@ -124,8 +118,7 @@ input[type=range] { width: 100%; accent-color: var(--bordo); height: 28px; }
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .15 0 0 0 0 .1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E"); }
 .s-wrap { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 .demo-faixa { background: var(--bordo); color: var(--oliva-claro); text-align: center; font-size: 12px; font-weight: 700; letter-spacing: .04em; padding: 6px 16px; }
-.s-topo { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 30; background: rgba(251,244,227,.86); backdrop-filter: blur(10px) saturate(1.2); border-bottom: 1px solid rgba(78,24,25,.08); }
-.v-split .s-topo { top: 0; }
+.s-topo { position: sticky; top: calc(var(--bd) + env(safe-area-inset-top, 0px)); z-index: 30; background: rgba(251,244,227,.86); backdrop-filter: blur(10px) saturate(1.2); border-bottom: 1px solid rgba(78,24,25,.08); }
 .s-topo-in { max-width: 1180px; margin: 0 auto; display: flex; align-items: center; gap: 20px; padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px)); }
 .s-marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--bordo); }
 .s-marca b { font-family: var(--f-logo); font-weight: 400; font-size: 26px; line-height: 1; display: block; }
@@ -184,7 +177,7 @@ input[type=range] { width: 100%; accent-color: var(--bordo); height: 28px; }
 .faixa-in i { color: var(--terracota); font-style: normal; }
 @keyframes corre { to { transform: translateX(-50%); } }
 
-.s-sec { padding: 88px 0; }
+.s-sec { padding: 88px 0; scroll-margin-top: 110px; }
 .sec-cab { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 26px; }
 .sec-cab p { max-width: 30em; color: var(--tinta-2); }
 .titulo-mao { font-family: var(--f-mao); font-weight: 800; text-transform: uppercase; font-size: clamp(34px, 4.6cqi, 56px); line-height: 1; color: var(--bordo); letter-spacing: -.01em; }
@@ -288,7 +281,7 @@ input[type=range] { width: 100%; accent-color: var(--bordo); height: 28px; }
 .rod-marca p { font-family: var(--f-mao); font-size: 17px; margin-top: 12px; }
 .rod-fim { text-align: center; font-size: 12px; opacity: .55; margin-top: 40px; }
 
-.sacola-flutua { position: fixed; z-index: 40; left: 50%; transform: translateX(-50%); bottom: calc(70px + env(safe-area-inset-bottom, 0px)); display: flex; align-items: center; gap: 10px; background: var(--oliva); color: var(--bordo); font-weight: 800; padding: 12px 20px; border-radius: 99px; box-shadow: 0 14px 30px -10px rgba(78,24,25,.5); animation: sobe .35s; }
+.sacola-flutua { position: fixed; z-index: 40; left: 50%; transform: translateX(-50%); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); display: flex; align-items: center; gap: 10px; background: var(--oliva); color: var(--bordo); font-weight: 800; padding: 12px 20px; border-radius: 99px; box-shadow: 0 14px 30px -10px rgba(78,24,25,.5); animation: sobe .35s; }
 .sacola-flutua b { background: var(--bordo); color: var(--oliva); border-radius: 99px; padding: 1px 9px; font-size: 13px; }
 .site-gaveta .gaveta { background: var(--papel); }
 .pd-arte { display: grid; place-items: center; padding: 20px; border-radius: 18px; background: color-mix(in srgb, var(--tom) 38%, var(--creme-claro)); }
@@ -362,7 +355,7 @@ input[type=range] { width: 100%; accent-color: var(--bordo); height: 28px; }
    ====================================================================== */
 .gestao { container: g / inline-size; min-height: 100vh; background: var(--g-bg); font-size: 14.5px; }
 .g-shell { display: grid; grid-template-columns: 236px minmax(0, 1fr); min-height: 100vh; }
-.g-lado { position: sticky; top: 0; height: 100vh; background: var(--bordo); color: var(--creme); display: flex; flex-direction: column; padding: 18px 12px; padding-top: calc(18px + env(safe-area-inset-top, 0px)); padding-left: max(12px, env(safe-area-inset-left, 0px)); gap: 18px; overflow: auto; }
+.g-lado { position: sticky; top: calc(var(--bd) + env(safe-area-inset-top, 0px)); height: calc(100vh - var(--bd) - env(safe-area-inset-top, 0px)); background: var(--bordo); color: var(--creme); display: flex; flex-direction: column; padding: 18px 12px; padding-left: max(12px, env(safe-area-inset-left, 0px)); gap: 18px; overflow: auto; }
 .g-marca { display: flex; align-items: center; gap: 10px; padding: 0 6px; }
 .g-marca b { font-family: var(--f-logo); font-weight: 400; font-size: 22px; display: block; line-height: 1; color: var(--creme-claro); }
 .g-marca small { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--oliva); font-weight: 800; }
@@ -373,10 +366,9 @@ input[type=range] { width: 100%; accent-color: var(--bordo); height: 28px; }
 .g-nav span { flex: 1; }
 .g-badge { background: var(--terracota); color: #fff; font-size: 11px; min-width: 20px; height: 20px; border-radius: 99px; display: grid; place-items: center; padding: 0 6px; }
 .g-nav button.on .g-badge { background: var(--bordo); }
-.g-lado-pe { margin-top: auto; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--oliva-claro); padding: 0 8px 60px; }
+.g-lado-pe { margin-top: auto; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--oliva-claro); padding: 0 8px 4px; }
 .g-main { min-width: 0; display: flex; flex-direction: column; }
-.g-topo { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 28px; padding-top: calc(16px + env(safe-area-inset-top, 0px)); padding-right: max(28px, env(safe-area-inset-right, 0px)); border-bottom: 1px solid var(--linha); background: var(--surface); position: sticky; top: 0; z-index: 10; }
-.v-split .g-topo { padding-top: 16px; }
+.g-topo { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 28px; padding-right: max(28px, env(safe-area-inset-right, 0px)); border-bottom: 1px solid var(--linha); background: var(--surface); position: sticky; top: calc(var(--bd) + env(safe-area-inset-top, 0px)); z-index: 10; }
 .g-topo h1 { font-family: var(--f-mao); font-weight: 700; font-size: 24px; color: var(--bordo); }
 .g-topo-a { display: flex; align-items: center; gap: 14px; }
 .sino { position: relative; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: var(--tinta-2); border: 1.5px solid var(--linha); }
@@ -643,13 +635,13 @@ code { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 12.5px
 }
 @container g (max-width: 860px) {
   .g-shell { grid-template-columns: 1fr; }
-  .g-lado { position: fixed; z-index: 50; left: 0; right: 0; bottom: 0; top: auto; height: auto; padding: 6px max(8px, env(safe-area-inset-left, 0px)) calc(68px + env(safe-area-inset-bottom, 0px)); flex-direction: row; overflow-x: auto; overflow-y: hidden; }
+  .g-lado { position: fixed; z-index: 50; left: 0; right: 0; bottom: 0; top: auto; height: auto; padding: 6px max(8px, env(safe-area-inset-left, 0px)) calc(6px + env(safe-area-inset-bottom, 0px)); flex-direction: row; overflow-x: auto; overflow-y: hidden; }
   .g-marca, .g-lado-pe { display: none; }
   .g-nav { flex-direction: row; }
   .g-nav button { flex-direction: column; gap: 3px; font-size: 11px; padding: 6px 10px; min-width: 70px; position: relative; text-align: center; white-space: nowrap; }
   .g-badge { position: absolute; top: 0; right: 8px; }
-  .g-conteudo { padding: 16px max(16px, env(safe-area-inset-right, 0px)) 180px max(16px, env(safe-area-inset-left, 0px)); }
-  .g-topo { padding: 12px max(16px, env(safe-area-inset-right, 0px)) 12px max(16px, env(safe-area-inset-left, 0px)); padding-top: calc(12px + env(safe-area-inset-top, 0px)); }
+  .g-conteudo { padding: 16px max(16px, env(safe-area-inset-right, 0px)) 110px max(16px, env(safe-area-inset-left, 0px)); }
+  .g-topo { padding: 12px max(16px, env(safe-area-inset-right, 0px)) 12px max(16px, env(safe-area-inset-left, 0px)); }
   .g-user small { display: none; }
   .kpis { grid-template-columns: 1fr 1fr; }
   .mod-bi, .mod-bi.dois, .pres-grid, .prod-grid { grid-template-columns: 1fr; }
@@ -667,20 +659,58 @@ code { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 12.5px
   .kpi b { font-size: 22px; white-space: nowrap; }
 }
 
-/* ---------------- modo lado a lado (demo) ---------------- */
-html[data-vista=split], html[data-vista=split] body { height: 100%; overflow: hidden; }
-.v-split { height: 100vh; overflow: hidden; }
-.split { display: grid; grid-template-columns: minmax(340px, 410px) minmax(0, 1fr); gap: 16px; height: 100vh; padding: 14px max(14px, env(safe-area-inset-right, 0px)) 76px max(14px, env(safe-area-inset-left, 0px)); background: #2B1A18; }
-.split-site, .split-gestao { display: flex; flex-direction: column; min-height: 0; min-width: 0; transform: translateZ(0); }
-.split-rot { color: var(--oliva-claro); font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: 0 6px 8px; display: flex; align-items: center; gap: 8px; }
-.split-rot::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--oliva); }
-.split-tela { flex: 1; min-height: 0; overflow: auto; border-radius: 18px; background: var(--creme-claro); }
-.split-site .split-tela { border: 6px solid #120807; border-radius: 30px; }
-.split .gestao, .split .g-shell { min-height: 100%; }
-.split .g-lado { height: calc(100vh - 128px); }
-.split .sacola-flutua { bottom: 18px; }
-.split .toasts, .split .dock { position: fixed; }
-@media (max-width: 860px) { .split { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; } .split .g-lado { height: auto; } }
+
+/* ---------------- barra do protótipo ---------------- */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 100; background: var(--tinta); }
+.barra-demo { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 70; height: var(--bd); display: flex; align-items: center; gap: 10px; background: var(--tinta); color: var(--creme-claro); padding-left: max(10px, env(safe-area-inset-left, 0px)); padding-right: max(10px, env(safe-area-inset-right, 0px)); }
+.barra-demo button { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 13.5px; border-radius: 99px; padding: 6px 12px; }
+.bd-inicio:hover, .bd-reset:hover { background: rgba(255,255,255,.1); }
+.bd-seg { display: flex; background: rgba(255,255,255,.08); padding: 3px; border-radius: 99px; margin: 0 auto; }
+.bd-seg button { padding: 5px 16px; color: rgba(251,244,227,.8); }
+.bd-seg button.on { background: var(--oliva); color: var(--bordo); }
+.bd-aviso { font-size: 12px; opacity: .6; font-weight: 600; white-space: nowrap; }
+.bd-reset { opacity: .85; }
+.bd-reset.sim { background: var(--terracota); opacity: 1; }
+@media (min-width: 641px) { .demo-faixa { display: none; } }
+@media (max-width: 640px) { .bd-aviso, .bd-reset span, .bd-inicio span { display: none; } .barra-demo { gap: 4px; } .bd-seg { margin: 0 auto; } }
+@media (max-width: 860px) { .v-gestao .toasts { bottom: calc(86px + env(safe-area-inset-bottom, 0px)); } }
+
+/* ---------------- tela de entrada ---------------- */
+.entrada { min-height: 100vh; background: var(--oliva); position: relative; overflow: hidden; padding-block: 48px 56px; }
+.entrada::before { content: ''; position: absolute; width: 900px; height: 900px; left: -380px; bottom: -520px; border-radius: 46% 54% 41% 59% / 51% 38% 62% 49%; background: var(--oliva-claro); opacity: .55; }
+.ent-in { position: relative; max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 32px; }
+.ent-cab { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; }
+.ent-cab .logo { margin-bottom: 8px; filter: drop-shadow(0 14px 24px rgba(78,24,25,.25)); animation: pousa .8s cubic-bezier(.2,1.2,.4,1) backwards; }
+.ent-cab .logo circle:first-child { fill: var(--creme-claro); }
+.ent-cab .kicker { margin: 0; color: var(--bordo); }
+.ent-cab .titulo-mao { font-size: clamp(38px, 6vw, 68px); }
+.ent-lead { max-width: 40em; color: var(--bordo); font-size: 17.5px; opacity: .9; }
+.ent-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.ent-card { text-align: left; background: var(--papel); border-radius: 26px; padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 30px 50px -30px rgba(43,17,16,.5); transition: transform .25s cubic-bezier(.2,1.2,.4,1), box-shadow .25s; animation: aparece .6s .15s backwards; }
+.ec-gestao { animation-delay: .25s; }
+.ent-card:hover { transform: translateY(-6px) rotate(-.4deg); box-shadow: 0 40px 60px -30px rgba(43,17,16,.55); }
+.ent-card b { font-family: var(--f-mao); font-size: 30px; line-height: 1.05; color: var(--bordo); }
+.ent-card ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px; color: var(--tinta-2); font-size: 15px; }
+.ent-card li::before { content: '✶'; color: var(--terracota); margin-right: 8px; }
+.ec-tipo { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 800; color: var(--musgo); }
+.ec-ir { margin-top: 8px; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; background: var(--bordo); color: var(--creme-claro); font-weight: 800; padding: 12px 20px; border-radius: 99px; box-shadow: 0 3px 0 #2a0b0c; }
+.ent-card:hover .ec-ir { background: var(--vinho); }
+.ec-arte { height: 150px; border-radius: 18px; background: var(--creme); display: flex; align-items: center; justify-content: center; gap: 0; margin-bottom: 6px; overflow: hidden; }
+.ec-bag { transform: rotate(calc((var(--k) - 1) * 9deg)) translateY(calc(var(--k) * 0px)); margin: 0 -6px; transition: transform .35s cubic-bezier(.2,1.4,.4,1); }
+.ent-card:hover .ec-bag { transform: rotate(calc((var(--k) - 1) * 14deg)) translateY(-6px); }
+.ec-painel { background: var(--bordo); padding: 16px; gap: 10px; justify-content: flex-start; align-items: stretch; }
+.ecp-l { width: 22%; display: flex; flex-direction: column; gap: 8px; }
+.ecp-l i { height: 10px; border-radius: 4px; background: rgba(251,244,227,.25); }
+.ecp-l i:first-child { background: var(--oliva); }
+.ecp-c { flex: 1; background: var(--surface); border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 7px; }
+.ecp-c i { height: 8px; border-radius: 4px; background: var(--linha); width: 70%; }
+.ecp-c i.w { width: 45%; height: 12px; background: var(--bordo); opacity: .8; }
+.ecp-c svg { flex: 1; width: 100%; }
+.ecp-c path { fill: none; stroke: var(--musgo); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 200; animation: risco 1.4s .5s backwards; }
+.ent-dica { text-align: center; color: var(--bordo); font-size: 15px; max-width: 46em; margin: 0 auto; background: rgba(255,251,242,.55); padding: 12px 18px; border-radius: 14px; }
+.ent-pe { text-align: center; font-size: 13px; color: var(--bordo); opacity: .8; }
+.ent-pe .lnk { color: var(--bordo); }
+@media (max-width: 760px) { .ent-cards { grid-template-columns: 1fr; } .entrada { padding-block: 28px 40px; } .ent-cab .logo { width: 104px; height: 104px; } .ent-card b { font-size: 26px; } .ec-arte { height: 128px; } }
 </style>
 </head>
 <body>
@@ -961,9 +991,10 @@ const Store = {
     if (evento) { this.s.eventos.unshift({ id: uid('e'), hora: new Date().toISOString(), ...evento }); this.s.eventos = this.s.eventos.slice(0, 40); }
     this.save(); this.emit();
   },
-  toast(texto, tom = 'ok', lado = 'todos') {
-    const t = { id: uid('t'), texto, tom, lado }; this.toasts.push(t); this.emit();
-    setTimeout(() => { this.toasts = this.toasts.filter(x => x !== t); this.emit(); }, 4200);
+  // ir = { hash, rotulo }: atalho para ver o efeito do outro lado (site <-> gestão)
+  toast(texto, tom = 'ok', lado = 'todos', ir = null) {
+    const t = { id: uid('t'), texto, tom, lado, ir }; this.toasts.push(t); this.emit();
+    setTimeout(() => { this.toasts = this.toasts.filter(x => x !== t); this.emit(); }, ir ? 7000 : 4200);
   },
   reset() { try { localStorage.removeItem(C.chave); } catch (e) {} this.s = window.SEED(); this.save(); this.emit(); },
 };
@@ -1053,7 +1084,7 @@ const A = {
     const p = R.prod(Store.s, pid);
     Store.set(s => { R.prod(s, pid).ativo = !p.ativo; }, { tipo: 'produto', texto: `${p.nome} ${!p.ativo ? 'ativado' : 'desativado'}` });
     const q = R.prod(Store.s, pid);
-    Store.toast(R.noSite(q) ? `${q.nome} já aparece no site` : `${q.nome} saiu do site (${R.motivoFora(q).toLowerCase()})`, R.noSite(q) ? 'ok' : 'aviso');
+    Store.toast(R.noSite(q) ? `${q.nome} já aparece no site` : `${q.nome} saiu do site (${R.motivoFora(q).toLowerCase()})`, R.noSite(q) ? 'ok' : 'aviso', 'todos', { hash: 'site-cardapio', rotulo: 'Ver no site' });
   },
   salvarProduto(dados) {
     const novo = !dados.id;
@@ -1061,12 +1092,12 @@ const A = {
       if (novo) s.produtos.push({ ...dados, id: uid('p'), estoque: 0, tons: dados.tons || ['#E9D3A6', '#D9A35F', '#6E8B3D'] });
       else Object.assign(R.prod(s, dados.id), dados);
     }, { tipo: 'produto', texto: `${dados.nome} ${novo ? 'cadastrado' : 'atualizado'}` });
-    Store.toast(novo ? `${dados.nome} cadastrado. Ele aparece no site quando tiver estoque.` : `${dados.nome} atualizado no site e no cardápio`, 'ok');
+    Store.toast(novo ? `${dados.nome} cadastrado. Ele aparece no site quando tiver estoque.` : `${dados.nome} atualizado no site e no cardápio`, 'ok', 'todos', { hash: 'site-cardapio', rotulo: 'Ver no site' });
   },
   ajustarEstoque(pid, qtd) {
     const p = R.prod(Store.s, pid); const antes = p.estoque;
     Store.set(s => { R.prod(s, pid).estoque = Math.max(0, qtd); }, { tipo: 'estoque', texto: `Contagem de ${p.nome}: ${antes} → ${qtd}` });
-    if (antes <= 0 && qtd > 0 && p.ativo) Store.toast(`${p.nome} voltou para o site`, 'ok');
+    if (antes <= 0 && qtd > 0 && p.ativo) Store.toast(`${p.nome} voltou para o site`, 'ok', 'todos', { hash: 'site-cardapio', rotulo: 'Ver no site' });
   },
   produzir(rid, lotes = 1) {
     const s0 = Store.s; const r = s0.receitas.find(x => x.id === rid); const p = R.prod(s0, r.produtoId);
@@ -1081,7 +1112,7 @@ const A = {
       s.lotes.unshift({ id: uid('l'), receitaId: rid, data: new Date().toISOString(), lotes, pacotes, validade: v.toISOString(), status: 'pronto', codigo: p.nome.split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase() + '-' + new Date().toISOString().slice(5, 10).replace('-', '') });
     }, { tipo: 'producao', texto: `Produção: ${pacotes} pacotes de ${p.nome}` });
     const q = R.prod(Store.s, p.id);
-    Store.toast(`${pacotes} pacotes de ${p.nome} no estoque. Insumos baixados pela ficha técnica.` + (!estava && R.noSite(q) ? ' Voltou para o site.' : ''), 'ok');
+    Store.toast(`${pacotes} pacotes de ${p.nome} no estoque. Insumos baixados pela ficha técnica.` + (!estava && R.noSite(q) ? ' Voltou para o site.' : ''), 'ok', 'todos', R.noSite(q) ? { hash: 'site-cardapio', rotulo: 'Ver no site' } : null);
     return true;
   },
   criarPedido({ cliente, canal, itens, obs, entrega }) {
@@ -1095,9 +1126,10 @@ const A = {
       if (cliente.assinatura) c.assinatura = true;
       s.pedidos.unshift({ id: 'o' + num, num, clienteId: c.id, canal, status: 'Novo', data: new Date().toISOString(), itens: its, total: its.reduce((t, i) => t + i.qtd * i.preco, 0) * (cliente.assinatura ? 0.9 : 1), pagamento: 'Pix', pago: false, obs, entrega, assinatura: !!cliente.assinatura });
     }, { tipo: 'pedido', texto: `Pedido #${Store.s.proximoPedido} pelo ${canal}` });
-    Store.toast(`Novo pedido #${num} pelo ${canal}`, 'pedido', 'gestao');
+    if (canal === 'Site') Store.toast(`O pedido #${num} já chegou na gestão da cozinha`, 'pedido', 'site', { hash: 'gestao-pedidos', rotulo: 'Ver na gestão' });
+    Store.toast(`Novo pedido #${num} pelo ${canal}`, 'pedido', 'gestao', { hash: 'gestao-pedidos', rotulo: 'Ver pedidos' });
     const zerados = itens.map(i => R.prod(Store.s, i.produtoId)).filter(p => p.estoque <= 0);
-    if (zerados.length) Store.toast(`${zerados.map(p => p.nome).join(', ')} esgotou e saiu do site`, 'aviso', 'gestao');
+    if (zerados.length) Store.toast(`${zerados.map(p => p.nome).join(', ')} esgotou e saiu do site`, 'aviso', 'gestao', { hash: 'site-cardapio', rotulo: 'Ver no site' });
     return num;
   },
   moverPedido(id, status) {
@@ -1136,7 +1168,7 @@ const A = {
       }, { tipo: 'ia', texto: `Lembrete de recompra enviado a ${a.lembrete.length} clientes` });
       Store.toast(`Lembrete enviado a ${a.lembrete.length} clientes no WhatsApp`, 'ok');
     }
-    if (a.preco) { const [pid, v] = a.preco; Store.set(s => { R.prod(s, pid).preco = v; }, { tipo: 'ia', texto: `Preço ajustado para ${brl(v)}` }); Store.toast(`Novo preço ${brl(v)} já está no site`, 'ok'); }
+    if (a.preco) { const [pid, v] = a.preco; Store.set(s => { R.prod(s, pid).preco = v; }, { tipo: 'ia', texto: `Preço ajustado para ${brl(v)}` }); Store.toast(`Novo preço ${brl(v)} já está no site`, 'ok', 'todos', { hash: 'site-cardapio', rotulo: 'Ver no site' }); }
     if (a.avaliacao) Store.toast('Link de avaliação do Google enviado a 4 clientes (simulado)', 'ok');
     Store.set(s => { if (sug.gerada) { s.dispensadas = s.dispensadas || []; } else { const x = s.sugestoes.find(y => y.id === sug.id); if (x) x.status = 'aprovada'; } s.historicoIA = [{ ...sug, status: 'aprovada', quando: new Date().toISOString() }, ...(s.historicoIA || [])].slice(0, 20); }, null);
   },
@@ -1317,7 +1349,7 @@ function HBars({ itens, fmt = v => v, cor = 'var(--musgo)' }) {
 function Toasts({ lado }) {
   useStore();
   const ts = Store.toasts.filter(t => t.lado === 'todos' || t.lado === lado);
-  return html`<div class="toasts" role="status" aria-live="polite">${ts.map(t => html`<div class=${'toast t-' + t.tom}><${Icon} n=${t.tom === 'erro' ? 'x' : t.tom === 'pedido' ? 'sacola' : 'check'} s=${18} />${t.texto}</div>`)}</div>`;
+  return html`<div class="toasts" role="status" aria-live="polite">${ts.map(t => html`<div class=${'toast t-' + t.tom}><${Icon} n=${t.tom === 'erro' ? 'x' : t.tom === 'pedido' ? 'sacola' : 'check'} s=${18} /><span>${t.texto}</span>${t.ir && !(lado === 'site' && t.ir.hash.startsWith('site')) && html`<button class="toast-ir" onClick=${() => { Store.toasts = Store.toasts.filter(x => x !== t); Store.emit(); irPara_(t.ir.hash); }}>${t.ir.rotulo} <${Icon} n="seta" s=${14} w=${2.6} /></button>`}</div>`)}</div>`;
 }
 function Gaveta({ aberto, fechar, titulo, children, cls, largura }) {
   useEffect(() => { const k = e => e.key === 'Escape' && fechar(); if (aberto) window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [aberto]);
@@ -1375,7 +1407,7 @@ function Site({ compacto }) {
   const add = (pid, q = 1) => setSacola(sc => { const p = R.prod(s, pid); const ex = sc.find(i => i.produtoId === pid); const n = Math.min((ex ? ex.qtd : 0) + q, p.estoque); return ex ? sc.map(i => i.produtoId === pid ? { ...i, qtd: n } : i).filter(i => i.qtd > 0) : n > 0 ? [...sc, { produtoId: pid, qtd: n }] : sc; });
   const qtdTotal = sacola.reduce((t, i) => t + i.qtd, 0);
   return html`<div class=${cx('site', compacto && 'site-compacto')} id="site-topo">
-    <div class="demo-faixa">Protótipo de demonstração · produtos, preços e números são ilustrativos</div>
+    <div class="demo-faixa">Protótipo · produtos, preços e números ilustrativos</div>
     <${SiteTopo} qtd=${qtdTotal} abrir=${() => setAberta(true)} />
     <${Hero} s=${s} />
     <${Faixa} s=${s} />
@@ -2025,36 +2057,85 @@ function Presenca({ s }) {
   </div>`;
 }
 /* =====================================================================
-   APP: troca entre site, gestão e o modo lado a lado (para a demo).
+   APP: tela de entrada + site e gestão em tela cheia, com barra de troca.
+   Rotas: #inicio · #site · #site-<seção> · #gestao-<módulo>
+   (#lado-a-lado e o link vazio abrem a entrada)
    ===================================================================== */
 function lerHash() {
   const h = (location.hash || '').replace('#', '');
-  if (h === 'lado-a-lado') return { vista: 'split', mod: 'hoje' };
   if (h.startsWith('gestao')) return { vista: 'gestao', mod: h.split('-')[1] || 'hoje' };
-  return { vista: 'site', mod: 'hoje' };
+  if (h.startsWith('site')) return { vista: 'site', alvo: h.split('-')[1] || null };
+  return { vista: 'inicio' };
 }
+function irPara_(hash) { if (location.hash === '#' + hash) window.dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = hash; }
+
+function Entrada() {
+  const s = useStore(); const vit = R.vitrine(s).slice(0, 3);
+  const [confirma, setConfirma] = useState(false);
+  return html`<main class="entrada">
+    <div class="ent-in">
+      <header class="ent-cab">
+        <${Logo} size=${132} />
+        <p class="kicker">Protótipo da plataforma · ${C.marca.nome}</p>
+        <h1 class="titulo-mao">Do pedido à panela,<br />tudo ligado</h1>
+        <p class="ent-lead">De um lado, o site onde o tutor escolhe e paga. Do outro, a gestão onde a ${C.marca.nome} cuida de pedidos, produção e estoque. Os dois usam a mesma base: o que muda em um aparece no outro na hora.</p>
+      </header>
+      <div class="ent-cards">
+        <button class="ent-card ec-site" onClick=${() => irPara_('site')}>
+          <span class="ec-arte">${vit.map((p, i) => html`<span class="ec-bag" style=${`--tom:${p.tons[0]};--k:${i}`}><${BagArt} p=${p} w=${78} /></span>`)}</span>
+          <span class="ec-tipo">Para o cliente</span>
+          <b>O site da ${C.marca.nome}</b>
+          <ul><li>Cardápio só com o que tem no freezer</li><li>Calculadora de porção do pet</li><li>Sacola, assinatura e Pix</li></ul>
+          <span class="ec-ir">Abrir o site <${Icon} n="seta" s=${18} w=${2.4} /></span>
+        </button>
+        <button class="ent-card ec-gestao" onClick=${() => irPara_('gestao-hoje')}>
+          <span class="ec-arte ec-painel"><span class="ecp-l"><i></i><i></i><i></i><i></i></span><span class="ecp-c"><i class="w"></i><i></i><i></i><svg viewBox="0 0 120 40" aria-hidden="true"><path d="M2 34 L22 26 L42 29 L62 16 L82 20 L102 8 L118 10" /></svg></span></span>
+          <span class="ec-tipo">Para a ${C.marca.nome}</span>
+          <b>A gestão da operação</b>
+          <ul><li>Painel do dia e pedidos</li><li>Produção pela ficha técnica</li><li>WhatsApp e alertas com IA</li></ul>
+          <span class="ec-ir">Abrir a gestão <${Icon} n="seta" s=${18} w=${2.4} /></span>
+        </button>
+      </div>
+      <p class="ent-dica"><b>Para ver a ligação:</b> faça um pedido no site e toque em “Ver na gestão”. Ou desligue um produto na gestão e toque em “Ver no site”.</p>
+      <p class="ent-pe">Produtos, preços e números são ilustrativos ·
+        ${confirma ? html`<button class="lnk" onClick=${() => { Store.reset(); setConfirma(false); Store.toast('Demo reiniciada com os dados de exemplo', 'ok'); }}>Confirmar reinício</button>` : html`<button class="lnk" onClick=${() => { setConfirma(true); setTimeout(() => setConfirma(false), 4000); }}>Reiniciar a demo</button>`}</p>
+    </div>
+  </main>`;
+}
+
+function BarraDemo({ vista }) {
+  const [confirma, setConfirma] = useState(false);
+  return html`<nav class="barra-demo" aria-label="Navegação do protótipo">
+    <button class="bd-inicio" onClick=${() => irPara_('inicio')}><${Icon} n="voltar" s=${16} w=${2.4} /><span>Início</span></button>
+    <div class="bd-seg" role="tablist">
+      <button role="tab" aria-selected=${vista === 'site'} class=${vista === 'site' ? 'on' : ''} onClick=${() => irPara_('site')}><${Icon} n="site" s=${15} /> Site</button>
+      <button role="tab" aria-selected=${vista === 'gestao'} class=${vista === 'gestao' ? 'on' : ''} onClick=${() => irPara_('gestao-hoje')}><${Icon} n="hoje" s=${15} /> Gestão</button>
+    </div>
+    <span class="bd-aviso">Protótipo · dados ilustrativos</span>
+    ${confirma ? html`<button class="bd-reset sim" onClick=${() => { Store.reset(); setConfirma(false); Store.toast('Demo reiniciada com os dados de exemplo', 'ok'); }}>Confirmar</button>`
+      : html`<button class="bd-reset" title="Reiniciar a demo" aria-label="Reiniciar a demo" onClick=${() => { setConfirma(true); setTimeout(() => setConfirma(false), 4000); }}><${Icon} n="reset" s=${16} /><span>Reiniciar</span></button>`}
+  </nav>`;
+}
+
 function App() {
   const s = useStore();
   useJsonLd(s);
   const [r, setR] = useState(lerHash());
-  const [mod, setMod] = useState(r.mod);
-  const [confirma, setConfirma] = useState(false);
-  useEffect(() => { const f = () => { const x = lerHash(); setR(x); if (x.vista === 'gestao') setMod(x.mod); }; window.addEventListener('hashchange', f); return () => window.removeEventListener('hashchange', f); }, []);
-  const ir = v => { location.hash = v === 'site' ? 'site' : v === 'split' ? 'lado-a-lado' : 'gestao-' + mod; };
-  const irMod = m => { setMod(m); if (r.vista === 'gestao') history.replaceState(null, '', '#gestao-' + m); };
-  useEffect(() => { document.documentElement.dataset.vista = r.vista; if (r.vista !== 'split') window.scrollTo(0, 0); }, [r.vista]);
+  const [mod, setMod] = useState(r.mod || 'hoje');
+  useEffect(() => {
+    const f = () => { const x = lerHash(); setR(x); if (x.vista === 'gestao') setMod(x.mod); };
+    window.addEventListener('hashchange', f); return () => window.removeEventListener('hashchange', f);
+  }, []);
+  const irMod = m => { setMod(m); history.replaceState(null, '', '#gestao-' + m); window.scrollTo(0, 0); };
+  useEffect(() => {
+    document.documentElement.dataset.vista = r.vista;
+    if (r.vista === 'site' && r.alvo) setTimeout(() => irPara(r.alvo), 60); else window.scrollTo(0, 0);
+  }, [r.vista, r.alvo, r.mod]);
   return html`<div class=${'app v-' + r.vista}>
+    ${r.vista === 'inicio' && html`<${Entrada} />`}
+    ${r.vista !== 'inicio' && html`<${BarraDemo} vista=${r.vista} />`}
     ${r.vista === 'site' && html`<${Site} />`}
     ${r.vista === 'gestao' && html`<${Gestao} mod=${mod} irMod=${irMod} />`}
-    ${r.vista === 'split' && html`<div class="split">
-      <div class="split-site"><div class="split-rot">Site · ${C.marca.dominio}</div><div class="split-tela"><${Site} compacto=${true} /></div></div>
-      <div class="split-gestao"><div class="split-rot">Gestão</div><div class="split-tela"><${Gestao} mod=${mod} irMod=${setMod} compacto=${true} /></div></div>
-    </div>`}
-    <nav class="dock" aria-label="Modo de demonstração">
-      <span class="dock-r">Demo</span>
-      ${[['site', 'site', 'Site'], ['gestao', 'hoje', 'Gestão'], ['split', 'split', 'Lado a lado']].map(([v, ic, t]) => html`<button class=${r.vista === v ? 'on' : ''} onClick=${() => ir(v)}><${Icon} n=${ic} s=${17} /><span>${t}</span></button>`)}
-      ${confirma ? html`<button class="dock-reset sim" onClick=${() => { Store.reset(); setConfirma(false); Store.toast('Demo reiniciada com os dados de exemplo', 'ok'); }}>Confirmar</button>` : html`<button class="dock-reset" title="Reiniciar a demo" aria-label="Reiniciar a demo" onClick=${() => { setConfirma(true); setTimeout(() => setConfirma(false), 4000); }}><${Icon} n="reset" s=${17} /></button>`}
-    </nav>
     <${Toasts} lado=${r.vista === 'site' ? 'site' : 'gestao'} />
   </div>`;
 }
