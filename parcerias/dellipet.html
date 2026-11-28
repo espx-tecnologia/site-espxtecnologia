@@ -711,6 +711,68 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .ent-pe { text-align: center; font-size: 13px; color: var(--bordo); opacity: .8; }
 .ent-pe .lnk { color: var(--bordo); }
 @media (max-width: 760px) { .ent-cards { grid-template-columns: 1fr; } .entrada { padding-block: 28px 40px; } .ent-cab .logo { width: 104px; height: 104px; } .ent-card b { font-size: 26px; } .ec-arte { height: 128px; } }
+
+/* ---------------- financeiro ---------------- */
+.c-caixa { grid-column: span 12; }
+.caixa { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.caixa > div { background: var(--g-bg); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; }
+.caixa span { font-size: 12.5px; font-weight: 700; color: var(--tinta-3); }
+.caixa b { font-size: 22px; font-variant-numeric: tabular-nums; }
+.caixa small { font-size: 12.5px; color: var(--tinta-2); }
+.caixa .caixa-mc { background: var(--oliva-bg); }
+.caixa .caixa-mc b { color: var(--musgo); }
+.c-caixa .nota { margin-top: 10px; }
+.fin { display: flex; flex-direction: column; gap: 14px; }
+.fin-cab { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.fin-cab .filtro-l { margin: 0; }
+.fin-cab .nota { flex: 1; min-width: 220px; }
+.txt-falta { color: var(--tinta-3); font-size: 17px !important; font-style: italic; font-weight: 700; }
+.mini-kpis b em { font-style: normal; font-size: 13px; color: var(--tinta-3); font-weight: 600; }
+.fin-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 14px; }
+.fin-dre { grid-column: span 7; grid-row: span 2; } .fin-hoje { grid-column: span 5; } .fin-canal { grid-column: span 5; } .fin-num { grid-column: span 12; }
+.dre { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.dre li { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(60px, 1fr) auto; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px dashed var(--linha); }
+.dre-t { display: flex; flex-direction: column; min-width: 0; }
+.dre-t b { font-size: 14.5px; }
+.dre-t small { font-size: 12px; color: var(--tinta-3); line-height: 1.3; }
+.dre-bar { height: 10px; background: var(--linha-2); border-radius: 99px; overflow: hidden; }
+.dre-bar i { display: block; height: 100%; border-radius: 99px; background: var(--musgo); }
+.dre-bar i.neg { background: var(--terracota); }
+.dre-v { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; display: flex; flex-direction: column; align-items: flex-end; }
+.dre-v small { font-size: 11.5px; color: var(--tinta-3); font-weight: 600; }
+.dre-total, .dre-lucro { border-bottom: 0 !important; }
+.dre-total { background: var(--oliva-bg); border-radius: 10px; padding: 11px 12px !important; margin: 6px 0; }
+.dre-lucro { background: var(--bordo); color: var(--creme-claro); border-radius: 10px; padding: 12px !important; margin-top: 6px; }
+.dre-lucro .dre-v small, .dre-lucro .dre-t small { color: rgba(251,244,227,.7); }
+.dre-lucro .dre-bar { background: rgba(255,255,255,.15); } .dre-lucro .dre-bar i { background: var(--oliva); }
+.dre-lucro .informe { color: var(--oliva); }
+.dre-falta .dre-t b { color: var(--tinta-2); }
+.informe { font-style: italic; font-weight: 700; text-decoration: underline dotted; text-underline-offset: 3px; color: var(--terracota); }
+.falta-fixo { margin-top: 12px; font-size: 13.5px; color: var(--tinta-2); background: var(--creme); border-radius: 10px; padding: 10px 12px; }
+.pe-msg { margin-top: 12px; font-size: 14.5px; background: var(--oliva-bg); color: var(--musgo); border-radius: 10px; padding: 11px 13px; }
+.fin-hoje .nota { margin: 10px 0; }
+.fin-hoje .caixa { grid-template-columns: 1fr; }
+.fin-hoje .caixa > div { flex-direction: row; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 10px; }
+.fin-hoje .caixa small { flex-basis: 100%; }
+.fin-sub { font-size: 14px; margin: 14px 0 8px; }
+.fin-num .campo-2 { grid-template-columns: repeat(2, minmax(0, 220px)); margin-top: 10px; }
+.fixos { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.fin-tot { margin-top: 10px; font-size: 14.5px; }
+.fin-num input::placeholder { color: var(--terracota); font-style: italic; opacity: .8; }
+.perda-f { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.perda-f select, .perda-f input { padding: 8px 10px; border: 1px solid var(--linha); border-radius: 10px; background: var(--surface); min-width: 0; }
+.perda-f select:first-child { flex: 1 1 180px; } .perda-f input { width: 72px; }
+.fin-perdas .nota { margin-top: 8px; }
+.plano-it .reserva { color: var(--musgo); font-weight: 700; }
+@container g (max-width: 860px) {
+  .fin-dre, .fin-hoje, .fin-canal, .fin-num { grid-column: span 12; grid-row: auto; }
+  .caixa { grid-template-columns: 1fr; }
+  .caixa > div { flex-direction: row; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 10px; }
+  .caixa small { flex-basis: 100%; }
+  .dre li { grid-template-columns: minmax(0, 1fr) auto; }
+  .dre-bar { display: none; }
+  .fin-num .campo-2 { grid-template-columns: 1fr 1fr; }
+}
 </style>
 </head>
 <body>
@@ -724,7 +786,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
    (e as cores em :root do CSS); o motor (core/site/gestão) continua igual.
    ===================================================================== */
 window.CLIENTE = {
-  chave: 'dellipet-demo-v3',
+  chave: 'dellipet-demo-v4',
   marca: {
     nome: 'Dellipet',
     nomeLogo: 'DelliPet',
@@ -751,6 +813,15 @@ window.CLIENTE = {
   giro: { p1: 5, p2: 3, p3: 3, p4: 3, p5: 2, p6: 2, p7: 2, p8: 1.5, p9: 1.5, p10: 0.8, p11: 0 },
   // cores por canal de venda (validadas para daltonismo, usadas nos gráficos)
   canais: { Site: '#6E8A1E', WhatsApp: '#94405A', Revenda: '#D9822B', Instagram: '#2F6FB5' },
+  // descontos gravados em cada item do pedido (exemplo; a dona ajusta)
+  precos: { revenda: 0.25, assinatura: 0.10 },
+  // Financeiro: números que só a dona sabe começam em branco ("informe")
+  financeiro: {
+    fixos: [
+      ['aluguel', 'Aluguel da cozinha'], ['energia', 'Energia e gás (freezers e fogão)'], ['equipe', 'Salários e encargos'],
+      ['prolabore', 'Pró-labore'], ['contador', 'Contador e impostos fixos'], ['sistemas', 'Internet, sistemas e celular'], ['outros', 'Outros fixos'],
+    ],
+  },
   linhas: [
     { id: 'caes', nome: 'Refeições para cães' },
     { id: 'gatos', nome: 'Para gatos' },
@@ -783,7 +854,7 @@ window.SEED = function () {
     { id: 'i7', nome: 'Cenoura', un: 'kg', estoque: 9, minimo: 6, custo: 4.8, fornecedorId: 'f3', validade: d(10) },
     { id: 'i8', nome: 'Brócolis', un: 'kg', estoque: 2.5, minimo: 4, custo: 12, fornecedorId: 'f3', validade: d(4) },
     { id: 'i9', nome: 'Arroz integral', un: 'kg', estoque: 18, minimo: 10, custo: 7.9, fornecedorId: 'f5', validade: d(180) },
-    { id: 'i10', nome: 'Ovos', un: 'un', estoque: 120, minimo: 60, custo: 0.75, fornecedorId: 'f1', validade: d(18) },
+    { id: 'i10', nome: 'Ovos', un: 'un', estoque: 40, minimo: 30, custo: 0.75, fornecedorId: 'f1', validade: d(18) },
     { id: 'i11', nome: 'Goma de tapioca', un: 'kg', estoque: 6, minimo: 3, custo: 9, fornecedorId: 'f5', validade: d(120) },
     { id: 'i12', nome: 'Coco ralado', un: 'kg', estoque: 1.2, minimo: 1, custo: 32, fornecedorId: 'f5', validade: d(60) },
     { id: 'i13', nome: 'Maçã', un: 'kg', estoque: 5, minimo: 4, custo: 8.5, fornecedorId: 'f3', validade: d(9) },
@@ -860,28 +931,30 @@ window.SEED = function () {
   ];
 
   const clientes = [
-    { id: 'c1', nome: 'Mariana Couto', tel: '(21) 9 1111-0001', bairro: 'Icaraí', pet: { nome: 'Thor', especie: 'cão', raca: 'Golden', peso: 28, idade: 5, obs: '' }, consumo: 700, ultima: d(-6), pacotes: 28, assinatura: true, canal: 'Site' },
+    { id: 'c1', nome: 'Mariana Couto', tel: '(21) 9 1111-0001', bairro: 'Icaraí', pet: { nome: 'Thor', especie: 'cão', raca: 'Golden', peso: 28, idade: 5, obs: '' }, consumo: 700, ultima: d(-6), pacotes: 28, assinatura: true, cesta: [['p1', 14], ['p4', 14]], canal: 'Site' },
     { id: 'c2', nome: 'Rafael Lima', tel: '(21) 9 1111-0002', bairro: 'Itaipu', pet: { nome: 'Paçoca', especie: 'cão', raca: 'SRD', peso: 12, idade: 3, obs: '' }, consumo: 300, ultima: d(-20), pacotes: 14, assinatura: false, canal: 'WhatsApp' },
     { id: 'c3', nome: 'Juliana Prado', tel: '(21) 9 1111-0003', bairro: 'Santa Rosa', pet: { nome: 'Mel', especie: 'cão', raca: 'Shih-tzu', peso: 6, idade: 9, obs: 'Idosa, prefere textura macia' }, consumo: 180, ultima: d(-9), pacotes: 6, assinatura: false, canal: 'Instagram' },
-    { id: 'c4', nome: 'Bruno Teixeira', tel: '(21) 9 1111-0004', bairro: 'Botafogo (Rio)', pet: { nome: 'Nina', especie: 'gato', raca: 'SRD', peso: 4, idade: 2, obs: '' }, consumo: 90, ultima: d(-8), pacotes: 6, assinatura: true, canal: 'Site' },
+    { id: 'c4', nome: 'Bruno Teixeira', tel: '(21) 9 1111-0004', bairro: 'Botafogo (Rio)', pet: { nome: 'Nina', especie: 'gato', raca: 'SRD', peso: 4, idade: 2, obs: '' }, consumo: 90, ultima: d(-8), pacotes: 6, assinatura: true, cesta: [['p5', 6]], canal: 'Site' },
     { id: 'c5', nome: 'Patrícia Alves', tel: '(21) 9 1111-0005', bairro: 'Piratininga', pet: { nome: 'Zeca', especie: 'cão', raca: 'Beagle', peso: 14, idade: 6, obs: 'Alergia a frango' }, consumo: 350, ultima: d(-11), pacotes: 14, assinatura: false, canal: 'WhatsApp' },
-    { id: 'c6', nome: 'Lucas Mendes', tel: '(21) 9 1111-0006', bairro: 'Camboinhas', pet: { nome: 'Luna', especie: 'cão', raca: 'Border collie', peso: 18, idade: 4, obs: 'Muito ativa' }, consumo: 480, ultima: d(-5), pacotes: 21, assinatura: true, canal: 'Site' },
+    { id: 'c6', nome: 'Lucas Mendes', tel: '(21) 9 1111-0006', bairro: 'Camboinhas', pet: { nome: 'Luna', especie: 'cão', raca: 'Border collie', peso: 18, idade: 4, obs: 'Muito ativa' }, consumo: 480, ultima: d(-5), pacotes: 21, assinatura: true, cesta: [['p1', 7], ['p2', 7]], canal: 'Site' },
     { id: 'c7', nome: 'Fernanda Rocha', tel: '(21) 9 1111-0007', bairro: 'São Francisco', pet: { nome: 'Bolota e Tom', especie: 'gato', raca: 'SRD', peso: 9, idade: 7, obs: 'Dois gatos' }, consumo: 200, ultima: d(-4), pacotes: 10, assinatura: false, canal: 'WhatsApp' },
     { id: 'c8', nome: 'Pet shop Bairro Feliz', tel: '(21) 9 1111-0008', bairro: 'Charitas', pet: null, revenda: true, consumo: 0, ultima: d(-16), pacotes: 0, assinatura: false, canal: 'Revenda' },
   ];
 
   const P = Object.fromEntries(produtos.map(p => [p.id, p]));
-  const ped = (num, clienteId, canal, itens, status, dias, h, extra = {}) => ({
-    id: 'o' + num, num, clienteId, canal, status, data: d(dias, h, 15 + (num % 40)),
-    itens: itens.map(([pid, q]) => ({ produtoId: pid, qtd: q, preco: P[pid].preco })),
-    total: itens.reduce((s, [pid, q]) => s + q * P[pid].preco, 0), pagamento: 'Pix', ...extra,
-  });
+  const DESC = window.CLIENTE.precos;
+  const ped = (num, clienteId, canal, itens, status, dias, h, extra = {}) => {
+    const desc = canal === 'Revenda' ? DESC.revenda : extra.assinatura ? DESC.assinatura : 0;
+    const its = itens.map(([pid, q]) => ({ produtoId: pid, qtd: q, tabela: P[pid].preco, desc, preco: +(P[pid].preco * (1 - desc)).toFixed(2) }));
+    return { id: 'o' + num, num, clienteId, canal, status, data: d(dias, h, 15 + (num % 40)), itens: its,
+      total: its.reduce((s, i) => s + i.qtd * i.preco, 0), pagamento: 'Pix', ...extra };
+  };
   const pedidos = [
     ped(1031, 'c3', 'Instagram', [['p3', 2], ['p4', 4]], 'Entregue', -3, 11),
     ped(1032, 'c7', 'WhatsApp', [['p5', 6]], 'Entregue', -3, 15),
-    ped(1033, 'c1', 'Site', [['p1', 14]], 'Entregue', -2, 9),
+    ped(1033, 'c1', 'Site', [['p1', 14]], 'Entregue', -2, 9, { assinatura: true }),
     ped(1034, 'c8', 'Revenda', [['p7', 12], ['p9', 8]], 'Entregue', -2, 14),
-    ped(1035, 'c6', 'Site', [['p1', 7], ['p2', 7]], 'Saiu para entrega', -1, 16),
+    ped(1035, 'c6', 'Site', [['p1', 7], ['p2', 7]], 'Saiu para entrega', -1, 16, { assinatura: true }),
     ped(1036, 'c4', 'Site', [['p5', 6], ['p10', 1]], 'Em preparo', -1, 19),
     ped(1037, 'c5', 'WhatsApp', [['p2', 10], ['p10', 1]], 'Pago', 0, 8),
     ped(1038, 'c1', 'Site', [['p9', 2], ['p7', 1]], 'Novo', 0, 9, { pago: false }),
@@ -911,6 +984,7 @@ window.SEED = function () {
     ] },
     { id: 'w2', clienteId: 'c5', naoLidas: 1, etiqueta: 'Dieta especial', msgs: [
       { de: 'cliente', texto: 'Vocês têm alguma opção sem frango? O Zeca tem alergia.', hora: d(0, 8, 55) },
+      { de: 'cliente', texto: 'Ah, e entregam em Piratininga?', hora: d(0, 8, 57) },
     ] },
     { id: 'w3', clienteId: 'c8', naoLidas: 1, etiqueta: 'Revenda', msgs: [
       { de: 'cliente', texto: 'Bom dia! Preciso repor 20 Tapioca com Coco e 10 Banana Split pra sexta.', hora: d(0, 8, 12) },
@@ -928,6 +1002,7 @@ window.SEED = function () {
     { id: 'a4', tipo: 'cliente_sem_comida', nome: 'Cliente vai ficar sem comida', desc: 'Calcula pelo consumo do pet e avisa antes de acabar, para oferecer a recompra.', ativo: true, limiar: 3, unidade: 'dias antes', canais: ['Painel'] },
     { id: 'a5', tipo: 'pedido_sem_pagamento', nome: 'Pedido sem pagamento', desc: 'Pedido novo sem Pix confirmado depois do prazo.', ativo: true, limiar: 2, unidade: 'horas', canais: ['Painel'] },
     { id: 'a6', tipo: 'revenda_parada', nome: 'Revendedor sem reposição', desc: 'Pet shop parceiro que não repõe há muitos dias pode estar sem produto na prateleira.', ativo: true, limiar: 14, unidade: 'dias', canais: ['Painel', 'E-mail'] },
+    { id: 'a8', tipo: 'insumo_plano', nome: 'Insumo não cobre o que já está planejado', desc: 'Compara o estoque com a produção dos próximos dias e as assinaturas da semana, não só com o mínimo.', ativo: true, limiar: null, canais: ['Painel', 'WhatsApp'] },
     { id: 'a7', tipo: 'queda_vendas', nome: 'Queda nas vendas da semana', desc: 'Compara a semana com a média das 4 anteriores.', ativo: false, limiar: 20, unidade: '%', canais: ['E-mail'] },
   ];
 
@@ -951,7 +1026,13 @@ window.SEED = function () {
     { id: 'l2', receitaId: 'r7', data: d(-1, 8), lotes: 1, pacotes: 24, validade: d(59), status: 'pronto', codigo: 'TC-' + new Date(d(-1)).toISOString().slice(5, 10).replace('-', '') },
   ];
 
-  return { fornecedores, insumos, produtos, receitas, clientes, pedidos, historico, conversas, regras, sugestoes, lotes, compras: [], proximoPedido: 1039, eventos: [] };
+  return { fornecedores, insumos, produtos, receitas, clientes, pedidos, historico, conversas, regras, sugestoes, lotes, compras: [], proximoPedido: 1039, eventos: [],
+    // perdas de produto pronto (ilustrativo): entram no Financeiro como custo
+    perdas: [
+      { id: 'pd1', data: d(-6, 17), produtoId: 'p8', qtd: 5, motivo: 'Venceu no freezer' },
+      { id: 'pd2', data: d(-12, 11), produtoId: 'p3', qtd: 2, motivo: 'Embalagem furou' },
+    ],
+    financeiro: { fixos: {}, entrega: null, taxa: null } };
 };
 /* =====================================================================
    MOTOR COMUM: base de dados única, regras, ações, ícones e gráficos.
@@ -1028,13 +1109,19 @@ const R = {
     return falta;
   },
   reservado: (s, pid) => s.pedidos.filter(o => ['Novo', 'Pago', 'Em preparo'].includes(o.status)).reduce((t, o) => t + o.itens.filter(i => i.produtoId === pid).reduce((a, i) => a + i.qtd, 0), 0),
-  plano: s => s.produtos.filter(p => p.ativo).map(p => {
+  // assinaturas que renovam nos próximos 7 dias: demanda já confirmada, além do giro médio
+  assinaturasSemana: s => s.clientes.filter(c => c.assinatura && c.cesta).map(c => ({ c, dias: R.diasComida(s, c) })).filter(x => x.dias != null && x.dias <= 7),
+  reservado: s => { const out = {}; R.assinaturasSemana(s).forEach(({ c }) => c.cesta.forEach(([pid, q]) => { out[pid] = (out[pid] || 0) + q; })); return out; },
+  plano: s => { const res = R.reservado(s); return s.produtos.filter(p => p.ativo).map(p => {
     const r = R.receitaDe(s, p.id); if (!r) return null;
-    const precisa = Math.ceil(R.giro(p) * 4 - p.estoque);
+    const reserva = res[p.id] || 0;
+    const precisa = Math.ceil(R.giro(p) * 4 + reserva - p.estoque);
     if (precisa <= 0) return null;
     const lotes = Math.max(1, Math.ceil(precisa / r.rendimento));
-    return { p, r, precisa, lotes, falta: R.faltaPara(s, r, lotes), diasCobertura: p.estoque / Math.max(R.giro(p), 0.1) };
-  }).filter(Boolean).sort((a, b) => a.diasCobertura - b.diasCobertura),
+    return { p, r, precisa, reserva, lotes, falta: R.faltaPara(s, r, lotes), diasCobertura: Math.max(p.estoque - reserva, 0) / Math.max(R.giro(p), 0.1) };
+  }).filter(Boolean).sort((a, b) => a.diasCobertura - b.diasCobertura); },
+  // quanto do insumo o plano (giro + assinaturas) vai consumir
+  usoPlano: (s, iid, plano = R.plano(s)) => plano.reduce((t, pl) => t + ((pl.r.itens.find(x => x[0] === iid) || [0, 0])[1] * pl.lotes), 0) + (['emb', 'rot'].includes(iid) ? plano.reduce((t, pl) => t + pl.r.rendimento * pl.lotes, 0) : 0),
   diasComida: (s, c) => {
     if (!c.pet || !c.consumo) return null;
     const pesoPac = c.pet.especie === 'gato' ? 200 : 300;
@@ -1045,6 +1132,7 @@ const R = {
     const out = []; const on = t => { const r = R.regra(s, t); return r && r.ativo ? r : null; };
     let r;
     if ((r = on('insumo_minimo'))) s.insumos.filter(i => i.minimo > 0 && i.estoque < i.minimo).forEach(i => out.push({ id: 'min' + i.id, nivel: i.estoque < i.minimo / 2 ? 'critico' : 'atencao', mod: 'insumos', titulo: `${i.nome} abaixo do mínimo`, detalhe: `${num(i.estoque)} ${i.un} em estoque, mínimo ${num(i.minimo)} ${i.un}` }));
+    if ((r = on('insumo_plano'))) { const pl = R.plano(s); s.insumos.forEach(i => { const uso = R.usoPlano(s, i.id, pl); if (uso > i.estoque && !(i.minimo > 0 && i.estoque < i.minimo)) out.push({ id: 'pla' + i.id, nivel: 'atencao', mod: 'insumos', titulo: `${i.nome} não cobre a produção planejada`, detalhe: `Plano usa ${num(uso)} ${i.un}, há ${num(i.estoque)} ${i.un} (acima do mínimo, mas falta)` }); }); }
     if ((r = on('insumo_vencendo'))) s.insumos.filter(i => i.estoque > 0 && diasAte(i.validade) <= r.limiar).forEach(i => out.push({ id: 'ven' + i.id, nivel: diasAte(i.validade) <= 1 ? 'critico' : 'atencao', mod: 'insumos', titulo: `${i.nome} vence em ${diasAte(i.validade)} dia${diasAte(i.validade) === 1 ? '' : 's'}`, detalhe: `${num(i.estoque)} ${i.un} para usar primeiro` }));
     if ((r = on('produto_acabando'))) s.produtos.filter(p => p.ativo).forEach(p => {
       if (p.estoque <= 0) out.push({ id: 'zer' + p.id, nivel: 'critico', mod: 'produtos', titulo: `${p.nome} zerou e saiu do site`, detalhe: 'Registre uma produção para voltar à vitrine' });
@@ -1058,17 +1146,45 @@ const R = {
   },
   // sugestões de compra geradas a partir do estoque (IA explica, dona aprova)
   sugestoes: s => {
-    const compras = s.insumos.filter(i => i.minimo > 0 && i.estoque < i.minimo && !s.compras.some(c => c.insumoId === i.id && c.status === 'A caminho') && !(s.dispensadas || []).includes('c' + i.id)).map(i => {
+    const pl = R.plano(s);
+    const compras = s.insumos.filter(i => ((i.minimo > 0 && i.estoque < i.minimo) || R.usoPlano(s, i.id, pl) > i.estoque) && !s.compras.some(c => c.insumoId === i.id && c.status === 'A caminho') && !(s.dispensadas || []).includes('c' + i.id)).map(i => {
       const f = R.forn(s, i.fornecedorId);
-      const usoPlano = R.plano(s).reduce((t, pl) => t + ((pl.r.itens.find(x => x[0] === i.id) || [0, 0])[1] * pl.lotes), 0) + (['emb', 'rot'].includes(i.id) ? R.plano(s).reduce((t, pl) => t + pl.r.rendimento * pl.lotes, 0) : 0);
+      const usoPlano = R.usoPlano(s, i.id, pl);
       const qtd = Math.ceil(Math.max(i.minimo * 1.5 - i.estoque, usoPlano + i.minimo - i.estoque));
       const ch = f.historico.length > 1 ? (f.historico[f.historico.length - 1] / f.historico[0] - 1) * 100 : 0;
       return { id: 'c' + i.id, tipo: 'compra', status: 'pendente', gerada: true,
         titulo: `Comprar ${num(qtd)} ${i.un} de ${i.nome.toLowerCase()} da ${f.nome}`,
-        explicacao: `Estoque de ${num(i.estoque)} ${i.un} para um mínimo de ${num(i.minimo)} ${i.un}.` + (usoPlano > 0 ? ` O plano de produção dos próximos dias usa ${num(usoPlano)} ${i.un}.` : '') + ` Último preço ${brl(i.custo)}/${i.un}` + (Math.abs(ch) >= 3 ? ` (${ch > 0 ? '+' : ''}${num(ch, 0)}% em 6 meses)` : '') + `. Entrega em ${f.prazoDias === 0 ? 'até hoje' : f.prazoDias + ' dia(s)'}.`,
+        explicacao: `Estoque de ${num(i.estoque)} ${i.un} para um mínimo de ${num(i.minimo)} ${i.un}.` + (usoPlano > 0 ? ` O plano de produção dos próximos dias (com as assinaturas da semana) usa ${num(usoPlano)} ${i.un}.` : '') + ` Último preço ${brl(i.custo)}/${i.un}` + (Math.abs(ch) >= 3 ? ` (${ch > 0 ? '+' : ''}${num(ch, 0)}% em 6 meses)` : '') + `. Entrega em ${f.prazoDias === 0 ? 'até hoje' : f.prazoDias + ' dia(s)'}.`,
         acao: { compra: [i.id, qtd] }, total: qtd * i.custo };
     });
     return [...compras, ...s.sugestoes.filter(x => x.status === 'pendente')];
+  },
+  /* ---------- financeiro ---------- */
+  descontoCanal: (canal, assinatura) => canal === 'Revenda' ? (C.precos.revenda || 0) : assinatura ? (C.precos.assinatura || 0) : 0,
+  custoItem: (s, i) => i.custo != null ? i.custo : (R.custoPacote(s, R.prod(s, i.produtoId)) || 0),
+  // custo da ficha ÷ preço, ponderado pelo giro: usado para estimar os dias do histórico
+  razaoCusto: s => { let c = 0, v = 0; s.produtos.filter(p => p.ativo).forEach(p => { const k = R.custoPacote(s, p); if (k == null) return; c += R.giro(p) * k; v += R.giro(p) * p.preco; }); return v ? c / v : 0.4; },
+  precoMedio: s => { let n = 0, v = 0; s.produtos.filter(p => p.ativo).forEach(p => { n += R.giro(p); v += R.giro(p) * p.preco; }); return n ? v / n : 15; },
+  fixosMes: s => Object.values(s.financeiro.fixos || {}).reduce((t, v) => t + (+v || 0), 0),
+  fin: (s, dias) => {
+    const F = s.financeiro; const rc = R.razaoCusto(s); const pm = R.precoMedio(s);
+    const canais = Object.fromEntries(Object.keys(C.canais).map(c => [c, { receita: 0, tabela: 0, cmv: 0, pedidos: 0, pacotes: 0 }]));
+    // hoje: pedidos reais, item por item
+    s.pedidos.filter(o => diasAte(o.data) === 0 && o.status !== 'Cancelado').forEach(o => { const k = canais[o.canal]; o.itens.forEach(i => { k.receita += i.qtd * i.preco; k.tabela += i.qtd * (i.tabela || i.preco); k.cmv += i.qtd * R.custoItem(s, i); k.pacotes += i.qtd; }); k.pedidos++; });
+    // dias anteriores: histórico de vendas + custo médio da ficha técnica (estimado)
+    const ticket = { Revenda: 380, outros: 95 };
+    if (dias > 1) { const lim = hojeMeia() - (dias - 1) * DIA; s.historico.filter(h => +new Date(h.data) >= lim).forEach(h => Object.keys(canais).forEach(c => { const v = h[c] || 0; if (!v) return; const d = c === 'Revenda' ? C.precos.revenda : 0; const k = canais[c]; k.receita += v; k.tabela += v / (1 - d); k.cmv += (v / (1 - d)) * rc; k.pacotes += Math.round(v / (pm * (1 - d))); k.pedidos += Math.max(1, Math.round(v / (c === 'Revenda' ? ticket.Revenda : ticket.outros))); })); }
+    const lim0 = dias > 1 ? hojeMeia() - (dias - 1) * DIA : +hojeMeia();
+    const perdas = (s.perdas || []).filter(x => +new Date(x.data) >= lim0).reduce((t, x) => t + x.qtd * (x.custo != null ? x.custo : (R.custoPacote(s, R.prod(s, x.produtoId)) || 0)), 0);
+    const tot = Object.values(canais).reduce((a, k) => ({ receita: a.receita + k.receita, tabela: a.tabela + k.tabela, cmv: a.cmv + k.cmv, pedidos: a.pedidos + k.pedidos, pacotes: a.pacotes + k.pacotes }), { receita: 0, tabela: 0, cmv: 0, pedidos: 0, pacotes: 0 });
+    const temEntrega = F.entrega != null && F.entrega !== '', temTaxa = F.taxa != null && F.taxa !== '';
+    const entrega = temEntrega ? tot.pedidos * +F.entrega : 0; const taxa = temTaxa ? tot.receita * (+F.taxa / 100) : 0;
+    const mc = tot.receita - tot.cmv - entrega - taxa - perdas;
+    const fixoMes = R.fixosMes(s); const fixo = fixoMes * (dias / 30);
+    const porCanal = Object.entries(canais).filter(([, k]) => k.receita > 0).map(([nome, k]) => { const e = temEntrega ? k.pedidos * +F.entrega : 0; const t = temTaxa ? k.receita * (+F.taxa / 100) : 0; const m = k.receita - k.cmv - e - t; return { nome, ...k, entrega: e, taxa: t, mc: m, pct: k.receita ? m / k.receita : 0 }; });
+    const mcPct = tot.receita ? mc / tot.receita : 0;
+    return { ...tot, descontos: tot.tabela - tot.receita, entrega, taxa, perdas, mc, mcPct, fixo, fixoMes, lucro: fixoMes > 0 ? mc - fixo : null,
+      temEntrega, temTaxa, porCanal, peReceita: fixoMes > 0 && mcPct > 0 ? fixoMes / mcPct : null, pePacotes: fixoMes > 0 && mcPct > 0 ? Math.ceil(fixoMes / mcPct / pm) : null };
   },
   vendasPeriodo: (s, dias) => {
     const lim = Date.now() - dias * DIA;
@@ -1120,11 +1236,12 @@ const A = {
     Store.set(s => {
       let c = cliente.id ? R.cli(s, cliente.id) : s.clientes.find(x => x.tel && x.tel === cliente.tel);
       if (!c) { c = { id: uid('c'), nome: cliente.nome, tel: cliente.tel, bairro: cliente.bairro, pet: cliente.pet || null, consumo: cliente.consumo || 0, ultima: new Date().toISOString(), pacotes: 0, assinatura: !!cliente.assinatura, canal }; s.clientes.push(c); }
-      const its = itens.map(i => { const p = R.prod(s, i.produtoId); const q = Math.min(i.qtd, p.estoque); p.estoque -= q; return { produtoId: p.id, qtd: q, preco: p.preco }; }).filter(i => i.qtd > 0);
+      const desc = R.descontoCanal(canal, cliente.assinatura);
+      const its = itens.map(i => { const p = R.prod(s, i.produtoId); const q = Math.min(i.qtd, p.estoque); p.estoque -= q; return { produtoId: p.id, qtd: q, tabela: p.preco, desc, preco: +(p.preco * (1 - desc)).toFixed(2), custo: R.custoPacote(s, p) }; }).filter(i => i.qtd > 0);
       num = s.proximoPedido++;
       c.ultima = new Date().toISOString(); c.pacotes = its.reduce((t, i) => t + i.qtd, 0);
       if (cliente.assinatura) c.assinatura = true;
-      s.pedidos.unshift({ id: 'o' + num, num, clienteId: c.id, canal, status: 'Novo', data: new Date().toISOString(), itens: its, total: its.reduce((t, i) => t + i.qtd * i.preco, 0) * (cliente.assinatura ? 0.9 : 1), pagamento: 'Pix', pago: false, obs, entrega, assinatura: !!cliente.assinatura });
+      s.pedidos.unshift({ id: 'o' + num, num, clienteId: c.id, canal, status: 'Novo', data: new Date().toISOString(), itens: its, total: its.reduce((t, i) => t + i.qtd * i.preco, 0), pagamento: 'Pix', pago: false, obs, entrega, assinatura: !!cliente.assinatura });
     }, { tipo: 'pedido', texto: `Pedido #${Store.s.proximoPedido} pelo ${canal}` });
     if (canal === 'Site') Store.toast(`O pedido #${num} já chegou na gestão da cozinha`, 'pedido', 'site', { hash: 'gestao-pedidos', rotulo: 'Ver na gestão' });
     Store.toast(`Novo pedido #${num} pelo ${canal}`, 'pedido', 'gestao', { hash: 'gestao-pedidos', rotulo: 'Ver pedidos' });
@@ -1175,6 +1292,14 @@ const A = {
   recusar(sug) {
     Store.set(s => { if (sug.gerada) { s.dispensadas = [...(s.dispensadas || []), sug.id]; } else { s.sugestoes.find(y => y.id === sug.id).status = 'recusada'; } s.historicoIA = [{ ...sug, status: 'recusada', quando: new Date().toISOString() }, ...(s.historicoIA || [])].slice(0, 20); }, { tipo: 'ia', texto: `Sugestão recusada: ${sug.titulo}` });
   },
+  registrarPerda(pid, qtd, motivo) {
+    const p = R.prod(Store.s, pid); const q = Math.min(qtd, p.estoque); if (q <= 0) return;
+    const estava = R.noSite(p);
+    Store.set(s => { R.prod(s, pid).estoque -= q; s.perdas = [{ id: uid('pd'), data: new Date().toISOString(), produtoId: pid, qtd: q, motivo, custo: R.custoPacote(s, p) }, ...(s.perdas || [])]; }, { tipo: 'estoque', texto: `Perda: ${q} pacote(s) de ${p.nome} (${motivo.toLowerCase()})` });
+    const x = R.prod(Store.s, pid);
+    Store.toast(`Perda registrada: ${brl(q * (R.custoPacote(Store.s, x) || 0))} no custo do mês` + (estava && !R.noSite(x) ? `. ${x.nome} zerou e saiu do site.` : ''), 'aviso', 'todos', estava && !R.noSite(x) ? { hash: 'site-cardapio', rotulo: 'Ver no site' } : null);
+  },
+  financeiro(patch) { Store.set(s => { s.financeiro = { ...s.financeiro, ...patch, fixos: { ...s.financeiro.fixos, ...(patch.fixos || {}) } }; }); },
   regra(id, patch) { Store.set(s => { Object.assign(s.regras.find(r => r.id === id), patch); }); },
   msg(wid, texto, de = 'loja') {
     Store.set(s => { const w = s.conversas.find(x => x.id === wid); w.msgs.push({ de, texto, hora: new Date().toISOString() }); if (de === 'loja') w.naoLidas = 0; });
@@ -1193,6 +1318,7 @@ function porcaoDia({ especie, peso, idade, atividade }) {
 /* ---------------- ícones (traço) ---------------- */
 const IC = {
   hoje: 'M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z',
+  financeiro: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15 9.3c-.6-.9-1.6-1.3-3-1.3-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3.1-1.4M12 6v12',
   pedidos: 'M6 3h12l1 4H5zM5 7h14l-1 13H6zM9 11h6',
   produtos: 'M7 4h10l1 4v11a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V8zM6 8h12M10 12h4',
   producao: 'M6 10h12v7a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3zM4 10h16M9 6c0-1 1-1 1-2M14 6c0-1 1-1 1-2',
@@ -1555,7 +1681,7 @@ function Calculadora({ s, add, abrir, setAssina }) {
           <p class="ficha-d">dividido em 2 refeições de ${g / 2} g</p>
           ${p ? html`
             <div class="ficha-sel"><span>Prato da semana</span><select id="calc-prato" value=${p.id} onChange=${e => setEscolha(e.target.value)}>${opcoes.map(o => html`<option value=${o.id}>${o.nome}</option>`)}</select></div>
-            <ul class="ficha-l"><li><span>Pacotes por semana</span><b>${pacSemana} de ${pesoTxt(p)}</b></li><li><span>Custo por dia</span><b>${brl((g / p.peso) * p.preco)}</b></li><li><span>Semana avulsa</span><b>${brl(pacSemana * p.preco)}</b></li><li class="assin"><span>Semana na assinatura <em>−10%</em></span><b>${brl(pacSemana * p.preco * 0.9)}</b></li></ul>
+            <ul class="ficha-l"><li><span>Pacotes por semana</span><b>${pacSemana} de ${pesoTxt(p)}</b></li><li><span>Custo por dia</span><b>${brl((g / p.peso) * p.preco)}</b></li><li><span>Semana avulsa</span><b>${brl(pacSemana * p.preco)}</b></li><li class="assin"><span>Semana na assinatura <em>−10%</em></span><b>${brl(pacSemana * p.preco * (1 - C.precos.assinatura))}</b></li></ul>
             <div class="ficha-ctas"><button class="btn btn-bordo" onClick=${() => { setAssina(true); add(p.id, Math.min(pacSemana, p.estoque)); abrir(); }}>Assinar a semana d${pet.especie === 'gato' ? 'o' : 'o'} ${nome}</button><button class="btn btn-linha" onClick=${() => { add(p.id, Math.min(pacSemana, p.estoque)); abrir(); }}>Comprar só esta semana</button></div>
             ${pacSemana > p.estoque && html`<p class="ficha-aviso">Temos ${p.estoque} pacotes prontos. O resto sai na próxima fornada.</p>`}`
           : html`<p class="ficha-aviso">As refeições ${pet.especie === 'gato' ? 'para gatos' : 'para cães'} estão em produção. Volte amanhã ou chame no WhatsApp.</p>`}
@@ -1617,7 +1743,7 @@ function Sacola({ aberta, fechar, sacola, add, limpar, assina, setAssina }) {
   const [feito, setFeito] = useState(null);
   useEffect(() => { if (aberta && etapa === 'pronto' && sacola.length) setEtapa('itens'); }, [aberta]);
   const itens = sacola.map(i => ({ ...i, p: R.prod(s, i.produtoId) })).filter(i => i.p);
-  const sub = itens.reduce((t, i) => t + i.qtd * i.p.preco, 0); const desc = assina ? sub * 0.1 : 0;
+  const sub = itens.reduce((t, i) => t + i.qtd * i.p.preco, 0); const desc = assina ? sub * C.precos.assinatura : 0;
   const dias = []; for (let k = 1; dias.length < 3; k++) { const d = new Date(); d.setDate(d.getDate() + k); if (d.getDay() !== 0) dias.push(d.toISOString()); }
   const enviar = e => {
     e.preventDefault();
@@ -1662,7 +1788,7 @@ function PixFake({ n }) {
    ===================================================================== */
 const MODS = [
   ['hoje', 'Hoje', 'hoje'], ['pedidos', 'Pedidos', 'pedidos'], ['whatsapp', 'WhatsApp', 'whatsapp'],
-  ['produtos', 'Produtos e site', 'produtos'], ['producao', 'Receitas e produção', 'producao'], ['insumos', 'Insumos', 'insumos'],
+  ['produtos', 'Produtos e site', 'produtos'], ['producao', 'Receitas e produção', 'producao'], ['insumos', 'Insumos', 'insumos'], ['financeiro', 'Financeiro', 'financeiro'],
   ['fornecedores', 'Fornecedores', 'fornecedores'], ['clientes', 'Clientes e pets', 'clientes'],
   ['alertas', 'Alertas e IA', 'alertas'], ['presenca', 'Google e IAs', 'presenca'],
 ];
@@ -1674,7 +1800,7 @@ function Gestao({ mod, irMod, compacto }) {
   const naoLidas = s.conversas.reduce((t, w) => t + w.naoLidas, 0);
   const novos = s.pedidos.filter(o => o.status === 'Novo').length;
   const badge = { alertas: sug.length, whatsapp: naoLidas, pedidos: novos };
-  const M = { hoje: Hoje, pedidos: Pedidos, produtos: Produtos, producao: Producao, insumos: Insumos, fornecedores: Fornecedores, clientes: Clientes, whatsapp: WhatsApp, alertas: Alertas, presenca: Presenca }[mod] || Hoje;
+  const M = { hoje: Hoje, pedidos: Pedidos, produtos: Produtos, producao: Producao, insumos: Insumos, financeiro: Financeiro, fornecedores: Fornecedores, clientes: Clientes, whatsapp: WhatsApp, alertas: Alertas, presenca: Presenca }[mod] || Hoje;
   const titulo = (MODS.find(m => m[0] === mod) || MODS[0])[1];
   return html`<div class=${cx('gestao', compacto && 'g-compacto')}><div class="g-shell">
     <aside class="g-lado">
@@ -1745,6 +1871,7 @@ function Hoje({ s, irMod }) {
         ${sug.slice(0, 3).map(x => html`<${SugestaoIA} x=${x} curta=${true} />`)}
         ${!sug.length && html`<p class="ok-msg">Nada pendente. A IA avisa quando surgir algo.</p>`}
       <//>
+      <${CaixaHoje} s=${s} irMod=${irMod} />
       <${Card} titulo="Vendas por semana" cls="c-vendas"><${StackBars} grupos=${sem} series=${Object.keys(C.canais)} cores=${C.canais} /><p class="nota">Números ilustrativos</p><//>
       <${Card} titulo="Alertas" acao=${html`<button class="lnk" onClick=${() => irMod('alertas')}>Configurar</button>`} cls="c-alertas">
         <ul class="alertas-l">${al.slice(0, 6).map(a => html`<li class=${'n-' + a.nivel}><button onClick=${() => irMod(a.mod)}><span class="al-ic"><${Icon} n=${NivelIc[a.nivel]} s=${15} w=${2.2} /></span><span><b>${a.titulo}</b><small>${nivelTxt[a.nivel]} · ${a.detalhe}</small></span></button></li>`)}</ul>
@@ -1786,7 +1913,7 @@ function Pedidos({ s }) {
         <p class="ped-cli">${c ? c.nome : 'Cliente'}${c && c.bairro ? html` · <small>${c.bairro}</small>` : ''}</p>
         <ul>${o.itens.map(i => html`<li>${i.qtd}× ${R.prod(s, i.produtoId)?.nome}</li>`)}</ul>
         <div class="ped-pe"><b>${brl(o.total)}</b><small>${quando(o.data)}</small></div>
-        ${o.assinatura && html`<${Pill} tom="oliva">Assinatura<//>`}${o.status === 'Novo' && o.pago === false && html`<${Pill} tom="aviso">Aguardando Pix<//>`}
+        ${o.assinatura && html`<${Pill} tom="oliva">Assinatura −${num(C.precos.assinatura * 100, 0)}%<//>`}${o.canal === 'Revenda' && html`<${Pill} tom="neutro">Preço de revenda −${num(C.precos.revenda * 100, 0)}%<//>`}${o.status === 'Novo' && o.pago === false && html`<${Pill} tom="aviso">Aguardando Pix<//>`}
         ${k < STATUS.length - 1 && html`<div class="ped-a"><button class="btn-s" onClick=${() => A.moverPedido(o.id, STATUS[k + 1])}>${k === 0 ? 'Confirmar Pix' : 'Mover para ' + STATUS[k + 1].toLowerCase()}</button>${k < 2 && html`<button class="icon-btn" title="Cancelar pedido" aria-label="Cancelar pedido" onClick=${() => A.cancelarPedido(o.id)}><${Icon} n="x" s=${16} /></button>`}</div>`}
       </article>`; })}
     </div>`; })}</div>
@@ -1855,8 +1982,8 @@ function Producao({ s }) {
   const custoLote = R.custoLote(s, r); const custoPac = custoLote / r.rendimento; const falta = R.faltaPara(s, r, lotes);
   const plano = R.plano(s);
   return html`<div class="mod">
-    <${Card} titulo="Plano sugerido para os próximos 4 dias" cls="plano-faixa">
-      ${plano.length ? html`<div class="plano-l">${plano.map(pl => html`<button class=${cx('plano-it', pl.falta.length && 'tem-falta')} onClick=${() => { setSel(pl.r.id); setLotes(pl.lotes); }}><b>${pl.p.nome}</b><span>${pl.lotes} lote(s) · ${pl.lotes * pl.r.rendimento} pct</span><small>${pl.falta.length ? 'Falta ' + pl.falta[0].i.nome.toLowerCase() : 'Insumos ok'}</small></button>`)}</div>` : html`<p class="ok-msg">Estoque coberto.</p>`}
+    <${Card} titulo="Plano sugerido para os próximos 4 dias" cls="plano-faixa" acao=${html`<small class="cinza">Giro médio + ${R.assinaturasSemana(s).length} assinatura(s) que renovam na semana</small>`}>
+      ${plano.length ? html`<div class="plano-l">${plano.map(pl => html`<button class=${cx('plano-it', pl.falta.length && 'tem-falta')} onClick=${() => { setSel(pl.r.id); setLotes(pl.lotes); }}><b>${pl.p.nome}</b><span>${pl.lotes} lote(s) · ${pl.lotes * pl.r.rendimento} pct</span>${pl.reserva > 0 && html`<small class="reserva">${pl.reserva} reservados p/ assinantes</small>`}<small>${pl.falta.length ? 'Falta ' + pl.falta[0].i.nome.toLowerCase() : 'Insumos ok'}</small></button>`)}</div>` : html`<p class="ok-msg">Estoque coberto.</p>`}
     <//>
     <div class="prod-grid">
       <nav class="rec-l" aria-label="Receitas">${s.receitas.map(x => { const px = R.prod(s, x.produtoId); return html`<button class=${sel === x.id ? 'on' : ''} onClick=${() => { setSel(x.id); setLotes(1); }}><span class="li-arte" style=${`--tom:${px.tons[0]}`}><${BagArt} p=${px} w=${30} label=${false} /></span><span><b>${px.nome}</b><small>${px.estoque} em estoque</small></span></button>`; })}</nav>
@@ -1913,6 +2040,102 @@ function Insumos({ s }) {
   </div>`;
 }
 
+/* ------------------------------ FINANCEIRO ------------------------------ */
+// Bloco "Hoje": só pedidos reais do dia, muda ao vivo na demonstração
+function CaixaHoje({ s, irMod, dentro }) {
+  const f = R.fin(s, 1);
+  const corpo = html`<div class="caixa">
+    <div><span>Vendido hoje</span><b>${brl(f.receita)}</b><small>${f.pedidos} pedido(s) · ${f.pacotes} pacotes</small></div>
+    <div><span>Custo da ficha técnica</span><b>${brl(f.cmv)}</b><small>insumos, saco e rótulo</small></div>
+    <div class="caixa-mc"><span>Sobra antes dos fixos</span><b>${brl(f.mc)}</b><small>${f.receita ? num(f.mcPct * 100, 0) + '% do vendido' : 'sem vendas ainda'}</small></div>
+  </div>`;
+  if (dentro) return corpo;
+  return html`<${Card} titulo="Caixa de hoje" acao=${html`<button class="lnk" onClick=${() => irMod('financeiro')}>Financeiro</button>`} cls="c-caixa">${corpo}<p class="nota">Cada pedido entra aqui na hora, com o custo da ficha técnica de cada pacote.</p><//>`;
+}
+
+function Financeiro({ s, irMod }) {
+  const [per, setPer] = useState(30); const [perda, setPerda] = useState({ pid: '', qtd: 1, motivo: 'Venceu no freezer' });
+  const f = R.fin(s, per); const F = s.financeiro; const pc = v => f.receita ? num((v / f.receita) * 100, 0) + '%' : '—';
+  const foco = id => { const el = document.getElementById(id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(() => el.focus(), 350); } };
+  const informe = id => html`<button class="lnk informe" onClick=${() => foco(id)}>informe</button>`;
+  const linhas = [
+    { t: 'Vendas', v: f.receita, tipo: 'receita', sub: f.descontos > 0.5 ? `já com ${brl(f.descontos)} de desconto de revenda e assinatura` : null },
+    { t: 'Custo da ficha técnica', v: -f.cmv, sub: 'insumos, saco a vácuo e rótulo de cada pacote vendido' },
+    { t: 'Entrega', v: f.temEntrega ? -f.entrega : null, falta: 'fin-entrega', sub: f.temEntrega ? `${f.pedidos} pedidos × ${brl(+F.entrega)}` : null },
+    { t: 'Taxa de pagamento', v: f.temTaxa ? -f.taxa : null, falta: 'fin-taxa', sub: f.temTaxa ? `${num(+F.taxa, 1)}% do vendido` : null },
+    { t: 'Perdas (vencido, avaria)', v: -f.perdas, sub: 'custo dos pacotes descartados' },
+    { t: 'Margem de contribuição', v: f.mc, tipo: 'total' },
+    { t: 'Custos fixos', v: f.fixoMes > 0 ? -f.fixo : null, falta: 'fin-fixo-aluguel', sub: f.fixoMes > 0 ? (per === 30 ? 'do mês' : `${per} dia(s) de ${brl0(f.fixoMes)} por mês`) : null },
+    { t: 'Lucro', v: f.lucro, tipo: 'lucro', falta: 'fin-fixo-aluguel' },
+  ];
+  const maxAbs = Math.max(...linhas.map(l => Math.abs(l.v || 0)), 1);
+  const vend = {}; s.pedidos.filter(o => o.status !== 'Cancelado' && diasAte(o.data) === 0).forEach(o => o.itens.forEach(i => { vend[i.produtoId] = (vend[i.produtoId] || 0) + i.qtd; }));
+  // pacotes dos dias anteriores repartidos pelo giro de cada produto, para fechar com o total acima
+  const ativosC = s.produtos.filter(p => p.ativo && R.custoPacote(s, p) != null); const somaGiro = ativosC.reduce((t, p) => t + R.giro(p), 0) || 1;
+  const pacHist = Math.max(f.pacotes - Object.values(vend).reduce((a, b) => a + b, 0), 0);
+  const prods = ativosC.map(p => { const c = R.custoPacote(s, p); const q = Math.round((pacHist * R.giro(p)) / somaGiro) + (vend[p.id] || 0); return { p, c, m: p.preco - c, pct: (p.preco - c) / p.preco, q, contrib: q * (p.preco - c) }; }).sort((a, b) => b.contrib - a.contrib);
+  const piorPct = Math.min(...prods.map(x => x.pct));
+  const canais = f.porCanal.map(k => ({ nome: k.nome, v: k.pct * 100, cor: C.canais[k.nome] }));
+  const perdasL = (s.perdas || []).slice(0, 5);
+  return html`<div class="mod fin">
+    <div class="fin-cab">
+      <div class="filtro-l">${[[1, 'Hoje'], [7, '7 dias'], [30, '30 dias']].map(([d, t]) => html`<button class=${cx('chip-f', per === d && 'on')} onClick=${() => setPer(d)}>${t}</button>`)}</div>
+      <p class="nota">${per === 1 ? 'Só os pedidos de hoje, item por item.' : 'Hoje vem dos pedidos reais. Os dias anteriores vêm do histórico de vendas com o custo médio da ficha técnica. Números ilustrativos.'}</p>
+    </div>
+    <div class="fin-topo">
+      <div class="mini-kpis wide">
+        <div><span>Vendas</span><b>${brl0(f.receita)}</b></div>
+        <div><span>Margem de contribuição</span><b>${f.receita ? num(f.mcPct * 100, 0) + '%' : '—'}</b></div>
+        <div><span>Lucro</span>${f.lucro == null ? html`<b class="txt-falta">falta o fixo</b>` : html`<b class=${f.lucro < 0 ? 'txt-aviso' : ''}>${brl0(f.lucro)}</b>`}</div>
+        <div><span>Ponto de equilíbrio</span>${f.peReceita == null ? html`<b class="txt-falta">falta o fixo</b>` : html`<b>${brl0(f.peReceita)}<em> /mês</em></b>`}</div>
+      </div>
+    </div>
+    <div class="fin-grid">
+      <${Card} titulo="Quanto sobra" cls="fin-dre">
+        <ul class="dre">${linhas.map(l => html`<li class=${cx('dre-' + (l.tipo || 'custo'), l.v == null && 'dre-falta')}>
+          <div class="dre-t"><b>${l.t}</b>${l.sub && html`<small>${l.sub}</small>`}</div>
+          <span class="dre-bar">${l.v != null && html`<i style=${`width:${(Math.abs(l.v) / maxAbs) * 100}%`} class=${l.v < 0 ? 'neg' : ''}></i>`}</span>
+          <span class="dre-v">${l.v == null ? informe(l.falta) : html`${l.v < 0 ? '− ' + brl(-l.v) : brl(l.v)}<small>${l.tipo === 'receita' || Math.abs(l.v) > f.receita ? '' : pc(Math.abs(l.v))}</small>`}</span>
+        </li>`)}</ul>
+        ${f.lucro == null && html`<p class="falta-fixo">O lucro e o ponto de equilíbrio aparecem quando você informar os custos fixos. A gestão não inventa esse número.</p>`}
+        ${f.pePacotes != null && html`<p class="pe-msg">Para pagar os fixos do mês, a cozinha precisa vender <b>${brl0(f.peReceita)}</b>, cerca de <b>${num(f.pePacotes, 0)} pacotes</b> no mês (${num(f.pePacotes / 26, 0)} por dia útil).</p>`}
+      <//>
+      <${Card} titulo="Hoje, ao vivo" cls="fin-hoje"><${CaixaHoje} s=${s} dentro=${true} /><p class="nota">Faça um pedido no site ou no WhatsApp e veja este bloco mudar.</p><button class="btn-s btn-s-l" onClick=${() => irPara_('site-cardapio')}><${Icon} n="site" s=${15} /> Fazer um pedido no site</button><//>
+      <${Card} titulo="Margem por canal" cls="fin-canal">
+        <${HBars} itens=${canais} fmt=${v => num(v, 0) + '%'} />
+        <p class="nota">Revenda sai com ${num(C.precos.revenda * 100, 0)}% de desconto e assinatura com ${num(C.precos.assinatura * 100, 0)}%, gravados em cada pedido.${f.temEntrega ? ' A entrega pesa menos na revenda, que leva mais pacotes por pedido.' : ' Informe o custo da entrega para ver o peso dela em cada canal.'}</p>
+      <//>
+      <${Card} titulo="Números que só você sabe" cls="fin-num">
+        <p class="nota">Ficam em branco até você preencher. Mudou aqui, todo o Financeiro recalcula.</p>
+        <div class="campo-2">
+          <label class="campo"><span>Entrega por pedido (R$)</span><input id="fin-entrega" type="number" min="0" step="0.5" placeholder="informe" value=${F.entrega ?? ''} onInput=${e => A.financeiro({ entrega: e.target.value === '' ? null : +e.target.value })} /></label>
+          <label class="campo"><span>Taxa de pagamento (%)</span><input id="fin-taxa" type="number" min="0" step="0.1" placeholder="informe" value=${F.taxa ?? ''} onInput=${e => A.financeiro({ taxa: e.target.value === '' ? null : +e.target.value })} /></label>
+        </div>
+        <h4 class="fin-sub">Custos fixos por mês</h4>
+        <div class="fixos">${C.financeiro.fixos.map(([k, t]) => html`<label class="campo"><span>${t}</span><input id=${'fin-fixo-' + k} type="number" min="0" step="50" placeholder="informe" value=${F.fixos[k] ?? ''} onInput=${e => A.financeiro({ fixos: { [k]: e.target.value === '' ? null : +e.target.value } })} /></label>`)}</div>
+        <p class="fin-tot">Total fixo: <b>${f.fixoMes > 0 ? brl0(f.fixoMes) + ' por mês' : 'falta informar'}</b></p>
+      <//>
+    </div>
+    <${Card} titulo=${`Margem por produto · ${per === 1 ? 'hoje' : per + ' dias'}`}>
+      <div class="tabela-w"><table class="tabela">
+        <thead><tr><th>Produto</th><th>Preço</th><th>Custo da ficha</th><th>Sobra por pacote</th><th>Vendidos</th><th>Contribuição</th></tr></thead>
+        <tbody>${prods.map(x => html`<tr key=${x.p.id}><td><b>${x.p.nome}</b>${x.pct === piorPct && html` <${Pill} tom="aviso">menor margem<//>`}</td><td class="num">${brl(x.p.preco)}</td><td class="num">${brl(x.c)}</td><td class="num">${brl(x.m)} <small>${num(x.pct * 100, 0)}%</small></td><td class="num">${x.q}</td><td class="num"><b>${brl0(x.contrib)}</b></td></tr>`)}</tbody>
+      </table></div>
+      <p class="nota">Pacotes dos dias anteriores repartidos pelo giro de cada produto. Custo pelo preço atual dos insumos. Quando um fornecedor aumenta, a sobra muda aqui e a IA sugere rever o preço em Alertas e IA.</p>
+    <//>
+    <${Card} titulo="Perdas" cls="fin-perdas">
+      <ul class="lista">${perdasL.map(x => { const p = R.prod(s, x.produtoId); const c = x.custo != null ? x.custo : R.custoPacote(s, p) || 0; return html`<li><div class="li-txt"><b>${x.qtd}× ${p.nome}</b><small>${x.motivo} · ${quando(x.data)}</small></div><b class="num">${brl(x.qtd * c)}</b></li>`; })}</ul>
+      <form class="perda-f" onSubmit=${e => { e.preventDefault(); if (perda.pid && perda.qtd > 0) { A.registrarPerda(perda.pid, +perda.qtd, perda.motivo); setPerda({ ...perda, pid: '', qtd: 1 }); } }}>
+        <select id="perda-p" value=${perda.pid} onChange=${e => setPerda({ ...perda, pid: e.target.value })} aria-label="Produto"><option value="">Produto...</option>${s.produtos.filter(p => p.estoque > 0).map(p => html`<option value=${p.id}>${p.nome} (${p.estoque})</option>`)}</select>
+        <input id="perda-q" type="number" min="1" value=${perda.qtd} onInput=${e => setPerda({ ...perda, qtd: e.target.value })} aria-label="Pacotes" />
+        <select value=${perda.motivo} onChange=${e => setPerda({ ...perda, motivo: e.target.value })} aria-label="Motivo">${['Venceu no freezer', 'Embalagem furou', 'Queda de energia', 'Outro'].map(m => html`<option value=${m}>${m}</option>`)}</select>
+        <button class="btn-s" type="submit" disabled=${!perda.pid}>Registrar perda</button>
+      </form>
+      <p class="nota">A perda baixa o estoque (e tira do site se zerar) e entra como custo no mês.</p>
+    <//>
+  </div>`;
+}
+
 /* ------------------------------ FORNECEDORES ------------------------------ */
 function Fornecedores({ s }) {
   return html`<div class="mod"><div class="forn-grid">${s.fornecedores.map(f => { const h = f.historico; const ch = (h[h.length - 1] / h[0] - 1) * 100; const itens = s.insumos.filter(i => i.fornecedorId === f.id);
@@ -1947,29 +2170,36 @@ function Clientes({ s }) {
 
 /* ------------------------------ WHATSAPP ------------------------------ */
 function respostaIA(s, w) {
-  const c = R.cli(s, w.clienteId); const ult = [...w.msgs].reverse().find(m => m.de === 'cliente'); if (!ult) return null;
-  const t = ult.texto.toLowerCase(); const vit = R.vitrine(s); const nome = c.nome.split(' ')[0];
+  const c = R.cli(s, w.clienteId);
+  // lê todas as mensagens seguidas do cliente desde a última resposta da loja, não só a última
+  const iLoja = w.msgs.map(m => m.de).lastIndexOf('loja'); const bloco = w.msgs.slice(iLoja + 1).filter(m => m.de === 'cliente');
+  if (!bloco.length) return null;
+  const t = bloco.map(m => m.texto).join(' \n ').toLowerCase(); const vit = R.vitrine(s); const nome = c.nome.split(' ')[0];
+  const lidas = bloco.length > 1 ? ` Leu as ${bloco.length} mensagens seguidas do cliente.` : '';
+  const bairroCitado = C.marca.area.concat([c.bairro || '']).find(b => b && t.includes(b.toLowerCase().split(' ')[0]));
+  const entregaTxt = /entreg/.test(t) ? ` E entregamos${bairroCitado ? ' em ' + bairroCitado : ''} sim, pedido até 16h sai no próximo dia útil.` : '';
   if (w.etiqueta === 'Revenda' || c.revenda) {
     const m = [...t.matchAll(/(\d+)\s+([a-zà-ú ]+?)(?= e |\.|,|$| pra)/g)]; const itens = [];
     m.forEach(([, q, n]) => { const p = vit.find(p => p.nome.toLowerCase().includes(n.trim().split(' ')[0])); if (p) itens.push({ produtoId: p.id, qtd: Math.min(+q, p.estoque), pedido: +q, p }); });
     if (!itens.length) return null;
-    return { texto: `Bom dia! Separei para sexta: ${itens.map(i => `${i.qtd}× ${i.p.nome}`).join(' e ')}${itens.some(i => i.qtd < i.pedido) ? ' (é o que temos pronto agora)' : ''}. Total ${brl(itens.reduce((a, i) => a + i.qtd * i.p.preco * 0.75, 0))} no preço de revenda.`, pedido: itens.map(({ produtoId, qtd }) => ({ produtoId, qtd })), porque: 'Itens reconhecidos na mensagem e conferidos com o estoque. Preço de revenda com 25% de desconto (exemplo).' };
+    return { texto: `Bom dia! Separei para sexta: ${itens.map(i => `${i.qtd}× ${i.p.nome}`).join(' e ')}${itens.some(i => i.qtd < i.pedido) ? ' (é o que temos pronto agora)' : ''}. Total ${brl(itens.reduce((a, i) => a + i.qtd * +(i.p.preco * (1 - C.precos.revenda)).toFixed(2), 0))} no preço de revenda.`, pedido: itens.map(({ produtoId, qtd }) => ({ produtoId, qtd })), porque: `Itens reconhecidos na mensagem e conferidos com o estoque. Preço de revenda com ${num(C.precos.revenda * 100, 0)}% de desconto (exemplo), o mesmo que fica gravado no pedido e entra na margem do canal.` + lidas };
   }
   if (/sem frango|alergia/.test(t)) {
     const ok = vit.filter(p => p.linha === 'caes' && !p.ingredientes.includes('frango'));
-    return { texto: `Oi, ${nome}! Temos sim. Sem frango hoje: ${ok.map(p => `${p.nome} (${brl(p.preco)})`).join(' e ')}. Como o ${c.pet?.nome || 'seu pet'} tem alergia, vou pedir para a ${C.marca.fundadora} confirmar com você a dieta, combinado?`, porque: 'Filtrou o cardápio de hoje pelos ingredientes. Dieta especial passa para a equipe.', humano: true };
+    return { texto: `Oi, ${nome}! Temos sim. Sem frango hoje: ${ok.map(p => `${p.nome} (${brl(p.preco)})`).join(' e ')}. Como o ${c.pet?.nome || 'seu pet'} tem alergia, vou pedir para a ${C.marca.fundadora} confirmar com você a dieta, combinado?${entregaTxt}`, porque: 'Filtrou o cardápio de hoje pelos ingredientes. Dieta especial passa para a equipe.' + lidas, humano: true };
   }
   if (/kg|quanto|porç|comer/.test(t)) {
     const kg = +(t.match(/(\d+[,.]?\d*)\s*kg/) || [0, c.pet?.peso || 10])[1].toString().replace(',', '.');
     const g = porcaoDia({ especie: c.pet?.especie || 'cão', peso: kg, idade: c.pet?.idade || 3 });
     const op = vit.filter(p => p.linha === 'caes').slice(0, 3); const p = op[0]; const pac = Math.ceil((g * 7) / p.peso);
-    return { texto: `Oi, ${nome}! Para um cão de ${num(kg)} kg a porção é de ${g} g por dia, em 2 refeições de ${g / 2} g. Hoje temos pronto: ${op.map(x => `${x.nome} (${brl(x.preco)})`).join(', ')}. A semana do ${c.pet?.nome || 'seu cão'} dá ${pac} pacotes de ${p.nome}, ${brl(pac * p.preco)}. Quer que eu já separe?`, porque: `Porção calculada pelo peso (2,5% ao dia) e cardápio tirado do estoque de agora.`, passo: 'porcao' };
+    return { texto: `Oi, ${nome}! Para um cão de ${num(kg)} kg a porção é de ${g} g por dia, em 2 refeições de ${g / 2} g. Hoje temos pronto: ${op.map(x => `${x.nome} (${brl(x.preco)})`).join(', ')}. A semana do ${c.pet?.nome || 'seu cão'} dá ${pac} pacotes de ${p.nome}, ${brl(pac * p.preco)}. Quer que eu já separe?${entregaTxt}`, porque: `Porção calculada pelo peso (2,5% ao dia) e cardápio tirado do estoque de agora.` + lidas, passo: 'porcao' };
   }
   if (/sim|quero|pode/.test(t) && w.passo === 'porcao') {
     const p = vit.find(x => x.linha === 'caes' && t.includes(x.nome.toLowerCase().split(' ')[0])) || vit.find(x => x.linha === 'caes'); const g = porcaoDia({ especie: 'cão', peso: c.pet?.peso || 12, idade: 3 }); const pac = Math.min(Math.ceil((g * 7) / p.peso), p.estoque);
     return { texto: `Perfeito! Pedido de ${pac}× ${p.nome} (${brl(pac * p.preco)}). Mando o Pix e a entrega fica para amanhã. 🐾`, pedido: [{ produtoId: p.id, qtd: pac }], porque: 'Cliente confirmou. Pedido montado com a quantidade da semana.' };
   }
-  return { texto: `Oi, ${nome}! Obrigada pela mensagem. Já te respondo.`, porque: 'Resposta padrão.' };
+  if (entregaTxt) return { texto: `Oi, ${nome}!${entregaTxt} Hoje temos pronto: ${vit.slice(0, 4).map(p => p.nome).join(', ')}.`, porque: 'Pergunta de entrega respondida com a área cadastrada e o cardápio de agora.' + lidas };
+  return { texto: `Oi, ${nome}! Hoje temos pronto: ${vit.slice(0, 4).map(p => `${p.nome} (${brl(p.preco)})`).join(', ')}. Me conta o que o seu pet precisa que eu te ajudo a escolher.`, porque: 'Não achou pedido ou dúvida específica. Sugeriu o cardápio de agora.' + lidas };
 }
 
 function WhatsApp({ s, irMod }) {
