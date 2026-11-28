@@ -870,6 +870,20 @@ html, body { overflow-x: clip; }
   .so-desk { display: none; }
   .tabela small.bl { display: none; }
 }
+/* financeiro */
+.dre { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.dre li { display: grid; grid-template-columns: 1fr auto 44px; gap: 10px; align-items: baseline; padding: 8px 0; border-top: 1px solid var(--linha-2); font-size: 14.5px; }
+.dre li:first-child { border-top: 0; }
+.dre li span small { display: block; color: var(--tinta-3); font-size: 12px; }
+.dre li b { font-variant-numeric: tabular-nums; text-align: right; }
+.dre li em { font-style: normal; color: var(--tinta-3); font-size: 12px; text-align: right; font-variant-numeric: tabular-nums; }
+.dre li.neg b { color: var(--erro); }
+.dre li.tot { border-top: 1.5px solid var(--tinta); font-weight: 800; }
+.dre li.fim { background: var(--oliva-bg); border-radius: 10px; padding: 10px; margin-top: 4px; border-top: 0; }
+.fixos { display: flex; gap: 8px; align-items: flex-end; margin-top: 6px; }
+.fixos .campo { flex: 1; margin: 0; }
+.custo-l { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 8px; padding: 10px 12px; background: var(--g-bg); border-radius: 10px; font-size: 13px; color: var(--tinta-2); }
+.custo-l b { color: var(--tinta); }
 </style>
 </head>
 <body>
@@ -883,7 +897,7 @@ html, body { overflow-x: clip; }
    de serviço com agenda, troque este arquivo (e as cores em :root do CSS).
    ===================================================================== */
 window.CLIENTE = {
-  chave: 'terapiadospes-demo-v3',
+  chave: 'terapiadospes-demo-v4',
   marca: {
     nome: 'Terapia dos Pés',
     nomeLogo: 'Terapia dos Pés',
@@ -956,12 +970,12 @@ window.SEED = function () {
   ];
 
   const produtos = [
-    { id: 'p1', nome: 'Creme para pés com ureia 10%', preco: 49.9, custo: 22, estoque: 14, ativo: true, desc: 'Hidratação intensa para calcanhar rachado e pele grossa.' },
-    { id: 'p2', nome: 'Óleo de melaleuca', preco: 34.9, custo: 14, estoque: 3, ativo: true, desc: 'Antisséptico natural para unhas e entre os dedos.' },
-    { id: 'p3', nome: 'Protetor de silicone para joanete', preco: 29.9, custo: 11, estoque: 9, ativo: true, desc: 'Alivia o atrito do sapato na lateral do pé.' },
-    { id: 'p4', nome: 'Separador de dedos em gel', preco: 24.9, custo: 8, estoque: 12, ativo: true, desc: 'Evita o atrito entre os dedos e alivia calos.' },
-    { id: 'p5', nome: 'Meia para pé diabético', preco: 39.9, custo: 17, estoque: 0, ativo: true, desc: 'Sem costura e sem elástico apertado.' },
-    { id: 'p6', nome: 'Lixa de pé profissional', preco: 19.9, custo: 7, estoque: 18, ativo: true, desc: 'Para manter em casa o resultado da sessão.' },
+    { id: 'p1', vend30: 22, nome: 'Creme para pés com ureia 10%', preco: 49.9, custo: 22, estoque: 14, ativo: true, desc: 'Hidratação intensa para calcanhar rachado e pele grossa.' },
+    { id: 'p2', vend30: 14, nome: 'Óleo de melaleuca', preco: 34.9, custo: 14, estoque: 3, ativo: true, desc: 'Antisséptico natural para unhas e entre os dedos.' },
+    { id: 'p3', vend30: 9, nome: 'Protetor de silicone para joanete', preco: 29.9, custo: 11, estoque: 9, ativo: true, desc: 'Alivia o atrito do sapato na lateral do pé.' },
+    { id: 'p4', vend30: 11, nome: 'Separador de dedos em gel', preco: 24.9, custo: 8, estoque: 12, ativo: true, desc: 'Evita o atrito entre os dedos e alivia calos.' },
+    { id: 'p5', vend30: 8, nome: 'Meia para pé diabético', preco: 39.9, custo: 17, estoque: 0, ativo: true, desc: 'Sem costura e sem elástico apertado.' },
+    { id: 'p6', vend30: 16, nome: 'Lixa de pé profissional', preco: 19.9, custo: 7, estoque: 18, ativo: true, desc: 'Para manter em casa o resultado da sessão.' },
   ];
 
   // insumos: material consumido no atendimento (não é vendido). estoque na unidade de uso; minimo = ponto de reposição
@@ -1260,6 +1274,29 @@ const R = {
   insumoSitu: (s, i) => { const uso = R.usoAgenda(s, i.id); const caminho = s.compras.some(k => k.insumoId === i.id && k.status === 'A caminho'); const sobra = i.estoque - uso;
     return { uso, sobra, caminho, nivel: sobra < 0 ? 'falta' : sobra < i.minimo ? 'repor' : 'ok' }; },
   qtdRepor: i => Math.max(i.lote, Math.ceil((i.minimo * 2 - i.estoque) / i.lote) * i.lote),
+  // custos e margens (financeiro)
+  custoMaterial: (s, sv) => Object.entries(sv.consumo || {}).reduce((t, [iid, q]) => t + q * ((R.ins(s, iid) || {}).custo || 0), 0),
+  repasseMedio: (s, sv) => { const eq = sv.equipe.map(e => R.eq(s, e)).filter(e => e && e.ativo); return eq.length ? eq.reduce((t, e) => t + (e.repasse || 0), 0) / eq.length : 0; },
+  margemServ: (s, sv) => { const mat = R.custoMaterial(s, sv); const rep = sv.preco * R.repasseMedio(s, sv) / 100; const sobra = sv.preco - mat - rep; return { mat, rep, sobra, pct: sv.preco ? sobra / sv.preco : 0 }; },
+  // últimos 30 dias: receita de serviços pelo histórico; volume de cada serviço estimado pelo mix da agenda (ilustrativo)
+  financeiro: s => {
+    const lim = Date.now() - 30 * DIA; const recServ = s.historico.filter(h => new Date(h.data) >= lim).reduce((t, h) => t + Object.keys(C.canais).reduce((a, k) => a + (h[k] || 0), 0), 0)
+      + s.agendamentos.filter(a => a.status === 'Concluído' && diasAte(a.inicio) === 0).reduce((t, a) => t + a.valor, 0);
+    const ativos = s.servicos.filter(x => x.ativo); const cont = {}; s.agendamentos.forEach(a => { cont[a.servicoId] = (cont[a.servicoId] || 0) + 1; });
+    const w = ativos.map(x => (cont[x.id] || 0) * 9 + Math.round(x.preco / 12)); const k = recServ / (ativos.reduce((t, x, i) => t + w[i] * x.preco, 0) || 1);
+    const serv = ativos.map((x, i) => { const vol = Math.round(w[i] * k); const m = R.margemServ(s, x); return { sv: x, vol, rec: vol * x.preco, mat: vol * m.mat, rep: vol * m.rep, sobra: vol * m.sobra, m }; });
+    const hojeV = s.vendasProdutos.filter(v => diasAte(v.data) === 0);
+    const prod = s.produtos.map(p => { const qHoje = hojeV.reduce((t, v) => t + v.itens.filter(i => i.produtoId === p.id).reduce((a, i) => a + i.qtd, 0), 0); const q = (p.vend30 || 0) + qHoje; return { p, q, rec: q * p.preco, cmv: q * p.custo, lucro: q * (p.preco - p.custo) }; });
+    const sum = (l, k) => l.reduce((t, x) => t + x[k], 0);
+    const r = { serv, prod, recServ: sum(serv, 'rec'), recProd: sum(prod, 'rec'), mat: sum(serv, 'mat'), cmv: sum(prod, 'cmv'), rep: sum(serv, 'rep'), fixos: s.fixos ?? null };
+    r.receita = r.recServ + r.recProd; r.variaveis = r.mat + r.cmv + r.rep; r.contrib = r.receita - r.variaveis; r.lucro = r.fixos == null ? null : r.contrib - r.fixos;
+    // hoje, com o que aconteceu de fato na demo
+    const feitos = s.agendamentos.filter(a => a.status === 'Concluído' && diasAte(a.inicio) === 0);
+    r.hoje = { serv: feitos.reduce((t, a) => t + a.valor, 0), mat: feitos.reduce((t, a) => t + R.custoMaterial(s, R.serv(s, a.servicoId)), 0),
+      prod: hojeV.reduce((t, v) => t + v.total, 0), cmv: hojeV.reduce((t, v) => t + v.itens.reduce((a, i) => a + i.qtd * (R.prod(s, i.produtoId)?.custo || 0), 0), 0),
+      rep: feitos.reduce((t, a) => t + a.valor * (R.eq(s, a.equipeId)?.repasse || 0) / 100, 0), n: feitos.length };
+    return r;
+  },
   faturamentoPeriodo: (s, dias) => { const lim = Date.now() - dias * DIA;
     return s.historico.filter(h => new Date(h.data) >= lim).reduce((t, h) => t + Object.keys(C.canais).reduce((a, k) => a + (h[k] || 0), 0), 0) + R.faturamentoHoje(s); },
 };
@@ -1310,6 +1347,7 @@ const A = {
     Store.toast(`${k.qtd} ${i.un} de ${i.nome.toLowerCase()} no estoque`, 'ok');
   },
   contarInsumo(iid, n) { const i = R.ins(Store.s, iid); Store.set(s => { s.insumos.find(z => z.id === iid).estoque = n; }, { tipo: 'estoque', texto: `Contagem de ${i.nome}: ${i.estoque} → ${n}` }); Store.toast(`Estoque de ${i.nome.toLowerCase()} ajustado para ${n}`, 'ok'); },
+  salvarFixos(v) { Store.set(s => { s.fixos = v; }, { tipo: 'sis', texto: v == null ? 'Custos fixos apagados' : `Custos fixos do mês: ${brl(v)}` }); },
   salvarConsumo(sid, consumo) { Store.set(s => { R.serv(s, sid).consumo = consumo; }); },
   desbloquear(id) {
     const b = (Store.s.bloqueios || []).find(x => x.id === id); if (!b) return;
@@ -1406,6 +1444,7 @@ const A = {
 /* ---------------- ícones (traço) ---------------- */
 const IC = {
   hoje: 'M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z',
+  fin: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
   agenda: 'M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M8 14h3M8 17h6',
   produtos: 'M8 3h8v4l2 3v10a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V10l2-3zM8 7h8M9 14h6',
   servicos: 'M7 21c-2-4-2-8 0-12 1-2 1-4 0-6M12 21c-1-4 0-8 2-11M17 21c0-3 1-6 3-8',
@@ -1822,7 +1861,7 @@ function Rodape() {
    ===================================================================== */
 const MODS = [
   ['hoje', 'Hoje', 'hoje'], ['agenda', 'Agenda', 'agenda'], ['whatsapp', 'WhatsApp', 'whatsapp'], ['clientes', 'Clientes', 'clientes'],
-  ['servicos', 'Serviços e site', 'servicos'], ['produtos', 'Estoque', 'produtos'], ['equipe', 'Equipe', 'equipe'],
+  ['servicos', 'Serviços e site', 'servicos'], ['produtos', 'Estoque', 'produtos'], ['financeiro', 'Financeiro', 'fin'], ['equipe', 'Equipe', 'equipe'],
   ['alertas', 'Alertas e IA', 'alertas'], ['presenca', 'Google e IAs', 'presenca'],
 ];
 
@@ -1831,7 +1870,7 @@ function Gestao({ mod, irMod }) {
   const al = R.alertas(s); const sug = R.sugestoes(s);
   const naoLidas = s.conversas.reduce((t, w) => t + w.naoLidas, 0);
   const badge = { alertas: sug.length, whatsapp: naoLidas, produtos: s.reservas.filter(r => r.status === 'Separar').length };
-  const M = { hoje: Hoje, agenda: Agenda, whatsapp: WhatsApp, clientes: Clientes, servicos: Servicos_, produtos: ProdutosG, equipe: Equipe, alertas: Alertas, presenca: Presenca }[mod] || Hoje;
+  const M = { hoje: Hoje, agenda: Agenda, whatsapp: WhatsApp, clientes: Clientes, servicos: Servicos_, produtos: ProdutosG, financeiro: Financeiro, equipe: Equipe, alertas: Alertas, presenca: Presenca }[mod] || Hoje;
   const titulo = (MODS.find(m => m[0] === mod) || MODS[0])[1];
   return html`<div class="gestao"><div class="g-shell">
     <aside class="g-lado">
@@ -2108,10 +2147,10 @@ function Servicos_({ s }) {
   return html`<div class="mod">
     <div class="regra-site"><span class="ao-vivo"></span><p><b>Regra do site:</b> um serviço aparece para agendar quando está <b>ativo</b> e tem <b>alguém da equipe</b> que faz. Preço, duração e descrição saem daqui para o site, o Google e as IAs.</p><button class="btn-s" onClick=${() => setEd({ nome: '', linha: 'podologia', dur: 45, preco: 100, retorno: 30, ativo: true, equipe: [s.equipe[0].id], resumo: '', paraQuem: '', consumo: { i2: 1, i3: 1 } })}><${Icon} n="mais" s=${16} w=${2.4} /> Novo serviço</button></div>
     <div class="tabela-w"><table class="tabela">
-      <thead><tr><th>Serviço</th><th>A partir de</th><th>Duração</th><th>Retorno</th><th>Quem faz</th><th>Ativo</th><th>No site</th></tr></thead>
+      <thead><tr><th>Serviço</th><th>A partir de</th><th>Material</th><th>Sobra</th><th>Duração</th><th>Retorno</th><th>Quem faz</th><th>Ativo</th><th>No site</th></tr></thead>
       <tbody>${s.servicos.map(x => { const fora = R.servFora(s, x); return html`<tr key=${x.id} onClick=${() => setEd({ ...x })} class="tr-click">
         <td><b>${x.nome}</b><small class="bl">${R.linha(x.linha).nome}</small></td>
-        <td class="num">${brl(x.preco)}</td><td class="num">${minTxt(x.dur)}</td><td class="num">${x.retorno} dias</td>
+        <td class="num">${brl(x.preco)}</td><td class="num">${brl(R.custoMaterial(s, x))}</td><td class="num" title="Depois do material e do repasse médio da equipe">${num(R.margemServ(s, x).pct * 100, 0)}%</td><td class="num">${minTxt(x.dur)}</td><td class="num">${x.retorno} dias</td>
         <td class="cinza">${x.equipe.map(e => R.eq(s, e)?.nome).join(', ')}</td>
         <td><${Switch} on=${x.ativo} onChange=${() => A.toggleServico(x.id)} label=${'Ativar ' + x.nome} /></td>
         <td>${fora ? html`<${Pill} tom="cinza">Fora · ${fora.toLowerCase()}<//>` : html`<${Pill} tom="ok">No site<//>`}</td></tr>`; })}</tbody>
@@ -2143,7 +2182,7 @@ function EditarServico({ x, fechar, s }) {
       <label class="campo"><span>Para quem é, em uma frase</span><input id="sv-pq" value=${f.paraQuem} onInput=${e => set('paraQuem', e.target.value)} /></label>
       <label class="campo"><span>O que inclui</span><textarea id="sv-res" rows="3" onInput=${e => set('resumo', e.target.value)}>${f.resumo}</textarea></label>
       <div class="campo"><span>Quem faz</span><div class="seg">${s.equipe.map(e => html`<button type="button" class=${f.equipe.includes(e.id) ? 'on' : ''} onClick=${() => set('equipe', f.equipe.includes(e.id) ? f.equipe.filter(y => y !== e.id) : [...f.equipe, e.id])}>${e.nome}</button>`)}</div></div>
-      <div class="campo"><span>Material que cada atendimento usa</span><div class="consumo-l">${(s.insumos || []).map(i => html`<label><span>${i.nome}</span><input type="number" min="0" max="9" value=${(f.consumo || {})[i.id] || 0} onInput=${e => { const c = { ...(f.consumo || {}) }; const v = +e.target.value; if (v > 0) c[i.id] = v; else delete c[i.id]; set('consumo', c); }} /><small>${i.un}</small></label>`)}</div><small class="nota">Ao concluir o atendimento, esse material sai do estoque sozinho.</small></div>
+      <div class="campo"><span>Material que cada atendimento usa</span><div class="consumo-l">${(s.insumos || []).map(i => html`<label><span>${i.nome}</span><input type="number" min="0" max="9" value=${(f.consumo || {})[i.id] || 0} onInput=${e => { const c = { ...(f.consumo || {}) }; const v = +e.target.value; if (v > 0) c[i.id] = v; else delete c[i.id]; set('consumo', c); }} /><small>${i.un}</small></label>`)}</div><small class="nota">Ao concluir o atendimento, esse material sai do estoque sozinho.</small>${(() => { const m = R.margemServ(s, { ...f, preco: +f.preco || 0 }); return html`<p class="custo-l"><span>Material <b>${brl(m.mat)}</b></span><span>Repasse médio <b>${brl(m.rep)}</b></span><span>Sobra por atendimento <b>${brl(m.sobra)} (${num(m.pct * 100, 0)}%)</b></span></p>`; })()}</div>
       <div class="campo-sw"><${Switch} id="sv-ativo" on=${f.ativo} onChange=${v => set('ativo', v)} label="Ativo" /><span><b>Ativo</b><small>Desligado, o serviço some do site e da agenda online.</small></span></div>
       <button class="btn btn-bordo btn-cheio" type="submit">${f.id ? 'Salvar e atualizar o site' : 'Cadastrar serviço'}</button>
     </form>
@@ -2219,6 +2258,55 @@ function ProdutosVenda({ s }) {
       </form>
       ${ed.id && html`<div class="contagem"><h4>Contagem da prateleira</h4><div class="cont-l"><span>No sistema: <b>${R.prod(s, ed.id).estoque}</b></span><input id="pr-cont" type="number" min="0" placeholder="Contei..." value=${cont} onInput=${e => setCont(e.target.value)} /><button class="btn-s" disabled=${cont === ''} onClick=${() => { A.ajustarEstoque(ed.id, +cont); setCont(''); }}>Acertar</button></div></div>`}
     <//>`}
+  </div>`;
+}
+
+/* ------------------------------ FINANCEIRO ------------------------------ */
+function Financeiro({ s, irMod }) {
+  const r = R.financeiro(s); const [fx, setFx] = useState('');
+  const pct = v => r.receita ? num(v / r.receita * 100, 0) + '%' : '—';
+  const linha = (rot, v, cls, nota) => html`<li class=${cls || ''}><span>${rot}${nota ? html`<small>${nota}</small>` : ''}</span><b>${v == null ? '—' : (v < 0 ? '−' : '') + brl0(Math.abs(v))}</b><em>${v == null ? '' : pct(Math.abs(v))}</em></li>`;
+  const serv = [...r.serv].sort((a, b) => b.m.pct - a.m.pct); const prod = [...r.prod].sort((a, b) => b.lucro - a.lucro);
+  return html`<div class="mod">
+    <p class="intro-ia"><${Icon} n="fin" s=${18} /> Receita, custos e lucro saem sozinhos da agenda, do estoque e da equipe. Últimos 30 dias, com números ilustrativos até a clínica informar os dela.</p>
+    <div class="mini-kpis wide"><div><span>Receita · 30 dias</span><b>${brl0(r.receita)}</b></div><div><span>Custos variáveis</span><b>${brl0(r.variaveis)}</b></div><div><span>Margem de contribuição</span><b>${pct(r.contrib)}</b></div><div><span>Lucro</span><b class=${r.lucro == null ? 'txt-aviso' : r.lucro < 0 ? 'zero' : ''}>${r.lucro == null ? 'falta o fixo' : brl0(r.lucro)}</b></div></div>
+    <div class="mod-bi dois">
+      <${Card} titulo="Resultado dos últimos 30 dias">
+        <ul class="dre">
+          ${linha('Atendimentos', r.recServ, 'pos')}
+          ${linha('Produtos vendidos', r.recProd, 'pos')}
+          ${linha('Receita', r.receita, 'tot')}
+          ${linha('Material do atendimento', -r.mat, 'neg', 'baixa automática do Estoque')}
+          ${linha('Custo dos produtos vendidos', -r.cmv, 'neg', 'quanto custou para revender')}
+          ${linha('Repasse da equipe', -r.rep, 'neg', 'percentual de cada profissional')}
+          ${linha('Margem de contribuição', r.contrib, 'tot')}
+          ${linha('Custos fixos', r.fixos == null ? null : -r.fixos, 'neg', 'aluguel, condomínio, luz, sistema')}
+          ${linha('Lucro', r.lucro, 'tot fim')}
+        </ul>
+        <form class="fixos" onSubmit=${e => { e.preventDefault(); if (fx !== '') { A.salvarFixos(+fx); setFx(''); } }}>
+          <label class="campo"><span>${r.fixos == null ? 'Informe os custos fixos do mês para ver o lucro' : 'Atualizar custos fixos do mês'}</span><input id="fin-fixos" type="number" min="0" step="50" placeholder=${r.fixos == null ? 'Ex.: 9500' : String(r.fixos)} value=${fx} onInput=${e => setFx(e.target.value)} /></label>
+          <button class="btn-s" type="submit" disabled=${fx === ''}>Salvar</button>
+        </form>
+      <//>
+      <${Card} titulo="Hoje, com o que aconteceu na demo">
+        <dl class="nutri"><div><dt>Atendimentos concluídos</dt><dd>${r.hoje.n} · ${brl0(r.hoje.serv)}</dd></div><div><dt>Material usado</dt><dd>${brl(r.hoje.mat)}</dd></div><div><dt>Produtos vendidos</dt><dd>${brl0(r.hoje.prod)}</dd></div><div><dt>Custo desses produtos</dt><dd>${brl(r.hoje.cmv)}</dd></div><div><dt>Repasse</dt><dd>${brl0(r.hoje.rep)}</dd></div><div><dt>Sobra do dia</dt><dd><b>${brl0(r.hoje.serv + r.hoje.prod - r.hoje.mat - r.hoje.cmv - r.hoje.rep)}</b></dd></div></dl>
+        <p class="nota">Conclua um atendimento na Agenda e venda um produto junto: os números mudam aqui na hora.</p>
+        <button class="lnk" onClick=${() => irMod('agenda')}>Abrir a agenda</button>
+      <//>
+    </div>
+    <${Card} titulo="Quanto sobra em cada serviço">
+      <div class="tabela-w"><table class="tabela">
+        <thead><tr><th>Serviço</th><th>Preço</th><th>Material</th><th>Repasse</th><th>Sobra</th><th class="so-desk">Atend. 30d</th><th class="so-desk">Sobra 30d</th></tr></thead>
+        <tbody>${serv.map(x => html`<tr><td><b>${x.sv.nome}</b></td><td class="num">${brl(x.sv.preco)}</td><td class="num">${brl(x.m.mat)}</td><td class="num">${brl(x.m.rep)}</td><td class="num"><b>${brl(x.m.sobra)}</b> <small>${num(x.m.pct * 100, 0)}%</small></td><td class="num so-desk">${x.vol}</td><td class="num so-desk">${brl0(x.sobra)}</td></tr>`)}</tbody>
+      </table></div>
+      <p class="nota">Repasse = média do percentual das profissionais que fazem o serviço. A dona não tem repasse.</p>
+    <//>
+    <${Card} titulo="Quanto sobra em cada produto">
+      <div class="tabela-w"><table class="tabela">
+        <thead><tr><th>Produto</th><th>Custo</th><th>Preço</th><th>Margem</th><th class="so-desk">Vendidos 30d</th><th>Lucro 30d</th></tr></thead>
+        <tbody>${prod.map(x => html`<tr><td><b>${x.p.nome}</b></td><td class="num">${brl(x.p.custo)}</td><td class="num">${brl(x.p.preco)}</td><td class="num">${num((1 - x.p.custo / x.p.preco) * 100, 0)}%</td><td class="num so-desk">${x.q}</td><td class="num">${brl0(x.lucro)}</td></tr>`)}</tbody>
+      </table></div>
+    <//>
   </div>`;
 }
 
