@@ -857,6 +857,19 @@ html, body { overflow-x: clip; }
 .ag-bloq.dia-todo { justify-content: flex-start; padding-top: 10px; }
 .form-g .campo-2 { grid-template-columns: 1fr 1fr; }
 .form-g > .lnk { align-self: center; font-size: 13.5px; }
+/* materiais do atendimento */
+.consumo-l { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; }
+.consumo-l label { display: grid; grid-template-columns: 1fr 52px auto; align-items: center; gap: 6px; font-size: 13px; }
+.consumo-l input { padding: 5px 6px; border-radius: 8px; border: 1.5px solid var(--linha); text-align: center; }
+.consumo-l small { color: var(--tinta-3); font-size: 11.5px; min-width: 26px; }
+.tabela small.bl { display: block; color: var(--tinta-3); }
+@media (max-width: 520px) { .consumo-l { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .regra-site { flex-wrap: wrap; }
+  .regra-site p { flex: 1 1 calc(100% - 24px); }
+  .so-desk { display: none; }
+  .tabela small.bl { display: none; }
+}
 </style>
 </head>
 <body>
@@ -870,7 +883,7 @@ html, body { overflow-x: clip; }
    de serviço com agenda, troque este arquivo (e as cores em :root do CSS).
    ===================================================================== */
 window.CLIENTE = {
-  chave: 'terapiadospes-demo-v2',
+  chave: 'terapiadospes-demo-v3',
   marca: {
     nome: 'Terapia dos Pés',
     nomeLogo: 'Terapia dos Pés',
@@ -950,6 +963,26 @@ window.SEED = function () {
     { id: 'p5', nome: 'Meia para pé diabético', preco: 39.9, custo: 17, estoque: 0, ativo: true, desc: 'Sem costura e sem elástico apertado.' },
     { id: 'p6', nome: 'Lixa de pé profissional', preco: 19.9, custo: 7, estoque: 18, ativo: true, desc: 'Para manter em casa o resultado da sessão.' },
   ];
+
+  // insumos: material consumido no atendimento (não é vendido). estoque na unidade de uso; minimo = ponto de reposição
+  const insumos = [
+    { id: 'i1', nome: 'Lâmina de bisturi descartável', un: 'un', estoque: 34, minimo: 40, lote: 100, custo: 0.9, fornecedor: 'Dental e Podo Niterói' },
+    { id: 'i2', nome: 'Luvas de procedimento', un: 'par', estoque: 160, minimo: 60, lote: 100, custo: 0.45, fornecedor: 'Dental e Podo Niterói' },
+    { id: 'i3', nome: 'Envelope de esterilização', un: 'un', estoque: 85, minimo: 50, lote: 200, custo: 0.3, fornecedor: 'Dental e Podo Niterói' },
+    { id: 'i4', nome: 'Lixa descartável', un: 'un', estoque: 48, minimo: 30, lote: 100, custo: 0.6, fornecedor: 'Casa da Podologia' },
+    { id: 'i5', nome: 'Gaze estéril', un: 'pct', estoque: 26, minimo: 20, lote: 50, custo: 0.8, fornecedor: 'Dental e Podo Niterói' },
+    { id: 'i6', nome: 'Creme hidratante profissional', un: 'dose', estoque: 70, minimo: 30, lote: 120, custo: 1.2, fornecedor: 'Casa da Podologia' },
+    { id: 'i7', nome: 'Fio para órtese de unha', un: 'un', estoque: 5, minimo: 8, lote: 20, custo: 6.5, fornecedor: 'Casa da Podologia' },
+    { id: 'i8', nome: 'Antifúngico tópico (uso clínico)', un: 'dose', estoque: 22, minimo: 15, lote: 40, custo: 2.1, fornecedor: 'Casa da Podologia' },
+    { id: 'i9', nome: 'Kit escalda-pés e esfoliante', un: 'dose', estoque: 12, minimo: 10, lote: 30, custo: 3.4, fornecedor: 'Casa da Podologia' },
+  ];
+  // o que cada atendimento consome (ilustrativo; a clínica ajusta em Serviços)
+  const CONSUMO = {
+    s1: { i1: 1, i2: 1, i3: 1, i4: 1, i5: 1, i6: 1 }, s2: { i1: 2, i2: 1, i3: 1, i5: 2 }, s3: { i2: 1, i3: 1, i7: 1 },
+    s4: { i1: 1, i2: 2, i3: 1, i5: 2, i6: 1 }, s5: { i1: 1, i2: 1, i3: 1, i8: 1 }, s6: { i1: 1, i2: 1, i3: 1, i5: 1 },
+    s7: { i2: 1, i3: 1, i4: 1, i6: 1 }, s8: { i2: 1, i4: 1, i6: 2, i9: 1 }, s9: { i2: 1 },
+  };
+  servicos.forEach(x => { x.consumo = CONSUMO[x.id] || {}; });
 
   const ficha = (o = {}) => ({ diabetes: false, anticoag: false, circulacao: false, alergia: '', obs: '', ...o });
   const cli = (id, nome, bairro, servicoBase, ultimaDias, canal, f = {}, extra = {}) => ({ id, nome, tel: '(21) 9 ' + (8100 + +id.slice(1)) + '-' + String(1000 + +id.slice(1) * 37).slice(-4), bairro, servicoBase, ultima: d(-ultimaDias, 11), visitas: 3 + (+id.slice(1) * 7) % 19, gasto: 0, canal, ficha: ficha(f), ...extra });
@@ -1047,6 +1080,7 @@ window.SEED = function () {
     { id: 'r4', tipo: 'saude', nome: 'Atenção de saúde no atendimento', desc: 'Mostra na agenda quem tem diabetes, má circulação, anticoagulante ou alergia.', ativo: true, limiar: null, canais: ['Painel'] },
     { id: 'r5', tipo: 'produto_acabando', nome: 'Produto acabando', desc: 'Avisa quando sobram poucas unidades. Ao zerar, o produto sai do site sozinho.', ativo: true, limiar: 4, unidade: 'unidades', canais: ['Painel'] },
     { id: 'r6', tipo: 'agenda_vazia', nome: 'Agenda de amanhã com sobra', desc: 'Avisa quando sobra muito horário livre amanhã, para oferecer a quem está com retorno vencido.', ativo: true, limiar: 50, unidade: '% livre', canais: ['Painel', 'E-mail'] },
+    { id: 'r8', tipo: 'insumo_acabando', nome: 'Material do atendimento acabando', desc: 'Compara o estoque de lâminas, luvas, envelopes e outros materiais com o que a agenda dos próximos dias vai usar.', ativo: true, limiar: null, canais: ['Painel', 'WhatsApp'] },
     { id: 'r7', tipo: 'avaliacao', nome: 'Avaliação nova no Google', desc: 'Avisa e já traz uma resposta sugerida.', ativo: true, limiar: null, canais: ['Painel', 'WhatsApp'] },
   ];
 
@@ -1073,7 +1107,7 @@ window.SEED = function () {
     { id: 'b1', equipeId: 'e2', inicio: d(1, 12, 0), fim: d(1, 14, 0), motivo: 'Consulta médica', diaTodo: false },
     { id: 'b2', equipeId: 'e4', inicio: d(3, C.marca.abre, 0), fim: d(3, C.marca.fecha, 0), motivo: 'Folga', diaTodo: true },
   ];
-  return { equipe, servicos, produtos, clientes, agendamentos, bloqueios, historico, conversas, regras, sugestoes, avaliacoes,
+  return { equipe, servicos, produtos, insumos, clientes, agendamentos, bloqueios, historico, conversas, regras, sugestoes, avaliacoes,
     compras: [], reservas: [], vendasProdutos: [], eventos: [], proximo: n + 1 };
 };
 /* =====================================================================
@@ -1194,6 +1228,8 @@ const R = {
     if ((r = on('produto_acabando'))) s.produtos.filter(p => p.ativo).forEach(p => {
       if (p.estoque <= 0) out.push({ id: 'zer' + p.id, nivel: 'atencao', mod: 'produtos', titulo: `${p.nome} zerou e saiu do site`, detalhe: 'Aprove a reposição para voltar à vitrine' });
       else if (p.estoque <= r.limiar) out.push({ id: 'aca' + p.id, nivel: 'info', mod: 'produtos', titulo: `${p.nome}: restam ${p.estoque}`, detalhe: 'Vende cerca de 1 por dia' }); });
+    if ((r = on('insumo_acabando'))) (s.insumos || []).forEach(i => { const x = R.insumoSitu(s, i); if (x.caminho || x.nivel === 'ok') return;
+      out.push({ id: 'ins' + i.id, nivel: x.nivel === 'falta' ? 'critico' : 'atencao', mod: 'produtos', titulo: x.nivel === 'falta' ? `${i.nome}: falta para a agenda marcada` : `${i.nome}: hora de repor`, detalhe: `Tem ${i.estoque} ${i.un}, a agenda dos próximos dias usa ${x.uso}. Mínimo: ${i.minimo}.` }); });
     if ((r = on('agenda_vazia'))) { const am = R.diasAbertos(2).find(d => diasAte(d) >= 1); if (am) { const liv = 1 - R.ocupacao(s, am); if (liv * 100 >= r.limiar) out.push({ id: 'vaz', nivel: 'info', mod: 'agenda', titulo: `Amanhã a agenda está ${num(liv * 100, 0)}% livre`, detalhe: 'Ofereça os horários a quem está com retorno vencido' }); } }
     if ((r = on('avaliacao'))) s.avaliacoes.filter(g => !g.resposta && g.nota <= 2).forEach(g => out.push({ id: 'gav' + g.id, nivel: 'atencao', mod: 'presenca', titulo: `Avaliação de ${g.nota} estrela sem resposta no Google`, detalhe: `${g.quando}: “${g.texto.slice(0, 60)}…”` }));
     const ordem = { critico: 0, atencao: 1, info: 2 }; return out.sort((a, b) => ordem[a.nivel] - ordem[b.nivel]);
@@ -1212,8 +1248,18 @@ const R = {
       const q = Math.max(12 - p.estoque, 6); out.push({ id: 'gp' + p.id, gerada: true, tipo: 'compra', status: 'pendente', titulo: `Repor ${q} unidades de ${p.nome.toLowerCase()}`,
         explicacao: `${p.estoque <= 0 ? 'Zerou e já saiu do site.' : `Restam ${p.estoque}.`} Custo de ${brl(p.custo)} por unidade, vendida a ${brl(p.preco)} (margem de ${num((1 - p.custo / p.preco) * 100, 0)}%). Pedido ao fornecedor de sempre.`,
         acao: { compra: [p.id, q] }, total: q * p.custo }); });
+    const repor = (s.insumos || []).filter(i => { const x = R.insumoSitu(s, i); return !x.caminho && x.nivel !== 'ok'; });
+    if (repor.length && !disp.includes('gins')) out.push({ id: 'gins', gerada: true, tipo: 'compra', status: 'pendente', titulo: `Repor ${repor.length} materiais do atendimento antes que faltem`,
+      explicacao: repor.map(i => { const x = R.insumoSitu(s, i); return `${i.nome}: tem ${i.estoque}, a agenda usa ${x.uso}`; }).join('. ') + '. Pedido com as quantidades de sempre, separado por fornecedor.',
+      acao: { compraInsumo: repor.map(i => [i.id, R.qtdRepor(i)]) }, total: repor.reduce((t, i) => t + R.qtdRepor(i) * i.custo, 0) });
     return [...out, ...s.sugestoes.filter(x => x.status === 'pendente')];
   },
+  ins: (s, id) => (s.insumos || []).find(i => i.id === id),
+  // quanto a agenda marcada dos próximos dias vai consumir de cada material
+  usoAgenda: (s, iid) => s.agendamentos.filter(a => ATIVOS.includes(a.status) && +new Date(a.inicio) + a.dur * 6e4 >= Date.now()).reduce((t, a) => t + ((R.serv(s, a.servicoId).consumo || {})[iid] || 0), 0),
+  insumoSitu: (s, i) => { const uso = R.usoAgenda(s, i.id); const caminho = s.compras.some(k => k.insumoId === i.id && k.status === 'A caminho'); const sobra = i.estoque - uso;
+    return { uso, sobra, caminho, nivel: sobra < 0 ? 'falta' : sobra < i.minimo ? 'repor' : 'ok' }; },
+  qtdRepor: i => Math.max(i.lote, Math.ceil((i.minimo * 2 - i.estoque) / i.lote) * i.lote),
   faturamentoPeriodo: (s, dias) => { const lim = Date.now() - dias * DIA;
     return s.historico.filter(h => new Date(h.data) >= lim).reduce((t, h) => t + Object.keys(C.canais).reduce((a, k) => a + (h[k] || 0), 0), 0) + R.faturamentoHoje(s); },
 };
@@ -1253,6 +1299,18 @@ const A = {
       { tipo: 'sis', texto: `Agenda de ${nome} bloqueada: ${diaRotulo(inicio)}${diaTodo ? ', dia inteiro' : ` das ${hora(inicio)} às ${hora(fim)}`}` });
     Store.toast(`Agenda de ${nome} bloqueada ${diaTodo ? diaRotulo(inicio) + ' inteiro' : `${diaRotulo(inicio)} das ${hora(inicio)} às ${hora(fim)}`}. Esses horários saíram do site.${conf.length ? ` Remarque ${conf.length} atendimento${conf.length > 1 ? 's' : ''} que já estava${conf.length > 1 ? 'm' : ''} marcado${conf.length > 1 ? 's' : ''}.` : ''}`, conf.length ? 'aviso' : 'ok', 'gestao', { hash: 'site-agendar', rotulo: 'Ver no site' });
   },
+  pedirInsumos(lista) {
+    Store.set(s => { lista.forEach(([iid, q]) => { const i = s.insumos.find(z => z.id === iid); s.compras.unshift({ id: uid('k'), insumoId: iid, qtd: q, custo: i.custo, status: 'A caminho', data: new Date().toISOString(), previsao: new Date(Date.now() + 2 * DIA).toISOString() }); }); },
+      { tipo: 'ia', texto: `Pedido de material: ${lista.map(([iid, q]) => `${q} ${R.ins(Store.s, iid).un} de ${R.ins(Store.s, iid).nome.toLowerCase()}`).join(', ')}` });
+    Store.toast(`Pedido de ${lista.length > 1 ? lista.length + ' materiais' : '1 material'} enviado ao fornecedor pelo WhatsApp (simulado). Dê “Recebi” quando chegar.`, 'ok', 'gestao', { hash: 'gestao-produtos', rotulo: 'Ver estoque' });
+  },
+  receberInsumo(kid) {
+    const k = Store.s.compras.find(x => x.id === kid); const i = R.ins(Store.s, k.insumoId);
+    Store.set(s => { const x = s.compras.find(y => y.id === kid); x.status = 'Recebida'; s.insumos.find(z => z.id === x.insumoId).estoque += x.qtd; }, { tipo: 'estoque', texto: `Chegaram ${k.qtd} ${i.un} de ${i.nome}` });
+    Store.toast(`${k.qtd} ${i.un} de ${i.nome.toLowerCase()} no estoque`, 'ok');
+  },
+  contarInsumo(iid, n) { const i = R.ins(Store.s, iid); Store.set(s => { s.insumos.find(z => z.id === iid).estoque = n; }, { tipo: 'estoque', texto: `Contagem de ${i.nome}: ${i.estoque} → ${n}` }); Store.toast(`Estoque de ${i.nome.toLowerCase()} ajustado para ${n}`, 'ok'); },
+  salvarConsumo(sid, consumo) { Store.set(s => { R.serv(s, sid).consumo = consumo; }); },
   desbloquear(id) {
     const b = (Store.s.bloqueios || []).find(x => x.id === id); if (!b) return;
     Store.set(s => { s.bloqueios = s.bloqueios.filter(x => x.id !== id); });
@@ -1288,6 +1346,7 @@ const A = {
       const x = s.agendamentos.find(y => y.id === aid); x.status = 'Concluído'; x.pago = true;
       const cc = R.cli(s, x.clienteId); cc.ultima = new Date().toISOString(); cc.visitas++; cc.gasto += x.valor + totalProd; cc.servicoBase = x.servicoId; cc.faltou = null; cc.novo = false;
       its.forEach(i => { R.prod(s, i.produtoId).estoque -= i.qtd; });
+      Object.entries(R.serv(s, x.servicoId).consumo || {}).forEach(([iid, q]) => { const ii = (s.insumos || []).find(z => z.id === iid); if (ii) ii.estoque = Math.max(0, ii.estoque - q); });
       if (its.length) s.vendasProdutos.push({ id: uid('v'), data: new Date().toISOString(), clienteId: cc.id, itens: its, total: totalProd });
     }, { tipo: 'producao', texto: `Atendimento concluído: ${c.nome} · ${brl(a.valor + totalProd)}` });
     const ret = new Date(); ret.setDate(ret.getDate() + sv.retorno);
@@ -1326,6 +1385,7 @@ const A = {
     if (a.compra) { const [pid, q] = a.compra; const p = R.prod(Store.s, pid);
       Store.set(s => { s.compras.unshift({ id: uid('k'), produtoId: pid, qtd: q, custo: p.custo, status: 'A caminho', data: new Date().toISOString(), previsao: new Date(Date.now() + 2 * DIA).toISOString() }); }, { tipo: 'ia', texto: `Aprovado: reposição de ${q} ${p.nome}` });
       Store.toast('Pedido enviado ao fornecedor pelo WhatsApp (simulado). Dê “Recebi” em Produtos quando chegar.', 'ok', 'gestao', { hash: 'gestao-produtos', rotulo: 'Ver produtos' }); }
+    if (a.compraInsumo) A.pedirInsumos(a.compraInsumo);
     if (a.lembrete) A.lembrete(a.lembrete);
     if (a.confirmar) { Store.set(s => { a.confirmar.forEach(aid => { const x = s.agendamentos.find(y => y.id === aid); const c = R.cli(s, x.clienteId); let w = s.conversas.find(z => z.clienteId === c.id); if (!w) { w = { id: uid('w'), clienteId: c.id, naoLidas: 0, etiqueta: 'Confirmação', msgs: [] }; s.conversas.push(w); } w.msgs.push({ de: 'loja', auto: true, hora: new Date().toISOString(), texto: `Oi, ${primeiro(c.nome)}! Confirmando seu horário amanhã às ${hora(x.inicio)} com a ${R.eq(s, x.equipeId).nome} (${R.serv(s, x.servicoId).nome.toLowerCase()}). Responda SIM para confirmar ou me avise se precisar trocar.` }); w.etiqueta = 'Confirmação'; }); }, { tipo: 'ia', texto: `Pedido de confirmação enviado a ${a.confirmar.length} clientes` });
       // simulação: em instantes, a maioria responde
@@ -1762,7 +1822,7 @@ function Rodape() {
    ===================================================================== */
 const MODS = [
   ['hoje', 'Hoje', 'hoje'], ['agenda', 'Agenda', 'agenda'], ['whatsapp', 'WhatsApp', 'whatsapp'], ['clientes', 'Clientes', 'clientes'],
-  ['servicos', 'Serviços e site', 'servicos'], ['produtos', 'Produtos', 'produtos'], ['equipe', 'Equipe', 'equipe'],
+  ['servicos', 'Serviços e site', 'servicos'], ['produtos', 'Estoque', 'produtos'], ['equipe', 'Equipe', 'equipe'],
   ['alertas', 'Alertas e IA', 'alertas'], ['presenca', 'Google e IAs', 'presenca'],
 ];
 
@@ -1886,7 +1946,7 @@ function Atendimento({ aid, fechar, s, irMod }) {
       <dl class="totais"><div><dt>Atendimento</dt><dd>${brl(a.valor)}</dd></div>${totProd > 0 && html`<div><dt>Produtos</dt><dd>${brl(totProd)}</dd></div>`}<div class="tot"><dt>Total</dt><dd>${brl(a.valor + totProd)}</dd></div></dl>
       <button class="btn btn-bordo btn-cheio" onClick=${() => { A.concluir(a.id, Object.entries(itens).map(([produtoId, qtd]) => ({ produtoId, qtd }))); fechar(); }}><${Icon} n="check" s=${18} w=${2.4} /> Concluir e receber ${brl(a.valor + totProd)}</button>
       <div class="at-a">${a.status === 'Agendado' && html`<button class="btn-s btn-s-l" onClick=${() => A.status(a.id, 'Confirmado')}>Marcar como confirmado</button>`}${a.status !== 'Em atendimento' && html`<button class="btn-s btn-s-l" onClick=${() => A.status(a.id, 'Em atendimento')}>Chegou</button>`}<button class="btn-s btn-s-l" onClick=${() => { A.status(a.id, 'Faltou'); fechar(); }}>Faltou</button><button class="btn-s btn-s-l" onClick=${() => { A.status(a.id, 'Cancelado'); fechar(); }}>Cancelar</button></div>
-      <p class="nota">Ao concluir, o cliente entra na fila de retorno em ${sv.retorno} dias e os produtos saem do estoque e do site se zerarem.</p>`}
+      <p class="nota">Ao concluir, o cliente entra na fila de retorno em ${sv.retorno} dias, o material do atendimento sai do estoque e os produtos vendidos também (saem do site se zerarem).</p>`}
     ${a.status === 'Concluído' && html`<p class="ok-msg">Atendimento concluído. Retorno previsto para ${dataCurta(R.retornoData(s, c))}.</p>`}
   <//>`;
 }
@@ -2046,7 +2106,7 @@ function Servicos_({ s }) {
   const top = s.servicos.filter(x => x.ativo).map(x => ({ nome: x.nome, v: (cont[x.id] || 0) * 9 + Math.round(x.preco / 12) })).sort((a, b) => b.v - a.v).slice(0, 6);
   const rec = s.servicos.filter(x => x.ativo).map(x => ({ nome: x.nome, v: ((cont[x.id] || 0) * 9 + Math.round(x.preco / 12)) * x.preco })).sort((a, b) => b.v - a.v).slice(0, 6);
   return html`<div class="mod">
-    <div class="regra-site"><span class="ao-vivo"></span><p><b>Regra do site:</b> um serviço aparece para agendar quando está <b>ativo</b> e tem <b>alguém da equipe</b> que faz. Preço, duração e descrição saem daqui para o site, o Google e as IAs.</p><button class="btn-s" onClick=${() => setEd({ nome: '', linha: 'podologia', dur: 45, preco: 100, retorno: 30, ativo: true, equipe: [s.equipe[0].id], resumo: '', paraQuem: '' })}><${Icon} n="mais" s=${16} w=${2.4} /> Novo serviço</button></div>
+    <div class="regra-site"><span class="ao-vivo"></span><p><b>Regra do site:</b> um serviço aparece para agendar quando está <b>ativo</b> e tem <b>alguém da equipe</b> que faz. Preço, duração e descrição saem daqui para o site, o Google e as IAs.</p><button class="btn-s" onClick=${() => setEd({ nome: '', linha: 'podologia', dur: 45, preco: 100, retorno: 30, ativo: true, equipe: [s.equipe[0].id], resumo: '', paraQuem: '', consumo: { i2: 1, i3: 1 } })}><${Icon} n="mais" s=${16} w=${2.4} /> Novo serviço</button></div>
     <div class="tabela-w"><table class="tabela">
       <thead><tr><th>Serviço</th><th>A partir de</th><th>Duração</th><th>Retorno</th><th>Quem faz</th><th>Ativo</th><th>No site</th></tr></thead>
       <tbody>${s.servicos.map(x => { const fora = R.servFora(s, x); return html`<tr key=${x.id} onClick=${() => setEd({ ...x })} class="tr-click">
@@ -2083,6 +2143,7 @@ function EditarServico({ x, fechar, s }) {
       <label class="campo"><span>Para quem é, em uma frase</span><input id="sv-pq" value=${f.paraQuem} onInput=${e => set('paraQuem', e.target.value)} /></label>
       <label class="campo"><span>O que inclui</span><textarea id="sv-res" rows="3" onInput=${e => set('resumo', e.target.value)}>${f.resumo}</textarea></label>
       <div class="campo"><span>Quem faz</span><div class="seg">${s.equipe.map(e => html`<button type="button" class=${f.equipe.includes(e.id) ? 'on' : ''} onClick=${() => set('equipe', f.equipe.includes(e.id) ? f.equipe.filter(y => y !== e.id) : [...f.equipe, e.id])}>${e.nome}</button>`)}</div></div>
+      <div class="campo"><span>Material que cada atendimento usa</span><div class="consumo-l">${(s.insumos || []).map(i => html`<label><span>${i.nome}</span><input type="number" min="0" max="9" value=${(f.consumo || {})[i.id] || 0} onInput=${e => { const c = { ...(f.consumo || {}) }; const v = +e.target.value; if (v > 0) c[i.id] = v; else delete c[i.id]; set('consumo', c); }} /><small>${i.un}</small></label>`)}</div><small class="nota">Ao concluir o atendimento, esse material sai do estoque sozinho.</small></div>
       <div class="campo-sw"><${Switch} id="sv-ativo" on=${f.ativo} onChange=${v => set('ativo', v)} label="Ativo" /><span><b>Ativo</b><small>Desligado, o serviço some do site e da agenda online.</small></span></div>
       <button class="btn btn-bordo btn-cheio" type="submit">${f.id ? 'Salvar e atualizar o site' : 'Cadastrar serviço'}</button>
     </form>
@@ -2091,8 +2152,47 @@ function EditarServico({ x, fechar, s }) {
 
 /* ------------------------------ PRODUTOS ------------------------------ */
 function ProdutosG({ s }) {
+  const [aba, setAba] = useState('materiais');
+  const al = (s.insumos || []).filter(i => R.insumoSitu(s, i).nivel !== 'ok' && !R.insumoSitu(s, i).caminho).length;
+  return html`<div class="mod">
+    <div class="abas" role="tablist">${[['materiais', `Material do atendimento${al ? ` (${al} para repor)` : ''}`], ['venda', 'Produtos à venda']].map(([k, t]) => html`<button role="tab" aria-selected=${aba === k} class=${aba === k ? 'on' : ''} onClick=${() => setAba(k)}>${t}</button>`)}</div>
+    ${aba === 'materiais' ? html`<${Materiais} s=${s} />` : html`<${ProdutosVenda} s=${s} />`}
+  </div>`;
+}
+function Materiais({ s }) {
+  const [ver, setVer] = useState(null); const [cont, setCont] = useState('');
+  const ins = s.insumos || []; const caminho = s.compras.filter(k => k.insumoId && k.status === 'A caminho');
+  const sit = Object.fromEntries(ins.map(i => [i.id, R.insumoSitu(s, i)]));
+  const repor = ins.filter(i => sit[i.id].nivel !== 'ok' && !sit[i.id].caminho);
+  const hojeUso = R.agDia(s, R.diaBase()).filter(a => a.status === 'Concluído').reduce((t, a) => t + Object.values(R.serv(s, a.servicoId).consumo || {}).reduce((x, y) => x + y, 0), 0);
+  const i = ver && R.ins(s, ver);
+  return html`<div class="mod">
+    <div class="regra-site"><span class="ao-vivo"></span><p><b>Baixa automática:</b> cada serviço tem a lista do que consome. Concluiu o atendimento, o material sai do estoque. O alerta compara o estoque com o que a <b>agenda já marcada</b> vai usar, para repor antes de faltar.</p>${repor.length > 0 && html`<button class="btn-s" onClick=${() => A.pedirInsumos(repor.map(x => [x.id, R.qtdRepor(x)]))}><${Icon} n="sacola" s=${15} /> Pedir os ${repor.length} que faltam</button>`}</div>
+    <div class="mini-kpis wide"><div><span>Valor em material</span><b>${brl0(ins.reduce((t, x) => t + x.estoque * x.custo, 0))}</b></div><div><span>Para repor</span><b class=${repor.length ? 'txt-aviso' : ''}>${repor.length}</b></div><div><span>Pedidos a caminho</span><b>${caminho.length}</b></div><div><span>Itens usados hoje</span><b>${hojeUso}</b></div></div>
+    ${caminho.length > 0 && html`<${Card} titulo="Material a caminho"><ul class="lista">${caminho.map(k => html`<li><div class="li-txt"><b>${k.qtd} ${R.ins(s, k.insumoId).un} de ${R.ins(s, k.insumoId).nome}</b><small>previsão ${quando(k.previsao)} · ${brl(k.qtd * k.custo)} · ${R.ins(s, k.insumoId).fornecedor}</small></div><button class="btn-s" onClick=${() => A.receberInsumo(k.id)}>Recebi</button></li>`)}</ul><//>`}
+    <div class="tabela-w"><table class="tabela">
+      <thead><tr><th>Material</th><th>Situação</th><th>Estoque</th><th>Agenda usa</th><th class="so-desk">Mínimo</th></tr></thead>
+      <tbody>${ins.map(x => { const t = sit[x.id]; return html`<tr key=${x.id} class="tr-click" onClick=${() => { setVer(x.id); setCont(''); }}>
+        <td><b>${x.nome}</b><small class="bl">${x.fornecedor}</small></td>
+        <td>${t.caminho ? html`<${Pill} tom="oliva">a caminho<//>` : t.nivel === 'falta' ? html`<${Pill} tom="erro">falta para a agenda<//>` : t.nivel === 'repor' ? html`<${Pill} tom="aviso">repor<//>` : html`<${Pill} tom="ok">ok<//>`}</td>
+        <td class="num"><span class=${t.nivel === 'falta' ? 'zero' : t.nivel === 'repor' ? 'baixo' : ''}>${x.estoque}</span> <small>${x.un}</small></td>
+        <td class="num">${t.uso} <small>${x.un}</small></td>
+        <td class="num so-desk">${x.minimo}</td></tr>`; })}</tbody>
+    </table></div>
+    <p class="nota">Quantidades e consumo por serviço são ilustrativos. A clínica ajusta o consumo em Serviços e site.</p>
+    ${i && html`<${Gaveta} aberto=${true} fechar=${() => setVer(null)} titulo=${i.nome} largura="440px">
+      <div class="form-g">
+        <p>Tem <b>${i.estoque} ${i.un}</b>. A agenda já marcada vai usar <b>${sit[i.id].uso}</b>. Ponto de reposição: ${i.minimo}. Compra em lotes de ${i.lote} com ${i.fornecedor}, ${brl(i.custo)} por ${i.un}.</p>
+        <div class="campo"><span>Usado em</span><ul class="mini-ped">${s.servicos.filter(x => (x.consumo || {})[i.id]).map(x => html`<li><b>${x.nome}</b><small>${x.consumo[i.id]} ${i.un} por atendimento</small></li>`)}</ul></div>
+        ${!sit[i.id].caminho && html`<button class="btn btn-bordo btn-cheio" onClick=${() => { A.pedirInsumos([[i.id, R.qtdRepor(i)]]); setVer(null); }}>Pedir ${R.qtdRepor(i)} ${i.un} (${brl(R.qtdRepor(i) * i.custo)})</button>`}
+        <div class="contagem"><h4>Contagem do armário</h4><div class="cont-l"><span>No sistema: <b>${i.estoque}</b></span><input id="in-cont" type="number" min="0" placeholder="Contei..." value=${cont} onInput=${e => setCont(e.target.value)} /><button class="btn-s" disabled=${cont === ''} onClick=${() => { A.contarInsumo(i.id, +cont); setCont(''); }}>Ajustar</button></div></div>
+      </div>
+    <//>`}
+  </div>`;
+}
+function ProdutosVenda({ s }) {
   const [ed, setEd] = useState(null); const [cont, setCont] = useState('');
-  const caminho = s.compras.filter(k => k.status === 'A caminho'); const res = s.reservas.filter(r => r.status === 'Separar');
+  const caminho = s.compras.filter(k => k.produtoId && k.status === 'A caminho'); const res = s.reservas.filter(r => r.status === 'Separar');
   const vendido = s.vendasProdutos.reduce((t, v) => t + v.total, 0);
   return html`<div class="mod">
     <div class="regra-site"><span class="ao-vivo"></span><p><b>Regra do site:</b> um produto só aparece quando está <b>ativo</b> e tem <b>estoque</b>. Vendeu no atendimento ou reservou no site, baixa sozinho. Zerou, sai do site.</p><button class="btn-s" onClick=${() => setEd({ nome: '', preco: 30, custo: 12, ativo: true, desc: '' })}><${Icon} n="mais" s=${16} w=${2.4} /> Novo produto</button></div>
@@ -2291,7 +2391,7 @@ function Entrada() {
           <span class="ec-arte ec-painel"><span class="ecp-l"><i></i><i></i><i></i><i></i></span><span class="ecp-c"><i class="w"></i><i></i><i></i><svg viewBox="0 0 120 40" aria-hidden="true"><path d="M2 34 L22 26 L42 29 L62 16 L82 20 L102 8 L118 10" /></svg></span></span>
           <span class="ec-tipo">Para a ${C.marca.nome}</span>
           <b>A gestão do consultório</b>
-          <ul><li>Agenda por profissional</li><li>WhatsApp com resposta pronta</li><li>Retorno, faltas e alertas com IA</li></ul>
+          <ul><li>Agenda por profissional e WhatsApp</li><li>Estoque de material e de produtos</li><li>Retorno, faltas e alertas com IA</li></ul>
           <span class="ec-ir">Abrir a gestão <${Icon} n="seta" s=${18} w=${2.4} /></span>
         </button>
       </div>
