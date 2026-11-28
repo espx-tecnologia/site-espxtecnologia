@@ -849,6 +849,14 @@ html, body { overflow-x: clip; }
 .calc .ficha .campo > span { color: var(--tinta-2); }
 .calc .ficha .campo input:not([type=range]) { background: var(--surface); border-color: var(--linha); color: var(--tinta); }
 .ficha-g b.sem-h { font-size: 34px; color: var(--tinta-3); letter-spacing: -.01em; }
+/* bloqueios de agenda */
+.ag-bloq { position: absolute; left: 4px; right: 4px; z-index: 1; border-radius: 8px; padding: 5px 8px; text-align: left; overflow: hidden; display: flex; flex-direction: column; gap: 1px; font-size: 12px; line-height: 1.25; color: var(--tinta-2); border: 1px dashed #B9B2A3; background: repeating-linear-gradient(135deg, #EFECE5 0 7px, #E6E2D8 7px 14px); }
+.ag-bloq b { display: inline-flex; align-items: center; gap: 4px; font-weight: 800; color: var(--tinta); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ag-bloq small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ag-bloq:hover { border-color: var(--tinta-2); }
+.ag-bloq.dia-todo { justify-content: flex-start; padding-top: 10px; }
+.form-g .campo-2 { grid-template-columns: 1fr 1fr; }
+.form-g > .lnk { align-self: center; font-size: 13.5px; }
 </style>
 </head>
 <body>
@@ -862,7 +870,7 @@ html, body { overflow-x: clip; }
    de serviço com agenda, troque este arquivo (e as cores em :root do CSS).
    ===================================================================== */
 window.CLIENTE = {
-  chave: 'terapiadospes-demo-v1',
+  chave: 'terapiadospes-demo-v2',
   marca: {
     nome: 'Terapia dos Pés',
     nomeLogo: 'Terapia dos Pés',
@@ -1060,7 +1068,12 @@ window.SEED = function () {
       acao: { responder: 'g1' } },
   ];
 
-  return { equipe, servicos, produtos, clientes, agendamentos, historico, conversas, regras, sugestoes, avaliacoes,
+  // bloqueios: compromisso particular ou folga, por profissional (não viram atendimento)
+  const bloqueios = [
+    { id: 'b1', equipeId: 'e2', inicio: d(1, 12, 0), fim: d(1, 14, 0), motivo: 'Consulta médica', diaTodo: false },
+    { id: 'b2', equipeId: 'e4', inicio: d(3, C.marca.abre, 0), fim: d(3, C.marca.fecha, 0), motivo: 'Folga', diaTodo: true },
+  ];
+  return { equipe, servicos, produtos, clientes, agendamentos, bloqueios, historico, conversas, regras, sugestoes, avaliacoes,
     compras: [], reservas: [], vendasProdutos: [], eventos: [], proximo: n + 1 };
 };
 /* =====================================================================
@@ -1144,7 +1157,11 @@ const R = {
     if (agora.getHours() >= C.marca.fecha - 1) x.setDate(x.getDate() + 1);
     while (out.length < n) { if (x.getDay() !== 0) out.push(new Date(x).toISOString()); x.setDate(x.getDate() + 1); } return out; },
   agDia: (s, dia) => s.agendamentos.filter(a => a.status !== 'Cancelado' && mesmoDia(a.inicio, dia)).sort((a, b) => new Date(a.inicio) - new Date(b.inicio)),
+  bloqueios: (s, eid, dia) => (s.bloqueios || []).filter(b => (!eid || b.equipeId === eid) && (!dia || mesmoDia(b.inicio, dia))),
+  bloqueado: (s, eid, a0, a1) => (s.bloqueios || []).some(b => b.equipeId === eid && +new Date(b.inicio) < a1 && +new Date(b.fim) > a0),
+  conflitos: (s, eid, ini, fim) => s.agendamentos.filter(a => a.equipeId === eid && ATIVOS.includes(a.status) && +new Date(a.inicio) < +new Date(fim) && +new Date(a.inicio) + a.dur * 6e4 > +new Date(ini)),
   livre: (s, eid, ini, dur, ignorar) => { const a0 = +new Date(ini), a1 = a0 + dur * 6e4;
+    if (R.bloqueado(s, eid, a0, a1)) return false;
     return !s.agendamentos.some(a => a.id !== ignorar && a.equipeId === eid && !['Cancelado', 'Faltou'].includes(a.status) && +new Date(a.inicio) < a1 && +new Date(a.inicio) + a.dur * 6e4 > a0); },
   // horários livres de um serviço num dia (grade de 30 min); eid = profissional ou null (qualquer)
   slots: (s, sid, dia, eid = null) => {
@@ -1162,7 +1179,7 @@ const R = {
   futuro: (s, cid) => s.agendamentos.find(a => a.clienteId === cid && ATIVOS.includes(a.status) && +new Date(a.inicio) + a.dur * 6e4 >= Date.now()),
   vencidos: (s, lim = 0) => s.clientes.map(c => ({ c, d: R.atraso(s, c) })).filter(x => x.d >= lim && !R.futuro(s, x.c.id)).sort((a, b) => b.d - a.d),
   saude: c => { const f = c.ficha || {}; return [f.diabetes && 'Diabetes', f.circulacao && 'Má circulação', f.anticoag && 'Anticoagulante', f.alergia && 'Alergia: ' + f.alergia].filter(Boolean); },
-  ocupacao: (s, dia) => { const cap = s.equipe.filter(e => e.ativo).length * (C.marca.fecha - C.marca.abre) * 60;
+  ocupacao: (s, dia) => { const cap = s.equipe.filter(e => e.ativo).length * (C.marca.fecha - C.marca.abre) * 60 - R.bloqueios(s, null, dia).reduce((t, b) => t + (new Date(b.fim) - new Date(b.inicio)) / 6e4, 0);
     const uso = R.agDia(s, dia).filter(a => a.status !== 'Faltou').reduce((t, a) => t + a.dur, 0); return cap ? uso / cap : 0; },
   semConfirmar: s => { const am = R.diasAbertos(2).find(d => diasAte(d) >= 1); return am ? R.agDia(s, am).filter(a => a.status === 'Agendado') : []; },
   faturamentoHoje: s => s.agendamentos.filter(a => a.status === 'Concluído' && diasAte(a.inicio) === 0).reduce((t, a) => t + a.valor, 0) + s.vendasProdutos.filter(v => diasAte(v.data) === 0).reduce((t, v) => t + v.total, 0),
@@ -1229,6 +1246,17 @@ const A = {
     const p = R.prod(Store.s, pid); const antes = p.estoque;
     Store.set(s => { R.prod(s, pid).estoque = Math.max(0, qtd); }, { tipo: 'estoque', texto: `Contagem de ${p.nome}: ${antes} → ${qtd}` });
     if (antes <= 0 && qtd > 0 && p.ativo) Store.toast(`${p.nome} voltou para o site`, 'ok', 'todos', { hash: 'site-produtos', rotulo: 'Ver no site' });
+  },
+  bloquear({ equipeId, inicio, fim, motivo, diaTodo }) {
+    const nome = R.eq(Store.s, equipeId).nome; const conf = R.conflitos(Store.s, equipeId, inicio, fim);
+    Store.set(s => { s.bloqueios = s.bloqueios || []; s.bloqueios.push({ id: uid('b'), equipeId, inicio, fim, motivo: motivo || 'Compromisso particular', diaTodo: !!diaTodo }); },
+      { tipo: 'sis', texto: `Agenda de ${nome} bloqueada: ${diaRotulo(inicio)}${diaTodo ? ', dia inteiro' : ` das ${hora(inicio)} às ${hora(fim)}`}` });
+    Store.toast(`Agenda de ${nome} bloqueada ${diaTodo ? diaRotulo(inicio) + ' inteiro' : `${diaRotulo(inicio)} das ${hora(inicio)} às ${hora(fim)}`}. Esses horários saíram do site.${conf.length ? ` Remarque ${conf.length} atendimento${conf.length > 1 ? 's' : ''} que já estava${conf.length > 1 ? 'm' : ''} marcado${conf.length > 1 ? 's' : ''}.` : ''}`, conf.length ? 'aviso' : 'ok', 'gestao', { hash: 'site-agendar', rotulo: 'Ver no site' });
+  },
+  desbloquear(id) {
+    const b = (Store.s.bloqueios || []).find(x => x.id === id); if (!b) return;
+    Store.set(s => { s.bloqueios = s.bloqueios.filter(x => x.id !== id); });
+    Store.toast(`Bloqueio removido. Os horários de ${R.eq(Store.s, b.equipeId).nome} voltaram para o site.`, 'ok', 'gestao', { hash: 'site-agendar', rotulo: 'Ver no site' });
   },
   agendar({ cliente, servicoId, equipeId, inicio, canal }) {
     let id; const sv = R.serv(Store.s, servicoId);
@@ -1328,6 +1356,7 @@ const IC = {
   presenca: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',
   mais: 'M12 5v14M5 12h14', x: 'M6 6l12 12M18 6L6 18', check: 'M5 12l5 5 9-10', seta: 'M9 6l6 6-6 6',
   sacola: 'M4 6h16v14H4zM4 10h16M8 3v5M16 3v5', menos: 'M5 12h14', busca: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4',
+  bloq: 'M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4',
   site: 'M3 5h18v14H3zM3 9h18M7 7h.01', reset: 'M4 12a8 8 0 1 0 2.5-5.8M4 4v4h4',
   ia: 'M12 3l1.8 4.7L18 9l-4.2 1.3L12 15l-1.8-4.7L6 9l4.2-1.3zM18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8zM6 15l.6 1.4L8 17l-1.4.6L6 19l-.6-1.4L4 17l1.4-.6z',
   editar: 'M4 20h4L19 9l-4-4L4 16zM14 6l4 4', enviar: 'M4 12l16-8-6 16-2-6z', relogio: 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 8v4l3 2',
@@ -1866,7 +1895,7 @@ function Atendimento({ aid, fechar, s, irMod }) {
 function Agenda({ s, irMod }) {
   const dias = (() => { const out = []; const x = R.diaBase(); while (out.length < 6) { if (x.getDay() !== 0) out.push(new Date(x).toISOString()); x.setDate(x.getDate() + 1); } return out; })();
   const foco = s.focoAg && s.agendamentos.find(a => a.id === s.focoAg); const diaFoco = foco && dias.find(d => mesmoDia(d, foco.inicio));
-  const [dia, setDia] = useState(diaFoco || dias[0]); const [ver, setVer] = useState(null); const [novo, setNovo] = useState(null);
+  const [dia, setDia] = useState(diaFoco || dias[0]); const [ver, setVer] = useState(null); const [novo, setNovo] = useState(null); const [bloq, setBloq] = useState(null); const [verB, setVerB] = useState(null);
   const eqs = s.equipe.filter(e => e.ativo); const ag = R.agDia(s, dia);
   const H0 = C.marca.abre, H1 = C.marca.fecha, PX = 52; // px por hora
   const top = iso => { const t = new Date(iso); return (t.getHours() - H0 + t.getMinutes() / 60) * PX; };
@@ -1875,24 +1904,27 @@ function Agenda({ s, irMod }) {
   const sc = R.semConfirmar(s);
   return html`<div class="mod">
     <div class="mini-kpis wide"><div><span>Atendimentos no dia</span><b>${ag.filter(a => a.status !== 'Faltou').length}</b></div><div><span>Agenda ocupada</span><b>${num(R.ocupacao(s, dia) * 100, 0)}%</b></div><div><span>Previsto no dia</span><b>${brl0(ag.filter(a => !['Faltou'].includes(a.status)).reduce((t, a) => t + a.valor, 0))}</b></div><div><span>Próximo dia sem confirmar</span><b class=${sc.length ? 'txt-aviso' : ''}>${sc.length}</b></div></div>
-    <div class="filtro-l dias-l">${dias.map(d => html`<button class=${cx('chip-f', d === dia && 'on')} onClick=${() => setDia(d)}>${diasAte(d) === 0 ? 'Hoje' : diasAte(d) === 1 ? 'Amanhã' : diaSemana(d)} ${dataCurta(d)}</button>`)}<button class="btn-s" onClick=${() => setNovo({ equipeId: eqs[0].id, inicio: null })}><${Icon} n="mais" s=${15} w=${2.4} /> Novo horário</button></div>
+    <div class="filtro-l dias-l">${dias.map(d => html`<button class=${cx('chip-f', d === dia && 'on')} onClick=${() => setDia(d)}>${diasAte(d) === 0 ? 'Hoje' : diasAte(d) === 1 ? 'Amanhã' : diaSemana(d)} ${dataCurta(d)}</button>`)}<button class="btn-s" onClick=${() => setNovo({ equipeId: eqs[0].id, inicio: null })}><${Icon} n="mais" s=${15} w=${2.4} /> Novo horário</button><button class="btn-s btn-s-l" onClick=${() => setBloq({ equipeId: eqs[0].id, inicio: null })}><${Icon} n="bloq" s=${15} w=${2.2} /> Bloquear horário</button></div>
     <div class="agenda-w"><div class="agenda" style=${`--cols:${eqs.length};--h:${(H1 - H0) * PX}px`}>
       <div class="ag-horas">${Array.from({ length: H1 - H0 }, (_, i) => html`<span style=${`top:${i * PX}px`}>${String(H0 + i).padStart(2, '0')}h</span>`)}</div>
       ${eqs.map(e => html`<div class="ag-col">
-        <header><b>${e.nome}</b><small>${e.funcao}</small></header>
+        <header><b>${e.nome}</b><small>${R.bloqueios(s, e.id, dia).some(b => b.diaTodo) ? 'de folga' : e.funcao}</small></header>
         <div class="ag-corpo" onClick=${ev => ev.target === ev.currentTarget && clicarVazio(ev, e.id)} title="Clique num espaço livre para marcar">
           ${linhaAgora != null && html`<i class="ag-agora" style=${`top:${linhaAgora}px`}></i>`}
+          ${R.bloqueios(s, e.id, dia).map(b => html`<button class=${cx('ag-bloq', b.diaTodo && 'dia-todo')} style=${`top:${top(b.inicio)}px;height:${((new Date(b.fim) - new Date(b.inicio)) / 36e5) * PX - 3}px`} onClick=${() => setVerB(b.id)}><b><${Icon} n="bloq" s=${12} w=${2.4} /> ${b.motivo}</b><small>${b.diaTodo ? 'Dia inteiro' : `${hora(b.inicio)} às ${hora(b.fim)}`} · fora do site</small></button>`)}
           ${ag.filter(a => a.equipeId === e.id).map(a => { const c = R.cli(s, a.clienteId); const sv = R.serv(s, a.servicoId); return html`<button class=${cx('ag-bloco', 'st-' + a.status.replace(' ', '-').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(), R.saude(c).length && 'tem-saude', a.dur < 45 && 'curto', foco && foco.id === a.id && 'novo')} style=${`top:${top(a.inicio)}px;height:${(a.dur / 60) * PX - 3}px`} onClick=${() => setVer(a.id)}>
             <b>${hora(a.inicio)} ${c.nome}</b><small>${sv.nome}${a.canal === 'Site' ? ' · site' : ''}</small>${R.saude(c).length > 0 && html`<span class="ag-saude"><${Icon} n="coracao" s=${11} w=${2.6} /></span>`}</button>`; })}
         </div></div>`)}
     </div></div>
-    <p class="nota">Amarelo: sem confirmação · Verde: confirmado · Preto: em atendimento · Cinza: concluído · Vermelho: faltou. Coração = atenção de saúde. Toque num espaço vazio para marcar.</p>
+    <p class="nota">Amarelo: sem confirmação · Verde: confirmado · Preto: em atendimento · Cinza: concluído · Vermelho: faltou. Hachurado: bloqueado (compromisso ou folga), fora do site. Coração = atenção de saúde. Toque num espaço vazio para marcar ou bloquear.</p>
     <${Atendimento} aid=${ver} fechar=${() => setVer(null)} s=${s} irMod=${irMod} />
-    <${NovoHorario} n=${novo} fechar=${() => setNovo(null)} s=${s} dia=${dia} />
+    <${NovoHorario} n=${novo} fechar=${() => setNovo(null)} s=${s} dia=${dia} bloquear=${n => { setNovo(null); setBloq(n); }} />
+    <${Bloquear} n=${bloq} fechar=${() => setBloq(null)} s=${s} dias=${dias} dia=${dia} setDia=${setDia} />
+    <${VerBloqueio} id=${verB} fechar=${() => setVerB(null)} s=${s} />
   </div>`;
 }
 
-function NovoHorario({ n, fechar, s, dia }) {
+function NovoHorario({ n, fechar, s, dia, bloquear }) {
   const [f, setF] = useState(null);
   useEffect(() => { if (n) setF({ cid: '', nome: '', tel: '', sid: (s.servicos.find(x => x.ativo && x.equipe.includes(n.equipeId)) || s.servicos[0]).id, eid: n.equipeId, inicio: n.inicio, canal: 'Telefone', busca: '' }); }, [n]);
   if (!n || !f) return null;
@@ -1912,7 +1944,51 @@ function NovoHorario({ n, fechar, s, dia }) {
       <div class="campo"><span>Pedido por</span><div class="seg">${['Telefone', 'WhatsApp', 'Balcão'].map(cn => html`<button type="button" class=${f.canal === cn ? 'on' : ''} onClick=${() => setF({ ...f, canal: cn })}>${cn}</button>`)}</div></div>
       <button class="btn btn-bordo btn-cheio" type="submit" disabled=${!ini || (!f.cid && !f.nome.trim())}>Marcar ${ini ? hora(ini) : ''}</button>
       <p class="nota">O horário sai do site na hora, para ninguém marcar em cima.</p>
+      <button type="button" class="lnk" onClick=${() => bloquear({ equipeId: f.eid, inicio: n.inicio })}>Não é cliente? Bloquear este horário (compromisso ou folga)</button>
     </form>
+  <//>`;
+}
+
+const MOTIVOS = ['Compromisso particular', 'Consulta médica', 'Folga', 'Curso', 'Férias'];
+function Bloquear({ n, fechar, s, dias, dia, setDia }) {
+  const [f, setF] = useState(null);
+  const grade = []; for (let m = C.marca.abre * 60; m <= C.marca.fecha * 60; m += 30) grade.push(m);
+  const minDe = iso => { const t = new Date(iso); return t.getHours() * 60 + t.getMinutes(); };
+  useEffect(() => { if (n) { const m0 = n.inicio ? minDe(n.inicio) : 12 * 60; setF({ eid: n.equipeId, dia: n.inicio ? dias.find(d => mesmoDia(d, n.inicio)) || dia : dia, todo: false, m0, m1: Math.min(m0 + 60, C.marca.fecha * 60), motivo: 'Compromisso particular', outro: '' }); } }, [n]);
+  if (!n || !f) return null;
+  const em = m => { const t = new Date(f.dia); t.setHours(0, m, 0, 0); return t.toISOString(); };
+  const ini = em(f.todo ? C.marca.abre * 60 : f.m0), fim = em(f.todo ? C.marca.fecha * 60 : f.m1);
+  const conf = R.conflitos(s, f.eid, ini, fim); const ja = R.bloqueado(s, f.eid, +new Date(ini), +new Date(fim));
+  const ok = +new Date(fim) > +new Date(ini) && !ja;
+  const hm = m => `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+  const salvar = e => { e.preventDefault(); if (!ok) return; A.bloquear({ equipeId: f.eid, inicio: ini, fim, motivo: f.motivo === 'Outro' ? (f.outro.trim() || 'Compromisso particular') : f.motivo, diaTodo: f.todo }); setDia(f.dia); fechar(); };
+  return html`<${Gaveta} aberto=${true} fechar=${fechar} titulo="Bloquear horário" largura="460px">
+    <form class="form-g" onSubmit=${salvar}>
+      <p class="nota">Para compromisso particular, folga ou saída mais cedo. O período some do site e do WhatsApp na hora e não conta como atendimento.</p>
+      <div class="campo"><span>Profissional</span><div class="seg">${s.equipe.filter(e => e.ativo).map(e => html`<button type="button" class=${f.eid === e.id ? 'on' : ''} onClick=${() => setF({ ...f, eid: e.id })}>${e.nome}</button>`)}</div></div>
+      <div class="campo"><span>Dia</span><div class="seg">${dias.map(d => html`<button type="button" class=${f.dia === d ? 'on' : ''} onClick=${() => setF({ ...f, dia: d })}>${diasAte(d) === 0 ? 'Hoje' : diasAte(d) === 1 ? 'Amanhã' : diaSemana(d)} ${dataCurta(d)}</button>`)}</div></div>
+      <div class="campo"><span>Período</span><div class="seg"><button type="button" class=${!f.todo ? 'on' : ''} onClick=${() => setF({ ...f, todo: false, motivo: f.motivo === 'Folga' ? 'Compromisso particular' : f.motivo })}>Parte do dia</button><button type="button" class=${f.todo ? 'on' : ''} onClick=${() => setF({ ...f, todo: true, motivo: 'Folga' })}>Dia inteiro</button></div></div>
+      ${!f.todo && html`<div class="campo-2">
+        <label class="campo"><span>Das</span><select id="bl-ini" value=${f.m0} onChange=${e => { const v = +e.target.value; setF({ ...f, m0: v, m1: Math.max(f.m1, v + 30) }); }}>${grade.slice(0, -1).map(m => html`<option value=${m}>${hm(m)}</option>`)}</select></label>
+        <label class="campo"><span>Até</span><select id="bl-fim" value=${f.m1} onChange=${e => setF({ ...f, m1: +e.target.value })}>${grade.filter(m => m > f.m0).map(m => html`<option value=${m}>${hm(m)}</option>`)}</select></label>
+      </div>`}
+      <div class="campo"><span>Motivo</span><div class="chips">${[...MOTIVOS, 'Outro'].map(m => html`<button type="button" class=${cx('chip-f', f.motivo === m && 'on')} onClick=${() => setF({ ...f, motivo: m })}>${m}</button>`)}</div></div>
+      ${f.motivo === 'Outro' && html`<label class="campo"><span>Qual?</span><input id="bl-outro" value=${f.outro} onInput=${e => setF({ ...f, outro: e.target.value })} /></label>`}
+      ${ja && html`<p class="erro">Já existe um bloqueio nesse período para ${R.eq(s, f.eid).nome}.</p>`}
+      ${conf.length > 0 && html`<div class="ficha-alerta"><${Icon} n="agenda" s=${18} /><div><b>${conf.length} atendimento${conf.length > 1 ? 's' : ''} já marcado${conf.length > 1 ? 's' : ''} nesse período</b><p>${conf.map(a => `${hora(a.inicio)} ${R.cli(s, a.clienteId).nome}`).join(' · ')}</p><p>O bloqueio entra, e esses clientes continuam na agenda para a recepção remarcar ou passar para outra profissional.</p></div></div>`}
+      <button class="btn btn-bordo btn-cheio" type="submit" disabled=${!ok}>Bloquear ${f.todo ? 'o dia inteiro' : `das ${hm(f.m0)} às ${hm(f.m1)}`}</button>
+    </form>
+  <//>`;
+}
+function VerBloqueio({ id, fechar, s }) {
+  const b = id && (s.bloqueios || []).find(x => x.id === id);
+  if (!b) return null;
+  return html`<${Gaveta} aberto=${true} fechar=${fechar} titulo=${b.motivo} largura="400px">
+    <div class="form-g">
+      <p><b>${R.eq(s, b.equipeId).nome}</b> · ${diaLongo(b.inicio)}${b.diaTodo ? ' · dia inteiro' : ` · das ${hora(b.inicio)} às ${hora(b.fim)}`}</p>
+      <p class="nota">Enquanto o bloqueio existir, esses horários não aparecem no site nem nas respostas do WhatsApp.</p>
+      <button class="btn btn-linha btn-cheio" onClick=${() => { A.desbloquear(b.id); fechar(); }}>Remover bloqueio e liberar os horários</button>
+    </div>
   <//>`;
 }
 
