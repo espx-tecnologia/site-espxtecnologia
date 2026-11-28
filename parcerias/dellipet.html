@@ -1,0 +1,2064 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#4E1819">
+<title>Dellipet Cozinha Animal · protótipo ESPX</title>
+<meta name="description" content="Comida natural para cães e gatos feita em Niterói (RJ) desde 2017. Refeições congeladas e petiscos sem corantes nem conservantes, com cardápio elaborado por veterinário.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght,SOFT@1,9..144,400..600,0..100&family=Leckerli+One&family=Shantell+Sans:wght@400;600;700;800&display=swap">
+<style>
+/* Layout: site = cardápio de cozinha (papel, comanda, carimbos, letra de mão);
+   gestão = bancada limpa com a mesma paleta. Tema único e claro, por escolha da marca. */
+:root {
+  --oliva: #BBC968; --oliva-claro: #E3EAB8; --oliva-bg: #EEF2CF; --musgo: #4F5D23;
+  --bordo: #4E1819; --vinho: #7A2630; --terracota: #C4623A; --terracota-claro: #F3D2BF;
+  --creme: #F4E8CC; --creme-claro: #FBF4E3; --papel: #FFFBF2; --surface: #FFFDF7;
+  --tinta: #2B1110; --tinta-2: #6E4F49; --tinta-3: #9A817A; --linha: #E7DABD; --linha-2: #EFE6D2;
+  --g-bg: #F6F2E6; --ok: #3C7531; --ok-bg: #E3EFD6; --aviso: #A9610C; --aviso-bg: #FBEBCF; --erro: #B0301D; --erro-bg: #F8DCD5;
+  --f-mao: 'Shantell Sans', 'Segoe Print', 'Comic Sans MS', sans-serif;
+  --f-logo: 'Leckerli One', 'Brush Script MT', cursive;
+  --f-txt: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-cit: 'Fraunces', Georgia, serif;
+  --r: 14px; --sombra: 0 1px 2px rgba(78,24,25,.06), 0 6px 20px -8px rgba(78,24,25,.18);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--creme-claro); color: var(--tinta); }
+body { font-family: var(--f-txt); font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; padding: 0; }
+button:disabled { cursor: not-allowed; opacity: .45; }
+input, select, textarea { font: inherit; color: var(--tinta); }
+:focus-visible { outline: 3px solid var(--terracota); outline-offset: 2px; border-radius: 6px; }
+h1, h2, h3, h4 { margin: 0; text-wrap: balance; }
+p { margin: 0; }
+.sel { user-select: all; font-weight: 700; }
+.ic { flex: none; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+
+/* ---------------- botões comuns ---------------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 20px; border-radius: 999px; font-weight: 700; font-size: 15px; transition: transform .15s, box-shadow .15s, background .15s; }
+.btn:active:not(:disabled) { transform: translateY(1px) scale(.99); }
+.btn-g { padding: 15px 26px; font-size: 16px; }
+.btn-bordo { background: var(--bordo); color: var(--creme-claro); box-shadow: 0 3px 0 #2a0b0c; }
+.btn-bordo:hover:not(:disabled) { background: var(--vinho); }
+.btn-linha { border: 2px solid var(--bordo); color: var(--bordo); }
+.btn-linha:hover { background: rgba(78,24,25,.06); }
+.btn-creme { background: var(--creme-claro); color: var(--bordo); box-shadow: 0 3px 0 rgba(0,0,0,.25); }
+.btn-cheio { width: 100%; }
+.btn-txt { text-decoration: underline; color: var(--tinta-2); padding: 10px; width: 100%; }
+.btn-s { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 9px; background: var(--bordo); color: var(--creme-claro); font-weight: 700; font-size: 13.5px; white-space: nowrap; }
+.btn-s:hover:not(:disabled) { background: var(--vinho); }
+.btn-s-l { background: transparent; color: var(--bordo); border: 1.5px solid var(--linha); }
+.btn-s-l:hover:not(:disabled) { background: var(--creme-claro); border-color: var(--bordo); }
+.icon-btn { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; color: var(--tinta-2); }
+.icon-btn:hover { background: var(--linha-2); color: var(--bordo); }
+.lnk { color: var(--vinho); font-weight: 700; font-size: 13.5px; text-decoration: underline; text-underline-offset: 3px; }
+.stepper { display: inline-flex; align-items: center; gap: 4px; background: var(--bordo); color: var(--creme-claro); border-radius: 999px; padding: 4px; }
+.stepper button { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; }
+.stepper button:hover:not(:disabled) { background: rgba(255,255,255,.14); }
+.stepper b { min-width: 22px; text-align: center; font-variant-numeric: tabular-nums; }
+.stepper.g b { min-width: 64px; font-size: 14px; }
+.switch { width: 44px; height: 26px; border-radius: 99px; background: #D8CDB5; position: relative; transition: background .2s; flex: none; }
+.switch span { position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .22s cubic-bezier(.3,1.5,.6,1); }
+.switch.on { background: var(--musgo); }
+.switch.on span { transform: translateX(18px); }
+.chip { display: inline-block; padding: 4px 10px; border-radius: 99px; background: var(--creme); color: var(--tinta-2); font-size: 13px; font-weight: 600; }
+.chip-aviso { background: var(--aviso-bg); color: var(--aviso); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.ao-vivo { width: 8px; height: 8px; border-radius: 50%; background: #5DA234; box-shadow: 0 0 0 0 rgba(93,162,52,.6); animation: pulso 2s infinite; display: inline-block; flex: none; }
+@keyframes pulso { 70% { box-shadow: 0 0 0 7px rgba(93,162,52,0); } 100% { box-shadow: 0 0 0 0 rgba(93,162,52,0); } }
+.nota { font-size: 12.5px; color: var(--tinta-3); }
+.cinza { color: var(--tinta-3); }
+
+/* ---------------- campos ---------------- */
+.campo { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.campo > span { font-size: 13px; font-weight: 700; color: var(--tinta-2); display: flex; justify-content: space-between; }
+.campo > span b { color: var(--bordo); font-size: 15px; }
+.campo input:not([type=range]), .campo select, .campo textarea { width: 100%; padding: 11px 13px; border: 1.5px solid var(--linha); border-radius: 11px; background: var(--surface); }
+.campo input:focus, .campo select:focus, .campo textarea:focus { outline: none; border-color: var(--bordo); box-shadow: 0 0 0 3px rgba(78,24,25,.1); }
+.campo-2 { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 10px; }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button { padding: 8px 14px; border-radius: 99px; border: 1.5px solid var(--linha); background: var(--surface); font-weight: 600; font-size: 14px; }
+.seg button.on { background: var(--bordo); color: var(--creme-claro); border-color: var(--bordo); }
+input[type=range] { width: 100%; accent-color: var(--bordo); height: 28px; }
+.erro { color: var(--erro); font-size: 14px; font-weight: 600; }
+
+/* ---------------- gaveta ---------------- */
+.gaveta-fundo { position: fixed; inset: 0; background: rgba(43,17,16,.38); z-index: 60; display: flex; justify-content: flex-end; animation: fade .2s; backdrop-filter: blur(2px); }
+.gaveta { width: 100%; max-width: 440px; height: 100%; background: var(--papel); display: flex; flex-direction: column; animation: entra .3s cubic-bezier(.2,.9,.3,1); box-shadow: -20px 0 50px -20px rgba(43,17,16,.4); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.gaveta-top { display: flex; align-items: center; justify-content: space-between; padding: 18px 20px 12px; padding-top: calc(18px + env(safe-area-inset-top, 0px)); border-bottom: 1px dashed var(--linha); }
+.gaveta-top h3 { font-family: var(--f-mao); font-weight: 700; font-size: 22px; color: var(--bordo); }
+.gaveta-corpo { overflow: auto; padding: 18px 20px 28px; display: flex; flex-direction: column; gap: 14px; }
+.gaveta-corpo h4 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--tinta-2); margin-top: 6px; }
+@keyframes fade { from { opacity: 0; } }
+@keyframes entra { from { transform: translateX(40px); opacity: 0; } }
+
+/* ---------------- toasts e dock ---------------- */
+.toasts { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(76px + env(safe-area-inset-bottom, 0px)); z-index: 90; display: flex; flex-direction: column; gap: 8px; align-items: flex-end; pointer-events: none; max-width: min(380px, calc(100vw - 32px)); }
+.toast { display: flex; gap: 10px; align-items: flex-start; background: var(--tinta); color: var(--creme-claro); padding: 11px 15px; border-radius: 12px; font-size: 14px; font-weight: 600; box-shadow: 0 10px 30px -10px rgba(0,0,0,.4); animation: sobe .35s cubic-bezier(.2,1.3,.4,1); }
+.toast .ic { margin-top: 1px; }
+.t-ok .ic { color: var(--oliva); } .t-aviso .ic { color: #F2B65A; } .t-erro { background: var(--erro); } .t-pedido { background: var(--musgo); }
+@keyframes sobe { from { transform: translateY(12px) scale(.96); opacity: 0; } }
+.dock { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); z-index: 80; display: flex; align-items: center; gap: 2px; background: rgba(43,17,16,.92); color: var(--creme-claro); padding: 5px; border-radius: 99px; box-shadow: 0 12px 30px -8px rgba(0,0,0,.45); backdrop-filter: blur(8px); }
+.dock-r { font-size: 10.5px; text-transform: uppercase; letter-spacing: .12em; padding: 0 8px 0 12px; opacity: .6; font-weight: 800; }
+.dock button { display: flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 99px; font-size: 13.5px; font-weight: 700; }
+.dock button:hover { background: rgba(255,255,255,.1); }
+.dock button.on { background: var(--oliva); color: var(--bordo); }
+.dock .dock-reset { padding: 8px 10px; opacity: .8; }
+.dock .dock-reset.sim { background: var(--terracota); opacity: 1; padding: 8px 14px; }
+@media (max-width: 560px) { .dock button span, .dock-r { display: none; } .dock button { padding: 10px 13px; } }
+@media (min-width: 861px) { .v-gestao .dock-r { display: none; } .v-gestao .dock { left: 12px; transform: none; } .v-gestao .dock button span { display: none; } .v-gestao .dock button { padding: 9px 12px; } }
+
+/* ---------------- logo e saquinho ---------------- */
+.logo { flex: none; display: block; }
+.bag { display: block; overflow: visible; }
+
+/* ======================================================================
+   SITE
+   ====================================================================== */
+.site { overflow-x: clip; container: site / inline-size; background: var(--creme-claro); min-height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .15 0 0 0 0 .1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.s-wrap { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.demo-faixa { background: var(--bordo); color: var(--oliva-claro); text-align: center; font-size: 12px; font-weight: 700; letter-spacing: .04em; padding: 6px 16px; }
+.s-topo { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 30; background: rgba(251,244,227,.86); backdrop-filter: blur(10px) saturate(1.2); border-bottom: 1px solid rgba(78,24,25,.08); }
+.v-split .s-topo { top: 0; }
+.s-topo-in { max-width: 1180px; margin: 0 auto; display: flex; align-items: center; gap: 20px; padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px)); }
+.s-marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--bordo); }
+.s-marca b { font-family: var(--f-logo); font-weight: 400; font-size: 26px; line-height: 1; display: block; }
+.s-marca small { font-size: 10px; letter-spacing: .22em; text-transform: uppercase; font-weight: 800; }
+.s-nav { display: flex; gap: 4px; margin-left: auto; }
+.s-nav button { padding: 8px 12px; border-radius: 99px; font-weight: 600; font-size: 15px; color: var(--tinta-2); }
+.s-nav button:hover { color: var(--bordo); background: rgba(187,201,104,.35); }
+.s-acoes { display: flex; gap: 6px; }
+.s-sacola, .s-menu { position: relative; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: var(--bordo); }
+.s-sacola { background: var(--oliva); }
+.s-sacola b { position: absolute; top: -3px; right: -3px; background: var(--bordo); color: var(--creme-claro); font-size: 11px; min-width: 20px; height: 20px; border-radius: 99px; display: grid; place-items: center; padding: 0 5px; animation: sobe .3s; }
+.s-menu { display: none; }
+
+.s-hero { padding: 56px 0 72px; position: relative; overflow: hidden; }
+.s-hero::before { content: ''; position: absolute; width: 760px; height: 760px; right: -220px; top: -180px; background: var(--oliva); border-radius: 46% 54% 41% 59% / 51% 38% 62% 49%; opacity: .9; }
+.hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+.kicker { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 800; color: var(--vinho); margin-bottom: 18px; }
+.hero-h1 { font-family: var(--f-mao); font-weight: 800; font-size: clamp(44px, 6.6cqi, 84px); line-height: .98; letter-spacing: -.02em; color: var(--bordo); text-transform: uppercase; }
+.hero-h1 span { display: block; }
+.hero-h1 span:nth-child(2) { color: var(--terracota); }
+.sub-risco { position: relative; width: fit-content; }
+.sub-risco svg { position: absolute; left: -2%; bottom: -14px; width: 104%; height: 22px; overflow: visible; }
+.sub-risco path { fill: none; stroke: var(--terracota); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 330; stroke-dashoffset: 0; animation: risco 1.1s .4s cubic-bezier(.6,0,.3,1) backwards; }
+@keyframes risco { from { stroke-dashoffset: 330; } }
+.hero-lead { font-size: 19px; max-width: 34em; color: var(--tinta-2); margin: 30px 0 28px; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero-prova { margin-top: 22px; font-size: 14px; color: var(--tinta-2); font-weight: 600; }
+.estrelas { color: var(--terracota); letter-spacing: 2px; margin-right: 4px; }
+
+.comanda-wrap { position: relative; justify-self: center; width: min(100%, 400px); }
+.comanda { position: relative; background: #FFFEF8; padding: 24px 24px 18px; transform: rotate(2deg); box-shadow: 0 30px 50px -24px rgba(43,17,16,.45), 0 2px 0 rgba(0,0,0,.04); font-family: var(--f-mao); animation: pousa .8s .2s cubic-bezier(.2,1.2,.4,1) backwards;
+  -webkit-mask: radial-gradient(circle 7px at 50% 0, #0000 98%, #000) 0 0 / 20px 51% repeat-x, radial-gradient(circle 7px at 50% 100%, #0000 98%, #000) 0 100% / 20px 51% repeat-x;
+          mask: radial-gradient(circle 7px at 50% 0, #0000 98%, #000) 0 0 / 20px 51% repeat-x, radial-gradient(circle 7px at 50% 100%, #0000 98%, #000) 0 100% / 20px 51% repeat-x; }
+@keyframes pousa { from { transform: rotate(8deg) translateY(30px); opacity: 0; } }
+.comanda-top { display: flex; flex-direction: column; align-items: center; border-bottom: 2px dashed var(--linha); padding: 6px 0 12px; margin-bottom: 8px; }
+.comanda-top b { font-size: 22px; text-transform: uppercase; color: var(--bordo); letter-spacing: .02em; }
+.comanda-top span { font-family: var(--f-txt); font-size: 12.5px; color: var(--tinta-3); }
+.comanda ul { list-style: none; margin: 0; padding: 0; }
+.comanda li { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 6px; padding: 9px 0 7px; border-bottom: 1px dotted var(--linha); animation: fade .4s backwards; }
+.c-nome { font-weight: 700; font-size: 16.5px; color: var(--tinta); }
+.c-pont { border-bottom: 2px dotted var(--tinta-3); opacity: .35; transform: translateY(-4px); }
+.c-preco { font-weight: 700; font-size: 16px; color: var(--bordo); font-variant-numeric: tabular-nums; }
+.comanda li small { grid-column: 1 / -1; font-family: var(--f-txt); font-size: 12px; color: var(--tinta-3); font-weight: 600; margin-top: -2px; }
+.comanda li small.pouco { color: var(--terracota); }
+.comanda-pe { display: flex; align-items: center; gap: 8px; justify-content: center; font-family: var(--f-txt); font-size: 12px; color: var(--tinta-2); font-weight: 600; padding-top: 12px; }
+.carimbo { position: absolute; z-index: 2; bottom: -44px; left: -46px; width: 116px; height: 116px; animation: gira 26s linear infinite; }
+.carimbo svg { width: 100%; height: 100%; }
+.carimbo circle { fill: var(--terracota); }
+.carimbo text { font-family: var(--f-txt); font-weight: 800; font-size: 11.4px; letter-spacing: .14em; fill: var(--creme-claro); }
+.carimbo .c-mid { font-family: var(--f-mao); font-size: 26px; letter-spacing: 0; }
+@keyframes gira { to { transform: rotate(360deg); } }
+
+.faixa { background: var(--bordo); color: var(--creme); overflow: hidden; padding: 14px 0; transform: rotate(-1.2deg); margin: -10px -10px 0; position: relative; z-index: 2; }
+.faixa-in { display: flex; gap: 18px; align-items: center; white-space: nowrap; width: max-content; animation: corre 40s linear infinite; font-family: var(--f-mao); font-size: 20px; font-weight: 600; }
+.faixa-in b { color: var(--oliva); text-transform: uppercase; font-size: 15px; letter-spacing: .1em; padding-left: 18px; }
+.faixa-in i { color: var(--terracota); font-style: normal; }
+@keyframes corre { to { transform: translateX(-50%); } }
+
+.s-sec { padding: 88px 0; }
+.sec-cab { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 26px; }
+.sec-cab p { max-width: 30em; color: var(--tinta-2); }
+.titulo-mao { font-family: var(--f-mao); font-weight: 800; text-transform: uppercase; font-size: clamp(34px, 4.6cqi, 56px); line-height: 1; color: var(--bordo); letter-spacing: -.01em; }
+.filtros { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 28px; }
+.fita { padding: 9px 18px; font-weight: 700; font-size: 14.5px; background: var(--creme); color: var(--tinta-2); border-radius: 4px; transform: rotate(-1deg); transition: transform .2s, background .2s; }
+.fita:nth-child(even) { transform: rotate(1deg); }
+.fita:hover { transform: rotate(0) translateY(-2px); }
+.fita.on { background: var(--oliva); color: var(--bordo); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 22px; }
+.card { background: var(--papel); border-radius: 22px; padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 10px; border: 1px solid rgba(78,24,25,.07); transition: transform .25s cubic-bezier(.2,1,.3,1), box-shadow .25s; animation: aparece .5s calc(var(--i) * 50ms) cubic-bezier(.2,1,.3,1) backwards; }
+@keyframes aparece { from { transform: translateY(16px); opacity: 0; } }
+.card:hover { transform: translateY(-4px); box-shadow: 0 24px 40px -22px rgba(78,24,25,.35); }
+.card-arte { position: relative; display: grid; place-items: center; height: 210px; border-radius: 16px; background: color-mix(in srgb, var(--tom) 38%, var(--creme-claro)); overflow: hidden; }
+.card-arte .prato { position: absolute; width: 190px; height: 190px; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.6) 0 56%, rgba(255,255,255,.25) 57% 70%, transparent 71%); }
+.card-arte .bag { position: relative; transform: rotate(-4deg); transition: transform .4s cubic-bezier(.2,1.4,.4,1); }
+.card:hover .card-arte .bag { transform: rotate(3deg) scale(1.05) translateY(-4px); }
+.ultimos { position: absolute; top: 12px; right: 12px; font-family: var(--f-mao); font-weight: 700; color: var(--creme-claro); background: var(--terracota); padding: 4px 10px; border-radius: 99px; font-size: 13px; transform: rotate(4deg); }
+.card-txt { padding: 0 4px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.card-linha { font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; font-weight: 800; color: var(--musgo); }
+.card h3 { font-family: var(--f-mao); font-weight: 700; font-size: 22px; line-height: 1.1; color: var(--bordo); }
+.card h3 button { text-align: left; }
+.card h3 button:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.card-bene { font-family: var(--f-cit); font-style: italic; font-size: 16px; color: var(--vinho); }
+.card-ing { font-size: 13px; color: var(--tinta-3); }
+.card-ing b { color: var(--tinta-2); }
+.card-pe { display: flex; align-items: center; justify-content: space-between; padding: 8px 4px 0; border-top: 1px dashed var(--linha); }
+.card-preco { display: flex; flex-direction: column; }
+.card-preco b { font-size: 21px; color: var(--tinta); font-variant-numeric: tabular-nums; }
+.card-preco span { font-size: 12.5px; color: var(--tinta-3); font-weight: 600; }
+.btn-add { width: 46px; height: 46px; border-radius: 50%; background: var(--bordo); color: var(--creme-claro); display: grid; place-items: center; box-shadow: 0 3px 0 #2a0b0c; transition: transform .2s; }
+.btn-add:hover { transform: rotate(90deg); background: var(--vinho); }
+.vazio { padding: 30px; text-align: center; color: var(--tinta-3); font-family: var(--f-mao); font-size: 18px; }
+
+.calc { background: var(--musgo); color: var(--creme-claro); position: relative; overflow: hidden; }
+.calc .titulo-mao { color: var(--oliva); }
+.calc-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: start; }
+.calc-form { display: flex; flex-direction: column; gap: 18px; }
+.calc-intro { color: var(--oliva-claro); font-size: 18px; }
+.calc .campo > span { color: var(--oliva-claro); }
+.calc .campo > span b { color: var(--creme-claro); }
+.calc .campo input:not([type=range]) { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.2); color: var(--creme-claro); }
+.calc .seg button { background: transparent; border-color: rgba(255,255,255,.28); color: var(--creme-claro); }
+.calc .seg button.on { background: var(--oliva); color: var(--bordo); border-color: var(--oliva); }
+.calc input[type=range] { accent-color: var(--oliva); }
+.calc-res { position: relative; display: grid; grid-template-columns: 1fr; }
+.pet-silh { width: 260px; height: 208px; position: absolute; right: -10px; top: -60px; opacity: .9; }
+.pet-silh g { transition: transform .5s cubic-bezier(.2,1.3,.4,1); }
+.pet-silh path { fill: var(--oliva); }
+.ficha { position: relative; margin-top: 110px; background: var(--papel); color: var(--tinta); border-radius: 4px; padding: 26px; transform: rotate(-1deg); box-shadow: 0 30px 50px -26px rgba(0,0,0,.6); }
+.ficha::before { content: ''; position: absolute; top: -12px; left: 50%; width: 110px; height: 26px; transform: translateX(-50%) rotate(2deg); background: rgba(227,234,184,.85); }
+.ficha-n { font-family: var(--f-mao); font-size: 20px; color: var(--tinta-2); }
+.ficha-g { font-family: var(--f-mao); font-size: 26px; color: var(--bordo); line-height: 1; }
+.ficha-g b { font-size: 72px; font-weight: 800; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.ficha-d { color: var(--tinta-3); font-size: 14px; margin-bottom: 14px; }
+.ficha-sel { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; border-top: 1px dashed var(--linha); font-size: 14px; font-weight: 700; color: var(--tinta-2); }
+.ficha-sel select { padding: 7px 10px; border-radius: 9px; border: 1.5px solid var(--linha); background: var(--surface); max-width: 60%; }
+.ficha-l { list-style: none; margin: 0 0 16px; padding: 0; }
+.ficha-l li { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-top: 1px dotted var(--linha); font-size: 15px; }
+.ficha-l b { font-variant-numeric: tabular-nums; }
+.ficha-l .assin { color: var(--musgo); font-weight: 700; }
+.ficha-l em { font-style: normal; background: var(--oliva); color: var(--bordo); padding: 1px 7px; border-radius: 99px; font-size: 12px; margin-left: 4px; }
+.ficha-ctas { display: flex; flex-direction: column; gap: 8px; }
+.ficha-aviso { color: var(--terracota); font-size: 13.5px; font-weight: 600; margin-top: 10px; }
+.ficha-nota { font-size: 12px; color: var(--tinta-3); margin-top: 12px; }
+
+.passos { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; position: relative; }
+.passos::before { content: ''; position: absolute; top: 28px; left: 6%; right: 6%; border-top: 3px dashed var(--oliva); }
+.passos li { position: relative; display: flex; flex-direction: column; gap: 8px; }
+.passo-n { width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: var(--bordo); color: var(--oliva); font-family: var(--f-mao); font-weight: 800; font-size: 26px; box-shadow: 0 0 0 6px var(--creme-claro); }
+.passos h3 { font-family: var(--f-mao); font-size: 22px; color: var(--bordo); margin-top: 6px; }
+.passos p { color: var(--tinta-2); font-size: 15px; }
+
+.historia { background: var(--creme); }
+.hist-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: center; }
+.hist-arte { display: grid; place-items: center; }
+.hist-arte .logo { width: min(100%, 300px); height: auto; transform: rotate(-6deg); filter: drop-shadow(0 20px 30px rgba(78,24,25,.25)); }
+.hist-cit { font-family: var(--f-cit); font-style: italic; font-size: 24px; line-height: 1.35; color: var(--vinho); margin: 20px 0; font-variation-settings: 'SOFT' 100; }
+.historia p:not(.hist-cit) { color: var(--tinta-2); max-width: 36em; }
+.selos { list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.selos li { font-family: var(--f-mao); font-weight: 700; font-size: 15px; color: var(--bordo); border: 2px solid var(--bordo); padding: 6px 14px; border-radius: 99px; transform: rotate(-1.5deg); }
+.selos li:nth-child(even) { transform: rotate(1.5deg); }
+
+.revenda { background: var(--terracota); color: var(--creme-claro); padding: 56px 0; }
+.revenda .titulo-mao { color: var(--creme-claro); }
+.rev-in { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+.rev-in p { max-width: 34em; margin-top: 10px; font-size: 17px; }
+.rev-cta { display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
+
+.faq-in { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: start; }
+.faq-l details { border-bottom: 1.5px dashed var(--linha); }
+.faq-l summary { list-style: none; cursor: pointer; padding: 18px 40px 18px 0; font-family: var(--f-mao); font-weight: 700; font-size: 19px; color: var(--bordo); position: relative; }
+.faq-l summary::-webkit-details-marker { display: none; }
+.faq-l summary::after { content: '+'; position: absolute; right: 6px; top: 12px; font-size: 28px; color: var(--terracota); transition: transform .2s; }
+.faq-l details[open] summary::after { transform: rotate(45deg); }
+.faq-l details p { padding: 0 0 18px; color: var(--tinta-2); max-width: 40em; }
+
+.s-rodape { background: var(--bordo); color: var(--creme); padding: 60px 0 100px; }
+.rod-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1fr; gap: 32px; }
+.rod-grid h4 { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--oliva); margin-bottom: 10px; }
+.rod-grid p { font-size: 14px; line-height: 1.6; margin-bottom: 8px; color: var(--creme); opacity: .9; }
+.rod-marca p { font-family: var(--f-mao); font-size: 17px; margin-top: 12px; }
+.rod-fim { text-align: center; font-size: 12px; opacity: .55; margin-top: 40px; }
+
+.sacola-flutua { position: fixed; z-index: 40; left: 50%; transform: translateX(-50%); bottom: calc(70px + env(safe-area-inset-bottom, 0px)); display: flex; align-items: center; gap: 10px; background: var(--oliva); color: var(--bordo); font-weight: 800; padding: 12px 20px; border-radius: 99px; box-shadow: 0 14px 30px -10px rgba(78,24,25,.5); animation: sobe .35s; }
+.sacola-flutua b { background: var(--bordo); color: var(--oliva); border-radius: 99px; padding: 1px 9px; font-size: 13px; }
+.site-gaveta .gaveta { background: var(--papel); }
+.pd-arte { display: grid; place-items: center; padding: 20px; border-radius: 18px; background: color-mix(in srgb, var(--tom) 38%, var(--creme-claro)); }
+.pd-bene { font-family: var(--f-cit); font-style: italic; font-size: 19px; color: var(--vinho); }
+.nutri { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 0; }
+.nutri div { background: var(--creme); border-radius: 10px; padding: 8px 10px; }
+.nutri dt { font-size: 11.5px; color: var(--tinta-3); font-weight: 700; }
+.nutri dd { margin: 0; font-weight: 800; color: var(--bordo); font-variant-numeric: tabular-nums; }
+.pd-pe { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 12px; border-top: 1px dashed var(--linha); }
+.sac-l { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.sac-l li { display: grid; grid-template-columns: 58px 1fr auto; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px dashed var(--linha); }
+.sac-l li b { display: block; font-size: 15px; }
+.sac-l li small { color: var(--tinta-3); font-size: 13px; }
+.sac-arte { width: 58px; height: 64px; border-radius: 12px; background: color-mix(in srgb, var(--tom) 40%, var(--creme-claro)); display: grid; place-items: center; }
+.sac-l .stepper button { width: 26px; height: 26px; }
+.assina-box { display: flex; gap: 12px; padding: 14px; border-radius: 14px; background: var(--oliva-bg); border: 1.5px solid var(--oliva); cursor: pointer; }
+.assina-box input { accent-color: var(--musgo); width: 20px; height: 20px; margin-top: 2px; flex: none; }
+.assina-box b { display: block; color: var(--musgo); }
+.assina-box small { color: var(--tinta-2); font-size: 13px; }
+.totais { margin: 0; display: flex; flex-direction: column; gap: 4px; }
+.totais div { display: flex; justify-content: space-between; font-size: 15px; }
+.totais dd { margin: 0; font-variant-numeric: tabular-nums; }
+.totais .tot { font-size: 19px; font-weight: 800; padding-top: 6px; border-top: 1px solid var(--linha); color: var(--bordo); }
+.form-ped { display: flex; flex-direction: column; gap: 14px; }
+.vazio-sacola { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 30px 0; text-align: center; color: var(--tinta-2); }
+.vazio-sacola .pet-silh { position: static; width: 160px; height: 128px; }
+.vazio-sacola .pet-silh path { fill: var(--oliva); }
+.pronto { display: flex; flex-direction: column; gap: 14px; }
+.pronto-n { font-family: var(--f-mao); font-size: 34px; font-weight: 800; color: var(--bordo); }
+.pix { display: flex; gap: 16px; align-items: center; background: var(--creme); padding: 14px; border-radius: 14px; }
+.pix > div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pix small { color: var(--tinta-3); font-size: 12px; }
+.pixqr { width: 110px; height: 110px; background: #fff; padding: 6px; border-radius: 8px; color: var(--tinta); fill: currentColor; flex: none; }
+.pronto-w { font-size: 14px; color: var(--musgo); font-weight: 700; }
+
+/* site responsivo pelo tamanho do próprio contêiner (funciona no modo lado a lado) */
+@container site (max-width: 920px) {
+  .s-nav { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; background: var(--creme-claro); padding: 10px 16px 18px; border-bottom: 1px solid var(--linha); }
+  .s-nav.aberto { display: flex; }
+  .s-nav button { text-align: left; font-size: 18px; font-family: var(--f-mao); font-weight: 700; color: var(--bordo); }
+  .s-menu { display: grid; }
+  .s-acoes { margin-left: auto; }
+  .hero-grid, .calc-grid, .hist-grid, .faq-in { grid-template-columns: 1fr; gap: 40px; }
+  .s-hero::before { width: 520px; height: 520px; right: -260px; top: auto; bottom: -160px; }
+  .passos { grid-template-columns: 1fr 1fr; }
+  .passos::before { display: none; }
+  .rod-grid { grid-template-columns: 1fr 1fr; }
+  .hist-arte .logo { width: 200px; }
+}
+@container site (max-width: 560px) {
+  .s-hero { padding: 32px 0 56px; }
+  .hero-h1 { font-size: 44px; }
+  .hero-lead { font-size: 17px; margin: 24px 0 22px; }
+  .hero-ctas .btn { flex: 1 1 100%; }
+  .s-sec { padding: 60px 0; }
+  .titulo-mao { font-size: 36px; }
+  .cards { grid-template-columns: 1fr; }
+  .card-arte { height: 190px; }
+  .passos { grid-template-columns: 1fr; }
+  .rod-grid { grid-template-columns: 1fr; }
+  .carimbo { width: 92px; height: 92px; left: auto; right: -6px; bottom: -36px; }
+  .pet-silh { width: 190px; height: 152px; top: -40px; }
+  .ficha { margin-top: 80px; padding: 22px 18px; }
+  .ficha-g b { font-size: 60px; }
+  .s-marca small { display: none; }
+  .nutri { grid-template-columns: 1fr 1fr; }
+}
+
+/* ======================================================================
+   GESTÃO
+   ====================================================================== */
+.gestao { container: g / inline-size; min-height: 100vh; background: var(--g-bg); font-size: 14.5px; }
+.g-shell { display: grid; grid-template-columns: 236px minmax(0, 1fr); min-height: 100vh; }
+.g-lado { position: sticky; top: 0; height: 100vh; background: var(--bordo); color: var(--creme); display: flex; flex-direction: column; padding: 18px 12px; padding-top: calc(18px + env(safe-area-inset-top, 0px)); padding-left: max(12px, env(safe-area-inset-left, 0px)); gap: 18px; overflow: auto; }
+.g-marca { display: flex; align-items: center; gap: 10px; padding: 0 6px; }
+.g-marca b { font-family: var(--f-logo); font-weight: 400; font-size: 22px; display: block; line-height: 1; color: var(--creme-claro); }
+.g-marca small { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--oliva); font-weight: 800; }
+.g-nav { display: flex; flex-direction: column; gap: 2px; }
+.g-nav button { display: flex; align-items: center; gap: 11px; padding: 9px 11px; border-radius: 10px; font-weight: 600; font-size: 14.5px; color: rgba(251,244,227,.82); text-align: left; }
+.g-nav button:hover { background: rgba(255,255,255,.07); color: var(--creme-claro); }
+.g-nav button.on { background: var(--oliva); color: var(--bordo); }
+.g-nav span { flex: 1; }
+.g-badge { background: var(--terracota); color: #fff; font-size: 11px; min-width: 20px; height: 20px; border-radius: 99px; display: grid; place-items: center; padding: 0 6px; }
+.g-nav button.on .g-badge { background: var(--bordo); }
+.g-lado-pe { margin-top: auto; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--oliva-claro); padding: 0 8px 60px; }
+.g-main { min-width: 0; display: flex; flex-direction: column; }
+.g-topo { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 28px; padding-top: calc(16px + env(safe-area-inset-top, 0px)); padding-right: max(28px, env(safe-area-inset-right, 0px)); border-bottom: 1px solid var(--linha); background: var(--surface); position: sticky; top: 0; z-index: 10; }
+.v-split .g-topo { padding-top: 16px; }
+.g-topo h1 { font-family: var(--f-mao); font-weight: 700; font-size: 24px; color: var(--bordo); }
+.g-topo-a { display: flex; align-items: center; gap: 14px; }
+.sino { position: relative; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: var(--tinta-2); border: 1.5px solid var(--linha); }
+.sino.tem { color: var(--bordo); }
+.sino b { position: absolute; top: -6px; right: -6px; background: var(--terracota); color: #fff; font-size: 11px; min-width: 20px; height: 20px; border-radius: 99px; display: grid; place-items: center; padding: 0 5px; }
+.g-user { display: flex; align-items: center; gap: 9px; }
+.g-user span { width: 36px; height: 36px; border-radius: 50%; background: var(--oliva); color: var(--bordo); display: grid; place-items: center; font-weight: 800; }
+.g-user small { font-size: 12px; line-height: 1.2; color: var(--tinta-2); font-weight: 600; }
+.g-conteudo { padding: 24px 28px 110px; padding-right: max(28px, env(safe-area-inset-right, 0px)); }
+.g-card { background: var(--surface); border: 1px solid var(--linha); border-radius: var(--r); padding: 18px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.g-card > header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.g-card > header h2 { font-size: 15px; font-weight: 800; color: var(--tinta); }
+.pill { display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 99px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.p-ok { background: var(--ok-bg); color: var(--ok); } .p-ok::before { content: '●'; font-size: 8px; }
+.p-cinza { background: var(--linha-2); color: var(--tinta-3); }
+.p-aviso { background: var(--aviso-bg); color: var(--aviso); }
+.p-erro { background: var(--erro-bg); color: var(--erro); }
+.p-oliva { background: var(--oliva-bg); color: var(--musgo); }
+.ok-msg { color: var(--ok); font-weight: 600; font-size: 14px; padding: 8px 0; }
+
+.hoje-cab { margin-bottom: 20px; }
+.hoje-data::first-letter, .comanda-top span::first-letter { text-transform: uppercase; }
+.hoje-data { color: var(--tinta-3); font-weight: 600; font-size: 13.5px; }
+.hoje .titulo-mao { font-size: 38px; text-transform: none; margin: 4px 0 8px; }
+.hoje-resumo { font-size: 16.5px; color: var(--tinta-2); max-width: 46em; }
+.hoje-resumo b { color: var(--bordo); }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+.kpi { text-align: left; background: var(--surface); border: 1px solid var(--linha); border-radius: var(--r); padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; transition: border-color .15s, transform .15s; }
+.kpi:hover { border-color: var(--bordo); transform: translateY(-1px); }
+.kpi span { font-size: 12.5px; font-weight: 700; color: var(--tinta-3); }
+.kpi b { font-size: 28px; font-weight: 800; color: var(--tinta); font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.kpi b em { font-style: normal; font-size: 14px; color: var(--tinta-3); font-weight: 600; }
+.kpi small { font-size: 12.5px; color: var(--tinta-2); font-weight: 600; }
+.up { color: var(--ok) !important; } .down { color: var(--erro) !important; }
+.hoje-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 14px; }
+.c-plano { grid-column: span 7; } .c-ia { grid-column: span 5; } .c-vendas { grid-column: span 7; } .c-alertas { grid-column: span 5; } .c-feed { grid-column: span 12; }
+.lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.lista li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--linha-2); }
+.lista li:first-child { border-top: 0; }
+.li-arte { width: 40px; height: 44px; border-radius: 10px; flex: none; display: grid; place-items: center; background: color-mix(in srgb, var(--tom) 42%, var(--creme-claro)); }
+.li-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.li-txt small { color: var(--tinta-3); font-size: 12.5px; }
+.li-txt .falta { color: var(--aviso); font-weight: 700; }
+.alertas-l { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.alertas-l li > button, .alertas-l li > div { width: 100%; display: flex; gap: 10px; align-items: flex-start; text-align: left; padding: 9px 10px; border-radius: 10px; background: var(--g-bg); }
+.alertas-l li > button:hover { background: var(--linha-2); }
+.alertas-l b { display: block; font-size: 13.5px; }
+.alertas-l small { font-size: 12.5px; color: var(--tinta-3); }
+.al-ic { width: 24px; height: 24px; border-radius: 7px; display: grid; place-items: center; flex: none; }
+.n-critico .al-ic { background: var(--erro-bg); color: var(--erro); }
+.n-atencao .al-ic { background: var(--aviso-bg); color: var(--aviso); }
+.n-info .al-ic { background: var(--oliva-bg); color: var(--musgo); }
+.alertas-l.grande li > div { background: var(--surface); border: 1px solid var(--linha); padding: 12px 14px; }
+.feed { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 4px 20px; }
+.feed li { display: flex; align-items: center; gap: 10px; padding: 7px 0; border-bottom: 1px dashed var(--linha-2); font-size: 13.5px; }
+.feed li span:nth-child(2) { flex: 1; min-width: 0; }
+.feed small { color: var(--tinta-3); font-variant-numeric: tabular-nums; }
+.feed-v { color: var(--tinta-3); grid-column: 1 / -1; }
+.fd { width: 8px; height: 8px; border-radius: 50%; background: var(--tinta-3); flex: none; }
+.fd-pedido { background: var(--musgo); } .fd-producao { background: var(--ok); } .fd-produto { background: var(--terracota); } .fd-ia { background: var(--vinho); } .fd-insumo, .fd-estoque { background: #2F6FB5; } .fd-x { background: var(--tinta-3); }
+
+.sug { border: 1px solid var(--linha); border-radius: 12px; padding: 13px; display: flex; flex-direction: column; gap: 8px; background: linear-gradient(180deg, #FFFDF5, var(--surface)); }
+.sug-cab { display: flex; align-items: center; gap: 8px; }
+.sug-ic { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; background: var(--bordo); color: var(--oliva); }
+.sug-tipo { font-size: 11.5px; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; color: var(--vinho); }
+.sug-val { margin-left: auto; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--tinta-2); font-size: 13px; }
+.sug h3 { font-size: 15px; font-weight: 700; line-height: 1.3; }
+.sug p { font-size: 13.5px; color: var(--tinta-2); }
+.sug details summary { font-size: 12.5px; color: var(--vinho); font-weight: 700; cursor: pointer; }
+.sug details p { margin-top: 4px; }
+.sug-a { display: flex; gap: 8px; flex-wrap: wrap; }
+.c-ia .sug + .sug { margin-top: 2px; }
+.sug-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.intro-ia { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: var(--oliva-bg); border-radius: 12px; color: var(--musgo); font-weight: 600; margin-bottom: 14px; }
+
+.chart { position: relative; }
+.chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+.chart .grid { stroke: var(--linha-2); stroke-width: 1; }
+.chart .axis { font-size: 11px; fill: var(--tinta-3); font-family: var(--f-txt); font-variant-numeric: tabular-nums; }
+.chart .cross { stroke: var(--tinta-3); stroke-dasharray: 3 3; }
+.tip { position: absolute; top: 0; transform: translateX(-50%); background: var(--tinta); color: var(--creme-claro); padding: 7px 10px; border-radius: 9px; font-size: 12px; pointer-events: none; white-space: nowrap; display: flex; flex-direction: column; gap: 2px; z-index: 3; box-shadow: 0 8px 20px -8px rgba(0,0,0,.4); }
+.tip i, .legend i { display: inline-block; width: 9px; height: 9px; border-radius: 3px; margin-right: 6px; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: var(--tinta-2); font-weight: 600; margin-bottom: 6px; }
+.hbars { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.hbars li { display: grid; grid-template-columns: minmax(90px, 38%) 1fr auto; gap: 10px; align-items: center; font-size: 13px; }
+.hb-n { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--tinta-2); font-weight: 600; }
+.hb-t { height: 12px; background: var(--linha-2); border-radius: 4px; overflow: hidden; }
+.hb-b { display: block; height: 100%; border-radius: 0 4px 4px 0; transition: width .5s cubic-bezier(.2,1,.3,1); }
+.hb-v { font-weight: 800; font-variant-numeric: tabular-nums; min-width: 56px; text-align: right; }
+.spark { display: block; }
+
+.mod { display: flex; flex-direction: column; gap: 16px; }
+.mod-bi { display: grid; grid-template-columns: 1.3fr 1fr; gap: 14px; align-items: stretch; }
+.mod-bi.dois { grid-template-columns: 1fr 1fr; }
+.mini-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.mini-kpis.wide { grid-template-columns: repeat(4, 1fr); }
+.mini-kpis > div { background: var(--surface); border: 1px solid var(--linha); border-radius: var(--r); padding: 14px; display: flex; flex-direction: column; justify-content: center; gap: 4px; }
+.mini-kpis span { font-size: 12.5px; color: var(--tinta-3); font-weight: 700; }
+.mini-kpis b { font-size: 24px; font-variant-numeric: tabular-nums; }
+.txt-aviso { color: var(--aviso); }
+.filtro-l { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip-f { padding: 6px 13px; border-radius: 99px; border: 1.5px solid var(--linha); background: var(--surface); font-weight: 700; font-size: 13px; color: var(--tinta-2); }
+.chip-f:hover { border-color: var(--bordo); }
+.chip-f.on { background: var(--bordo); color: var(--creme-claro); border-color: var(--bordo); }
+.kanban { display: grid; grid-template-columns: repeat(5, minmax(220px, 1fr)); gap: 12px; overflow-x: auto; padding-bottom: 8px; }
+.kb-col { background: var(--linha-2); border-radius: var(--r); padding: 10px; display: flex; flex-direction: column; gap: 8px; min-height: 160px; }
+.kb-col > header { display: flex; justify-content: space-between; padding: 2px 4px 4px; font-size: 13.5px; }
+.kb-col > header span { background: var(--surface); border-radius: 99px; padding: 0 8px; font-weight: 800; font-size: 12px; }
+.ped { background: var(--surface); border-radius: 11px; padding: 11px; display: flex; flex-direction: column; gap: 6px; border: 1px solid var(--linha); animation: aparece .35s backwards; }
+.ped-novo { border-color: var(--musgo); box-shadow: 0 0 0 3px rgba(79,93,35,.12); }
+.ped-cab { display: flex; justify-content: space-between; align-items: center; }
+.canal { display: inline-flex; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 800; color: var(--tinta-2); }
+.canal::before { content: ''; width: 8px; height: 8px; border-radius: 3px; background: var(--c); }
+.ped-cli { font-weight: 700; font-size: 13.5px; }
+.ped-cli small { color: var(--tinta-3); font-weight: 600; }
+.ped ul { margin: 0; padding: 0 0 0 16px; font-size: 13px; color: var(--tinta-2); }
+.ped-pe { display: flex; justify-content: space-between; align-items: baseline; }
+.ped-pe b { font-variant-numeric: tabular-nums; }
+.ped-pe small { color: var(--tinta-3); font-size: 12px; }
+.ped-a { display: flex; gap: 6px; align-items: center; }
+.ped-a .btn-s { flex: 1; justify-content: center; font-size: 12.5px; }
+.ped .pill { align-self: flex-start; }
+
+.regra-site { display: flex; align-items: center; gap: 12px; padding: 12px 16px; background: var(--oliva-bg); border: 1.5px solid var(--oliva); border-radius: var(--r); }
+.regra-site p { flex: 1; color: var(--musgo); font-size: 14px; }
+.tabela-w { overflow-x: auto; background: var(--surface); border: 1px solid var(--linha); border-radius: var(--r); }
+.g-card .tabela-w { border: 0; border-radius: 0; margin: 0 -4px; }
+.tabela { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tabela th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--tinta-3); padding: 11px 14px; border-bottom: 1px solid var(--linha); white-space: nowrap; font-weight: 800; }
+.tabela td { padding: 10px 14px; border-bottom: 1px solid var(--linha-2); vertical-align: middle; }
+.tabela tbody tr:last-child td { border-bottom: 0; }
+.tabela .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tabela tfoot td { font-weight: 800; border-top: 1px solid var(--linha); border-bottom: 0; }
+.tr-click { cursor: pointer; }
+.tr-click:hover td { background: #FFFAEE; }
+.td-prod { display: flex; align-items: center; gap: 10px; }
+.td-prod small, .bl { display: block; color: var(--tinta-3); font-size: 12.5px; }
+.zero { color: var(--erro); font-weight: 800; } .baixo { color: var(--aviso); font-weight: 800; }
+.t-sis td { color: var(--tinta-3); }
+code { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 12.5px; background: var(--linha-2); padding: 2px 6px; border-radius: 5px; }
+.nivel { display: flex; align-items: center; gap: 10px; min-width: 210px; }
+.nv-t { position: relative; flex: 1; height: 8px; background: var(--linha-2); border-radius: 99px; }
+.nv-b { position: absolute; left: 0; top: 0; bottom: 0; background: var(--musgo); border-radius: 99px; }
+.nv-b.nv-baixo { background: var(--aviso); }
+.nv-m { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; background: var(--tinta-2); border-radius: 2px; }
+.nivel .num { font-size: 13px; color: var(--tinta-2); min-width: 84px; }
+
+.ed-prev { display: flex; gap: 16px; align-items: center; padding: 14px; border-radius: 14px; background: color-mix(in srgb, var(--tom) 30%, var(--creme-claro)); }
+.ed-prev > div { display: flex; flex-direction: column; gap: 6px; }
+.form-g { display: flex; flex-direction: column; gap: 13px; }
+.campo-sw { display: flex; gap: 12px; align-items: flex-start; }
+.campo-sw small { display: block; color: var(--tinta-3); font-size: 12.5px; }
+.contagem { border-top: 1px dashed var(--linha); padding-top: 14px; display: flex; flex-direction: column; gap: 8px; }
+.cont-l { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.cont-l input { width: 110px; padding: 8px 10px; border: 1.5px solid var(--linha); border-radius: 9px; }
+
+.plano-l { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 4px; }
+.plano-it { flex: none; text-align: left; display: flex; flex-direction: column; gap: 2px; padding: 11px 14px; border-radius: 12px; border: 1.5px solid var(--linha); background: var(--g-bg); min-width: 190px; }
+.plano-it:hover { border-color: var(--bordo); }
+.plano-it span { font-size: 13px; color: var(--tinta-2); }
+.plano-it small { font-size: 12px; color: var(--ok); font-weight: 700; }
+.plano-it.tem-falta small { color: var(--aviso); }
+.prod-grid { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 14px; align-items: start; }
+.rec-l { display: flex; flex-direction: column; gap: 4px; background: var(--surface); border: 1px solid var(--linha); border-radius: var(--r); padding: 8px; }
+.rec-l button { display: flex; align-items: center; gap: 10px; padding: 7px 8px; border-radius: 10px; text-align: left; }
+.rec-l button .li-arte { width: 32px; height: 36px; }
+.rec-l button b { display: block; font-size: 13.5px; line-height: 1.2; }
+.rec-l button small { font-size: 12px; color: var(--tinta-3); }
+.rec-l button:hover { background: var(--g-bg); }
+.rec-l button.on { background: var(--oliva-bg); box-shadow: inset 0 0 0 1.5px var(--oliva); }
+.ft-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.ft-kpis > div { background: var(--g-bg); border-radius: 11px; padding: 10px 12px; display: flex; flex-direction: column; }
+.ft-kpis span { font-size: 12px; color: var(--tinta-3); font-weight: 700; }
+.ft-kpis b { font-size: 19px; font-variant-numeric: tabular-nums; }
+.ft-kpis small { font-size: 12px; color: var(--musgo); font-weight: 700; }
+.preparo { font-size: 13.5px; color: var(--tinta-2); background: var(--creme-claro); padding: 11px 13px; border-radius: 11px; border-left: 3px solid var(--oliva); }
+.reg-prod { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.falta-box { background: var(--aviso-bg); color: var(--aviso); padding: 10px 13px; border-radius: 10px; font-size: 13.5px; font-weight: 600; }
+
+.forn-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.forn .cinza { font-size: 13px; }
+.forn-preco { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: var(--g-bg); padding: 10px 12px; border-radius: 11px; }
+.forn-preco > div { display: flex; flex-direction: column; }
+.forn-preco span { font-size: 12px; color: var(--tinta-3); font-weight: 700; }
+.forn-preco b { font-size: 19px; font-variant-numeric: tabular-nums; }
+.forn-preco b small { font-size: 12px; color: var(--tinta-3); }
+.forn-preco > div > small { font-size: 12px; font-weight: 800; }
+.forn-pe { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--tinta-2); font-weight: 700; margin-top: auto; }
+
+.zap-status { display: flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 600; color: var(--musgo); background: var(--oliva-bg); padding: 9px 14px; border-radius: 11px; margin-bottom: 12px; }
+.zap-status small { color: var(--tinta-3); }
+.zap-grid { display: grid; grid-template-columns: 280px minmax(0, 1fr) 250px; height: min(720px, calc(100vh - 210px)); min-height: 520px; border: 1px solid var(--linha); border-radius: var(--r); overflow: hidden; background: var(--surface); }
+.zap-l { list-style: none; margin: 0; padding: 6px; overflow: auto; border-right: 1px solid var(--linha); }
+.zap-l button { width: 100%; display: flex; gap: 10px; align-items: center; padding: 10px 8px; border-radius: 11px; text-align: left; }
+.zap-l button:hover { background: var(--g-bg); }
+.zap-l button.on { background: var(--oliva-bg); }
+.av { width: 38px; height: 38px; border-radius: 50%; background: var(--terracota-claro); color: var(--vinho); display: grid; place-items: center; font-weight: 800; flex: none; }
+.zl-t { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.zl-t b { font-size: 13.5px; }
+.zl-t small { font-size: 12.5px; color: var(--tinta-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.zl-m { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; }
+.zl-m small { font-size: 11px; color: var(--tinta-3); }
+.zl-m b { background: #3E9A4D; color: #fff; border-radius: 99px; font-size: 11px; min-width: 19px; height: 19px; display: grid; place-items: center; padding: 0 5px; }
+.zap-chat { display: flex; flex-direction: column; min-width: 0; background: #F3EBDA; }
+.zap-chat > header { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--surface); border-bottom: 1px solid var(--linha); }
+.zap-chat > header div { flex: 1; display: flex; flex-direction: column; }
+.zap-chat > header small { color: var(--tinta-3); font-size: 12px; }
+.etq { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 99px; background: var(--creme); color: var(--vinho); }
+.zap-msgs { flex: 1; overflow: auto; padding: 16px; display: flex; flex-direction: column; gap: 6px; }
+.msg { max-width: 78%; padding: 8px 11px 5px; border-radius: 12px; font-size: 14px; box-shadow: 0 1px 1px rgba(0,0,0,.06); animation: sobe .3s; white-space: pre-line; }
+.msg small { display: block; text-align: right; font-size: 10.5px; color: var(--tinta-3); margin-top: 2px; }
+.m-in { background: #fff; align-self: flex-start; border-top-left-radius: 3px; }
+.m-out { background: #E1EEC4; align-self: flex-end; border-top-right-radius: 3px; }
+.m-auto { background: #EAE3F2; }
+.zap-ia { margin: 0 12px 8px; padding: 11px 13px; border-radius: 12px; background: var(--surface); border: 1.5px dashed var(--vinho); display: flex; flex-direction: column; gap: 7px; animation: sobe .3s; }
+.zi-cab { display: flex; align-items: center; gap: 7px; font-weight: 800; font-size: 12.5px; color: var(--vinho); flex-wrap: wrap; }
+.zi-cab small { font-weight: 500; color: var(--tinta-3); }
+.zap-ia p { font-size: 13.5px; }
+.zi-a { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.zap-rap { display: flex; gap: 6px; padding: 0 12px 8px; flex-wrap: wrap; }
+.zap-comp { display: flex; gap: 8px; padding: 10px 12px; background: var(--surface); border-top: 1px solid var(--linha); }
+.zap-comp textarea { flex: 1; resize: none; border: 1.5px solid var(--linha); border-radius: 20px; padding: 9px 14px; min-height: 40px; max-height: 120px; }
+.btn-env { width: 42px; height: 42px; border-radius: 50%; background: var(--musgo); color: #fff; display: grid; place-items: center; flex: none; }
+.zap-ficha { border-left: 1px solid var(--linha); padding: 16px; overflow: auto; display: flex; flex-direction: column; gap: 8px; }
+.zap-ficha h3 { font-family: var(--f-mao); font-size: 22px; color: var(--bordo); }
+.zap-ficha .cinza { font-size: 13px; }
+.zap-ficha h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--tinta-3); margin-top: 8px; }
+.zap-ficha .nutri { grid-template-columns: 1fr; }
+.obs { background: var(--aviso-bg); color: var(--aviso); font-size: 13px; font-weight: 700; padding: 6px 10px; border-radius: 9px; }
+.mini-ped { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 13px; }
+.mini-ped small { display: block; color: var(--tinta-3); }
+
+.abas { display: flex; gap: 4px; border-bottom: 1px solid var(--linha); flex-wrap: wrap; }
+.abas button { padding: 10px 14px; font-weight: 700; color: var(--tinta-3); border-bottom: 2.5px solid transparent; margin-bottom: -1px; }
+.abas button.on { color: var(--bordo); border-color: var(--bordo); }
+.regras { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 12px; }
+.regra { background: var(--surface); border: 1px solid var(--linha); border-radius: var(--r); padding: 16px; display: flex; flex-direction: column; gap: 12px; transition: opacity .2s; }
+.regra.off { opacity: .6; }
+.rg-cab { display: flex; gap: 12px; align-items: flex-start; }
+.rg-cab h3 { font-size: 15px; }
+.rg-cab p { font-size: 13px; color: var(--tinta-2); }
+.rg-cfg { display: flex; flex-direction: column; gap: 8px; padding-left: 56px; }
+.rg-lim { font-size: 13.5px; font-weight: 600; color: var(--tinta-2); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.rg-lim input { width: 64px; padding: 6px 8px; border: 1.5px solid var(--linha); border-radius: 8px; font-weight: 800; text-align: center; }
+.rg-can { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; font-size: 13px; font-weight: 600; color: var(--tinta-3); }
+
+.pres-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 14px; }
+.gbp-c { display: flex; gap: 12px; align-items: center; }
+.gbp-c small { display: block; color: var(--tinta-3); font-size: 12.5px; }
+.check-l { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 7px; font-size: 13.5px; }
+.check-l li { display: flex; gap: 8px; align-items: flex-start; }
+.check-l li::before { content: '✓'; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 800; flex: none; }
+.check-l .ok::before { background: var(--ok-bg); color: var(--ok); }
+.check-l .pend::before { content: '!'; background: var(--aviso-bg); color: var(--aviso); }
+.gbp .btn-s { align-self: flex-start; }
+.code { margin: 0; background: #2B1A18; color: #F1E6D0; padding: 16px; border-radius: 11px; font-size: 12.5px; line-height: 1.55; overflow: auto; max-height: 340px; white-space: pre-wrap; font-family: ui-monospace, 'SF Mono', Menlo, monospace; }
+.code.mini { white-space: pre; max-height: 280px; }
+
+@container g (max-width: 1100px) {
+  .kpis { grid-template-columns: 1fr 1fr; }
+  .zap-grid { grid-template-columns: 240px minmax(0, 1fr); }
+  .zap-ficha { display: none; }
+  .c-plano, .c-ia, .c-vendas, .c-alertas { grid-column: span 12; }
+}
+@container g (max-width: 860px) {
+  .g-shell { grid-template-columns: 1fr; }
+  .g-lado { position: fixed; z-index: 50; left: 0; right: 0; bottom: 0; top: auto; height: auto; padding: 6px max(8px, env(safe-area-inset-left, 0px)) calc(68px + env(safe-area-inset-bottom, 0px)); flex-direction: row; overflow-x: auto; overflow-y: hidden; }
+  .g-marca, .g-lado-pe { display: none; }
+  .g-nav { flex-direction: row; }
+  .g-nav button { flex-direction: column; gap: 3px; font-size: 11px; padding: 6px 10px; min-width: 70px; position: relative; text-align: center; white-space: nowrap; }
+  .g-badge { position: absolute; top: 0; right: 8px; }
+  .g-conteudo { padding: 16px max(16px, env(safe-area-inset-right, 0px)) 180px max(16px, env(safe-area-inset-left, 0px)); }
+  .g-topo { padding: 12px max(16px, env(safe-area-inset-right, 0px)) 12px max(16px, env(safe-area-inset-left, 0px)); padding-top: calc(12px + env(safe-area-inset-top, 0px)); }
+  .g-user small { display: none; }
+  .kpis { grid-template-columns: 1fr 1fr; }
+  .mod-bi, .mod-bi.dois, .pres-grid, .prod-grid { grid-template-columns: 1fr; }
+  .mini-kpis.wide { grid-template-columns: 1fr 1fr; }
+  .rec-l { flex-direction: row; overflow-x: auto; }
+  .rec-l button { flex: none; }
+  .ft-kpis { grid-template-columns: 1fr 1fr; }
+  .zap-grid { grid-template-columns: 1fr; height: auto; }
+  .zap-l { border-right: 0; border-bottom: 1px solid var(--linha); max-height: 210px; }
+  .zap-chat { min-height: 520px; }
+  .regra-site { flex-wrap: wrap; }
+  .rg-cfg { padding-left: 0; }
+  .campo-2 { grid-template-columns: 1fr 1fr; }
+  .hoje .titulo-mao { font-size: 30px; }
+  .kpi b { font-size: 22px; white-space: nowrap; }
+}
+
+/* ---------------- modo lado a lado (demo) ---------------- */
+html[data-vista=split], html[data-vista=split] body { height: 100%; overflow: hidden; }
+.v-split { height: 100vh; overflow: hidden; }
+.split { display: grid; grid-template-columns: minmax(340px, 410px) minmax(0, 1fr); gap: 16px; height: 100vh; padding: 14px max(14px, env(safe-area-inset-right, 0px)) 76px max(14px, env(safe-area-inset-left, 0px)); background: #2B1A18; }
+.split-site, .split-gestao { display: flex; flex-direction: column; min-height: 0; min-width: 0; transform: translateZ(0); }
+.split-rot { color: var(--oliva-claro); font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: 0 6px 8px; display: flex; align-items: center; gap: 8px; }
+.split-rot::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--oliva); }
+.split-tela { flex: 1; min-height: 0; overflow: auto; border-radius: 18px; background: var(--creme-claro); }
+.split-site .split-tela { border: 6px solid #120807; border-radius: 30px; }
+.split .gestao, .split .g-shell { min-height: 100%; }
+.split .g-lado { height: calc(100vh - 128px); }
+.split .sacola-flutua { bottom: 18px; }
+.split .toasts, .split .dock { position: fixed; }
+@media (max-width: 860px) { .split { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; } .split .g-lado { height: auto; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="https://unpkg.com/htm@3.1.1/preact/standalone.umd.js"></script>
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO DO CLIENTE
+   Tudo que é específico da Dellipet mora aqui: marca, textos, módulos
+   e os dados de exemplo. Para outro cliente, troque este arquivo
+   (e as cores em :root do CSS); o motor (core/site/gestão) continua igual.
+   ===================================================================== */
+window.CLIENTE = {
+  chave: 'dellipet-demo-v3',
+  marca: {
+    nome: 'Dellipet',
+    nomeLogo: 'DelliPet',
+    assinatura: 'Cozinha Animal',
+    slogan: 'Nutrindo amor e saúde para o seu peludo',
+    fundadora: 'Kelly',
+    cidade: 'Niterói',
+    uf: 'RJ',
+    desde: 2017,
+    endereco: 'Rua Madre Mary Marcelline, 95, Maravista, Niterói (RJ)',
+    cep: '24342-330',
+    whatsapp: '(21) 98635-3737',
+    instagram: '@dellipet',
+    cnpj: '28.839.589/0001-35',
+    razao: 'DLP Indústria e Comércio de Alimentos Ltda',
+    dominio: 'dellipet.com.br',
+    horario: 'Seg a sex, 7h30 às 17h · Sáb, 8h às 12h',
+    area: ['Niterói', 'Rio de Janeiro', 'Região dos Lagos', 'Região Serrana'],
+    notaGoogle: 4.7,
+    avaliacoesGoogle: 6,
+    pixExemplo: 'pix@dellipet.com.br (exemplo)',
+  },
+  // giro médio estimado (pacotes por dia) usado no plano de produção. Exemplo.
+  giro: { p1: 5, p2: 3, p3: 3, p4: 3, p5: 2, p6: 2, p7: 2, p8: 1.5, p9: 1.5, p10: 0.8, p11: 0 },
+  // cores por canal de venda (validadas para daltonismo, usadas nos gráficos)
+  canais: { Site: '#6E8A1E', WhatsApp: '#94405A', Revenda: '#D9822B', Instagram: '#2F6FB5' },
+  linhas: [
+    { id: 'caes', nome: 'Refeições para cães' },
+    { id: 'gatos', nome: 'Para gatos' },
+    { id: 'petiscos', nome: 'Petiscos' },
+    { id: 'especiais', nome: 'Especiais' },
+  ],
+};
+
+/* ---------- Dados de exemplo (ilustrativos, não são da Dellipet) ---------- */
+window.SEED = function () {
+  const hoje = new Date(); hoje.setHours(10, 0, 0, 0);
+  const d = (n, h = 10, m = 0) => { const x = new Date(hoje); x.setDate(x.getDate() + n); x.setHours(h, m, 0, 0); return x.toISOString(); };
+
+  const fornecedores = [
+    { id: 'f1', nome: 'Avícola Serra Verde', contato: 'Seu Antônio', whatsapp: '(21) 9 0000-0001', categoria: 'Aves e ovos', prazoDias: 1, nota: 4.8, historico: [16.9, 17.2, 17.5, 17.9, 18.4, 18.9] },
+    { id: 'f2', nome: 'Açougue Boi Nobre', contato: 'Marcelo', whatsapp: '(21) 9 0000-0002', categoria: 'Carnes e miúdos', prazoDias: 1, nota: 4.5, historico: [35.6, 36.1, 37.0, 38.2, 39.0, 39.9] },
+    { id: 'f3', nome: 'Hortifruti Maravista', contato: 'Dona Célia', whatsapp: '(21) 9 0000-0003', categoria: 'Legumes e frutas', prazoDias: 0, nota: 4.9, historico: [5.9, 5.6, 5.4, 5.8, 5.5, 5.5] },
+    { id: 'f4', nome: 'Peixaria Jurujuba', contato: 'Rogério', whatsapp: '(21) 9 0000-0004', categoria: 'Peixes', prazoDias: 2, nota: 4.6, historico: [31.0, 32.5, 33.0, 33.0, 34.0, 34.0] },
+    { id: 'f5', nome: 'Empório Grãos & Cia', contato: 'Larissa', whatsapp: '(21) 9 0000-0005', categoria: 'Grãos e secos', prazoDias: 3, nota: 4.4, historico: [7.2, 7.4, 7.5, 7.7, 7.9, 7.9] },
+    { id: 'f6', nome: 'VacPack Embalagens', contato: 'Comercial', whatsapp: '(11) 9 0000-0006', categoria: 'Embalagens e rótulos', prazoDias: 7, nota: 4.2, historico: [0.55, 0.55, 0.58, 0.6, 0.62, 0.62] },
+  ];
+
+  const insumos = [
+    { id: 'i1', nome: 'Peito de frango', un: 'kg', estoque: 9, minimo: 15, custo: 18.9, fornecedorId: 'f1', validade: d(4) },
+    { id: 'i2', nome: 'Patinho moído', un: 'kg', estoque: 14, minimo: 10, custo: 39.9, fornecedorId: 'f2', validade: d(3) },
+    { id: 'i3', nome: 'Fígado bovino', un: 'kg', estoque: 4, minimo: 3, custo: 16.5, fornecedorId: 'f2', validade: d(2) },
+    { id: 'i4', nome: 'Filé de tilápia', un: 'kg', estoque: 6, minimo: 5, custo: 34, fornecedorId: 'f4', validade: d(5) },
+    { id: 'i5', nome: 'Batata-doce', un: 'kg', estoque: 22, minimo: 10, custo: 5.5, fornecedorId: 'f3', validade: d(12) },
+    { id: 'i6', nome: 'Abóbora cabotiá', un: 'kg', estoque: 12, minimo: 8, custo: 4.2, fornecedorId: 'f3', validade: d(15) },
+    { id: 'i7', nome: 'Cenoura', un: 'kg', estoque: 9, minimo: 6, custo: 4.8, fornecedorId: 'f3', validade: d(10) },
+    { id: 'i8', nome: 'Brócolis', un: 'kg', estoque: 2.5, minimo: 4, custo: 12, fornecedorId: 'f3', validade: d(4) },
+    { id: 'i9', nome: 'Arroz integral', un: 'kg', estoque: 18, minimo: 10, custo: 7.9, fornecedorId: 'f5', validade: d(180) },
+    { id: 'i10', nome: 'Ovos', un: 'un', estoque: 120, minimo: 60, custo: 0.75, fornecedorId: 'f1', validade: d(18) },
+    { id: 'i11', nome: 'Goma de tapioca', un: 'kg', estoque: 6, minimo: 3, custo: 9, fornecedorId: 'f5', validade: d(120) },
+    { id: 'i12', nome: 'Coco ralado', un: 'kg', estoque: 1.2, minimo: 1, custo: 32, fornecedorId: 'f5', validade: d(60) },
+    { id: 'i13', nome: 'Maçã', un: 'kg', estoque: 5, minimo: 4, custo: 8.5, fornecedorId: 'f3', validade: d(9) },
+    { id: 'i14', nome: 'Banana', un: 'kg', estoque: 3, minimo: 4, custo: 5, fornecedorId: 'f3', validade: d(4) },
+    { id: 'i15', nome: 'Aveia em flocos', un: 'kg', estoque: 7, minimo: 3, custo: 11, fornecedorId: 'f5', validade: d(150) },
+    { id: 'i16', nome: 'Azeite de oliva', un: 'L', estoque: 3, minimo: 2, custo: 45, fornecedorId: 'f5', validade: d(300) },
+    { id: 'i17', nome: 'Ossos bovinos (caldo)', un: 'kg', estoque: 8, minimo: 5, custo: 9.9, fornecedorId: 'f2', validade: d(3) },
+    { id: 'i18', nome: 'Peito de peru', un: 'kg', estoque: 0, minimo: 0, custo: 29, fornecedorId: 'f1', validade: d(30) },
+    { id: 'emb', nome: 'Saco a vácuo', un: 'un', estoque: 340, minimo: 400, custo: 0.62, fornecedorId: 'f6', validade: d(400), sistema: true },
+    { id: 'rot', nome: 'Rótulo com lote', un: 'un', estoque: 900, minimo: 300, custo: 0.18, fornecedorId: 'f6', validade: d(400), sistema: true },
+  ];
+
+  // tons = cores da comida que aparecem dentro do saquinho (ilustração gerada)
+  const produtos = [
+    { id: 'p1', nome: 'Franguinho Maromba', linha: 'caes', peso: 300, preco: 14.9, ativo: true, destaque: true, estoque: 34,
+      beneficio: 'Proteína magra para cães ativos', descricao: 'Peito de frango em cubos com batata-doce, brócolis e um fio de azeite. O campeão da casa.',
+      ingredientes: 'peito de frango, batata-doce, brócolis, cenoura, azeite de oliva', tons: ['#E9D3A6', '#D9A35F', '#6E8B3D', '#E08A3C'] },
+    { id: 'p2', nome: 'Picadinho da Vovó', linha: 'caes', peso: 300, preco: 16.9, ativo: true, estoque: 18,
+      beneficio: 'Ferro e energia para o dia todo', descricao: 'Patinho moído cozido devagar com abóbora cabotiá, cenoura e arroz integral.',
+      ingredientes: 'patinho moído, abóbora cabotiá, arroz integral, cenoura', tons: ['#8C4A35', '#E39B3B', '#F0E2C0', '#D9772F'] },
+    { id: 'p3', nome: 'Escondidinho de Carne', linha: 'caes', peso: 300, preco: 17.5, ativo: true, estoque: 6,
+      beneficio: 'Pelo brilhoso e digestão leve', descricao: 'Carne com um toque de fígado coberta por purê de batata-doce e abóbora.',
+      ingredientes: 'patinho moído, fígado bovino, batata-doce, abóbora cabotiá', tons: ['#7B3A2C', '#F2B35A', '#E6C27A', '#5E2A22'] },
+    { id: 'p4', nome: 'Risotinho de Frango com Ovo', linha: 'caes', peso: 300, preco: 13.9, ativo: true, estoque: 22,
+      beneficio: 'Fácil de digerir, ótimo na transição', descricao: 'Arroz integral cremoso com frango desfiado, ovo e cenoura.',
+      ingredientes: 'arroz integral, peito de frango, ovos, cenoura', tons: ['#F3E7C9', '#E9D3A6', '#F4C542', '#E08A3C'] },
+    { id: 'p5', nome: 'Peixinho do Mar', linha: 'gatos', peso: 200, preco: 15.9, ativo: true, estoque: 11,
+      beneficio: 'Ômega 3 para gatos exigentes', descricao: 'Tilápia em lascas com abóbora e ovo, em textura úmida que gato gosta.',
+      ingredientes: 'filé de tilápia, abóbora cabotiá, ovos', tons: ['#F1E6D2', '#E39B3B', '#F4C542', '#D8CBB2'] },
+    { id: 'p6', nome: 'Patê de Frango Ronrom', linha: 'gatos', peso: 200, preco: 13.5, ativo: true, estoque: 0,
+      beneficio: 'Hidratação e taurina natural', descricao: 'Frango e fígado batidos com abóbora até virar um patê macio.',
+      ingredientes: 'peito de frango, fígado bovino, abóbora cabotiá', tons: ['#D9B48A', '#9B5B3F', '#E39B3B'] },
+    { id: 'p7', nome: 'Tapioca com Coco', linha: 'petiscos', peso: 220, preco: 18.9, ativo: true, estoque: 25,
+      beneficio: 'Petisco crocante sem glúten', descricao: 'Biscoitinho de goma de tapioca com coco ralado, assado até ficar crocante.',
+      ingredientes: 'goma de tapioca, coco ralado, ovos', tons: ['#FBF4E2', '#EFE2C4', '#E3CFA4'] },
+    { id: 'p8', nome: 'Torta de Maçã', linha: 'petiscos', peso: 220, preco: 19.9, ativo: true, estoque: 0,
+      beneficio: 'Fibras e um cheirinho de vó', descricao: 'Biscoito de aveia com maçã assada e canela suave.',
+      ingredientes: 'aveia em flocos, maçã, ovos', tons: ['#D7A86E', '#F0D08A', '#B5763E'] },
+    { id: 'p9', nome: 'Banana Split', linha: 'petiscos', peso: 220, preco: 18.9, ativo: true, estoque: 14,
+      beneficio: 'Potássio e energia no passeio', descricao: 'Biscoito de banana com aveia, sem açúcar.',
+      ingredientes: 'banana, aveia em flocos, ovos', tons: ['#F4D77A', '#E8C25A', '#C9A06A'] },
+    { id: 'p10', nome: 'Caldo de Ossos', linha: 'especiais', peso: 500, unidade: 'ml', preco: 22, ativo: true, estoque: 9,
+      beneficio: 'Articulações e hidratação', descricao: 'Caldo de ossos bovinos cozido por 24 horas. Sirva morno sobre a refeição.',
+      ingredientes: 'ossos bovinos, cenoura', tons: ['#C98B4E', '#B47439', '#E0A866'] },
+    { id: 'p11', nome: 'Ceia Pet · Risoto de Peru', linha: 'especiais', peso: 300, preco: 24.9, ativo: false, estoque: 0,
+      beneficio: 'Edição de Natal 2026', descricao: 'Risoto de peru com damasco. Lançamento da Ceia Pet 2026.',
+      ingredientes: 'peito de peru, arroz integral, cenoura, abóbora cabotiá', tons: ['#E7C9A0', '#F3E7C9', '#E39B3B', '#C0612B'] },
+  ];
+
+  // Ficha técnica: quantidade por lote (kg, L ou un). Rendimento em pacotes.
+  const receitas = [
+    { id: 'r1', produtoId: 'p1', rendimento: 35, perda: 10, tempo: 90, itens: [['i1', 6], ['i5', 3], ['i8', 1.2], ['i7', 1.5], ['i16', 0.1]],
+      preparo: 'Cozinhar o frango no vapor. Assar a batata-doce. Branquear o brócolis por 2 min. Misturar, porcionar 300 g e selar a vácuo.' },
+    { id: 'r2', produtoId: 'p2', rendimento: 32, perda: 12, tempo: 100, itens: [['i2', 5], ['i6', 3], ['i9', 1.5], ['i7', 1.5]],
+      preparo: 'Refogar o patinho sem sal. Cozinhar o arroz à parte. Juntar abóbora e cenoura em cubos. Porcionar 300 g.' },
+    { id: 'r3', produtoId: 'p3', rendimento: 30, perda: 12, tempo: 120, itens: [['i2', 4.5], ['i3', 0.8], ['i5', 3], ['i6', 2]],
+      preparo: 'Cozinhar a carne com o fígado. Fazer o purê de batata-doce e abóbora. Montar em camadas e porcionar.' },
+    { id: 'r4', produtoId: 'p4', rendimento: 36, perda: 8, tempo: 80, itens: [['i9', 3], ['i1', 4.5], ['i10', 24], ['i7', 2]],
+      preparo: 'Cozinhar o arroz bem molinho. Desfiar o frango. Ovos cozidos picados. Misturar e porcionar.' },
+    { id: 'r5', produtoId: 'p5', rendimento: 30, perda: 15, tempo: 70, itens: [['i4', 4.5], ['i6', 1.5], ['i10', 12]],
+      preparo: 'Cozinhar a tilápia no vapor e conferir espinhas. Misturar com a abóbora e os ovos. Porcionar 200 g.' },
+    { id: 'r6', produtoId: 'p6', rendimento: 30, perda: 10, tempo: 60, itens: [['i1', 4], ['i3', 1], ['i6', 1.5]],
+      preparo: 'Cozinhar frango e fígado. Bater com a abóbora até virar patê. Porcionar 200 g.' },
+    { id: 'r7', produtoId: 'p7', rendimento: 24, perda: 20, tempo: 75, itens: [['i11', 3], ['i12', 0.8], ['i10', 18]],
+      preparo: 'Misturar a goma com coco e ovos. Modelar, assar a 160 °C por 35 min e esfriar antes de embalar.' },
+    { id: 'r8', produtoId: 'p8', rendimento: 24, perda: 20, tempo: 80, itens: [['i15', 3], ['i13', 2.5], ['i10', 12]],
+      preparo: 'Assar a maçã. Misturar com aveia e ovos. Modelar e assar a 170 °C por 30 min.' },
+    { id: 'r9', produtoId: 'p9', rendimento: 24, perda: 20, tempo: 70, itens: [['i14', 2.5], ['i15', 3], ['i10', 12]],
+      preparo: 'Amassar a banana, misturar aveia e ovos. Assar a 170 °C por 30 min.' },
+    { id: 'r10', produtoId: 'p10', rendimento: 20, perda: 40, tempo: 1440, itens: [['i17', 8], ['i7', 1]],
+      preparo: 'Assar os ossos, cozinhar em fogo baixo por 24 h, coar e porcionar 500 ml.' },
+    { id: 'r11', produtoId: 'p11', rendimento: 30, perda: 10, tempo: 110, itens: [['i18', 5], ['i9', 2], ['i7', 1], ['i6', 1.5]],
+      preparo: 'Receita da Ceia Pet. Liberar só a partir de 15/12.' },
+  ];
+
+  const clientes = [
+    { id: 'c1', nome: 'Mariana Couto', tel: '(21) 9 1111-0001', bairro: 'Icaraí', pet: { nome: 'Thor', especie: 'cão', raca: 'Golden', peso: 28, idade: 5, obs: '' }, consumo: 700, ultima: d(-6), pacotes: 28, assinatura: true, canal: 'Site' },
+    { id: 'c2', nome: 'Rafael Lima', tel: '(21) 9 1111-0002', bairro: 'Itaipu', pet: { nome: 'Paçoca', especie: 'cão', raca: 'SRD', peso: 12, idade: 3, obs: '' }, consumo: 300, ultima: d(-20), pacotes: 14, assinatura: false, canal: 'WhatsApp' },
+    { id: 'c3', nome: 'Juliana Prado', tel: '(21) 9 1111-0003', bairro: 'Santa Rosa', pet: { nome: 'Mel', especie: 'cão', raca: 'Shih-tzu', peso: 6, idade: 9, obs: 'Idosa, prefere textura macia' }, consumo: 180, ultima: d(-9), pacotes: 6, assinatura: false, canal: 'Instagram' },
+    { id: 'c4', nome: 'Bruno Teixeira', tel: '(21) 9 1111-0004', bairro: 'Botafogo (Rio)', pet: { nome: 'Nina', especie: 'gato', raca: 'SRD', peso: 4, idade: 2, obs: '' }, consumo: 90, ultima: d(-8), pacotes: 6, assinatura: true, canal: 'Site' },
+    { id: 'c5', nome: 'Patrícia Alves', tel: '(21) 9 1111-0005', bairro: 'Piratininga', pet: { nome: 'Zeca', especie: 'cão', raca: 'Beagle', peso: 14, idade: 6, obs: 'Alergia a frango' }, consumo: 350, ultima: d(-11), pacotes: 14, assinatura: false, canal: 'WhatsApp' },
+    { id: 'c6', nome: 'Lucas Mendes', tel: '(21) 9 1111-0006', bairro: 'Camboinhas', pet: { nome: 'Luna', especie: 'cão', raca: 'Border collie', peso: 18, idade: 4, obs: 'Muito ativa' }, consumo: 480, ultima: d(-5), pacotes: 21, assinatura: true, canal: 'Site' },
+    { id: 'c7', nome: 'Fernanda Rocha', tel: '(21) 9 1111-0007', bairro: 'São Francisco', pet: { nome: 'Bolota e Tom', especie: 'gato', raca: 'SRD', peso: 9, idade: 7, obs: 'Dois gatos' }, consumo: 200, ultima: d(-4), pacotes: 10, assinatura: false, canal: 'WhatsApp' },
+    { id: 'c8', nome: 'Pet shop Bairro Feliz', tel: '(21) 9 1111-0008', bairro: 'Charitas', pet: null, revenda: true, consumo: 0, ultima: d(-16), pacotes: 0, assinatura: false, canal: 'Revenda' },
+  ];
+
+  const P = Object.fromEntries(produtos.map(p => [p.id, p]));
+  const ped = (num, clienteId, canal, itens, status, dias, h, extra = {}) => ({
+    id: 'o' + num, num, clienteId, canal, status, data: d(dias, h, 15 + (num % 40)),
+    itens: itens.map(([pid, q]) => ({ produtoId: pid, qtd: q, preco: P[pid].preco })),
+    total: itens.reduce((s, [pid, q]) => s + q * P[pid].preco, 0), pagamento: 'Pix', ...extra,
+  });
+  const pedidos = [
+    ped(1031, 'c3', 'Instagram', [['p3', 2], ['p4', 4]], 'Entregue', -3, 11),
+    ped(1032, 'c7', 'WhatsApp', [['p5', 6]], 'Entregue', -3, 15),
+    ped(1033, 'c1', 'Site', [['p1', 14]], 'Entregue', -2, 9),
+    ped(1034, 'c8', 'Revenda', [['p7', 12], ['p9', 8]], 'Entregue', -2, 14),
+    ped(1035, 'c6', 'Site', [['p1', 7], ['p2', 7]], 'Saiu para entrega', -1, 16),
+    ped(1036, 'c4', 'Site', [['p5', 6], ['p10', 1]], 'Em preparo', -1, 19),
+    ped(1037, 'c5', 'WhatsApp', [['p2', 10], ['p10', 1]], 'Pago', 0, 8),
+    ped(1038, 'c1', 'Site', [['p9', 2], ['p7', 1]], 'Novo', 0, 9, { pago: false }),
+  ];
+
+  // histórico diário de vendas (R$) por canal, 56 dias, ilustrativo
+  const historico = [];
+  let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  for (let i = 55; i >= 1; i--) {
+    const dt = new Date(hoje); dt.setDate(dt.getDate() - i);
+    const dow = dt.getDay();
+    const base = dow === 0 ? 0.35 : dow === 6 ? 0.7 : 1;
+    const trend = 1 + (55 - i) * 0.006;
+    historico.push({
+      data: dt.toISOString(),
+      Site: Math.round(base * trend * (380 + rnd() * 260) * (i < 30 ? 1.1 : 0.9)),
+      WhatsApp: Math.round(base * trend * (820 + rnd() * 420)),
+      Revenda: dow === 2 || dow === 4 ? Math.round(trend * (420 + rnd() * 380)) : 0,
+      Instagram: Math.round(base * (160 + rnd() * 140)),
+    });
+  }
+
+  const conversas = [
+    { id: 'w1', clienteId: 'c2', naoLidas: 2, etiqueta: 'Dúvida de porção', msgs: [
+      { de: 'cliente', texto: 'Oi! Boa tarde 😊', hora: d(0, 9, 41) },
+      { de: 'cliente', texto: 'Meu cachorro tem 12 kg, o que ele deve comer? Quanto por dia?', hora: d(0, 9, 42) },
+    ] },
+    { id: 'w2', clienteId: 'c5', naoLidas: 1, etiqueta: 'Dieta especial', msgs: [
+      { de: 'cliente', texto: 'Vocês têm alguma opção sem frango? O Zeca tem alergia.', hora: d(0, 8, 55) },
+    ] },
+    { id: 'w3', clienteId: 'c8', naoLidas: 1, etiqueta: 'Revenda', msgs: [
+      { de: 'cliente', texto: 'Bom dia! Preciso repor 20 Tapioca com Coco e 10 Banana Split pra sexta.', hora: d(0, 8, 12) },
+    ] },
+    { id: 'w4', clienteId: 'c1', naoLidas: 0, etiqueta: 'Pedido', msgs: [
+      { de: 'loja', texto: 'Mariana, seu pedido #1033 saiu para entrega. Chega até as 14h!', hora: d(-2, 10, 5) },
+      { de: 'cliente', texto: 'Recebi! O Thor amou, devorou em 2 minutos 😂', hora: d(-2, 14, 30) },
+    ] },
+  ];
+
+  const regras = [
+    { id: 'a1', tipo: 'insumo_minimo', nome: 'Insumo abaixo do mínimo', desc: 'Avisa quando um insumo fica abaixo do estoque mínimo cadastrado.', ativo: true, limiar: null, canais: ['Painel', 'WhatsApp'] },
+    { id: 'a2', tipo: 'insumo_vencendo', nome: 'Insumo perto de vencer', desc: 'Avisa antes do vencimento, para usar primeiro o que vence primeiro.', ativo: true, limiar: 3, unidade: 'dias antes', canais: ['Painel'] },
+    { id: 'a3', tipo: 'produto_acabando', nome: 'Produto acabando', desc: 'Avisa quando sobram poucos pacotes. Ao zerar, o produto sai do site sozinho.', ativo: true, limiar: 8, unidade: 'pacotes', canais: ['Painel', 'WhatsApp'] },
+    { id: 'a4', tipo: 'cliente_sem_comida', nome: 'Cliente vai ficar sem comida', desc: 'Calcula pelo consumo do pet e avisa antes de acabar, para oferecer a recompra.', ativo: true, limiar: 3, unidade: 'dias antes', canais: ['Painel'] },
+    { id: 'a5', tipo: 'pedido_sem_pagamento', nome: 'Pedido sem pagamento', desc: 'Pedido novo sem Pix confirmado depois do prazo.', ativo: true, limiar: 2, unidade: 'horas', canais: ['Painel'] },
+    { id: 'a6', tipo: 'revenda_parada', nome: 'Revendedor sem reposição', desc: 'Pet shop parceiro que não repõe há muitos dias pode estar sem produto na prateleira.', ativo: true, limiar: 14, unidade: 'dias', canais: ['Painel', 'E-mail'] },
+    { id: 'a7', tipo: 'queda_vendas', nome: 'Queda nas vendas da semana', desc: 'Compara a semana com a média das 4 anteriores.', ativo: false, limiar: 20, unidade: '%', canais: ['E-mail'] },
+  ];
+
+  const sugestoes = [
+    { id: 's2', tipo: 'producao', status: 'pendente', titulo: 'Produzir 1 lote de Escondidinho de Carne amanhã',
+      explicacao: 'Restam 6 pacotes e ele vende cerca de 3 por dia. Sem produção, sai do site em 2 dias. Os insumos do lote já estão em estoque.',
+      acao: { produzir: 'r3', lotes: 1 } },
+    { id: 's3', tipo: 'recompra', status: 'pendente', titulo: 'Lembrar 3 clientes que ficam sem comida até sexta',
+      explicacao: 'Pelo consumo de cada pet, Paçoca, Zeca e Mel terminam a comida nos próximos dias. A mensagem já vai com o pedido anterior pronto para repetir.',
+      acao: { lembrete: ['c2', 'c5', 'c3'] } },
+    { id: 's4', tipo: 'preco', status: 'pendente', titulo: 'Rever o preço do Picadinho da Vovó para R$ 17,90',
+      explicacao: 'O patinho subiu 12% em 6 meses (R$ 35,60 para R$ 39,90 o kg). A margem do Picadinho caiu. Com R$ 17,90 ela volta ao patamar de junho.',
+      acao: { preco: ['p2', 17.9] } },
+    { id: 's5', tipo: 'google', status: 'pendente', titulo: 'Pedir avaliação no Google a 4 clientes satisfeitos',
+      explicacao: 'São 6 avaliações em 9 anos. Clientes que elogiaram no WhatsApp recebem um link direto para avaliar.',
+      acao: { avaliacao: true } },
+  ];
+
+  const lotes = [
+    { id: 'l1', receitaId: 'r1', data: d(-2, 8), lotes: 1, pacotes: 35, validade: d(88), status: 'pronto', codigo: 'FM-' + new Date(d(-2)).toISOString().slice(5, 10).replace('-', '') },
+    { id: 'l2', receitaId: 'r7', data: d(-1, 8), lotes: 1, pacotes: 24, validade: d(59), status: 'pronto', codigo: 'TC-' + new Date(d(-1)).toISOString().slice(5, 10).replace('-', '') },
+  ];
+
+  return { fornecedores, insumos, produtos, receitas, clientes, pedidos, historico, conversas, regras, sugestoes, lotes, compras: [], proximoPedido: 1039, eventos: [] };
+};
+/* =====================================================================
+   MOTOR COMUM: base de dados única, regras, ações, ícones e gráficos.
+   O site e a gestão leem e escrevem neste mesmo store.
+   ===================================================================== */
+const { html, render, useState, useEffect, useMemo, useRef } = window.htmPreact;
+const C = window.CLIENTE;
+
+/* ---------------- utilidades ---------------- */
+const brl = v => 'R$ ' + (Math.round(v * 100) / 100).toFixed(2).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const brl0 = v => 'R$ ' + Math.round(v).toLocaleString('pt-BR');
+const num = (v, d = 1) => (Math.round(v * 10 ** d) / 10 ** d).toLocaleString('pt-BR');
+const DIA = 864e5;
+const hojeMeia = () => { const x = new Date(); x.setHours(0, 0, 0, 0); return x; };
+const diasAte = iso => Math.round((new Date(iso).setHours(0, 0, 0, 0) - hojeMeia()) / DIA);
+const diasDesde = iso => -diasAte(iso);
+const dataCurta = iso => new Date(iso).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
+const diaSemana = iso => new Date(iso).toLocaleDateString('pt-BR', { weekday: 'short' }).replace('.', '');
+const hora = iso => new Date(iso).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+const quando = iso => { const d = diasAte(iso); return d === 0 ? 'hoje, ' + hora(iso) : d === -1 ? 'ontem, ' + hora(iso) : dataCurta(iso) + ', ' + hora(iso); };
+const uid = p => p + Math.random().toString(36).slice(2, 8);
+const cx = (...a) => a.filter(Boolean).join(' ');
+const pesoTxt = p => p.peso + (p.unidade || ' g').replace(/^(?! )/, ' ');
+const saudacao = () => { const h = new Date().getHours(); return h < 12 ? 'Bom dia' : h < 18 ? 'Boa tarde' : 'Boa noite'; };
+
+/* ---------------- store ---------------- */
+const Store = {
+  s: null, subs: new Set(), toasts: [],
+  load() {
+    try { const raw = localStorage.getItem(C.chave); if (raw) { this.s = JSON.parse(raw); return; } } catch (e) {}
+    this.s = window.SEED();
+  },
+  save() { try { localStorage.setItem(C.chave, JSON.stringify(this.s)); } catch (e) {} },
+  emit() { this.subs.forEach(f => f()); },
+  set(fn, evento) {
+    fn(this.s);
+    if (evento) { this.s.eventos.unshift({ id: uid('e'), hora: new Date().toISOString(), ...evento }); this.s.eventos = this.s.eventos.slice(0, 40); }
+    this.save(); this.emit();
+  },
+  toast(texto, tom = 'ok', lado = 'todos') {
+    const t = { id: uid('t'), texto, tom, lado }; this.toasts.push(t); this.emit();
+    setTimeout(() => { this.toasts = this.toasts.filter(x => x !== t); this.emit(); }, 4200);
+  },
+  reset() { try { localStorage.removeItem(C.chave); } catch (e) {} this.s = window.SEED(); this.save(); this.emit(); },
+};
+Store.load();
+window.addEventListener('storage', e => { if (e.key === C.chave) { Store.load(); Store.emit(); } });
+function useStore() {
+  const [, f] = useState(0);
+  useEffect(() => { const g = () => f(x => x + 1); Store.subs.add(g); return () => Store.subs.delete(g); }, []);
+  return Store.s;
+}
+
+/* ---------------- regras de negócio (seletores) ---------------- */
+const R = {
+  prod: (s, id) => s.produtos.find(p => p.id === id),
+  ins: (s, id) => s.insumos.find(i => i.id === id),
+  forn: (s, id) => s.fornecedores.find(f => f.id === id),
+  cli: (s, id) => s.clientes.find(c => c.id === id),
+  receitaDe: (s, pid) => s.receitas.find(r => r.produtoId === pid),
+  // REGRA PRINCIPAL: só aparece no site se estiver ativo e com estoque disponível
+  noSite: p => p.ativo && p.estoque > 0,
+  motivoFora: p => !p.ativo ? 'Inativo' : p.estoque <= 0 ? 'Sem estoque' : null,
+  vitrine: s => s.produtos.filter(R.noSite),
+  giro: p => (C.giro && C.giro[p.id] != null ? C.giro[p.id] : 1.5),
+  custoLote: (s, r) => r.itens.reduce((t, [iid, q]) => t + q * R.ins(s, iid).custo, 0) + r.rendimento * (R.ins(s, 'emb').custo + R.ins(s, 'rot').custo),
+  custoPacote: (s, p) => { const r = R.receitaDe(s, p.id); return r ? R.custoLote(s, r) / r.rendimento : null; },
+  margem: (s, p) => { const c = R.custoPacote(s, p); return c == null ? null : (p.preco - c) / p.preco; },
+  faltaPara: (s, r, lotes) => {
+    const falta = [];
+    r.itens.forEach(([iid, q]) => { const i = R.ins(s, iid); if (i.estoque < q * lotes) falta.push({ i, precisa: q * lotes, tem: i.estoque }); });
+    ['emb', 'rot'].forEach(iid => { const i = R.ins(s, iid); if (i.estoque < r.rendimento * lotes) falta.push({ i, precisa: r.rendimento * lotes, tem: i.estoque }); });
+    return falta;
+  },
+  reservado: (s, pid) => s.pedidos.filter(o => ['Novo', 'Pago', 'Em preparo'].includes(o.status)).reduce((t, o) => t + o.itens.filter(i => i.produtoId === pid).reduce((a, i) => a + i.qtd, 0), 0),
+  plano: s => s.produtos.filter(p => p.ativo).map(p => {
+    const r = R.receitaDe(s, p.id); if (!r) return null;
+    const precisa = Math.ceil(R.giro(p) * 4 - p.estoque);
+    if (precisa <= 0) return null;
+    const lotes = Math.max(1, Math.ceil(precisa / r.rendimento));
+    return { p, r, precisa, lotes, falta: R.faltaPara(s, r, lotes), diasCobertura: p.estoque / Math.max(R.giro(p), 0.1) };
+  }).filter(Boolean).sort((a, b) => a.diasCobertura - b.diasCobertura),
+  diasComida: (s, c) => {
+    if (!c.pet || !c.consumo) return null;
+    const pesoPac = c.pet.especie === 'gato' ? 200 : 300;
+    return Math.floor((c.pacotes * pesoPac) / c.consumo - diasDesde(c.ultima));
+  },
+  regra: (s, tipo) => s.regras.find(r => r.tipo === tipo),
+  alertas: s => {
+    const out = []; const on = t => { const r = R.regra(s, t); return r && r.ativo ? r : null; };
+    let r;
+    if ((r = on('insumo_minimo'))) s.insumos.filter(i => i.minimo > 0 && i.estoque < i.minimo).forEach(i => out.push({ id: 'min' + i.id, nivel: i.estoque < i.minimo / 2 ? 'critico' : 'atencao', mod: 'insumos', titulo: `${i.nome} abaixo do mínimo`, detalhe: `${num(i.estoque)} ${i.un} em estoque, mínimo ${num(i.minimo)} ${i.un}` }));
+    if ((r = on('insumo_vencendo'))) s.insumos.filter(i => i.estoque > 0 && diasAte(i.validade) <= r.limiar).forEach(i => out.push({ id: 'ven' + i.id, nivel: diasAte(i.validade) <= 1 ? 'critico' : 'atencao', mod: 'insumos', titulo: `${i.nome} vence em ${diasAte(i.validade)} dia${diasAte(i.validade) === 1 ? '' : 's'}`, detalhe: `${num(i.estoque)} ${i.un} para usar primeiro` }));
+    if ((r = on('produto_acabando'))) s.produtos.filter(p => p.ativo).forEach(p => {
+      if (p.estoque <= 0) out.push({ id: 'zer' + p.id, nivel: 'critico', mod: 'produtos', titulo: `${p.nome} zerou e saiu do site`, detalhe: 'Registre uma produção para voltar à vitrine' });
+      else if (p.estoque <= r.limiar) out.push({ id: 'aca' + p.id, nivel: 'atencao', mod: 'producao', titulo: `${p.nome}: restam ${p.estoque} pacotes`, detalhe: `Dura cerca de ${Math.max(1, Math.round(p.estoque / R.giro(p)))} dia(s) no ritmo atual` });
+    });
+    if ((r = on('cliente_sem_comida'))) s.clientes.forEach(c => { const d = R.diasComida(s, c); if (d != null && d <= r.limiar) out.push({ id: 'cli' + c.id, nivel: d <= 0 ? 'critico' : 'info', mod: 'clientes', titulo: `${c.pet.nome} (${c.nome.split(' ')[0]}) ${d <= 0 ? 'já está sem comida' : `fica sem comida em ${d} dia${d === 1 ? '' : 's'}`}`, detalhe: 'Boa hora para oferecer a recompra' }); });
+    if ((r = on('pedido_sem_pagamento'))) s.pedidos.filter(o => o.status === 'Novo' && o.pago === false && (Date.now() - new Date(o.data)) / 36e5 >= r.limiar).forEach(o => out.push({ id: 'pag' + o.id, nivel: 'atencao', mod: 'pedidos', titulo: `Pedido #${o.num} sem Pix confirmado`, detalhe: `${R.cli(s, o.clienteId)?.nome || 'Cliente'} · ${brl(o.total)}` }));
+    if ((r = on('revenda_parada'))) s.clientes.filter(c => c.revenda && diasDesde(c.ultima) >= r.limiar).forEach(c => out.push({ id: 'rev' + c.id, nivel: 'info', mod: 'clientes', titulo: `${c.nome} sem reposição há ${diasDesde(c.ultima)} dias`, detalhe: 'Pode estar com a prateleira vazia' }));
+    const ordem = { critico: 0, atencao: 1, info: 2 };
+    return out.sort((a, b) => ordem[a.nivel] - ordem[b.nivel]);
+  },
+  // sugestões de compra geradas a partir do estoque (IA explica, dona aprova)
+  sugestoes: s => {
+    const compras = s.insumos.filter(i => i.minimo > 0 && i.estoque < i.minimo && !s.compras.some(c => c.insumoId === i.id && c.status === 'A caminho') && !(s.dispensadas || []).includes('c' + i.id)).map(i => {
+      const f = R.forn(s, i.fornecedorId);
+      const usoPlano = R.plano(s).reduce((t, pl) => t + ((pl.r.itens.find(x => x[0] === i.id) || [0, 0])[1] * pl.lotes), 0) + (['emb', 'rot'].includes(i.id) ? R.plano(s).reduce((t, pl) => t + pl.r.rendimento * pl.lotes, 0) : 0);
+      const qtd = Math.ceil(Math.max(i.minimo * 1.5 - i.estoque, usoPlano + i.minimo - i.estoque));
+      const ch = f.historico.length > 1 ? (f.historico[f.historico.length - 1] / f.historico[0] - 1) * 100 : 0;
+      return { id: 'c' + i.id, tipo: 'compra', status: 'pendente', gerada: true,
+        titulo: `Comprar ${num(qtd)} ${i.un} de ${i.nome.toLowerCase()} da ${f.nome}`,
+        explicacao: `Estoque de ${num(i.estoque)} ${i.un} para um mínimo de ${num(i.minimo)} ${i.un}.` + (usoPlano > 0 ? ` O plano de produção dos próximos dias usa ${num(usoPlano)} ${i.un}.` : '') + ` Último preço ${brl(i.custo)}/${i.un}` + (Math.abs(ch) >= 3 ? ` (${ch > 0 ? '+' : ''}${num(ch, 0)}% em 6 meses)` : '') + `. Entrega em ${f.prazoDias === 0 ? 'até hoje' : f.prazoDias + ' dia(s)'}.`,
+        acao: { compra: [i.id, qtd] }, total: qtd * i.custo };
+    });
+    return [...compras, ...s.sugestoes.filter(x => x.status === 'pendente')];
+  },
+  vendasPeriodo: (s, dias) => {
+    const lim = Date.now() - dias * DIA;
+    const hist = s.historico.filter(h => new Date(h.data) >= lim).reduce((t, h) => t + h.Site + h.WhatsApp + h.Revenda + h.Instagram, 0);
+    const ped = s.pedidos.filter(o => new Date(o.data) >= lim && diasAte(o.data) === 0).reduce((t, o) => t + o.total, 0);
+    return hist + ped;
+  },
+};
+
+/* ---------------- ações (tudo passa por aqui) ---------------- */
+const A = {
+  toggleAtivo(pid) {
+    const p = R.prod(Store.s, pid);
+    Store.set(s => { R.prod(s, pid).ativo = !p.ativo; }, { tipo: 'produto', texto: `${p.nome} ${!p.ativo ? 'ativado' : 'desativado'}` });
+    const q = R.prod(Store.s, pid);
+    Store.toast(R.noSite(q) ? `${q.nome} já aparece no site` : `${q.nome} saiu do site (${R.motivoFora(q).toLowerCase()})`, R.noSite(q) ? 'ok' : 'aviso');
+  },
+  salvarProduto(dados) {
+    const novo = !dados.id;
+    Store.set(s => {
+      if (novo) s.produtos.push({ ...dados, id: uid('p'), estoque: 0, tons: dados.tons || ['#E9D3A6', '#D9A35F', '#6E8B3D'] });
+      else Object.assign(R.prod(s, dados.id), dados);
+    }, { tipo: 'produto', texto: `${dados.nome} ${novo ? 'cadastrado' : 'atualizado'}` });
+    Store.toast(novo ? `${dados.nome} cadastrado. Ele aparece no site quando tiver estoque.` : `${dados.nome} atualizado no site e no cardápio`, 'ok');
+  },
+  ajustarEstoque(pid, qtd) {
+    const p = R.prod(Store.s, pid); const antes = p.estoque;
+    Store.set(s => { R.prod(s, pid).estoque = Math.max(0, qtd); }, { tipo: 'estoque', texto: `Contagem de ${p.nome}: ${antes} → ${qtd}` });
+    if (antes <= 0 && qtd > 0 && p.ativo) Store.toast(`${p.nome} voltou para o site`, 'ok');
+  },
+  produzir(rid, lotes = 1) {
+    const s0 = Store.s; const r = s0.receitas.find(x => x.id === rid); const p = R.prod(s0, r.produtoId);
+    const falta = R.faltaPara(s0, r, lotes);
+    if (falta.length) { Store.toast(`Falta ${falta.map(f => f.i.nome.toLowerCase()).join(', ')} para produzir`, 'erro'); return false; }
+    const estava = R.noSite(p); const pacotes = r.rendimento * lotes;
+    Store.set(s => {
+      r.itens.forEach(([iid, q]) => { R.ins(s, iid).estoque = +(R.ins(s, iid).estoque - q * lotes).toFixed(2); });
+      R.ins(s, 'emb').estoque -= pacotes; R.ins(s, 'rot').estoque -= pacotes;
+      R.prod(s, p.id).estoque += pacotes;
+      const v = new Date(); v.setDate(v.getDate() + (p.linha === 'petiscos' ? 60 : 90));
+      s.lotes.unshift({ id: uid('l'), receitaId: rid, data: new Date().toISOString(), lotes, pacotes, validade: v.toISOString(), status: 'pronto', codigo: p.nome.split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase() + '-' + new Date().toISOString().slice(5, 10).replace('-', '') });
+    }, { tipo: 'producao', texto: `Produção: ${pacotes} pacotes de ${p.nome}` });
+    const q = R.prod(Store.s, p.id);
+    Store.toast(`${pacotes} pacotes de ${p.nome} no estoque. Insumos baixados pela ficha técnica.` + (!estava && R.noSite(q) ? ' Voltou para o site.' : ''), 'ok');
+    return true;
+  },
+  criarPedido({ cliente, canal, itens, obs, entrega }) {
+    let num;
+    Store.set(s => {
+      let c = cliente.id ? R.cli(s, cliente.id) : s.clientes.find(x => x.tel && x.tel === cliente.tel);
+      if (!c) { c = { id: uid('c'), nome: cliente.nome, tel: cliente.tel, bairro: cliente.bairro, pet: cliente.pet || null, consumo: cliente.consumo || 0, ultima: new Date().toISOString(), pacotes: 0, assinatura: !!cliente.assinatura, canal }; s.clientes.push(c); }
+      const its = itens.map(i => { const p = R.prod(s, i.produtoId); const q = Math.min(i.qtd, p.estoque); p.estoque -= q; return { produtoId: p.id, qtd: q, preco: p.preco }; }).filter(i => i.qtd > 0);
+      num = s.proximoPedido++;
+      c.ultima = new Date().toISOString(); c.pacotes = its.reduce((t, i) => t + i.qtd, 0);
+      if (cliente.assinatura) c.assinatura = true;
+      s.pedidos.unshift({ id: 'o' + num, num, clienteId: c.id, canal, status: 'Novo', data: new Date().toISOString(), itens: its, total: its.reduce((t, i) => t + i.qtd * i.preco, 0) * (cliente.assinatura ? 0.9 : 1), pagamento: 'Pix', pago: false, obs, entrega, assinatura: !!cliente.assinatura });
+    }, { tipo: 'pedido', texto: `Pedido #${Store.s.proximoPedido} pelo ${canal}` });
+    Store.toast(`Novo pedido #${num} pelo ${canal}`, 'pedido', 'gestao');
+    const zerados = itens.map(i => R.prod(Store.s, i.produtoId)).filter(p => p.estoque <= 0);
+    if (zerados.length) Store.toast(`${zerados.map(p => p.nome).join(', ')} esgotou e saiu do site`, 'aviso', 'gestao');
+    return num;
+  },
+  moverPedido(id, status) {
+    Store.set(s => { const o = s.pedidos.find(x => x.id === id); o.status = status; if (status !== 'Novo') o.pago = true; }, { tipo: 'pedido', texto: `Pedido movido para ${status}` });
+  },
+  cancelarPedido(id) {
+    Store.set(s => { const o = s.pedidos.find(x => x.id === id); o.itens.forEach(i => { R.prod(s, i.produtoId).estoque += i.qtd; }); o.status = 'Cancelado'; }, { tipo: 'pedido', texto: 'Pedido cancelado, estoque devolvido' });
+    Store.toast('Pedido cancelado. Os pacotes voltaram para o estoque.', 'aviso');
+  },
+  entradaInsumo(iid, qtd, custo) {
+    const i = R.ins(Store.s, iid);
+    Store.set(s => { const x = R.ins(s, iid); x.estoque = +(x.estoque + qtd).toFixed(2); if (custo) { x.custo = custo; const f = R.forn(s, x.fornecedorId); f.historico = [...f.historico.slice(1), custo]; } const v = new Date(); v.setDate(v.getDate() + 5); if (!x.sistema && x.un !== 'L') x.validade = v.toISOString(); }, { tipo: 'insumo', texto: `Entrada de ${num(qtd)} ${i.un} de ${i.nome}` });
+    Store.toast(`${num(qtd)} ${i.un} de ${i.nome.toLowerCase()} no estoque`, 'ok');
+  },
+  receberCompra(cid) {
+    const c = Store.s.compras.find(x => x.id === cid);
+    Store.set(s => { const x = s.compras.find(y => y.id === cid); x.status = 'Recebida'; x.recebida = new Date().toISOString(); }, null);
+    A.entradaInsumo(c.insumoId, c.qtd, c.custo);
+  },
+  aprovar(sug) {
+    const a = sug.acao;
+    if (a.compra) {
+      const [iid, qtd] = a.compra; const i = R.ins(Store.s, iid); const f = R.forn(Store.s, i.fornecedorId);
+      Store.set(s => { s.compras.unshift({ id: uid('k'), insumoId: iid, qtd, custo: i.custo, fornecedorId: f.id, status: 'A caminho', data: new Date().toISOString(), previsao: new Date(Date.now() + Math.max(f.prazoDias, 0.3) * DIA).toISOString() }); }, { tipo: 'ia', texto: `Aprovado: compra de ${num(qtd)} ${i.un} de ${i.nome}` });
+      Store.toast(`Pedido de compra enviado para ${f.nome} pelo WhatsApp (simulado)`, 'ok');
+    }
+    if (a.produzir) { if (!A.produzir(a.produzir, a.lotes)) return; }
+    if (a.lembrete) {
+      Store.set(s => {
+        a.lembrete.forEach(cid => {
+          const c = R.cli(s, cid); let w = s.conversas.find(x => x.clienteId === cid);
+          if (!w) { w = { id: uid('w'), clienteId: cid, naoLidas: 0, etiqueta: 'Recompra', msgs: [] }; s.conversas.push(w); }
+          w.msgs.push({ de: 'loja', auto: true, texto: `Oi, ${c.nome.split(' ')[0]}! Pelas nossas contas a comidinha d${c.pet.nome.endsWith('a') ? 'a' : 'o'} ${c.pet.nome} acaba em poucos dias. Quer que eu repita o último pedido? É só responder SIM 🐾`, hora: new Date().toISOString() });
+          w.etiqueta = 'Recompra';
+        });
+      }, { tipo: 'ia', texto: `Lembrete de recompra enviado a ${a.lembrete.length} clientes` });
+      Store.toast(`Lembrete enviado a ${a.lembrete.length} clientes no WhatsApp`, 'ok');
+    }
+    if (a.preco) { const [pid, v] = a.preco; Store.set(s => { R.prod(s, pid).preco = v; }, { tipo: 'ia', texto: `Preço ajustado para ${brl(v)}` }); Store.toast(`Novo preço ${brl(v)} já está no site`, 'ok'); }
+    if (a.avaliacao) Store.toast('Link de avaliação do Google enviado a 4 clientes (simulado)', 'ok');
+    Store.set(s => { if (sug.gerada) { s.dispensadas = s.dispensadas || []; } else { const x = s.sugestoes.find(y => y.id === sug.id); if (x) x.status = 'aprovada'; } s.historicoIA = [{ ...sug, status: 'aprovada', quando: new Date().toISOString() }, ...(s.historicoIA || [])].slice(0, 20); }, null);
+  },
+  recusar(sug) {
+    Store.set(s => { if (sug.gerada) { s.dispensadas = [...(s.dispensadas || []), sug.id]; } else { s.sugestoes.find(y => y.id === sug.id).status = 'recusada'; } s.historicoIA = [{ ...sug, status: 'recusada', quando: new Date().toISOString() }, ...(s.historicoIA || [])].slice(0, 20); }, { tipo: 'ia', texto: `Sugestão recusada: ${sug.titulo}` });
+  },
+  regra(id, patch) { Store.set(s => { Object.assign(s.regras.find(r => r.id === id), patch); }); },
+  msg(wid, texto, de = 'loja') {
+    Store.set(s => { const w = s.conversas.find(x => x.id === wid); w.msgs.push({ de, texto, hora: new Date().toISOString() }); if (de === 'loja') w.naoLidas = 0; });
+  },
+  lerConversa(wid) { if (Store.s.conversas.find(x => x.id === wid)?.naoLidas) Store.set(s => { s.conversas.find(x => x.id === wid).naoLidas = 0; }); },
+};
+
+/* ---------------- porção (regra simples, ilustrativa) ---------------- */
+// Cães adultos: ~2,5% do peso/dia; filhotes ~5%; idosos ~2%; atividade alta +15%. Gatos: ~4%.
+function porcaoDia({ especie, peso, idade, atividade }) {
+  let f = especie === 'gato' ? 0.04 : idade < 1 ? 0.05 : idade >= 8 ? 0.02 : 0.025;
+  if (atividade === 'alta') f *= 1.15; if (atividade === 'baixa') f *= 0.9;
+  return Math.round((peso * 1000 * f) / 10) * 10;
+}
+
+/* ---------------- ícones (traço) ---------------- */
+const IC = {
+  hoje: 'M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z',
+  pedidos: 'M6 3h12l1 4H5zM5 7h14l-1 13H6zM9 11h6',
+  produtos: 'M7 4h10l1 4v11a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V8zM6 8h12M10 12h4',
+  producao: 'M6 10h12v7a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3zM4 10h16M9 6c0-1 1-1 1-2M14 6c0-1 1-1 1-2',
+  insumos: 'M12 21c-5-2-8-6-8-11 4 0 7 2 8 5 1-3 4-5 8-5 0 5-3 9-8 11zM12 15V8',
+  fornecedores: 'M3 7h11v9H3zM14 10h4l3 3v3h-7M7 19a2 2 0 1 0 0-.1M17 19a2 2 0 1 0 0-.1',
+  clientes: 'M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3 3-5 6-5s6 2 6 5M16 5a3 3 0 0 1 0 6M18 15c2 1 3 2.5 3 5',
+  whatsapp: 'M4 20l1.3-4A8 8 0 1 1 8 18.7zM9 9c0 3 3 6 6 6l1-1.5-2-1-1 .8c-1-.5-2-1.5-2.4-2.4l.8-1-1-2z',
+  alertas: 'M6 16V11a6 6 0 1 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0',
+  presenca: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',
+  mais: 'M12 5v14M5 12h14', x: 'M6 6l12 12M18 6L6 18', check: 'M5 12l5 5 9-10', seta: 'M9 6l6 6-6 6',
+  sacola: 'M6 8h12l-1 12H7zM9 8V6a3 3 0 0 1 6 0v2', menos: 'M5 12h14', busca: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4',
+  site: 'M3 5h18v14H3zM3 9h18M7 7h.01', split: 'M3 5h18v14H3zM12 5v14', reset: 'M4 12a8 8 0 1 0 2.5-5.8M4 4v4h4',
+  ia: 'M12 3l1.8 4.7L18 9l-4.2 1.3L12 15l-1.8-4.7L6 9l4.2-1.3zM18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8zM6 15l.6 1.4L8 17l-1.4.6L6 19l-.6-1.4L4 17l1.4-.6z',
+  editar: 'M4 20h4L19 9l-4-4L4 16zM14 6l4 4', enviar: 'M4 12l16-8-6 16-2-6z', pata: 'M8 10a2 2 0 1 0 0-.1M16 10a2 2 0 1 0 0-.1M5 14a1.6 1.6 0 1 0 0-.1M19 14a1.6 1.6 0 1 0 0-.1M8 18c0-3 2-4 4-4s4 1 4 4c0 1.5-1.5 2-4 2s-4-.5-4-2z',
+  relogio: 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 8v4l3 2', caminhao: 'M3 7h11v9H3zM14 10h4l3 3v3h-7M7 19a2 2 0 1 0 0-.1M17 19a2 2 0 1 0 0-.1',
+  menu: 'M4 7h16M4 12h16M4 17h16', voltar: 'M15 6l-6 6 6 6', copiar: 'M8 8h11v11H8zM5 16V5h11',
+};
+const Icon = ({ n, s = 20, w = 1.8, cls }) => html`<svg class=${cx('ic', cls)} width=${s} height=${s} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=${w} stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d=${IC[n]} /></svg>`;
+
+/* ---------------- logo (releitura do logo atual: cão e gato de chef) ---------------- */
+function Logo({ size = 120, simples = false, cls }) {
+  const B = 'var(--bordo)', K = 'var(--creme-claro)';
+  return html`<svg class=${cx('logo', cls)} width=${size} height=${size} viewBox="0 0 240 240" role="img" aria-label="Logo DelliPet Cozinha Animal">
+    <circle cx="120" cy="120" r="118" fill="var(--oliva)" />
+    <circle cx="120" cy="120" r="107" fill="none" stroke=${B} stroke-width="1.6" stroke-dasharray="2 5" stroke-linecap="round" opacity=".55" />
+    <g stroke=${B} stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+      <!-- cão -->
+      <path d="M72 84c-13 2-17 21-11 35 4 6 11 3 11-5z" fill=${B} />
+      <path d="M122 84c13 2 17 21 11 35-4 6-11 3-11-5z" fill=${B} />
+      <path d="M72 95c0-16 11-25 25-25s25 9 25 25v14c0 16-11 26-25 26s-25-10-25-26z" fill=${K} />
+      <ellipse cx="97" cy="117" rx="14" ry="10.5" fill="#FFF7E6" />
+      <circle cx="87" cy="101" r="3.4" fill=${B} stroke="none" /><circle cx="107" cy="101" r="3.4" fill=${B} stroke="none" />
+      <path d="M91 112q6-4 12 0q-3 5.5-6 5.5t-6-5.5z" fill=${B} />
+      <path d="M97 118v3.5M91 122.5q6 5 12 0" fill="none" />
+      <path d="M78 58c-9-1-11-15-1-19 2-11 17-12 21-5 6-9 21-5 19 7 9 4 6 17-3 17z" fill="#FFFDF6" />
+      <rect x="78" y="56" width="38" height="13" rx="3.5" fill="#FFFDF6" />
+      <path d="M90 47v7M104 46v8" fill="none" opacity=".5" />
+      <!-- gato -->
+      <path d="M134 96l-3-25 17 13z" fill=${K} /><path d="M176 96l3-25-17 13z" fill=${K} />
+      <path d="M131 106c0-16 11-24 24-24s24 8 24 24-11 26-24 26-24-10-24-26z" fill=${K} />
+      <g transform="rotate(9 156 66)">
+        <path d="M141 68c-8-1-9-13-1-16 2-9 14-10 17-4 5-7 17-4 15 6 8 3 5 14-2 14z" fill="#FFFDF6" />
+        <rect x="141" y="64" width="31" height="11" rx="3" fill="#FFFDF6" />
+      </g>
+      <ellipse cx="146" cy="105" rx="2.6" ry="3.8" fill=${B} stroke="none" /><ellipse cx="164" cy="105" rx="2.6" ry="3.8" fill=${B} stroke="none" />
+      <path d="M152 113h6l-3 3.4z" fill=${B} stroke-width="2.4" />
+      <path d="M155 116.5q-3 4-6.5 2.6M155 116.5q3 4 6.5 2.6" fill="none" stroke-width="2.6" />
+      <path d="M142 114l-15-3M142 118l-14 2M168 114l15-3M168 118l14 2" fill="none" stroke-width="2" />
+    </g>
+    ${!simples && html`
+      <text x="120" y="178" text-anchor="middle" font-family="'Leckerli One', cursive" font-size="44" fill=${B}>${C.marca.nomeLogo}</text>
+      <text x="120" y="196" text-anchor="middle" font-family="Figtree, sans-serif" font-weight="800" font-size="11.5" letter-spacing="3.2" fill=${B}>${C.marca.assinatura.toUpperCase()}</text>`}
+  </svg>`;
+}
+
+/* ---------------- ilustração do saquinho a vácuo (gerada do cadastro) ---------------- */
+function hashStr(t) { let h = 2166136261; for (const ch of t) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+function BagArt({ p, w = 150, label = true }) {
+  const seed = hashStr(p.id + p.nome); let x = seed;
+  const r = () => ((x = Math.imul(x ^ (x >>> 15), 2246822507) >>> 0) % 10000) / 10000;
+  const tons = p.tons && p.tons.length ? p.tons : ['#E9D3A6', '#D9A35F'];
+  const pet = p.linha === 'petiscos';
+  const blobs = Array.from({ length: pet ? 16 : 30 }, (_, i) => {
+    const cxv = 22 + r() * 96, cyv = 34 + r() * 120, rr = pet ? 9 + r() * 6 : 3.5 + r() * 9;
+    return html`<ellipse cx=${cxv} cy=${cyv} rx=${rr} ry=${rr * (0.6 + r() * 0.5)} transform=${`rotate(${r() * 180} ${cxv} ${cyv})`} fill=${tons[(i % (tons.length - 1)) + 1]} opacity=${0.85 + r() * 0.15} />`;
+  });
+  const words = p.nome.replace('Ceia Pet · ', '').split(' ');
+  const l1 = [], l2 = []; words.forEach(wd => ((l1.join(' ').length + wd.length < 13 && !l2.length) ? l1 : l2).push(wd));
+  const id = 'b' + seed;
+  return html`<svg class="bag" width=${w} viewBox="0 0 140 180" aria-hidden="true">
+    <defs><clipPath id=${id}><path d="M14 22h112l-3 140q0 8-9 9H26q-9-1-9-9z" /></clipPath>
+      <linearGradient id=${id + 'g'} x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55" /><stop offset=".25" stop-color="#fff" stop-opacity="0" /><stop offset=".8" stop-color="#fff" stop-opacity="0" /><stop offset="1" stop-color="#fff" stop-opacity=".35" /></linearGradient></defs>
+    <ellipse cx="70" cy="172" rx="52" ry="6" fill="rgba(60,20,20,.16)" />
+    <g clip-path=${`url(#${id})`}>
+      <rect x="0" y="0" width="140" height="180" fill=${tons[0]} />
+      ${blobs}
+      <path d="M10 60q30 10 60-2t60 4M10 120q35-12 62 0t58-4" stroke="rgba(255,255,255,.35)" stroke-width="2.5" fill="none" />
+      <rect x="0" y="0" width="140" height="180" fill=${`url(#${id + 'g'})`} />
+    </g>
+    <path d="M14 22h112l-3 140q0 8-9 9H26q-9-1-9-9z" fill="none" stroke="rgba(78,24,25,.35)" stroke-width="1.5" />
+    <path d="M10 10h120v14H10z" fill="rgba(255,255,255,.75)" stroke="rgba(78,24,25,.3)" stroke-width="1.2" />
+    <path d="M14 13v8M20 13v8M26 13v8M32 13v8M38 13v8M44 13v8M50 13v8M56 13v8M62 13v8M68 13v8M74 13v8M80 13v8M86 13v8M92 13v8M98 13v8M104 13v8M110 13v8M116 13v8M122 13v8" stroke="rgba(78,24,25,.18)" stroke-width="1" />
+    ${label && html`<g transform="rotate(-2 70 96)">
+      <rect x="27" y="70" width="86" height="54" rx="6" fill="#FFFDF7" stroke="rgba(78,24,25,.15)" />
+      <circle cx="40" cy="83" r="7" fill="var(--oliva)" />
+      <text x="50" y="86.5" font-family="'Leckerli One',cursive" font-size="9" fill="var(--bordo)">${C.marca.nomeLogo}</text>
+      <text x="35" y="102" font-family="'Shantell Sans',sans-serif" font-weight="700" font-size="9.2" fill="var(--bordo)">${l1.join(' ')}</text>
+      <text x="35" y="113" font-family="'Shantell Sans',sans-serif" font-weight="700" font-size="9.2" fill="var(--bordo)">${l2.join(' ')}</text>
+      <text x="106" y="86" text-anchor="end" font-family="Figtree,sans-serif" font-weight="700" font-size="6.5" fill="var(--musgo)">${pesoTxt(p).toUpperCase()}</text>
+    </g>`}
+  </svg>`;
+}
+
+/* ---------------- gráficos (SVG à mão, com hover) ---------------- */
+function AreaChart({ pontos, altura = 180, fmt = brl0, cor = 'var(--musgo)', rotulo }) {
+  const [hi, setHi] = useState(null); const ref = useRef();
+  const W = 640, H = altura, pl = 46, pr = 12, pt = 14, pb = 26;
+  const max = Math.max(...pontos.map(p => p.y)) * 1.12 || 1;
+  const step = Math.pow(10, Math.floor(Math.log10(max))); const tick = max / step > 5 ? step * 2 : max / step > 2 ? step : step / 2;
+  const ticks = []; for (let v = 0; v <= max; v += tick) ticks.push(v);
+  const X = i => pl + (i * (W - pl - pr)) / Math.max(pontos.length - 1, 1), Y = v => H - pb - (v / max) * (H - pt - pb);
+  const linha = pontos.map((p, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)} ${Y(p.y).toFixed(1)}`).join('');
+  const area = linha + `L${X(pontos.length - 1)} ${H - pb}L${X(0)} ${H - pb}Z`;
+  const mover = e => { const b = ref.current.getBoundingClientRect(); const xv = ((e.clientX - b.left) / b.width) * W; const i = Math.round(((xv - pl) / (W - pl - pr)) * (pontos.length - 1)); setHi(Math.max(0, Math.min(pontos.length - 1, i))); };
+  const ult = pontos.length - 1;
+  return html`<div class="chart" onMouseLeave=${() => setHi(null)}>
+    <svg ref=${ref} viewBox=${`0 0 ${W} ${H}`} preserveAspectRatio="none" onMouseMove=${mover} role="img" aria-label=${rotulo || 'gráfico'}>
+      ${ticks.map(v => html`<line x1=${pl} x2=${W - pr} y1=${Y(v)} y2=${Y(v)} class="grid" /><text x=${pl - 8} y=${Y(v) + 4} text-anchor="end" class="axis">${v >= 1000 ? num(v / 1000, 1) + ' mil' : Math.round(v)}</text>`)}
+      ${pontos.map((p, i) => (i % Math.ceil(pontos.length / 7) === 0 || i === ult) && html`<text x=${X(i)} y=${H - 6} text-anchor="middle" class="axis">${p.x}</text>`)}
+      <path d=${area} fill=${cor} opacity=".12" />
+      <path d=${linha} fill="none" stroke=${cor} stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
+      <circle cx=${X(ult)} cy=${Y(pontos[ult].y)} r="4" fill=${cor} stroke="var(--surface)" stroke-width="2" />
+      ${hi != null && html`<line x1=${X(hi)} x2=${X(hi)} y1=${pt} y2=${H - pb} class="cross" /><circle cx=${X(hi)} cy=${Y(pontos[hi].y)} r="5" fill=${cor} stroke="var(--surface)" stroke-width="2" />`}
+    </svg>
+    ${hi != null && html`<div class="tip" style=${`left:${(X(hi) / W) * 100}%`}><b>${fmt(pontos[hi].y)}</b><span>${pontos[hi].tip || pontos[hi].x}</span></div>`}
+  </div>`;
+}
+
+function StackBars({ grupos, series, cores, altura = 190, fmt = brl0 }) {
+  const [hi, setHi] = useState(null);
+  const W = 640, H = altura, pl = 46, pr = 8, pt = 10, pb = 26;
+  const tot = g => series.reduce((t, s) => t + (g.v[s] || 0), 0);
+  const max = Math.max(...grupos.map(tot)) * 1.1 || 1;
+  const step = Math.pow(10, Math.floor(Math.log10(max))); const tick = max / step > 5 ? step * 2 : max / step > 2 ? step : step / 2;
+  const ticks = []; for (let v = 0; v <= max; v += tick) ticks.push(v);
+  const bw = ((W - pl - pr) / grupos.length) * 0.62; const X = i => pl + ((i + 0.5) * (W - pl - pr)) / grupos.length;
+  const Y = v => H - pb - (v / max) * (H - pt - pb);
+  return html`<div class="chart">
+    <div class="legend">${series.map(s => html`<span><i style=${`background:${cores[s]}`}></i>${s}</span>`)}</div>
+    <svg viewBox=${`0 0 ${W} ${H}`} role="img" aria-label="vendas por canal" onMouseLeave=${() => setHi(null)}>
+      ${ticks.map(v => html`<line x1=${pl} x2=${W - pr} y1=${Y(v)} y2=${Y(v)} class="grid" /><text x=${pl - 8} y=${Y(v) + 4} text-anchor="end" class="axis">${v >= 1000 ? num(v / 1000, 1) + ' mil' : Math.round(v)}</text>`)}
+      ${grupos.map((g, i) => { let acc = 0; return html`<g onMouseEnter=${() => setHi(i)}>
+        <rect x=${X(i) - bw / 2 - 6} y=${pt} width=${bw + 12} height=${H - pt - pb} fill="transparent" />
+        ${series.map((s, k) => { const v = g.v[s] || 0; if (!v) return null; const y0 = Y(acc), y1 = Y(acc + v); acc += v; const topo = series.slice(k + 1).every(z => !(g.v[z] > 0));
+          return html`<path d=${topo ? `M${X(i) - bw / 2} ${y0 - 1}V${y1 + 4}q0-4 4-4h${bw - 8}q4 0 4 4V${y0 - 1}z` : `M${X(i) - bw / 2} ${y0 - 1}V${y1 + 1}h${bw}V${y0 - 1}z`} fill=${cores[s]} opacity=${hi == null || hi === i ? 1 : 0.45} />`; })}
+        <text x=${X(i)} y=${H - 7} text-anchor="middle" class="axis">${g.x}</text></g>`; })}
+    </svg>
+    ${hi != null && html`<div class="tip" style=${`left:${(X(hi) / W) * 100}%;top:20px`}><b>${grupos[hi].tip || grupos[hi].x}: ${fmt(tot(grupos[hi]))}</b>${series.filter(s => grupos[hi].v[s]).map(s => html`<span><i style=${`background:${cores[s]}`}></i>${s} ${fmt(grupos[hi].v[s])}</span>`)}</div>`}
+  </div>`;
+}
+
+function Spark({ v, cor = 'var(--musgo)', w = 90, h = 28 }) {
+  const min = Math.min(...v), max = Math.max(...v), rg = max - min || 1;
+  const pts = v.map((y, i) => [(i * (w - 6)) / (v.length - 1) + 3, h - 4 - ((y - min) / rg) * (h - 8)]);
+  return html`<svg class="spark" width=${w} height=${h} viewBox=${`0 0 ${w} ${h}`} aria-hidden="true"><path d=${pts.map((p, i) => (i ? 'L' : 'M') + p.join(' ')).join('')} fill="none" stroke=${cor} stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx=${pts[pts.length - 1][0]} cy=${pts[pts.length - 1][1]} r="3" fill=${cor} /></svg>`;
+}
+
+function HBars({ itens, fmt = v => v, cor = 'var(--musgo)' }) {
+  const max = Math.max(...itens.map(i => i.v)) || 1;
+  return html`<ul class="hbars">${itens.map(i => html`<li title=${`${i.nome}: ${fmt(i.v)}`}><span class="hb-n">${i.nome}</span><span class="hb-t"><span class="hb-b" style=${`width:${(i.v / max) * 100}%;background:${i.cor || cor}`}></span></span><span class="hb-v">${fmt(i.v)}</span></li>`)}</ul>`;
+}
+
+/* ---------------- toasts e modais ---------------- */
+function Toasts({ lado }) {
+  useStore();
+  const ts = Store.toasts.filter(t => t.lado === 'todos' || t.lado === lado);
+  return html`<div class="toasts" role="status" aria-live="polite">${ts.map(t => html`<div class=${'toast t-' + t.tom}><${Icon} n=${t.tom === 'erro' ? 'x' : t.tom === 'pedido' ? 'sacola' : 'check'} s=${18} />${t.texto}</div>`)}</div>`;
+}
+function Gaveta({ aberto, fechar, titulo, children, cls, largura }) {
+  useEffect(() => { const k = e => e.key === 'Escape' && fechar(); if (aberto) window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [aberto]);
+  if (!aberto) return null;
+  return html`<div class=${cx('gaveta-fundo', cls)} onClick=${e => e.target === e.currentTarget && fechar()}>
+    <aside class="gaveta" style=${largura ? `max-width:${largura}` : ''} role="dialog" aria-label=${titulo}>
+      <header class="gaveta-top"><h3>${titulo}</h3><button class="icon-btn" onClick=${fechar} aria-label="Fechar"><${Icon} n="x" /></button></header>
+      <div class="gaveta-corpo">${children}</div>
+    </aside></div>`;
+}
+const Switch = ({ on, onChange, label, id }) => html`<button id=${id} role="switch" aria-checked=${on ? 'true' : 'false'} class=${cx('switch', on && 'on')} onClick=${e => { e.stopPropagation(); onChange(!on); }} aria-label=${label}><span></span></button>`;
+/* =====================================================================
+   SITE PÚBLICO — tudo que aparece aqui vem do cadastro da gestão.
+   Produto só aparece se estiver ATIVO e com ESTOQUE disponível.
+   ===================================================================== */
+const NUTRI = { caes: [['Proteína', '11%'], ['Gordura', '4%'], ['Fibra', '1,2%'], ['Umidade', '72%']], gatos: [['Proteína', '13%'], ['Gordura', '5%'], ['Fibra', '0,8%'], ['Umidade', '74%']], petiscos: [['Proteína', '9%'], ['Gordura', '6%'], ['Fibra', '3%'], ['Umidade', '12%']], especiais: [['Proteína', '4%'], ['Gordura', '1%'], ['Fibra', '0%'], ['Umidade', '94%']] };
+
+function irPara(id) { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }
+
+/* dados estruturados para Google e assistentes de IA, sempre do estoque real */
+function useJsonLd(s) {
+  useEffect(() => {
+    const m = C.marca; const vit = R.vitrine(s);
+    const data = [{
+      '@context': 'https://schema.org', '@type': 'PetStore', name: m.nome, alternateName: `${m.nomeLogo} ${m.assinatura}`,
+      description: 'Fábrica de alimentação natural para cães e gatos em Niterói (RJ). Refeições congeladas e petiscos sem corantes nem conservantes.',
+      url: 'https://' + m.dominio, telephone: '+55 ' + m.whatsapp, foundingDate: String(m.desde),
+      address: { '@type': 'PostalAddress', streetAddress: 'Rua Madre Mary Marcelline, 95', addressLocality: 'Niterói', addressRegion: 'RJ', postalCode: m.cep, addressCountry: 'BR' },
+      areaServed: m.area, aggregateRating: { '@type': 'AggregateRating', ratingValue: m.notaGoogle, reviewCount: m.avaliacoesGoogle },
+      hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Cardápio', itemListElement: vit.map(p => ({ '@type': 'Offer', availability: 'https://schema.org/InStock', price: p.preco.toFixed(2), priceCurrency: 'BRL', itemOffered: { '@type': 'Product', name: p.nome, description: p.descricao, weight: pesoTxt(p), category: C.linhas.find(l => l.id === p.linha).nome, brand: m.nome } })) },
+    }, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
+    let el = document.getElementById('jsonld');
+    if (!el) { el = document.createElement('script'); el.type = 'application/ld+json'; el.id = 'jsonld'; document.head.appendChild(el); }
+    el.textContent = JSON.stringify(data);
+  }, [s.produtos.map(p => p.id + p.ativo + p.estoque + p.preco + p.nome).join()]);
+}
+
+const FAQ = [
+  ['Como descongelo a comida?', 'Passe o pacote do freezer para a geladeira na noite anterior. Em cerca de 12 horas está pronto para servir. Pode amornar em banho-maria, nunca no micro-ondas dentro do saco.'],
+  ['Quanto tempo dura no freezer?', 'As refeições duram até 90 dias congeladas e 3 dias na geladeira depois de descongeladas. Cada pacote vem com lote e validade no rótulo.'],
+  ['Como faço a troca da ração para a comida natural?', 'Aos poucos, em 7 dias: comece com 25% de comida natural e aumente a cada dois dias até chegar a 100%. A calculadora acima mostra a porção do seu pet.'],
+  ['Vocês entregam onde?', `Entregamos congelado em ${C.marca.area.slice(0, -1).join(', ')} e ${C.marca.area.slice(-1)}. O dia de entrega aparece na hora de finalizar o pedido.`],
+  ['Fazem dieta personalizada?', 'Sim. Para pets com alergia ou restrição, a gente monta a dieta a partir da indicação do veterinário. Chame no WhatsApp para começar.'],
+  ['Quais as formas de pagamento?', 'Pix, com confirmação automática. O pedido entra na cozinha assim que o pagamento cai.'],
+];
+
+function Site({ compacto }) {
+  const s = useStore();
+  const [sacola, setSacola] = useState([]);
+  const [assina, setAssina] = useState(false);
+  const [aberta, setAberta] = useState(false);
+  const [ver, setVer] = useState(null);
+  // se o produto sair do site (inativo ou sem estoque), sai da sacola também
+  useEffect(() => { setSacola(sc => sc.map(i => { const p = R.prod(s, i.produtoId); return p && R.noSite(p) ? { ...i, qtd: Math.min(i.qtd, p.estoque) } : null; }).filter(Boolean)); }, [s.produtos.map(p => p.ativo + ':' + p.estoque).join()]);
+  const add = (pid, q = 1) => setSacola(sc => { const p = R.prod(s, pid); const ex = sc.find(i => i.produtoId === pid); const n = Math.min((ex ? ex.qtd : 0) + q, p.estoque); return ex ? sc.map(i => i.produtoId === pid ? { ...i, qtd: n } : i).filter(i => i.qtd > 0) : n > 0 ? [...sc, { produtoId: pid, qtd: n }] : sc; });
+  const qtdTotal = sacola.reduce((t, i) => t + i.qtd, 0);
+  return html`<div class=${cx('site', compacto && 'site-compacto')} id="site-topo">
+    <div class="demo-faixa">Protótipo de demonstração · produtos, preços e números são ilustrativos</div>
+    <${SiteTopo} qtd=${qtdTotal} abrir=${() => setAberta(true)} />
+    <${Hero} s=${s} />
+    <${Faixa} s=${s} />
+    <${Cardapio} s=${s} sacola=${sacola} add=${add} ver=${setVer} />
+    <${Calculadora} s=${s} add=${add} abrir=${() => setAberta(true)} setAssina=${setAssina} />
+    <${ComoFunciona} />
+    <${Historia} />
+    <${Revenda} />
+    <${Perguntas} />
+    <${Rodape} />
+    <${ProdutoDetalhe} p=${ver && R.prod(s, ver)} fechar=${() => setVer(null)} add=${add} />
+    <${Sacola} aberta=${aberta} fechar=${() => setAberta(false)} sacola=${sacola} add=${add} limpar=${() => setSacola([])} assina=${assina} setAssina=${setAssina} />
+    ${qtdTotal > 0 && !aberta && html`<button class="sacola-flutua" onClick=${() => setAberta(true)}><${Icon} n="sacola" /> Ver sacola <b>${qtdTotal}</b></button>`}
+  </div>`;
+}
+
+function SiteTopo({ qtd, abrir }) {
+  const [menu, setMenu] = useState(false);
+  const links = [['cardapio', 'Cardápio'], ['calculadora', 'Calcular porção'], ['como', 'Como funciona'], ['historia', 'Nossa história'], ['revenda', 'Para pet shops']];
+  return html`<header class="s-topo">
+    <div class="s-topo-in">
+      <a class="s-marca" href="#site" onClick=${e => { e.preventDefault(); irPara('site-topo'); }}><${Logo} size=${52} /><span><b>${C.marca.nomeLogo}</b><small>${C.marca.assinatura}</small></span></a>
+      <nav class=${cx('s-nav', menu && 'aberto')}>${links.map(([id, t]) => html`<button onClick=${() => { setMenu(false); irPara(id); }}>${t}</button>`)}</nav>
+      <div class="s-acoes">
+        <button class="s-sacola" onClick=${abrir} aria-label=${`Sacola, ${qtd} itens`}><${Icon} n="sacola" s=${22} />${qtd > 0 && html`<b>${qtd}</b>`}</button>
+        <button class="s-menu" onClick=${() => setMenu(!menu)} aria-label="Menu"><${Icon} n=${menu ? 'x' : 'menu'} s=${22} /></button>
+      </div>
+    </div>
+  </header>`;
+}
+
+function Hero({ s }) {
+  const vit = R.vitrine(s).sort((a, b) => (b.destaque ? 1 : 0) - (a.destaque ? 1 : 0) || b.estoque - a.estoque).slice(0, 6);
+  const hoje = new Date().toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
+  return html`<section class="s-hero">
+    <div class="s-wrap hero-grid">
+      <div class="hero-texto">
+        <p class="kicker">Cozinha natural para cães e gatos · ${C.marca.cidade} desde ${C.marca.desde}</p>
+        <h1 class="hero-h1"><span>Comida de panela</span> <span>pra quem é</span> <span class="sub-risco">da família<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C 60 4, 110 22, 160 12 S 260 6, 296 14" /></svg></span></h1>
+        <p class="hero-lead">Refeições naturais e petiscos feitos na nossa cozinha, com cardápio elaborado por veterinário. Sem corantes, sem conservantes. Chega congelado na sua porta em todo o RJ.</p>
+        <div class="hero-ctas">
+          <button class="btn btn-bordo btn-g" onClick=${() => irPara('cardapio')}>Ver o cardápio</button>
+          <button class="btn btn-linha btn-g" onClick=${() => irPara('calculadora')}>Quanto meu pet come?</button>
+        </div>
+        <p class="hero-prova"><span class="estrelas" aria-hidden="true">★★★★★</span> ${num(C.marca.notaGoogle)} no Google · “comida linda, cheirosa e gostosa”</p>
+      </div>
+      <div class="comanda-wrap">
+        <div class="carimbo" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0" /></defs><circle cx="60" cy="60" r="56" /><text><textPath href="#circ">100% NATURAL · SEM CONSERVANTES · </textPath></text><text x="60" y="68" text-anchor="middle" class="c-mid">RJ</text></svg></div>
+        <div class="comanda" aria-label="Produtos disponíveis hoje">
+          <div class="comanda-top"><b>Saindo da cozinha</b><span>${hoje}</span></div>
+          <ul>${vit.map(p => html`<li key=${p.id}><span class="c-nome">${p.nome}</span><span class="c-pont"></span><span class="c-preco">${brl(p.preco)}</span><small class=${p.estoque <= 8 ? 'pouco' : ''}>${p.estoque <= 8 ? `só ${p.estoque} no freezer` : `${pesoTxt(p)} · ${p.estoque} prontos`}</small></li>`)}</ul>
+          <div class="comanda-pe"><span class="ao-vivo"></span> Estoque atualizado pela cozinha agora</div>
+        </div>
+      </div>
+    </div>
+  </section>`;
+}
+
+function Faixa({ s }) {
+  const nomes = [...new Set(R.vitrine(s).flatMap(p => p.ingredientes.split(',').map(t => t.trim())))];
+  const row = html`${nomes.map(n => html`<span>${n}</span><i aria-hidden="true">✶</i>`)}`;
+  return html`<div class="faixa" aria-label=${'Ingredientes da semana: ' + nomes.join(', ')}><div class="faixa-in"><b>Na panela esta semana</b>${row}${row}</div></div>`;
+}
+
+function Cardapio({ s, sacola, add, ver }) {
+  const [f, setF] = useState('todos');
+  const vit = R.vitrine(s);
+  const lista = vit.filter(p => f === 'todos' || p.linha === f);
+  const linhas = C.linhas.filter(l => vit.some(p => p.linha === l.id));
+  return html`<section class="s-sec cardapio" id="cardapio">
+    <div class="s-wrap">
+      <div class="sec-cab"><h2 class="titulo-mao">O cardápio</h2><p>Tudo o que está aqui tem no freezer agora. Acabou, sai do cardápio até a próxima fornada.</p></div>
+      <div class="filtros" role="tablist">${[{ id: 'todos', nome: 'Tudo' }, ...linhas].map(l => html`<button role="tab" aria-selected=${f === l.id} class=${cx('fita', f === l.id && 'on')} onClick=${() => setF(l.id)}>${l.nome}</button>`)}</div>
+      <div class="cards">${lista.map((p, i) => { const q = (sacola.find(x => x.produtoId === p.id) || {}).qtd || 0;
+        return html`<article class=${cx('card', 'l-' + p.linha)} key=${p.id} style=${`--tom:${p.tons[0]};--i:${i}`}>
+          <button class="card-arte" onClick=${() => ver(p.id)} aria-label=${'Ver detalhes de ' + p.nome}><span class="prato"></span><${BagArt} p=${p} w=${150} />${p.estoque <= 8 && html`<span class="ultimos">últimos ${p.estoque}!</span>`}</button>
+          <div class="card-txt">
+            <p class="card-linha">${C.linhas.find(l => l.id === p.linha).nome}</p>
+            <h3><button onClick=${() => ver(p.id)}>${p.nome}</button></h3>
+            <p class="card-bene">${p.beneficio}</p>
+            <p class="card-ing"><b>Leva:</b> ${p.ingredientes}</p>
+          </div>
+          <div class="card-pe">
+            <div class="card-preco"><b>${brl(p.preco)}</b><span>${pesoTxt(p)}</span></div>
+            ${q === 0 ? html`<button class="btn-add" onClick=${() => add(p.id)} aria-label=${'Adicionar ' + p.nome}><${Icon} n="mais" s=${20} w=${2.4} /></button>`
+              : html`<div class="stepper"><button onClick=${() => add(p.id, -1)} aria-label="Tirar um"><${Icon} n="menos" s=${16} w=${2.4} /></button><b>${q}</b><button onClick=${() => add(p.id)} disabled=${q >= p.estoque} aria-label="Pôr mais um"><${Icon} n="mais" s=${16} w=${2.4} /></button></div>`}
+          </div>
+        </article>`; })}
+      </div>
+      ${!lista.length && html`<p class="vazio">Nada nesta linha hoje. A próxima fornada sai em breve.</p>`}
+    </div>
+  </section>`;
+}
+
+function ProdutoDetalhe({ p, fechar, add }) {
+  if (!p) return null;
+  const disponivel = R.noSite(p);
+  return html`<${Gaveta} aberto=${true} fechar=${fechar} titulo=${p.nome} cls="site-gaveta">
+    ${!disponivel ? html`<p class="vazio">Este produto acabou de sair do cardápio. Volta na próxima fornada.</p>` : html`
+    <div class="pd-arte" style=${`--tom:${p.tons[0]}`}><${BagArt} p=${p} w=${200} /></div>
+    <p class="pd-bene">${p.beneficio}</p>
+    <p>${p.descricao}</p>
+    <h4>Ingredientes</h4><div class="chips">${p.ingredientes.split(',').map(t => html`<span class="chip">${t.trim()}</span>`)}</div>
+    <h4>Tabela nutricional <small>(exemplo)</small></h4>
+    <dl class="nutri">${NUTRI[p.linha].map(([k, v]) => html`<div><dt>${k}</dt><dd>${v}</dd></div>`)}</dl>
+    ${p.linha !== 'petiscos' && p.linha !== 'especiais' && html`<h4>Porção por dia</h4><dl class="nutri">${(p.linha === 'gatos' ? [3, 4, 5, 6] : [5, 10, 20, 30]).map(kg => html`<div><dt>${kg} kg</dt><dd>${porcaoDia({ especie: p.linha === 'gatos' ? 'gato' : 'cão', peso: kg, idade: 4 })} g</dd></div>`)}</dl>`}
+    <div class="pd-pe"><div class="card-preco"><b>${brl(p.preco)}</b><span>${pesoTxt(p)} · ${p.estoque} prontos</span></div><button class="btn btn-bordo" onClick=${() => { add(p.id); fechar(); }}>Pôr na sacola</button></div>`}
+  <//>`;
+}
+
+function PetSilhueta({ especie, peso }) {
+  const esc = especie === 'gato' ? 0.7 + (peso / 10) * 0.3 : 0.45 + Math.min(peso, 45) / 45 * 0.55;
+  return html`<svg class="pet-silh" viewBox="0 0 200 160" aria-hidden="true"><g style=${`transform:scale(${esc});transform-origin:100px 150px`}>
+    ${especie === 'gato'
+      ? html`<path d="M62 148c-6-28 2-58 24-72l-4-30 18 18c8-2 16-2 24 0l18-18-4 30c22 14 30 44 24 72zM150 140c22 0 34-16 30-40" />`
+      : html`<path d="M40 148v-38c0-14 8-26 22-30l46-4 14-24c4-8 14-10 22-6l14 4 14 12-6 10-14 2-6 18c10 8 12 20 10 32l-2 24h-14l-2-22-50 4-8 18zM40 104c-14-4-22-14-22-26" />`}
+  </g></svg>`;
+}
+
+function Calculadora({ s, add, abrir, setAssina }) {
+  const [pet, setPet] = useState({ nome: 'Paçoca', especie: 'cão', peso: 12, idade: 3, atividade: 'normal' });
+  const set = (k, v) => setPet(x => ({ ...x, [k]: v, ...(k === 'especie' ? { peso: v === 'gato' ? 4 : 12 } : {}) }));
+  const g = porcaoDia(pet);
+  const opcoes = R.vitrine(s).filter(p => p.linha === (pet.especie === 'gato' ? 'gatos' : 'caes'));
+  const [escolha, setEscolha] = useState(null);
+  const p = opcoes.find(x => x.id === escolha) || opcoes.find(x => x.destaque) || opcoes[0];
+  const pacSemana = p ? Math.ceil((g * 7) / p.peso) : 0;
+  const nome = pet.nome.trim() || (pet.especie === 'gato' ? 'Seu gato' : 'Seu cão');
+  return html`<section class="s-sec calc" id="calculadora">
+    <div class="s-wrap calc-grid">
+      <div class="calc-form">
+        <h2 class="titulo-mao">Quanto meu pet come?</h2>
+        <p class="calc-intro">Diga quem é o seu peludo e a gente monta a semana dele.</p>
+        <label class="campo"><span>Nome do pet</span><input id="calc-nome" value=${pet.nome} onInput=${e => set('nome', e.target.value)} maxlength="20" /></label>
+        <div class="campo"><span>É um</span><div class="seg">${['cão', 'gato'].map(e => html`<button class=${pet.especie === e ? 'on' : ''} onClick=${() => set('especie', e)}>${e}</button>`)}</div></div>
+        <label class="campo"><span>Peso <b>${num(pet.peso)} kg</b></span><input id="calc-peso" type="range" min="1" max=${pet.especie === 'gato' ? 10 : 45} step="0.5" value=${pet.peso} onInput=${e => set('peso', +e.target.value)} /></label>
+        <div class="campo"><span>Idade</span><div class="seg">${[[0.5, 'filhote'], [3, 'adulto'], [9, 'idoso']].map(([v, t]) => html`<button class=${(pet.idade < 1 ? 0.5 : pet.idade >= 8 ? 9 : 3) === v ? 'on' : ''} onClick=${() => set('idade', v)}>${t}</button>`)}</div></div>
+        <div class="campo"><span>Energia</span><div class="seg">${[['baixa', 'sossegado'], ['normal', 'normal'], ['alta', 'elétrico']].map(([v, t]) => html`<button class=${pet.atividade === v ? 'on' : ''} onClick=${() => set('atividade', v)}>${t}</button>`)}</div></div>
+      </div>
+      <div class="calc-res">
+        <${PetSilhueta} especie=${pet.especie} peso=${pet.peso} />
+        <div class="ficha">
+          <p class="ficha-n">${nome} come</p>
+          <p class="ficha-g"><b>${g}</b> g por dia</p>
+          <p class="ficha-d">dividido em 2 refeições de ${g / 2} g</p>
+          ${p ? html`
+            <div class="ficha-sel"><span>Prato da semana</span><select id="calc-prato" value=${p.id} onChange=${e => setEscolha(e.target.value)}>${opcoes.map(o => html`<option value=${o.id}>${o.nome}</option>`)}</select></div>
+            <ul class="ficha-l"><li><span>Pacotes por semana</span><b>${pacSemana} de ${pesoTxt(p)}</b></li><li><span>Custo por dia</span><b>${brl((g / p.peso) * p.preco)}</b></li><li><span>Semana avulsa</span><b>${brl(pacSemana * p.preco)}</b></li><li class="assin"><span>Semana na assinatura <em>−10%</em></span><b>${brl(pacSemana * p.preco * 0.9)}</b></li></ul>
+            <div class="ficha-ctas"><button class="btn btn-bordo" onClick=${() => { setAssina(true); add(p.id, Math.min(pacSemana, p.estoque)); abrir(); }}>Assinar a semana d${pet.especie === 'gato' ? 'o' : 'o'} ${nome}</button><button class="btn btn-linha" onClick=${() => { add(p.id, Math.min(pacSemana, p.estoque)); abrir(); }}>Comprar só esta semana</button></div>
+            ${pacSemana > p.estoque && html`<p class="ficha-aviso">Temos ${p.estoque} pacotes prontos. O resto sai na próxima fornada.</p>`}`
+          : html`<p class="ficha-aviso">As refeições ${pet.especie === 'gato' ? 'para gatos' : 'para cães'} estão em produção. Volte amanhã ou chame no WhatsApp.</p>`}
+          <p class="ficha-nota">Cálculo de referência (2 a 4% do peso por dia). Para dietas especiais, siga o veterinário.</p>
+        </div>
+      </div>
+    </div>
+  </section>`;
+}
+
+function ComoFunciona() {
+  const passos = [['Escolha', 'Monte a sacola pelo cardápio ou pela calculadora de porção.'], ['Pague no Pix', 'A confirmação é na hora e o pedido vai direto para a cozinha.'], ['Receba congelado', 'Entregamos no dia marcado, em embalagem a vácuo com lote e validade.'], ['Repita sem pensar', 'Na assinatura, a comida chega antes de acabar. Pausa quando quiser.']];
+  return html`<section class="s-sec como" id="como"><div class="s-wrap">
+    <div class="sec-cab"><h2 class="titulo-mao">Como funciona</h2></div>
+    <ol class="passos">${passos.map(([t, d], i) => html`<li><span class="passo-n">${i + 1}</span><h3>${t}</h3><p>${d}</p></li>`)}</ol>
+  </div></section>`;
+}
+
+function Historia() {
+  return html`<section class="s-sec historia" id="historia"><div class="s-wrap hist-grid">
+    <div class="hist-arte" aria-hidden="true"><${Logo} size=${260} /></div>
+    <div>
+      <h2 class="titulo-mao">Nasceu de um susto</h2>
+      <p class="hist-cit">O cachorro da fundadora ficou doente e ela não encontrou em ${C.marca.cidade} quem fizesse comida natural com cuidado de cozinha. Então ela montou a cozinha.</p>
+      <p>A ${C.marca.nome} começou em ${C.marca.desde}, com uma cozinha industrial só para alimentação animal. O cardápio é elaborado por médico veterinário e preparado com técnica de cozinha. Cada fornada sai com lote, validade e o mesmo padrão de sempre.</p>
+      <ul class="selos">${['100% natural', 'Sem corantes nem conservantes', 'Cardápio de veterinário', 'Marca registrada no INPI'].map(t => html`<li>${t}</li>`)}</ul>
+    </div>
+  </div></section>`;
+}
+
+function Revenda() {
+  return html`<section class="s-sec revenda" id="revenda"><div class="s-wrap rev-in">
+    <div><h2 class="titulo-mao">Tem um pet shop?</h2><p>Revenda os petiscos e as refeições da ${C.marca.nome}. Você faz a reposição pelo portal, com preço de atacado, e a gente avisa antes de a prateleira esvaziar.</p></div>
+    <div class="rev-cta"><button class="btn btn-creme btn-g" onClick=${() => Store.toast('Pedido de cadastro de revenda enviado (simulado)', 'ok', 'site')}>Quero revender</button><span>ou WhatsApp ${C.marca.whatsapp}</span></div>
+  </div></section>`;
+}
+
+function Perguntas() {
+  return html`<section class="s-sec faq" id="perguntas"><div class="s-wrap faq-in">
+    <h2 class="titulo-mao">Perguntas da vizinhança</h2>
+    <div class="faq-l">${FAQ.map(([q, a]) => html`<details><summary>${q}</summary><p>${a}</p></details>`)}</div>
+  </div></section>`;
+}
+
+function Rodape() {
+  const m = C.marca;
+  return html`<footer class="s-rodape"><div class="s-wrap rod-grid">
+    <div class="rod-marca"><${Logo} size=${96} /><p>${m.slogan}.</p></div>
+    <div><h4>Fale com a gente</h4><p>WhatsApp <span class="sel">${m.whatsapp}</span><br />Instagram ${m.instagram}</p><p>${m.horario}</p></div>
+    <div><h4>Cozinha</h4><p>${m.endereco}<br />CEP ${m.cep}</p><p>Entregas: ${m.area.join(', ')}</p></div>
+    <div><h4>Empresa</h4><p>${m.razao}<br />CNPJ ${m.cnpj}</p><p>Marca ${m.nome} registrada no INPI.</p></div>
+  </div><p class="rod-fim">Protótipo de demonstração · produtos e preços ilustrativos</p></footer>`;
+}
+
+function Sacola({ aberta, fechar, sacola, add, limpar, assina, setAssina }) {
+  const s = useStore();
+  const [etapa, setEtapa] = useState('itens');
+  const [form, setForm] = useState({ nome: '', tel: '', bairro: '', entrega: '' });
+  const [feito, setFeito] = useState(null);
+  useEffect(() => { if (aberta && etapa === 'pronto' && sacola.length) setEtapa('itens'); }, [aberta]);
+  const itens = sacola.map(i => ({ ...i, p: R.prod(s, i.produtoId) })).filter(i => i.p);
+  const sub = itens.reduce((t, i) => t + i.qtd * i.p.preco, 0); const desc = assina ? sub * 0.1 : 0;
+  const dias = []; for (let k = 1; dias.length < 3; k++) { const d = new Date(); d.setDate(d.getDate() + k); if (d.getDay() !== 0) dias.push(d.toISOString()); }
+  const enviar = e => {
+    e.preventDefault();
+    if (!form.nome.trim() || form.tel.replace(/\D/g, '').length < 10) return setForm(f => ({ ...f, erro: 'Preencha o nome e um WhatsApp com DDD para a gente confirmar.' }));
+    const n = A.criarPedido({ cliente: { nome: form.nome.trim(), tel: form.tel, bairro: form.bairro, assinatura: assina }, canal: 'Site', itens: sacola, entrega: form.entrega || dias[0] });
+    setFeito({ n, total: sub - desc }); limpar(); setAssina(false); setEtapa('pronto');
+  };
+  return html`<${Gaveta} aberto=${aberta} fechar=${() => { fechar(); if (etapa === 'pronto') setEtapa('itens'); }} titulo=${etapa === 'pronto' ? 'Pedido recebido' : etapa === 'dados' ? 'Entrega e pagamento' : 'Sua sacola'} cls="site-gaveta">
+    ${etapa === 'pronto' && feito ? html`<div class="pronto">
+        <p class="pronto-n">Pedido #${feito.n}</p><p>Já chegou na cozinha. Pague ${brl(feito.total)} no Pix para confirmar.</p>
+        <div class="pix"><${PixFake} n=${feito.n} /><div><b>Pix copia e cola</b><span class="sel">${C.marca.pixExemplo}</span><small>QR code ilustrativo</small></div></div>
+        <p class="pronto-w">O resumo também vai para o seu WhatsApp.</p>
+        <button class="btn btn-bordo" onClick=${() => { fechar(); setEtapa('itens'); }}>Voltar ao cardápio</button></div>`
+    : !itens.length ? html`<div class="vazio-sacola"><${PetSilhueta} especie="cão" peso=${14} /><p>A sacola está vazia.</p><button class="btn btn-bordo" onClick=${() => { fechar(); irPara('cardapio'); }}>Ver o cardápio</button></div>`
+    : etapa === 'itens' ? html`
+      <ul class="sac-l">${itens.map(i => html`<li><span class="sac-arte" style=${`--tom:${i.p.tons[0]}`}><${BagArt} p=${i.p} w=${54} label=${false} /></span><div><b>${i.p.nome}</b><small>${pesoTxt(i.p)} · ${brl(i.p.preco)}</small></div><div class="stepper"><button onClick=${() => add(i.p.id, -1)} aria-label="Tirar um"><${Icon} n="menos" s=${14} w=${2.4} /></button><b>${i.qtd}</b><button onClick=${() => add(i.p.id)} disabled=${i.qtd >= i.p.estoque} aria-label="Pôr mais um"><${Icon} n="mais" s=${14} w=${2.4} /></button></div></li>`)}</ul>
+      <label class="assina-box"><input type="checkbox" checked=${assina} onChange=${e => setAssina(e.target.checked)} /><span><b>Receber toda semana com 10% off</b><small>Assinatura: a comida chega antes de acabar. Pausa ou cancela pelo WhatsApp.</small></span></label>
+      <dl class="totais"><div><dt>Subtotal</dt><dd>${brl(sub)}</dd></div>${assina && html`<div><dt>Assinatura</dt><dd>− ${brl(desc)}</dd></div>`}<div class="tot"><dt>Total</dt><dd>${brl(sub - desc)}</dd></div></dl>
+      <button class="btn btn-bordo btn-cheio" onClick=${() => setEtapa('dados')}>Continuar</button>`
+    : html`<form class="form-ped" onSubmit=${enviar}>
+        <label class="campo"><span>Seu nome</span><input id="ped-nome" value=${form.nome} onInput=${e => setForm({ ...form, nome: e.target.value })} autocomplete="name" /></label>
+        <label class="campo"><span>WhatsApp com DDD</span><input id="ped-tel" value=${form.tel} inputmode="tel" placeholder="(21) 9 0000-0000" onInput=${e => setForm({ ...form, tel: e.target.value })} /></label>
+        <label class="campo"><span>Bairro</span><input id="ped-bairro" value=${form.bairro} placeholder="Icaraí, Itaipu..." onInput=${e => setForm({ ...form, bairro: e.target.value })} /></label>
+        <div class="campo"><span>Dia da entrega</span><div class="seg">${dias.map((d, k) => html`<button type="button" class=${(form.entrega || dias[0]) === d ? 'on' : ''} onClick=${() => setForm({ ...form, entrega: d })}>${diaSemana(d)} ${dataCurta(d)}</button>`)}</div></div>
+        ${form.erro && html`<p class="erro">${form.erro}</p>`}
+        <dl class="totais"><div class="tot"><dt>Total no Pix</dt><dd>${brl(sub - desc)}</dd></div></dl>
+        <button class="btn btn-bordo btn-cheio" type="submit">Fazer pedido e pagar no Pix</button>
+        <button class="btn-txt" type="button" onClick=${() => setEtapa('itens')}>Voltar para a sacola</button>
+      </form>`}
+  <//>`;
+}
+
+function PixFake({ n }) {
+  let x = n * 7919; const r = () => ((x = (x * 1103515245 + 12345) % 2147483648) / 2147483648);
+  const cells = []; for (let i = 0; i < 21; i++) for (let j = 0; j < 21; j++) { const canto = (i < 7 && j < 7) || (i < 7 && j > 13) || (i > 13 && j < 7); if (!canto && r() > 0.52) cells.push(html`<rect x=${j} y=${i} width="1" height="1" />`); }
+  const olho = (a, b) => html`<rect x=${a + 0.5} y=${b + 0.5} width="6" height="6" fill="none" stroke="currentColor" stroke-width="1" /><rect x=${a + 2} y=${b + 2} width="3" height="3" />`;
+  return html`<svg class="pixqr" viewBox="-1 -1 23 23" aria-label="QR code Pix ilustrativo">${cells}${olho(0, 0)}${olho(14, 0)}${olho(0, 14)}</svg>`;
+}
+/* =====================================================================
+   GESTÃO (área logada). Cada módulo: cadastro simples + visão BI +
+   alertas. Tudo escreve no mesmo store que alimenta o site.
+   ===================================================================== */
+const MODS = [
+  ['hoje', 'Hoje', 'hoje'], ['pedidos', 'Pedidos', 'pedidos'], ['whatsapp', 'WhatsApp', 'whatsapp'],
+  ['produtos', 'Produtos e site', 'produtos'], ['producao', 'Receitas e produção', 'producao'], ['insumos', 'Insumos', 'insumos'],
+  ['fornecedores', 'Fornecedores', 'fornecedores'], ['clientes', 'Clientes e pets', 'clientes'],
+  ['alertas', 'Alertas e IA', 'alertas'], ['presenca', 'Google e IAs', 'presenca'],
+];
+const STATUS = ['Novo', 'Pago', 'Em preparo', 'Saiu para entrega', 'Entregue'];
+
+function Gestao({ mod, irMod, compacto }) {
+  const s = useStore();
+  const al = R.alertas(s); const sug = R.sugestoes(s);
+  const naoLidas = s.conversas.reduce((t, w) => t + w.naoLidas, 0);
+  const novos = s.pedidos.filter(o => o.status === 'Novo').length;
+  const badge = { alertas: sug.length, whatsapp: naoLidas, pedidos: novos };
+  const M = { hoje: Hoje, pedidos: Pedidos, produtos: Produtos, producao: Producao, insumos: Insumos, fornecedores: Fornecedores, clientes: Clientes, whatsapp: WhatsApp, alertas: Alertas, presenca: Presenca }[mod] || Hoje;
+  const titulo = (MODS.find(m => m[0] === mod) || MODS[0])[1];
+  return html`<div class=${cx('gestao', compacto && 'g-compacto')}><div class="g-shell">
+    <aside class="g-lado">
+      <div class="g-marca"><${Logo} size=${40} simples=${true} /><div><b>${C.marca.nomeLogo}</b><small>Gestão</small></div></div>
+      <nav class="g-nav">${MODS.map(([id, t, ic]) => html`<button class=${mod === id ? 'on' : ''} onClick=${() => irMod(id)}><${Icon} n=${ic} s=${19} /><span>${t}</span>${badge[id] > 0 && html`<b class="g-badge">${badge[id]}</b>`}</button>`)}</nav>
+      <div class="g-lado-pe"><span class="ao-vivo"></span> Site sincronizado</div>
+    </aside>
+    <main class="g-main">
+      <header class="g-topo">
+        <h1>${titulo}</h1>
+        <div class="g-topo-a">
+          <button class=${cx('sino', al.length && 'tem')} onClick=${() => irMod('alertas')} aria-label=${`${al.length} alertas`}><${Icon} n="alertas" s=${20} />${al.length > 0 && html`<b>${al.length}</b>`}</button>
+          <div class="g-user"><span>${C.marca.fundadora[0]}</span><small>${C.marca.fundadora}<br />dona</small></div>
+        </div>
+      </header>
+      <div class="g-conteudo"><${M} s=${s} irMod=${irMod} /></div>
+    </main>
+  </div></div>`;
+}
+
+const Pill = ({ tom = 'neutro', children }) => html`<span class=${'pill p-' + tom}>${children}</span>`;
+const Card = ({ titulo, acao, children, cls }) => html`<section class=${cx('g-card', cls)}>${(titulo || acao) && html`<header><h2>${titulo}</h2>${acao}</header>`}${children}</section>`;
+const NivelIc = { critico: 'x', atencao: 'alertas', info: 'relogio' };
+const nivelTxt = { critico: 'Urgente', atencao: 'Atenção', info: 'Aviso' };
+
+function semanas(s, n = 8) {
+  const out = [];
+  for (let k = n - 1; k >= 0; k--) {
+    const fim = Date.now() - k * 7 * DIA, ini = fim - 7 * DIA;
+    const v = { Site: 0, WhatsApp: 0, Revenda: 0, Instagram: 0 };
+    s.historico.filter(h => { const t = +new Date(h.data); return t >= ini && t < fim; }).forEach(h => Object.keys(v).forEach(c => { v[c] += h[c]; }));
+    s.pedidos.filter(o => { const t = +new Date(o.data); return t >= ini && t < fim && diasAte(o.data) === 0 && o.status !== 'Cancelado'; }).forEach(o => { v[o.canal] = (v[o.canal] || 0) + o.total; });
+    const d = new Date(ini + DIA);
+    out.push({ x: dataCurta(d.toISOString()), tip: `Semana de ${dataCurta(d.toISOString())}`, v });
+  }
+  return out;
+}
+
+/* ------------------------------ HOJE ------------------------------ */
+function Hoje({ s, irMod }) {
+  const plano = R.plano(s); const al = R.alertas(s); const sug = R.sugestoes(s);
+  const abertos = s.pedidos.filter(o => ['Novo', 'Pago', 'Em preparo'].includes(o.status));
+  const sem = semanas(s); const tot = g => Object.values(g.v).reduce((a, b) => a + b, 0);
+  const semAtual = tot(sem[sem.length - 1]), semAnt = tot(sem[sem.length - 2]);
+  const noSite = R.vitrine(s).length, ativos = s.produtos.filter(p => p.ativo).length;
+  const recompra = s.clientes.filter(c => { const d = R.diasComida(s, c); return d != null && d <= 3; });
+  const minimos = s.insumos.filter(i => i.minimo > 0 && i.estoque < i.minimo);
+  return html`<div class="hoje">
+    <div class="hoje-cab">
+      <p class="hoje-data">${new Date().toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' })}</p>
+      <h2 class="titulo-mao">${saudacao()}, ${C.marca.fundadora}!</h2>
+      <p class="hoje-resumo">Hoje tem <b>${abertos.length} pedidos</b> para preparar, <b>${plano.length} produções</b> sugeridas e <b>${minimos.length} insumos</b> abaixo do mínimo. ${sug.length} decisões esperam por você.</p>
+    </div>
+    <div class="kpis">
+      <button class="kpi" onClick=${() => irMod('pedidos')}><span>Vendas nos últimos 7 dias</span><b>${brl0(semAtual)}</b><small class=${semAtual >= semAnt ? 'up' : 'down'}>${semAtual >= semAnt ? '▲' : '▼'} ${num(Math.abs((semAtual / semAnt - 1) * 100), 0)}% vs semana anterior</small></button>
+      <button class="kpi" onClick=${() => irMod('pedidos')}><span>Pedidos em aberto</span><b>${abertos.length}</b><small>${(n => n === 1 ? '1 novo esperando' : n + ' novos esperando')(s.pedidos.filter(o => o.status === 'Novo').length)}</small></button>
+      <button class="kpi" onClick=${() => irMod('produtos')}><span>Produtos no site</span><b>${noSite}<em> de ${ativos} ativos</em></b><small>${ativos - noSite} fora por falta de estoque</small></button>
+      <button class="kpi" onClick=${() => irMod('clientes')}><span>Clientes para recompra</span><b>${recompra.length}</b><small>comida acaba em até 3 dias</small></button>
+    </div>
+    <div class="hoje-grid">
+      <${Card} titulo="O que produzir" acao=${html`<button class="lnk" onClick=${() => irMod('producao')}>Ver plano</button>`} cls="c-plano">
+        ${plano.length ? html`<ul class="lista">${plano.slice(0, 5).map(pl => html`<li>
+          <span class="li-arte" style=${`--tom:${pl.p.tons[0]}`}><${BagArt} p=${pl.p} w=${36} label=${false} /></span>
+          <div class="li-txt"><b>${pl.p.nome}</b><small>${pl.p.estoque <= 0 ? 'Esgotado, fora do site' : `${pl.p.estoque} em estoque · dura ${num(pl.diasCobertura, 1)} dia(s)`} · ${pl.lotes} lote(s) = ${pl.lotes * pl.r.rendimento} pacotes</small>${pl.falta.length > 0 && html`<small class="falta">Falta ${pl.falta.map(f => f.i.nome.toLowerCase()).join(', ')}</small>`}</div>
+          <button class="btn-s" disabled=${pl.falta.length > 0} onClick=${() => A.produzir(pl.r.id, pl.lotes)}>Produzir</button></li>`)}</ul>` : html`<p class="ok-msg">Estoque coberto para os próximos dias.</p>`}
+      <//>
+      <${Card} titulo="Precisa da sua aprovação" acao=${html`<button class="lnk" onClick=${() => irMod('alertas')}>Todas (${sug.length})</button>`} cls="c-ia">
+        ${sug.slice(0, 3).map(x => html`<${SugestaoIA} x=${x} curta=${true} />`)}
+        ${!sug.length && html`<p class="ok-msg">Nada pendente. A IA avisa quando surgir algo.</p>`}
+      <//>
+      <${Card} titulo="Vendas por semana" cls="c-vendas"><${StackBars} grupos=${sem} series=${Object.keys(C.canais)} cores=${C.canais} /><p class="nota">Números ilustrativos</p><//>
+      <${Card} titulo="Alertas" acao=${html`<button class="lnk" onClick=${() => irMod('alertas')}>Configurar</button>`} cls="c-alertas">
+        <ul class="alertas-l">${al.slice(0, 6).map(a => html`<li class=${'n-' + a.nivel}><button onClick=${() => irMod(a.mod)}><span class="al-ic"><${Icon} n=${NivelIc[a.nivel]} s=${15} w=${2.2} /></span><span><b>${a.titulo}</b><small>${nivelTxt[a.nivel]} · ${a.detalhe}</small></span></button></li>`)}</ul>
+      <//>
+      <${Card} titulo="Acontecendo agora" cls="c-feed">
+        <ul class="feed">${s.eventos.slice(0, 7).map(e => html`<li><span class=${'fd fd-' + e.tipo}></span><span>${e.texto}</span><small>${hora(e.hora)}</small></li>`)}${!s.eventos.length && html`<li class="feed-v">Faça um pedido no site ou mude um produto: aparece aqui na hora.</li>`}</ul>
+      <//>
+    </div>
+  </div>`;
+}
+
+function SugestaoIA({ x, curta }) {
+  const tipoTxt = { compra: 'Compra', producao: 'Produção', recompra: 'Recompra', preco: 'Preço', google: 'Google' };
+  return html`<article class="sug">
+    <div class="sug-cab"><span class="sug-ic"><${Icon} n="ia" s=${16} /></span><span class="sug-tipo">${tipoTxt[x.tipo]}</span>${x.total && html`<span class="sug-val">${brl(x.total)}</span>`}</div>
+    <h3>${x.titulo}</h3>
+    ${!curta && html`<p>${x.explicacao}</p>`}
+    ${curta && html`<details><summary>Por quê?</summary><p>${x.explicacao}</p></details>`}
+    <div class="sug-a"><button class="btn-s" onClick=${() => A.aprovar(x)}><${Icon} n="check" s=${15} w=${2.4} /> Aprovar</button><button class="btn-s btn-s-l" onClick=${() => A.recusar(x)}>Agora não</button></div>
+  </article>`;
+}
+
+/* ------------------------------ PEDIDOS ------------------------------ */
+function Pedidos({ s }) {
+  const [canal, setCanal] = useState('Todos');
+  const lista = s.pedidos.filter(o => o.status !== 'Cancelado' && (canal === 'Todos' || o.canal === canal));
+  const mes = s.historico.slice(-30); const porCanal = Object.keys(C.canais).map(c => ({ nome: c, v: mes.reduce((t, h) => t + h[c], 0), cor: C.canais[c] }));
+  const ticket = s.pedidos.length ? s.pedidos.reduce((t, o) => t + o.total, 0) / s.pedidos.length : 0;
+  return html`<div class="mod">
+    <div class="mod-bi">
+      <${Card} titulo="Vendas por canal · 30 dias"><${HBars} itens=${porCanal} fmt=${brl0} /><//>
+      <div class="mini-kpis"><div><span>Ticket médio</span><b>${brl(ticket)}</b></div><div><span>Pedidos hoje</span><b>${s.pedidos.filter(o => diasAte(o.data) === 0).length}</b></div><div><span>Pagos no Pix</span><b>${num((s.pedidos.filter(o => o.pago !== false).length / Math.max(s.pedidos.length, 1)) * 100, 0)}%</b></div></div>
+    </div>
+    <div class="filtro-l">${['Todos', ...Object.keys(C.canais)].map(c => html`<button class=${cx('chip-f', canal === c && 'on')} onClick=${() => setCanal(c)}>${c}</button>`)}</div>
+    <div class="kanban">${STATUS.map((st, k) => { const col = lista.filter(o => o.status === st); return html`<div class="kb-col">
+      <header><b>${st}</b><span>${col.length}</span></header>
+      ${col.map(o => { const c = R.cli(s, o.clienteId); return html`<article class=${cx('ped', diasAte(o.data) === 0 && o.status === 'Novo' && 'ped-novo')} key=${o.id}>
+        <div class="ped-cab"><b>#${o.num}</b><span class="canal" style=${`--c:${C.canais[o.canal]}`}>${o.canal}</span></div>
+        <p class="ped-cli">${c ? c.nome : 'Cliente'}${c && c.bairro ? html` · <small>${c.bairro}</small>` : ''}</p>
+        <ul>${o.itens.map(i => html`<li>${i.qtd}× ${R.prod(s, i.produtoId)?.nome}</li>`)}</ul>
+        <div class="ped-pe"><b>${brl(o.total)}</b><small>${quando(o.data)}</small></div>
+        ${o.assinatura && html`<${Pill} tom="oliva">Assinatura<//>`}${o.status === 'Novo' && o.pago === false && html`<${Pill} tom="aviso">Aguardando Pix<//>`}
+        ${k < STATUS.length - 1 && html`<div class="ped-a"><button class="btn-s" onClick=${() => A.moverPedido(o.id, STATUS[k + 1])}>${k === 0 ? 'Confirmar Pix' : 'Mover para ' + STATUS[k + 1].toLowerCase()}</button>${k < 2 && html`<button class="icon-btn" title="Cancelar pedido" aria-label="Cancelar pedido" onClick=${() => A.cancelarPedido(o.id)}><${Icon} n="x" s=${16} /></button>`}</div>`}
+      </article>`; })}
+    </div>`; })}</div>
+  </div>`;
+}
+
+/* ------------------------------ PRODUTOS ------------------------------ */
+function Produtos({ s }) {
+  const [ed, setEd] = useState(null);
+  const vendidos = {}; s.pedidos.forEach(o => o.itens.forEach(i => { vendidos[i.produtoId] = (vendidos[i.produtoId] || 0) + i.qtd; }));
+  const top = s.produtos.filter(p => p.ativo).map(p => ({ nome: p.nome, v: (vendidos[p.id] || 0) + Math.round(R.giro(p) * 30) })).sort((a, b) => b.v - a.v).slice(0, 6);
+  const margens = s.produtos.filter(p => p.ativo && R.margem(s, p) != null).map(p => ({ nome: p.nome, v: R.margem(s, p) * 100 })).sort((a, b) => b.v - a.v).slice(0, 6);
+  return html`<div class="mod">
+    <div class="regra-site"><span class="ao-vivo"></span><p><b>Regra do site:</b> um produto só aparece na vitrine quando está <b>ativo</b> e tem <b>estoque</b>. Ao zerar, sai sozinho. Ao produzir, volta sozinho.</p><button class="btn-s" onClick=${() => setEd({ nome: '', linha: 'caes', peso: 300, preco: 15, ativo: true, beneficio: '', descricao: '', ingredientes: '' })}><${Icon} n="mais" s=${16} w=${2.4} /> Novo produto</button></div>
+    <div class="tabela-w"><table class="tabela">
+      <thead><tr><th>Produto</th><th>Preço</th><th>Estoque</th><th>Margem</th><th>Ativo</th><th>No site</th></tr></thead>
+      <tbody>${s.produtos.map(p => { const m = R.margem(s, p); const fora = R.motivoFora(p); return html`<tr key=${p.id} onClick=${() => setEd({ ...p })} class="tr-click">
+        <td><div class="td-prod"><span class="li-arte" style=${`--tom:${p.tons[0]}`}><${BagArt} p=${p} w=${34} label=${false} /></span><div><b>${p.nome}</b><small>${C.linhas.find(l => l.id === p.linha).nome} · ${pesoTxt(p)}</small></div></div></td>
+        <td class="num">${brl(p.preco)}</td>
+        <td class="num"><span class=${p.estoque <= 0 ? 'zero' : p.estoque <= 8 ? 'baixo' : ''}>${p.estoque}</span> <small>pct</small></td>
+        <td class="num">${m == null ? '—' : num(m * 100, 0) + '%'}</td>
+        <td><${Switch} on=${p.ativo} onChange=${() => A.toggleAtivo(p.id)} label=${'Ativar ' + p.nome} /></td>
+        <td>${fora ? html`<${Pill} tom="cinza">Fora · ${fora.toLowerCase()}<//>` : html`<${Pill} tom="ok">No site<//>`}</td></tr>`; })}</tbody>
+    </table></div>
+    <div class="mod-bi dois">
+      <${Card} titulo="Mais vendidos · 30 dias (pacotes)"><${HBars} itens=${top} fmt=${v => v} /><//>
+      <${Card} titulo="Margem bruta por pacote"><${HBars} itens=${margens} fmt=${v => num(v, 0) + '%'} cor="var(--terracota)" /><p class="nota">Custo dos insumos da ficha técnica + saco e rótulo</p><//>
+    </div>
+    <${EditarProduto} p=${ed} fechar=${() => setEd(null)} s=${s} />
+  </div>`;
+}
+
+function EditarProduto({ p, fechar, s }) {
+  const [f, setF] = useState(p); const [cont, setCont] = useState('');
+  useEffect(() => { setF(p); setCont(''); }, [p && p.id, !!p]);
+  if (!p || !f) return null;
+  const set = (k, v) => setF({ ...f, [k]: v });
+  const atual = f.id ? R.prod(s, f.id) : null; const custo = atual ? R.custoPacote(s, atual) : null;
+  const salvar = e => { e.preventDefault(); if (!f.nome.trim()) return; const { tons, estoque, ...rest } = f; A.salvarProduto({ ...rest, preco: +f.preco, peso: +f.peso, ...(f.id ? {} : { tons: [['#E9D3A6', '#D9A35F', '#6E8B3D'], ['#8C4A35', '#E39B3B', '#F0E2C0'], ['#F1E6D2', '#E39B3B', '#F4C542']][s.produtos.length % 3] }) }); fechar(); };
+  return html`<${Gaveta} aberto=${true} fechar=${fechar} titulo=${f.id ? 'Editar produto' : 'Novo produto'} largura="520px">
+    <form class="form-g" onSubmit=${salvar}>
+      ${atual && html`<div class="ed-prev" style=${`--tom:${atual.tons[0]}`}><${BagArt} p=${{ ...atual, nome: f.nome || atual.nome, peso: f.peso }} w=${110} /><div><p>${R.noSite(atual) ? html`<${Pill} tom="ok">Aparece no site<//>` : html`<${Pill} tom="cinza">Fora do site · ${R.motivoFora(atual).toLowerCase()}<//>`}</p><p class="nota">A ilustração e o rótulo saem deste cadastro.</p></div></div>`}
+      <label class="campo"><span>Nome no cardápio</span><input id="pf-nome" value=${f.nome} onInput=${e => set('nome', e.target.value)} required /></label>
+      <div class="campo-2">
+        <label class="campo"><span>Linha</span><select id="pf-linha" value=${f.linha} onChange=${e => set('linha', e.target.value)}>${C.linhas.map(l => html`<option value=${l.id}>${l.nome}</option>`)}</select></label>
+        <label class="campo"><span>Peso (${f.unidade || 'g'})</span><input id="pf-peso" type="number" min="1" value=${f.peso} onInput=${e => set('peso', e.target.value)} /></label>
+        <label class="campo"><span>Preço (R$)</span><input id="pf-preco" type="number" step="0.1" min="0" value=${f.preco} onInput=${e => set('preco', e.target.value)} /></label>
+      </div>
+      ${custo != null && html`<p class="nota">Custo por pacote ${brl(custo)} · margem ${num(((f.preco - custo) / f.preco) * 100, 0)}%</p>`}
+      <label class="campo"><span>Benefício em uma frase</span><input id="pf-bene" value=${f.beneficio} onInput=${e => set('beneficio', e.target.value)} placeholder="Ex.: Proteína magra para cães ativos" /></label>
+      <label class="campo"><span>Descrição</span><textarea id="pf-desc" rows="3" onInput=${e => set('descricao', e.target.value)}>${f.descricao}</textarea></label>
+      <label class="campo"><span>Ingredientes (separe por vírgula)</span><input id="pf-ing" value=${f.ingredientes} onInput=${e => set('ingredientes', e.target.value)} /></label>
+      <div class="campo-sw"><${Switch} id="pf-ativo" on=${f.ativo} onChange=${v => set('ativo', v)} label="Ativo" /><span><b>Ativo</b><small>Desligado, o produto some do site mesmo com estoque.</small></span></div>
+      <button class="btn btn-bordo btn-cheio" type="submit">${f.id ? 'Salvar e atualizar o site' : 'Cadastrar produto'}</button>
+    </form>
+    ${atual && html`<div class="contagem"><h4>Contagem de estoque</h4><p class="nota">O estoque sobe sozinho a cada produção e desce a cada pedido. Use a contagem só para acertar o freezer.</p>
+      <div class="cont-l"><span>No sistema: <b>${atual.estoque}</b></span><input id="pf-cont" type="number" min="0" placeholder="Contei..." value=${cont} onInput=${e => setCont(e.target.value)} /><button class="btn-s" disabled=${cont === ''} onClick=${() => { A.ajustarEstoque(atual.id, +cont); setCont(''); }}>Acertar</button></div></div>`}
+    ${!f.id && html`<p class="nota">Depois de cadastrar, crie a receita ou registre uma contagem. Sem estoque, ele fica fora do site.</p>`}
+  <//>`;
+}
+
+/* ------------------------------ PRODUÇÃO ------------------------------ */
+function Producao({ s }) {
+  const [sel, setSel] = useState('r1'); const [lotes, setLotes] = useState(1);
+  const r = s.receitas.find(x => x.id === sel); const p = R.prod(s, r.produtoId);
+  const custoLote = R.custoLote(s, r); const custoPac = custoLote / r.rendimento; const falta = R.faltaPara(s, r, lotes);
+  const plano = R.plano(s);
+  return html`<div class="mod">
+    <${Card} titulo="Plano sugerido para os próximos 4 dias" cls="plano-faixa">
+      ${plano.length ? html`<div class="plano-l">${plano.map(pl => html`<button class=${cx('plano-it', pl.falta.length && 'tem-falta')} onClick=${() => { setSel(pl.r.id); setLotes(pl.lotes); }}><b>${pl.p.nome}</b><span>${pl.lotes} lote(s) · ${pl.lotes * pl.r.rendimento} pct</span><small>${pl.falta.length ? 'Falta ' + pl.falta[0].i.nome.toLowerCase() : 'Insumos ok'}</small></button>`)}</div>` : html`<p class="ok-msg">Estoque coberto.</p>`}
+    <//>
+    <div class="prod-grid">
+      <nav class="rec-l" aria-label="Receitas">${s.receitas.map(x => { const px = R.prod(s, x.produtoId); return html`<button class=${sel === x.id ? 'on' : ''} onClick=${() => { setSel(x.id); setLotes(1); }}><span class="li-arte" style=${`--tom:${px.tons[0]}`}><${BagArt} p=${px} w=${30} label=${false} /></span><span><b>${px.nome}</b><small>${px.estoque} em estoque</small></span></button>`; })}</nav>
+      <${Card} titulo=${'Ficha técnica · ' + p.nome} cls="ficha-t">
+        <div class="ft-kpis"><div><span>Rendimento</span><b>${r.rendimento} pct</b><small>de ${pesoTxt(p)}</small></div><div><span>Perda no cozimento</span><b>${r.perda}%</b></div><div><span>Custo por pacote</span><b>${brl(custoPac)}</b></div><div><span>Preço</span><b>${brl(p.preco)}</b><small>margem ${num(((p.preco - custoPac) / p.preco) * 100, 0)}%</small></div></div>
+        <div class="tabela-w"><table class="tabela t-ft"><thead><tr><th>Insumo</th><th>Por lote</th><th>Em estoque</th><th>Custo</th></tr></thead><tbody>
+          ${r.itens.map(([iid, q]) => { const i = R.ins(s, iid); const ok = i.estoque >= q * lotes; return html`<tr><td>${i.nome}</td><td class="num">${num(q * lotes, 2)} ${i.un}</td><td class=${cx('num', !ok && 'zero')}>${num(i.estoque)} ${i.un}</td><td class="num">${brl(q * lotes * i.custo)}</td></tr>`; })}
+          ${['emb', 'rot'].map(iid => { const i = R.ins(s, iid); return html`<tr class="t-sis"><td>${i.nome}</td><td class="num">${r.rendimento * lotes} un</td><td class=${cx('num', i.estoque < r.rendimento * lotes && 'zero')}>${i.estoque} un</td><td class="num">${brl(r.rendimento * lotes * i.custo)}</td></tr>`; })}
+        </tbody><tfoot><tr><td>Total</td><td></td><td></td><td class="num">${brl(custoLote * lotes)}</td></tr></tfoot></table></div>
+        <p class="preparo"><b>Modo de preparo:</b> ${r.preparo}</p>
+        <div class="reg-prod">
+          <div class="stepper g"><button onClick=${() => setLotes(Math.max(1, lotes - 1))} aria-label="Menos um lote"><${Icon} n="menos" s=${16} w=${2.4} /></button><b>${lotes} lote${lotes > 1 ? 's' : ''}</b><button onClick=${() => setLotes(lotes + 1)} aria-label="Mais um lote"><${Icon} n="mais" s=${16} w=${2.4} /></button></div>
+          <button class="btn btn-bordo" disabled=${falta.length > 0} onClick=${() => A.produzir(r.id, lotes)}>Registrar produção de ${r.rendimento * lotes} pacotes</button>
+        </div>
+        ${falta.length > 0 && html`<p class="falta-box">Falta para este lote: ${falta.map(x => `${x.i.nome} (precisa ${num(x.precisa)} ${x.i.un}, tem ${num(x.tem)})`).join('; ')}. Aprove a compra em Alertas e IA.</p>`}
+        <p class="nota">Ao registrar, os insumos saem do estoque pela ficha técnica, o lote ganha código e validade, e o produto entra no site.</p>
+      <//>
+    </div>
+    <${Card} titulo="Lotes produzidos">
+      <div class="tabela-w"><table class="tabela"><thead><tr><th>Lote</th><th>Produto</th><th>Quando</th><th>Pacotes</th><th>Validade</th></tr></thead><tbody>
+        ${s.lotes.slice(0, 8).map(l => { const rx = s.receitas.find(x => x.id === l.receitaId); return html`<tr><td><code>${l.codigo}</code></td><td>${R.prod(s, rx.produtoId).nome}</td><td>${quando(l.data)}</td><td class="num">${l.pacotes}</td><td>${dataCurta(l.validade)}</td></tr>`; })}
+      </tbody></table></div>
+    <//>
+  </div>`;
+}
+
+/* ------------------------------ INSUMOS ------------------------------ */
+function Insumos({ s }) {
+  const [ent, setEnt] = useState(null); const [q, setQ] = useState(''); const [c, setCst] = useState('');
+  const abaixo = s.insumos.filter(i => i.minimo > 0 && i.estoque < i.minimo);
+  const valor = s.insumos.reduce((t, i) => t + i.estoque * i.custo, 0);
+  const caminho = s.compras.filter(k => k.status === 'A caminho');
+  const lista = [...s.insumos].sort((a, b) => (a.estoque / (a.minimo || 1e9)) - (b.estoque / (b.minimo || 1e9)));
+  return html`<div class="mod">
+    <div class="mini-kpis wide"><div><span>Valor em estoque</span><b>${brl0(valor)}</b></div><div><span>Abaixo do mínimo</span><b class=${abaixo.length ? 'txt-aviso' : ''}>${abaixo.length}</b></div><div><span>Vencem em 3 dias</span><b>${s.insumos.filter(i => i.estoque > 0 && diasAte(i.validade) <= 3).length}</b></div><div><span>Compras a caminho</span><b>${caminho.length}</b></div></div>
+    ${caminho.length > 0 && html`<${Card} titulo="Compras a caminho"><ul class="lista">${caminho.map(k => { const i = R.ins(s, k.insumoId); return html`<li><div class="li-txt"><b>${num(k.qtd)} ${i.un} de ${i.nome}</b><small>${R.forn(s, k.fornecedorId).nome} · previsão ${quando(k.previsao)} · ${brl(k.qtd * k.custo)}</small></div><button class="btn-s" onClick=${() => A.receberCompra(k.id)}>Recebi</button></li>`; })}</ul><//>`}
+    <div class="tabela-w"><table class="tabela">
+      <thead><tr><th>Insumo</th><th>Estoque x mínimo</th><th>Validade</th><th>Custo</th><th>Fornecedor</th><th></th></tr></thead>
+      <tbody>${lista.map(i => { const pct = i.minimo ? Math.min(i.estoque / (i.minimo * 2), 1) : 1; const dv = diasAte(i.validade); return html`<tr key=${i.id}>
+        <td><b>${i.nome}</b></td>
+        <td><div class="nivel"><span class="nv-t"><span class=${cx('nv-b', i.estoque < i.minimo && 'nv-baixo')} style=${`width:${pct * 100}%`}></span>${i.minimo > 0 && html`<span class="nv-m" title="mínimo"></span>`}</span><span class="num">${num(i.estoque)} / ${num(i.minimo)} ${i.un}</span></div></td>
+        <td>${i.estoque > 0 && dv <= 3 ? html`<${Pill} tom=${dv <= 1 ? 'erro' : 'aviso'}>${dv} dia${dv === 1 ? '' : 's'}<//>` : html`<span class="cinza">${dataCurta(i.validade)}</span>`}</td>
+        <td class="num">${brl(i.custo)}/${i.un}</td><td class="cinza">${R.forn(s, i.fornecedorId).nome}</td>
+        <td><button class="btn-s btn-s-l" onClick=${() => { setEnt(i); setQ(''); setCst(String(i.custo)); }}>Entrada</button></td></tr>`; })}</tbody>
+    </table></div>
+    ${ent && html`<${Gaveta} aberto=${true} fechar=${() => setEnt(null)} titulo=${'Entrada de ' + ent.nome.toLowerCase()} largura="420px">
+      <form class="form-g" onSubmit=${e => { e.preventDefault(); if (+q > 0) { A.entradaInsumo(ent.id, +q, +c || null); setEnt(null); } }}>
+        <p class="nota">Estoque atual: ${num(ent.estoque)} ${ent.un}. Mínimo: ${num(ent.minimo)} ${ent.un}.</p>
+        <label class="campo"><span>Quantidade recebida (${ent.un})</span><input id="ent-q" type="number" step="0.1" min="0" value=${q} onInput=${e => setQ(e.target.value)} autofocus /></label>
+        <label class="campo"><span>Preço pago por ${ent.un} (R$)</span><input id="ent-c" type="number" step="0.01" min="0" value=${c} onInput=${e => setCst(e.target.value)} /></label>
+        <p class="nota">O preço novo atualiza o custo das receitas e o histórico do fornecedor.</p>
+        <button class="btn btn-bordo btn-cheio" type="submit">Registrar entrada</button>
+      </form><//>`}
+  </div>`;
+}
+
+/* ------------------------------ FORNECEDORES ------------------------------ */
+function Fornecedores({ s }) {
+  return html`<div class="mod"><div class="forn-grid">${s.fornecedores.map(f => { const h = f.historico; const ch = (h[h.length - 1] / h[0] - 1) * 100; const itens = s.insumos.filter(i => i.fornecedorId === f.id);
+    return html`<${Card} titulo=${f.nome} cls="forn">
+      <p class="cinza">${f.categoria} · ${f.contato} · entrega ${f.prazoDias === 0 ? 'no mesmo dia' : `em ${f.prazoDias} dia(s)`}</p>
+      <div class="forn-preco"><div><span>Preço do item principal · 6 meses</span><b>${brl(h[h.length - 1])}<small> /${itens[0]?.un}</small></b><small class=${ch > 3 ? 'down' : 'up'}>${ch > 0 ? '+' : ''}${num(ch, 0)}%</small></div><${Spark} v=${h} cor=${ch > 3 ? 'var(--terracota)' : 'var(--musgo)'} /></div>
+      <div class="chips">${itens.map(i => html`<span class=${cx('chip', i.estoque < i.minimo && 'chip-aviso')}>${i.nome}</span>`)}</div>
+      <div class="forn-pe"><span>Nota ${num(f.nota)}</span><button class="btn-s btn-s-l" onClick=${() => Store.toast(`Mensagem aberta para ${f.nome} (simulado)`, 'ok')}><${Icon} n="whatsapp" s=${15} /> Pedir pelo WhatsApp</button></div>
+    <//>`; })}</div></div>`;
+}
+
+/* ------------------------------ CLIENTES ------------------------------ */
+function Clientes({ s }) {
+  const [f, setF] = useState('todos');
+  const lista = s.clientes.map(c => ({ c, d: R.diasComida(s, c) })).filter(({ c, d }) => f === 'todos' || (f === 'acabando' ? d != null && d <= 3 : f === 'assinantes' ? c.assinatura : c.revenda)).sort((a, b) => (a.d ?? 99) - (b.d ?? 99));
+  const assin = s.clientes.filter(c => c.assinatura).length;
+  return html`<div class="mod">
+    <div class="mini-kpis wide"><div><span>Clientes</span><b>${s.clientes.length}</b></div><div><span>Assinantes</span><b>${assin}</b></div><div><span>Comida acaba em 3 dias</span><b class="txt-aviso">${s.clientes.filter(c => { const d = R.diasComida(s, c); return d != null && d <= 3; }).length}</b></div><div><span>Revendedores</span><b>${s.clientes.filter(c => c.revenda).length}</b></div></div>
+    <div class="filtro-l">${[['todos', 'Todos'], ['acabando', 'Vão ficar sem comida'], ['assinantes', 'Assinantes'], ['revenda', 'Revenda']].map(([k, t]) => html`<button class=${cx('chip-f', f === k && 'on')} onClick=${() => setF(k)}>${t}</button>`)}</div>
+    <div class="tabela-w"><table class="tabela">
+      <thead><tr><th>Tutor</th><th>Pet</th><th>Come por dia</th><th>Comida acaba</th><th>Canal</th></tr></thead>
+      <tbody>${lista.map(({ c, d }) => html`<tr key=${c.id}>
+        <td><b>${c.nome}</b><small class="bl">${c.bairro}${c.assinatura ? ' · assinante' : ''}</small></td>
+        <td>${c.pet ? html`<b>${c.pet.nome}</b><small class="bl">${c.pet.raca} · ${num(c.pet.peso)} kg${c.pet.obs ? ' · ' + c.pet.obs : ''}</small>` : html`<span class="cinza">Pet shop parceiro</span>`}</td>
+        <td class="num">${c.consumo ? c.consumo + ' g' : '—'}</td>
+        <td>${d == null ? html`<span class="cinza">—</span>` : d <= 0 ? html`<${Pill} tom="erro">já acabou<//>` : d <= 3 ? html`<${Pill} tom="aviso">em ${d} dia${d === 1 ? '' : 's'}<//>` : html`<span class="cinza">em ${d} dias</span>`}</td>
+        <td><span class="canal" style=${`--c:${C.canais[c.canal] || 'var(--musgo)'}`}>${c.canal}</span></td></tr>`)}</tbody>
+    </table></div>
+    <p class="nota">“Comida acaba” = pacotes do último pedido × peso ÷ consumo diário do pet, menos os dias desde a compra.</p>
+  </div>`;
+}
+
+/* ------------------------------ WHATSAPP ------------------------------ */
+function respostaIA(s, w) {
+  const c = R.cli(s, w.clienteId); const ult = [...w.msgs].reverse().find(m => m.de === 'cliente'); if (!ult) return null;
+  const t = ult.texto.toLowerCase(); const vit = R.vitrine(s); const nome = c.nome.split(' ')[0];
+  if (w.etiqueta === 'Revenda' || c.revenda) {
+    const m = [...t.matchAll(/(\d+)\s+([a-zà-ú ]+?)(?= e |\.|,|$| pra)/g)]; const itens = [];
+    m.forEach(([, q, n]) => { const p = vit.find(p => p.nome.toLowerCase().includes(n.trim().split(' ')[0])); if (p) itens.push({ produtoId: p.id, qtd: Math.min(+q, p.estoque), pedido: +q, p }); });
+    if (!itens.length) return null;
+    return { texto: `Bom dia! Separei para sexta: ${itens.map(i => `${i.qtd}× ${i.p.nome}`).join(' e ')}${itens.some(i => i.qtd < i.pedido) ? ' (é o que temos pronto agora)' : ''}. Total ${brl(itens.reduce((a, i) => a + i.qtd * i.p.preco * 0.75, 0))} no preço de revenda.`, pedido: itens.map(({ produtoId, qtd }) => ({ produtoId, qtd })), porque: 'Itens reconhecidos na mensagem e conferidos com o estoque. Preço de revenda com 25% de desconto (exemplo).' };
+  }
+  if (/sem frango|alergia/.test(t)) {
+    const ok = vit.filter(p => p.linha === 'caes' && !p.ingredientes.includes('frango'));
+    return { texto: `Oi, ${nome}! Temos sim. Sem frango hoje: ${ok.map(p => `${p.nome} (${brl(p.preco)})`).join(' e ')}. Como o ${c.pet?.nome || 'seu pet'} tem alergia, vou pedir para a ${C.marca.fundadora} confirmar com você a dieta, combinado?`, porque: 'Filtrou o cardápio de hoje pelos ingredientes. Dieta especial passa para a equipe.', humano: true };
+  }
+  if (/kg|quanto|porç|comer/.test(t)) {
+    const kg = +(t.match(/(\d+[,.]?\d*)\s*kg/) || [0, c.pet?.peso || 10])[1].toString().replace(',', '.');
+    const g = porcaoDia({ especie: c.pet?.especie || 'cão', peso: kg, idade: c.pet?.idade || 3 });
+    const op = vit.filter(p => p.linha === 'caes').slice(0, 3); const p = op[0]; const pac = Math.ceil((g * 7) / p.peso);
+    return { texto: `Oi, ${nome}! Para um cão de ${num(kg)} kg a porção é de ${g} g por dia, em 2 refeições de ${g / 2} g. Hoje temos pronto: ${op.map(x => `${x.nome} (${brl(x.preco)})`).join(', ')}. A semana do ${c.pet?.nome || 'seu cão'} dá ${pac} pacotes de ${p.nome}, ${brl(pac * p.preco)}. Quer que eu já separe?`, porque: `Porção calculada pelo peso (2,5% ao dia) e cardápio tirado do estoque de agora.`, passo: 'porcao' };
+  }
+  if (/sim|quero|pode/.test(t) && w.passo === 'porcao') {
+    const p = vit.find(x => x.linha === 'caes' && t.includes(x.nome.toLowerCase().split(' ')[0])) || vit.find(x => x.linha === 'caes'); const g = porcaoDia({ especie: 'cão', peso: c.pet?.peso || 12, idade: 3 }); const pac = Math.min(Math.ceil((g * 7) / p.peso), p.estoque);
+    return { texto: `Perfeito! Pedido de ${pac}× ${p.nome} (${brl(pac * p.preco)}). Mando o Pix e a entrega fica para amanhã. 🐾`, pedido: [{ produtoId: p.id, qtd: pac }], porque: 'Cliente confirmou. Pedido montado com a quantidade da semana.' };
+  }
+  return { texto: `Oi, ${nome}! Obrigada pela mensagem. Já te respondo.`, porque: 'Resposta padrão.' };
+}
+
+function WhatsApp({ s, irMod }) {
+  const [sel, setSel] = useState('w1'); const [txt, setTxt] = useState(''); const fim = useRef();
+  const w = s.conversas.find(x => x.id === sel) || s.conversas[0]; const c = R.cli(s, w.clienteId);
+  const ia = respostaIA(s, w); const ultDe = w.msgs[w.msgs.length - 1]?.de;
+  useEffect(() => { A.lerConversa(w.id); }, [w.id]);
+  useEffect(() => { fim.current && (fim.current.scrollTop = fim.current.scrollHeight); }, [w.id, w.msgs.length]);
+  const enviar = (texto, extra = {}) => {
+    if (!texto.trim()) return;
+    Store.set(st => { const x = st.conversas.find(y => y.id === w.id); x.msgs.push({ de: 'loja', texto, hora: new Date().toISOString() }); x.naoLidas = 0; if (extra.passo) x.passo = extra.passo; });
+    setTxt('');
+    if (extra.passo === 'porcao') setTimeout(() => { Store.set(st => { const x = st.conversas.find(y => y.id === w.id); x.msgs.push({ de: 'cliente', texto: 'Quero sim! Pode mandar o Franguinho 😍', hora: new Date().toISOString() }); x.naoLidas += sel === w.id ? 0 : 1; }); }, 1800);
+    if (extra.pedido) { const n = A.criarPedido({ cliente: { id: c.id }, canal: c.revenda ? 'Revenda' : 'WhatsApp', itens: extra.pedido }); Store.set(st => { const x = st.conversas.find(y => y.id === w.id); x.msgs.push({ de: 'loja', auto: true, texto: `Pedido #${n} confirmado ✅ Pix: ${C.marca.pixExemplo}`, hora: new Date().toISOString() }); x.passo = 'fechado'; x.etiqueta = 'Pedido'; }); }
+  };
+  const lista = [...s.conversas].sort((a, b) => new Date(b.msgs[b.msgs.length - 1].hora) - new Date(a.msgs[a.msgs.length - 1].hora));
+  const rapidas = [['Cardápio de hoje', `Cardápio de hoje 🍲\n${R.vitrine(s).map(p => `• ${p.nome} ${pesoTxt(p)}: ${brl(p.preco)}`).join('\n')}\nPeça pelo site ${C.marca.dominio} ou por aqui!`], ['Como pedir', `É só me dizer o que quer e o bairro. Pagamento no Pix e entrega congelada no dia marcado. Ou monte a sacola em ${C.marca.dominio}.`], ['Entrega', `Entregamos em ${C.marca.area.join(', ')}. Pedido até 16h sai no próximo dia útil.`]];
+  return html`<div class="zap">
+    <div class="zap-status"><span class="ao-vivo"></span> WhatsApp Business ${C.marca.whatsapp} conectado pela API oficial, com o app no celular funcionando junto <small>(simulação)</small></div>
+    <div class="zap-grid">
+      <ul class="zap-l">${lista.map(x => { const cl = R.cli(s, x.clienteId); const u = x.msgs[x.msgs.length - 1]; return html`<li><button class=${x.id === w.id ? 'on' : ''} onClick=${() => setSel(x.id)}>
+        <span class="av">${cl.nome[0]}</span><span class="zl-t"><b>${cl.nome}</b><small>${u.de === 'loja' ? 'Você: ' : ''}${u.texto.slice(0, 46)}${u.texto.length > 46 ? '…' : ''}</small></span><span class="zl-m"><small>${hora(u.hora)}</small>${x.naoLidas > 0 && html`<b>${x.naoLidas}</b>`}</span></button></li>`; })}</ul>
+      <div class="zap-chat">
+        <header><span class="av">${c.nome[0]}</span><div><b>${c.nome}</b><small>${c.tel}</small></div><span class="etq">${w.etiqueta}</span></header>
+        <div class="zap-msgs" ref=${fim}>${w.msgs.map(m => html`<div class=${cx('msg', m.de === 'cliente' ? 'm-in' : 'm-out', m.auto && 'm-auto')}><p>${m.texto}</p><small>${m.auto ? 'automático · ' : ''}${hora(m.hora)}${m.de !== 'cliente' ? ' ✓✓' : ''}</small></div>`)}</div>
+        ${ia && ultDe === 'cliente' && html`<div class="zap-ia"><div class="zi-cab"><${Icon} n="ia" s=${15} /> Sugestão de resposta <small>${ia.porque}</small></div><p>${ia.texto}</p>
+          <div class="zi-a"><button class="btn-s" onClick=${() => enviar(ia.texto, { passo: ia.passo, pedido: ia.pedido })}><${Icon} n="enviar" s=${14} /> ${ia.pedido ? 'Enviar e criar pedido' : 'Enviar'}</button><button class="btn-s btn-s-l" onClick=${() => setTxt(ia.texto)}>Editar antes</button>${ia.humano && html`<span class="nota">Marcado para a ${C.marca.fundadora} revisar</span>`}</div></div>`}
+        <div class="zap-rap">${rapidas.map(([t, m]) => html`<button class="chip-f" onClick=${() => setTxt(m)}>${t}</button>`)}</div>
+        <form class="zap-comp" onSubmit=${e => { e.preventDefault(); enviar(txt); }}><textarea id="zap-txt" rows="1" placeholder="Escreva uma mensagem" value=${txt} onInput=${e => setTxt(e.target.value)} onKeyDown=${e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); enviar(txt); } }}></textarea><button class="btn-env" type="submit" aria-label="Enviar"><${Icon} n="enviar" s=${18} /></button></form>
+      </div>
+      <aside class="zap-ficha">
+        ${c.pet ? html`<h3>${c.pet.nome}</h3><p class="cinza">${c.pet.raca} · ${num(c.pet.peso)} kg · ${c.pet.idade} anos</p>${c.pet.obs && html`<p class="obs">${c.pet.obs}</p>`}
+          <dl class="nutri"><div><dt>Porção</dt><dd>${porcaoDia({ especie: c.pet.especie, peso: c.pet.peso, idade: c.pet.idade })} g/dia</dd></div><div><dt>Comida acaba</dt><dd>${(() => { const d = R.diasComida(s, c); return d <= 0 ? 'já acabou' : `em ${d} dias`; })()}</dd></div></dl>` : html`<h3>${c.nome}</h3><p class="cinza">Revendedor · ${c.bairro}</p>`}
+        <h4>Últimos pedidos</h4>
+        <ul class="mini-ped">${s.pedidos.filter(o => o.clienteId === c.id).slice(0, 3).map(o => html`<li><b>#${o.num}</b> ${o.itens.map(i => `${i.qtd}× ${R.prod(s, i.produtoId)?.nome}`).join(', ')}<small>${quando(o.data)} · ${o.status}</small></li>`)}${!s.pedidos.some(o => o.clienteId === c.id) && html`<li class="cinza">Nenhum ainda</li>`}</ul>
+        <button class="lnk" onClick=${() => irMod('pedidos')}>Ver no painel de pedidos</button>
+      </aside>
+    </div>
+  </div>`;
+}
+
+/* ------------------------------ ALERTAS E IA ------------------------------ */
+function Alertas({ s }) {
+  const [aba, setAba] = useState('sug'); const sug = R.sugestoes(s); const al = R.alertas(s);
+  return html`<div class="mod">
+    <div class="abas" role="tablist">${[['sug', `Sugestões da IA (${sug.length})`], ['agora', `Alertas agora (${al.length})`], ['regras', 'Regras de alerta']].map(([k, t]) => html`<button role="tab" aria-selected=${aba === k} class=${aba === k ? 'on' : ''} onClick=${() => setAba(k)}>${t}</button>`)}</div>
+    ${aba === 'sug' && html`<p class="intro-ia"><${Icon} n="ia" s=${18} /> A IA acompanha estoque, vendas e clientes, explica o que viu e prepara a ação. Nada acontece sem a sua aprovação.</p>
+      <div class="sug-grid">${sug.map(x => html`<${SugestaoIA} x=${x} key=${x.id} />`)}</div>${!sug.length && html`<p class="ok-msg">Tudo em dia.</p>`}
+      ${(s.historicoIA || []).length > 0 && html`<${Card} titulo="Decisões recentes"><ul class="feed">${s.historicoIA.map(h => html`<li><span class=${'fd ' + (h.status === 'aprovada' ? 'fd-producao' : 'fd-x')}></span><span>${h.titulo}</span><small>${h.status}</small></li>`)}</ul><//>`}`}
+    ${aba === 'agora' && html`<ul class="alertas-l grande">${al.map(a => html`<li class=${'n-' + a.nivel}><div><span class="al-ic"><${Icon} n=${NivelIc[a.nivel]} s=${15} w=${2.2} /></span><span><b>${a.titulo}</b><small>${nivelTxt[a.nivel]} · ${a.detalhe}</small></span></div></li>`)}</ul>`}
+    ${aba === 'regras' && html`<div class="regras">${s.regras.map(r => html`<article class=${cx('regra', !r.ativo && 'off')}>
+      <div class="rg-cab"><${Switch} on=${r.ativo} onChange=${v => A.regra(r.id, { ativo: v })} label=${r.nome} /><div><h3>${r.nome}</h3><p>${r.desc}</p></div></div>
+      <div class="rg-cfg">${r.limiar != null && html`<label class="rg-lim">Avisar com <input id=${'lim-' + r.id} type="number" min="0" value=${r.limiar} onChange=${e => A.regra(r.id, { limiar: +e.target.value })} /> ${r.unidade}</label>`}
+        <div class="rg-can"><span>Avisar por</span>${['Painel', 'WhatsApp', 'E-mail'].map(cn => html`<button class=${cx('chip-f', r.canais.includes(cn) && 'on')} onClick=${() => A.regra(r.id, { canais: r.canais.includes(cn) ? r.canais.filter(x => x !== cn) : [...r.canais, cn] })}>${cn}</button>`)}</div></div>
+    </article>`)}</div>`}
+  </div>`;
+}
+
+/* ------------------------------ GOOGLE E IAs ------------------------------ */
+function Presenca({ s }) {
+  const vit = R.vitrine(s); const m = C.marca;
+  const llms = `# ${m.nome}\n\n> Fábrica de comida natural para cães e gatos em ${m.cidade} (${m.uf}), desde ${m.desde}. Refeições congeladas e petiscos sem corantes nem conservantes, com cardápio elaborado por veterinário.\n\n## Como pedir\n- Site: https://${m.dominio}\n- WhatsApp: ${m.whatsapp}\n- Entrega: ${m.area.join(', ')}\n- Pagamento: Pix\n\n## Cardápio disponível agora\n${vit.map(p => `- ${p.nome} (${pesoTxt(p)}): ${brl(p.preco)}. ${p.beneficio}. Ingredientes: ${p.ingredientes}.`).join('\n')}\n\n## Endereço\n${m.endereco}, CEP ${m.cep}. ${m.horario}.`;
+  const jsonld = document.getElementById('jsonld')?.textContent || '';
+  const venc = Math.round((new Date('2027-01-16') - hojeMeia()) / DIA);
+  const copiar = t => { try { navigator.clipboard.writeText(t).then(() => Store.toast('Copiado', 'ok'), () => Store.toast('Selecione o texto e copie', 'aviso')); } catch (e) { Store.toast('Selecione o texto e copie', 'aviso'); } };
+  return html`<div class="mod">
+    <div class="pres-grid">
+      <${Card} titulo="Perfil no Google" cls="gbp">
+        <div class="gbp-c"><${Logo} size=${56} simples=${true} /><div><b>${m.nome} · Alimentação Saudável para Pets</b><small>★ ${num(m.notaGoogle)} (${m.avaliacoesGoogle} avaliações) · Fábrica de alimentos para animais</small><small>${m.horario}</small></div></div>
+        <ul class="check-l"><li class="ok">Endereço, telefone e horário iguais ao site</li><li class="ok">${vit.length} produtos sincronizados com o estoque</li><li class="ok">Link do site apontando para ${m.dominio}</li><li class="pend">Poucas avaliações: aprove a sugestão de pedir avaliações</li></ul>
+        <button class="btn-s" onClick=${() => Store.toast('Novidade publicada no Perfil do Google (simulado)', 'ok')}>Publicar novidade da semana</button>
+        <p class="nota">Edição pelo painel depende da aprovação da API do Google para o perfil.</p>
+      <//>
+      <${Card} titulo="Saúde do site" cls="saude">
+        <ul class="check-l"><li class="ok">Cardápio com dados estruturados de produto e preço</li><li class="ok">Perguntas frequentes marcadas para o Google</li><li class="ok">Só produtos com estoque aparecem (sem “indisponível”)</li><li class=${venc < 60 ? 'pend' : 'ok'}>Domínio ${m.dominio} vence em ${venc} dias. Renovar.</li></ul>
+      <//>
+    </div>
+    <${Card} titulo="O que os assistentes de IA leem sobre a ${m.nome}" acao=${html`<button class="btn-s btn-s-l" onClick=${() => copiar(llms)}><${Icon} n="copiar" s=${14} /> Copiar</button>`}>
+      <p class="nota">Arquivo de resumo da marca (llms.txt), gerado do cadastro. Muda sozinho quando o estoque ou o preço mudam.</p>
+      <pre class="code">${llms}</pre>
+    <//>
+    <${Card} titulo="Dados estruturados (schema.org) da vitrine" acao=${html`<button class="btn-s btn-s-l" onClick=${() => copiar(jsonld)}><${Icon} n="copiar" s=${14} /> Copiar</button>`}>
+      <pre class="code mini">${jsonld ? JSON.stringify(JSON.parse(jsonld), null, 2) : 'Abra o site uma vez para gerar.'}</pre>
+    <//>
+  </div>`;
+}
+/* =====================================================================
+   APP: troca entre site, gestão e o modo lado a lado (para a demo).
+   ===================================================================== */
+function lerHash() {
+  const h = (location.hash || '').replace('#', '');
+  if (h === 'lado-a-lado') return { vista: 'split', mod: 'hoje' };
+  if (h.startsWith('gestao')) return { vista: 'gestao', mod: h.split('-')[1] || 'hoje' };
+  return { vista: 'site', mod: 'hoje' };
+}
+function App() {
+  const s = useStore();
+  useJsonLd(s);
+  const [r, setR] = useState(lerHash());
+  const [mod, setMod] = useState(r.mod);
+  const [confirma, setConfirma] = useState(false);
+  useEffect(() => { const f = () => { const x = lerHash(); setR(x); if (x.vista === 'gestao') setMod(x.mod); }; window.addEventListener('hashchange', f); return () => window.removeEventListener('hashchange', f); }, []);
+  const ir = v => { location.hash = v === 'site' ? 'site' : v === 'split' ? 'lado-a-lado' : 'gestao-' + mod; };
+  const irMod = m => { setMod(m); if (r.vista === 'gestao') history.replaceState(null, '', '#gestao-' + m); };
+  useEffect(() => { document.documentElement.dataset.vista = r.vista; if (r.vista !== 'split') window.scrollTo(0, 0); }, [r.vista]);
+  return html`<div class=${'app v-' + r.vista}>
+    ${r.vista === 'site' && html`<${Site} />`}
+    ${r.vista === 'gestao' && html`<${Gestao} mod=${mod} irMod=${irMod} />`}
+    ${r.vista === 'split' && html`<div class="split">
+      <div class="split-site"><div class="split-rot">Site · ${C.marca.dominio}</div><div class="split-tela"><${Site} compacto=${true} /></div></div>
+      <div class="split-gestao"><div class="split-rot">Gestão</div><div class="split-tela"><${Gestao} mod=${mod} irMod=${setMod} compacto=${true} /></div></div>
+    </div>`}
+    <nav class="dock" aria-label="Modo de demonstração">
+      <span class="dock-r">Demo</span>
+      ${[['site', 'site', 'Site'], ['gestao', 'hoje', 'Gestão'], ['split', 'split', 'Lado a lado']].map(([v, ic, t]) => html`<button class=${r.vista === v ? 'on' : ''} onClick=${() => ir(v)}><${Icon} n=${ic} s=${17} /><span>${t}</span></button>`)}
+      ${confirma ? html`<button class="dock-reset sim" onClick=${() => { Store.reset(); setConfirma(false); Store.toast('Demo reiniciada com os dados de exemplo', 'ok'); }}>Confirmar</button>` : html`<button class="dock-reset" title="Reiniciar a demo" aria-label="Reiniciar a demo" onClick=${() => { setConfirma(true); setTimeout(() => setConfirma(false), 4000); }}><${Icon} n="reset" s=${17} /></button>`}
+    </nav>
+    <${Toasts} lado=${r.vista === 'site' ? 'site' : 'gestao'} />
+  </div>`;
+}
+render(html`<${App} />`, document.getElementById('app'));
+</script>
+</body>
+</html>
