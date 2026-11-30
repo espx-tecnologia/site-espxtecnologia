@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /old/
+Disallow: /turma/
 
 Sitemap: https://espxtecnologia.com.br/sitemap-index.xml
