@@ -79,6 +79,10 @@ input[type=range]{width:100%;accent-color:var(--azul);height:32px}
 .chip.emoji[aria-pressed=true]{background:var(--azul3);border-color:var(--azul);transform:scale(1.06)}
 .check{display:flex;gap:12px;align-items:center;padding:10px 12px;border:2px solid var(--linha);border-radius:14px;cursor:pointer}
 .check:has(input:checked){border-color:var(--azul);background:var(--azul3)}
+.ref{display:inline-flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.cod{display:inline-block;font:800 11.5px/1 ui-monospace,Menlo,monospace;letter-spacing:.02em;padding:4px 7px;border-radius:7px;background:var(--azul3);color:var(--azul)}
+.cod.ano{font-family:Nunito,sans-serif;background:var(--fundo);color:var(--suave);border:1px solid var(--linha)}
+.fonte{border-left:3px solid var(--azul);padding:2px 0 2px 10px;margin-top:8px;font-size:13px}
 .check input{width:22px;height:22px;accent-color:var(--azul);flex:none;margin:0}
 
 /* avisos */
@@ -121,28 +125,31 @@ input[type=range]{width:100%;accent-color:var(--azul);height:32px}
 
 /* matérias em blocos */
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.tile{all:unset;box-sizing:border-box;cursor:pointer;border:3px solid var(--linha);background:var(--card);border-radius:20px;padding:14px;display:grid;gap:4px;position:relative}
+.tile{all:unset;box-sizing:border-box;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;-webkit-user-select:none;user-select:none;border:3px solid var(--linha);background:var(--card);border-radius:20px;padding:14px;display:grid;gap:4px;position:relative}
 .tile .e{font-size:32px;line-height:1}
 .tile b{font:800 18px/1.15 "Baloo 2"}
 .tile small{color:var(--suave);font-size:13px;font-weight:700}
-.tile[aria-pressed=true]{border-color:var(--cor,var(--azul));background:color-mix(in srgb,var(--cor,var(--azul)) 12%,var(--card))}
+.tile[aria-pressed=true]{border-color:var(--cor,var(--azul));background:var(--azul3);background:color-mix(in srgb,var(--cor,var(--azul)) 12%,var(--card))}
 .tile[aria-pressed=true]::after{content:"✓";position:absolute;top:10px;right:12px;width:26px;height:26px;border-radius:50%;background:var(--cor,var(--azul));color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px}
 
 /* acordeão de matérias */
 details.mat{background:var(--card);border:1px solid var(--linha);border-radius:20px;box-shadow:var(--sombra);overflow:hidden}
-details.mat>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px 16px;border-left:6px solid var(--cor,var(--azul))}
+details.mat>summary{list-style:none;cursor:pointer;display:block;padding:14px 16px;border-left:6px solid var(--cor,var(--azul));-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+details.mat>summary>.sum{display:flex;align-items:center;gap:12px}
 details.mat>summary::-webkit-details-marker{display:none}
 details.mat>summary .e{font-size:28px;flex:none}
 details.mat>summary .t{flex:1}
 details.mat>summary .t b{display:block;font:800 19px/1.2 "Baloo 2"}
 details.mat>summary .t small{color:var(--suave);font-weight:700;font-size:13px}
-details.mat>summary::after{content:"▾";flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--fundo);color:var(--suave);font-size:18px;line-height:1}
-details.mat[open]>summary::after{content:"▴"}
+details.mat>summary>.sum::after{content:"▾";flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--fundo);color:var(--suave);font-size:18px;line-height:1}
+details.mat[open]>summary>.sum::after{content:"▴"}
 details.mat .corpo{padding:4px 16px 14px;border-top:1px solid var(--linha)}
 details.mat .ferr{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0 4px}
 details.topico{border-top:1px solid var(--linha);padding:10px 0}
 details.topico:first-of-type{border-top:0}
-details.topico summary{cursor:pointer;font-weight:800;list-style:none;display:flex;gap:10px;align-items:flex-start}
+details.topico summary{cursor:pointer;font-weight:800;list-style:none;display:block;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+details.topico summary>.sum{display:flex;gap:10px;align-items:flex-start}
+summary::marker{content:""}
 details.topico summary::-webkit-details-marker{display:none}
 details.topico summary .t{flex:1}
 details.topico summary .mais{flex:none;color:var(--azul);font-size:13px;font-weight:800;padding-top:2px}
@@ -173,7 +180,8 @@ details.topico input{width:24px;height:24px;accent-color:var(--azul);flex:none;m
 .bol i.on{background:var(--verde2)}
 
 /* modo criança */
-body.kid{background:var(--fundo) radial-gradient(circle at 10% 0%,color-mix(in srgb,var(--sol) 22%,transparent),transparent 40%) no-repeat}
+body.kid{background:var(--fundo)}
+@supports (background:color-mix(in srgb,red 50%,blue)){body.kid{background:var(--fundo) radial-gradient(circle at 10% 0%,color-mix(in srgb,var(--sol) 22%,transparent),transparent 40%) no-repeat}}
 .kid-topo{display:flex;align-items:center;gap:14px}
 .kid-topo h1{font-size:32px}
 .kid-topo .acoes{margin-left:auto;display:flex;gap:8px}
@@ -195,7 +203,7 @@ body.kid{background:var(--fundo) radial-gradient(circle at 10% 0%,color-mix(in s
 .estrelas i{flex:1;height:12px;border-radius:99px;background:var(--linha);position:relative}
 .estrelas i.feito{background:var(--verde2)}
 .estrelas i.agora{background:var(--sol)}
-.materia-tag{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:14px;padding:5px 12px;border-radius:99px;background:color-mix(in srgb,var(--cor,var(--azul)) 14%,var(--card));color:var(--tinta)}
+.materia-tag{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:14px;padding:5px 12px;border-radius:99px;background:var(--azul3);background:color-mix(in srgb,var(--cor,var(--azul)) 14%,var(--card));color:var(--tinta)}
 .q{font:800 23px/1.35 Nunito,sans-serif;margin:12px 0 18px}
 .opcs{display:grid;gap:12px}
 .opc{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:14px;padding:14px 16px;min-height:62px;border-radius:18px;border:3px solid var(--linha);background:var(--card);font-weight:800;font-size:19px;box-shadow:0 4px 0 var(--linha);transition:transform .08s}
@@ -271,7 +279,7 @@ details.mais-info[open]>summary::before{content:"－ "}
 .msg:first-child{border-top:0}
 .msg .big{font-size:30px;line-height:1;flex:none}
 .msg .t{flex:1;font-size:15px}
-.msg.pra-mim{background:color-mix(in srgb,var(--sol) 18%,transparent);border-radius:14px;padding:10px;border-top:0}
+.msg.pra-mim{background:#fff3c4;background:color-mix(in srgb,var(--sol) 18%,transparent);border-radius:14px;padding:10px;border-top:0}
 .presets{display:grid;gap:8px}
 .preset{all:unset;cursor:pointer;box-sizing:border-box;display:flex;gap:10px;align-items:center;padding:12px 14px;border-radius:16px;border:2px solid var(--linha);font-weight:800;font-size:16px;background:var(--card)}
 .preset .big{font-size:26px}
@@ -286,12 +294,12 @@ details.mais-info[open]>summary::before{content:"－ "}
 <header class="topo"><div class="in"><a class="marca" href="#/"><i></i>Turma</a><nav class="dir" id="nav"></nav></div></header>
 <main id="app"><div class="carregando">Carregando...</div></main>
 <script src="vendor/supabase-2.119.0.js"></script>
-<script src="config.js"></script>
-<script src="js/catalogo.js"></script>
-<script src="js/gerador-mat.js"></script>
-<script src="js/questoes-por.js"></script>
-<script src="js/questoes-cie-geo-his.js"></script>
-<script src="js/mapa.js"></script>
-<script src="js/app.js"></script>
+<script src="config.js?v=2.1"></script>
+<script src="js/catalogo.js?v=2.1"></script>
+<script src="js/gerador-mat.js?v=2.1"></script>
+<script src="js/questoes-por.js?v=2.1"></script>
+<script src="js/questoes-cie-geo-his.js?v=2.1"></script>
+<script src="js/mapa.js?v=2.1"></script>
+<script src="js/app.js?v=2.1"></script>
 </body>
 </html>

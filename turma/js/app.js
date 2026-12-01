@@ -270,20 +270,28 @@
 
   // ---------------------------------------------------------------- catálogo em acordeão (uma matéria por vez)
   const topicosDe = (m, anos) => C.topicos.filter(t => t.materia === m && (!anos || t.anos.some(a => anos.includes(a))));
+  const BNCC_PDF = 'http://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf';
+  const anosTxt = t => t.anos.map(a => a + 'º').join(' e ') + ' ano';
+  // referência sempre visível: código oficial da habilidade na BNCC + ano escolar
+  const refTopico = t => `<span class="ref">${t.bncc.map(b => `<span class="cod">${b}</span>`).join('')}<span class="cod ano">${anosTxt(t)}</span></span>`;
   function detalheTopico(t) {
-    const q = pegarQuestao(t.id, 1); const nq = t.gerador ? 'questões geradas, sem repetir' : `${(Q[t.id] || []).length} questões`;
-    return `${t.bncc.map(b => `<p class="hab"><b>${b}</b> ${esc(C.habilidades[b] || '')}</p>`).join('')}
-      ${q ? `<div class="exemplo"><span class="selo">${nq}</span><br>Exemplo: <i>${esc(q.e)}</i></div>` : ''}`;
+    const q = pegarQuestao(t.id, 1); const nq = t.gerador ? 'Questões geradas pelo Turma a partir da habilidade, sem repetir' : `${(Q[t.id] || []).length} questões escritas pela equipe do Turma a partir da habilidade`;
+    return `<div class="fonte"><b>O que diz a BNCC (texto oficial do MEC)</b>
+      ${t.bncc.map(b => `<p class="hab"><b>${b}</b> ${esc(C.habilidades[b] || '')}</p>`).join('')}
+      <p class="hab"><b>Origem:</b> Base Nacional Comum Curricular, Ministério da Educação, versão homologada de 2018, ${esc(MAT[t.materia].nome)}, ${anosTxt(t)}. <a href="${BNCC_PDF}" target="_blank" rel="noopener">Abrir a BNCC oficial</a></p>
+      <p class="hab"><b>Questões:</b> ${nq}. Revisão por pedagogo em andamento.</p></div>
+      ${q ? `<div class="exemplo">Exemplo de questão: <i>${esc(q.e)}</i></div>` : ''}`;
   }
   function acordeaoLeitura(materias, anos, abrirPrimeira) {
     return materias.map((mid, i) => { const m = MAT[mid]; const ts = topicosDe(mid, anos); if (!ts.length) return '';
-      return `<details class="mat" style="--cor:${m.cor}" ${abrirPrimeira && i === 0 ? 'open' : ''}><summary><span class="e">${m.icone}</span><span class="t"><b>${esc(m.nome)}</b><small>${plural(ts.length, 'assunto', 'assuntos')}</small></span></summary>
-        <div class="corpo">${ts.map(t => `<details class="topico"><summary><span class="t">${esc(t.titulo)}<br><span class="muted" style="font-weight:600">${t.anos.map(a => a + 'º').join(' e ')} ano · ${esc(t.resumo)}</span></span><span class="mais">ver</span></summary>${detalheTopico(t)}</details>`).join('')}</div></details>` }).join('');
+      return `<details class="mat" style="--cor:${m.cor}" ${abrirPrimeira && i === 0 ? 'open' : ''}><summary><span class="sum"><span class="e">${m.icone}</span><span class="t"><b>${esc(m.nome)}</b><small>${plural(ts.length, 'assunto', 'assuntos')}</small></span></span></summary>
+        <div class="corpo">${ts.map(t => `<details class="topico"><summary><span class="sum"><span class="t">${esc(t.titulo)}<br><span class="muted" style="font-weight:600">${esc(t.resumo)}</span><br>${refTopico(t)}</span><span class="mais">ver</span></span></summary>${detalheTopico(t)}</details>`).join('')}</div></details>` }).join('');
   }
   rota('/catalogo', async (p) => {
     const ano = p.get('ano'); const anos = ano ? [+ano] : null;
     return `<section class="pilha"><h1>O que dá para estudar</h1>
-      <p class="muted">Matérias e assuntos do 4º e do 5º ano, organizados pela BNCC, a base curricular do MEC. Toque numa matéria para abrir.</p>
+      <p class="muted">Matérias e assuntos do 4º e do 5º ano. Toque numa matéria para abrir e num assunto para ver a habilidade oficial.</p>
+      <div class="aviso info peq" style="font-weight:600"><b>De onde vem o conteúdo</b><br>Cada assunto corresponde a uma ou mais habilidades da <b>BNCC</b> (Base Nacional Comum Curricular, do MEC, 2018), identificadas pelo código oficial, como <span class="cod">EF05MA03</span>: EF = Ensino Fundamental, 05 = 5º ano, MA = Matemática, 03 = número da habilidade. As questões são escritas pela equipe do Turma a partir dessas habilidades. <a href="${BNCC_PDF}" target="_blank" rel="noopener">Abrir a BNCC oficial</a></div>
       <div class="chips">${[['', 'Todos'], ['4', '4º ano'], ['5', '5º ano']].map(([v, t]) => `<a class="chip" style="text-decoration:none;color:inherit" href="#/catalogo${v ? '?ano=' + v : ''}" aria-pressed="${(ano || '') === v}">${t}</a>`).join('')}</div></section>
     ${acordeaoLeitura(C.materias.map(m => m.id), anos)}
     <p class="rodape">Catálogo versão ${C.versao} · ${C.topicos.length} assuntos. As questões são próprias do Turma; a revisão por pedagogo está em andamento. Inglês entra na BNCC só a partir do 6º ano.</p>`;
@@ -303,13 +311,13 @@
     setTimeout(() => ligarAssistente(o, anos), 0);
     const tiles = C.materias.map(m => `<button type="button" class="tile" style="--cor:${m.cor}" data-tile="${m.id}" aria-pressed="${matsSel.has(m.id)}"><span class="e">${m.icone}</span><b>${esc(m.nome)}</b><small>${plural(topicosDe(m.id, anos).length, 'assunto', 'assuntos')}</small></button>`).join('');
     const acc = C.materias.map(m => { const ts = topicosDe(m.id, null);
-      return `<details class="mat" style="--cor:${m.cor}" data-mat="${m.id}" ${matsSel.has(m.id) ? '' : 'hidden'}><summary><span class="e">${m.icone}</span><span class="t"><b>${esc(m.nome)}</b><small data-cont="${m.id}"></small></span></summary>
+      return `<details class="mat" style="--cor:${m.cor}" data-mat="${m.id}" ${matsSel.has(m.id) ? '' : 'hidden'}><summary><span class="sum"><span class="e">${m.icone}</span><span class="t"><b>${esc(m.nome)}</b><small data-cont="${m.id}"></small></span></span></summary>
         <div class="corpo"><div class="ferr"><button type="button" class="link" data-acao="todos-materia" data-m="${m.id}">Marcar todos</button>${anos ? `<span class="muted peq">${anos.map(a => a + 'º').join(' e ')} ano</span>` : ''}</div>
         ${ts.map(t => { const fora = anos && !t.anos.some(a => anos.includes(a));
           return `<div class="topico" data-anos="${t.anos.join(',')}" ${fora && !sel.has(t.id) ? 'hidden' : ''} style="border-top:1px solid var(--linha);padding:10px 0">
             <label class="lado" style="flex-wrap:nowrap;align-items:flex-start;cursor:pointer"><input type="checkbox" data-top="${t.id}" ${sel.has(t.id) ? 'checked' : ''} style="width:24px;height:24px;accent-color:var(--azul);flex:none;margin:2px 0 0">
-            <span><b>${esc(t.titulo)}</b><br><span class="muted">${t.anos.map(a => a + 'º').join(' e ')} ano · ${esc(t.resumo)}</span></span></label>
-            <details class="mais-info" style="margin:6px 0 0 34px"><summary class="peq">BNCC e exemplo</summary>${detalheTopico(t)}</details></div>` }).join('')}
+            <span><b>${esc(t.titulo)}</b><br><span class="muted">${esc(t.resumo)}</span><br>${refTopico(t)}</span></label>
+            <details class="mais-info" style="margin:6px 0 0 34px"><summary class="peq">Ver a habilidade, a origem e um exemplo</summary>${detalheTopico(t)}</details></div>` }).join('')}
         ${anos ? `<button type="button" class="link peq" data-acao="outros-anos" data-m="${m.id}" style="margin-top:8px">Mostrar assuntos de outros anos</button>` : ''}</div></details>` }).join('');
     return `<section class="pilha"><div class="entre"><h1>${ed ? 'Editar Olimpíada' : 'Nova Olimpíada'}</h1><span class="selo azul" id="wiz-n">1 de 4</span></div>
       <div class="barra-passos" aria-hidden="true">${PASSOS.map((_, i) => `<i data-bp="${i}"></i>`).join('')}</div></section>
@@ -422,8 +430,8 @@
   const proxEtapa = pl => { const st = etapa(pl.pontos, pl.meta); if (st >= 3) return ''; const e = ETAPAS[st + 1]; return `Faltam <b>${Math.max(1, Math.ceil(e[1] * pl.meta - pl.pontos))}</b> pontos para o ${e[0]} ${e[2]}` };
   function materiasLeitura(topicos) {
     return C.materias.map(m => { const ts = topicos.filter(t => t.startsWith(m.id + '-')); if (!ts.length) return '';
-      return `<details class="mat" style="--cor:${m.cor}"><summary><span class="e">${m.icone}</span><span class="t"><b>${esc(m.nome)}</b><small>${plural(ts.length, 'assunto', 'assuntos')}</small></span></summary>
-        <div class="corpo">${ts.map(t => TOP[t] ? `<details class="topico"><summary><span class="t">${esc(TOP[t].titulo)}<br><span class="muted" style="font-weight:600">${TOP[t].anos.map(a => a + 'º').join(' e ')} ano · ${esc(TOP[t].resumo)}</span></span><span class="mais">ver</span></summary>${detalheTopico(TOP[t])}</details>` : '').join('')}</div></details>` }).join('');
+      return `<details class="mat" style="--cor:${m.cor}"><summary><span class="sum"><span class="e">${m.icone}</span><span class="t"><b>${esc(m.nome)}</b><small>${plural(ts.length, 'assunto', 'assuntos')}</small></span></span></summary>
+        <div class="corpo">${ts.map(t => TOP[t] ? `<details class="topico"><summary><span class="sum"><span class="t">${esc(TOP[t].titulo)}<br><span class="muted" style="font-weight:600">${esc(TOP[t].resumo)}</span><br>${refTopico(TOP[t])}</span><span class="mais">ver</span></span></summary>${detalheTopico(TOP[t])}</details>` : '').join('')}</div></details>` }).join('');
   }
   rota('/olimpiada/:id', async (id, p) => {
     const o = await rpc('painel_olimpiada', { p_id: id });
@@ -519,7 +527,7 @@
     <section class="card pilha"><h3>Seus dados</h3><p class="muted">Você pode baixar tudo o que o Turma guarda sobre você e seus filhos, ou apagar a conta. Apagar remove também as Olimpíadas que você criou.</p>
       <button class="btn sec" data-acao="exportar">Baixar meus dados</button><button class="btn perigo" data-acao="excluir-conta">Apagar minha conta e todos os dados</button>
       <a href="#/privacidade">Política de privacidade</a></section>
-    <button class="btn sec" data-acao="sair">Sair</button>`;
+    <button class="btn sec" data-acao="sair">Sair</button><p class="rodape">Turma versão 2.1</p>`;
   }, { pai: true });
 
   rota('/pin', async (p) => {
@@ -746,6 +754,8 @@
   // ---------------------------------------------------------------- ações (cliques)
   document.addEventListener('submit', async ev => { if (ev.target.id !== 'f-meus') return; ev.preventDefault(); const id = location.hash.split('/')[2].split('?')[0];
     try { await rpc('definir_criancas_na_olimpiada', { p_olimpiada: id, p_criancas: [...ev.target.querySelectorAll('input[name=k]:checked')].map(x => x.value) }); S.painel = null; toast('Salvo.'); navegar() } catch (e) { toast(msgErro(e)) } });
+  // abre e fecha os acordeões pelo próprio código (o comportamento nativo de <summary> varia entre navegadores, em especial no iPhone)
+  document.addEventListener('click', ev => { const sm = ev.target.closest('summary'); if (!sm || ev.target.closest('a,input,button:not(summary)')) return; const d = sm.parentElement; if (!d || d.tagName !== 'DETAILS') return; ev.preventDefault(); d.open = !d.open });
   document.addEventListener('click', async ev => {
     const t = ev.target.closest('[data-acao]'); if (!t) return; const a = t.dataset.acao;
     try {
