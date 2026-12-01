@@ -340,10 +340,9 @@ begin
     'por_topico', coalesce((select json_agg(json_build_object('topico', topico_id, 'tentativas', n, 'acertos', a, 'ultima', ult) order by ult desc)
         from (select topico_id, count(*) n, count(*) filter (where acertou) a, max(dia) ult from respostas where crianca_id = p_id and not revisao group by topico_id) t), '[]'::json),
     'dias', coalesce((select json_agg(json_build_object('dia', dia, 'segundos', s, 'questoes', q) order by dia desc)
-        from (select (se.inicio at time zone 'America/Sao_Paulo')::date dia, sum(se.segundos) s,
-                     (select count(*) from respostas r where r.crianca_id = p_id and r.dia = (se.inicio at time zone 'America/Sao_Paulo')::date) q
-              from sessoes se where se.crianca_id = p_id and se.inicio > now() - interval '28 days'
-              group by 1) d), '[]'::json)
+        from (select x.dia, x.s, (select count(*) from respostas r where r.crianca_id = p_id and r.dia = x.dia) q
+              from (select (se.inicio at time zone 'America/Sao_Paulo')::date dia, sum(se.segundos) s
+                    from sessoes se where se.crianca_id = p_id and se.inicio > now() - interval '28 days' group by 1) x) d), '[]'::json)
   ) into r;
   return r;
 end $$;
