@@ -1819,6 +1819,14 @@ begin
   return json_build_object('ok', true, 'novas', n_novas, 'alteradas', n_alt, 'desligadas', n_rem);
 end $$;
 
+create or replace function public.admin_config_ler(p_chave text) returns jsonb
+language plpgsql stable security definer set search_path = public as $$
+begin
+  perform public._exige_admin();
+  if p_chave not in ('publico', 'estoque', 'palavras_proibidas', 'revisor', 'ia') then raise exception 'chave_invalida'; end if;
+  return public._cfg(p_chave);
+end $$;
+
 -- ---------------------------------------------------------------- console: base de governança
 create or replace function public.admin_docs() returns json
 language plpgsql security definer set search_path = public as $$

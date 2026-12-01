@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Console do Aventurma</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='30' fill='%23ffc93c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root{--azul:#2f6cf0;--azul2:#5b8cf7;--azul3:#e6eeff;--sol:#ffc93c;--sol2:#d9a41c;--verde:#1f9d5c;--verde2:#20b56a;--coral:#e8553f;--laranja:#f08a24;
+  --tinta:#18203a;--suave:#5a6386;--linha:#e1e6f5;--fundo:#f3f6ff;--card:#fff;--ok:#e7f7ee;--erro:#fdecea;--quase:#fff3e3;--sombra:0 2px 0 rgba(24,32,58,.05),0 8px 24px -14px rgba(24,32,58,.18);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--tinta:#eef2ff;--suave:#a9b3d6;--linha:#2a3658;--fundo:#0f1830;--card:#17213a;--azul3:#1c2a4d;--ok:#163a2a;--erro:#3a1d1a;--quase:#3a2a14;--verde:#3ccf86;--coral:#ff7a63;--sombra:none;color-scheme:dark}}
+:root[data-theme=dark]{--tinta:#eef2ff;--suave:#a9b3d6;--linha:#2a3658;--fundo:#0f1830;--card:#17213a;--azul3:#1c2a4d;--ok:#163a2a;--erro:#3a1d1a;--quase:#3a2a14;--verde:#3ccf86;--coral:#ff7a63;--sombra:none;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--fundo);color:var(--tinta);font:15px/1.5 Nunito,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:var(--azul)}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:26px}h2{font-size:21px}h3{font-size:17px}
+p{margin:0}
+[hidden]{display:none!important}
+.topo{background:var(--azul);color:#fff;padding:10px 16px;position:sticky;top:0;z-index:5}
+.topo .in{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.marca{font:800 22px "Baloo 2";color:#fff;text-decoration:none;display:flex;align-items:center;gap:8px}
+.marca i{width:22px;height:22px;border-radius:50%;background:var(--sol);display:inline-block}
+.marca small{font:700 13px Nunito;opacity:.85}
+.topo .dir{margin-left:auto;display:flex;gap:8px;align-items:center;font-size:13px}
+.topo .dir button{all:unset;cursor:pointer;color:#fff;font-weight:800;font-size:13px;padding:6px 10px;border-radius:10px;background:rgba(255,255,255,.16)}
+.casca{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:220px 1fr;gap:18px;padding:18px 16px 80px}
+nav.menu{display:grid;gap:4px;align-content:start;position:sticky;top:70px}
+nav.menu a{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 12px;border-radius:12px;text-decoration:none;color:var(--tinta);font-weight:700}
+nav.menu a[aria-current=page]{background:var(--card);box-shadow:var(--sombra);color:var(--azul)}
+nav.menu .n{font-size:12px;background:var(--coral);color:#fff;border-radius:99px;padding:1px 7px}
+nav.menu .parar{margin-top:14px}
+main{display:grid;gap:14px;align-content:start}
+@media (max-width:820px){.casca{grid-template-columns:1fr}nav.menu{position:static;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+.card{background:var(--card);border:1px solid var(--linha);border-radius:18px;padding:16px;box-shadow:var(--sombra)}
+.card>h2,.card>h3{margin-bottom:8px}
+.grade{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.num{font:800 30px/1 "Baloo 2"}
+.muted{color:var(--suave);font-size:13.5px}
+.peq{font-size:12.5px}
+.lado{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.entre{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.pilha{display:grid;gap:10px}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-block;text-align:center;padding:9px 14px;border-radius:12px;background:var(--sol);color:#18203a;font:800 15px/1.2 "Baloo 2";box-shadow:0 3px 0 var(--sol2)}
+.btn.azul{background:var(--azul);color:#fff;box-shadow:0 3px 0 #1d4fc0}
+.btn.verde{background:var(--verde2);color:#fff;box-shadow:0 3px 0 #167a46}
+.btn.sec{background:var(--card);color:var(--tinta);border:2px solid var(--linha);box-shadow:none}
+.btn.perigo{background:var(--card);color:var(--coral);border:2px solid var(--coral);box-shadow:none}
+.btn.grande{display:block;padding:14px 18px;font-size:18px}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--sol);outline-offset:2px}
+label.r{display:block;font-weight:800;font-size:14px;margin:6px 0 4px}
+input[type=text],input[type=email],input[type=number],input[type=password],select,textarea{width:100%;font:15px Nunito,sans-serif;padding:9px 11px;border-radius:11px;border:2px solid var(--linha);background:var(--card);color:var(--tinta)}
+textarea{min-height:90px;resize:vertical}
+textarea.doc{min-height:340px;font:14px/1.5 ui-monospace,Menlo,monospace}
+input.codigo{font:800 26px "Baloo 2";letter-spacing:.25em;text-align:center}
+.check{display:flex;gap:10px;align-items:flex-start;padding:7px 9px;border:2px solid var(--linha);border-radius:11px;cursor:pointer;font-weight:600}
+.check:has(input:checked){border-color:var(--verde);background:var(--ok)}
+.check input{width:18px;height:18px;margin-top:2px;flex:none;accent-color:var(--verde)}
+.aviso{border-radius:13px;padding:10px 12px;font-weight:700;font-size:14px}
+.aviso.ok{background:var(--ok);color:var(--verde)}
+.aviso.erro{background:var(--erro);color:var(--coral)}
+.aviso.info{background:var(--azul3);color:var(--tinta)}
+.aviso.alerta{background:var(--quase);color:var(--tinta)}
+.selo{display:inline-block;font-size:11.5px;font-weight:800;padding:3px 8px;border-radius:99px;background:var(--fundo);color:var(--suave);border:1px solid var(--linha);white-space:nowrap}
+.selo.verde{background:var(--ok);color:var(--verde);border-color:transparent}
+.selo.coral{background:var(--erro);color:var(--coral);border-color:transparent}
+.selo.azul{background:var(--azul3);color:var(--azul);border-color:transparent}
+.selo.sol{background:var(--quase);color:#8a5a00;border-color:transparent}
+.cod{display:inline-block;font:800 11.5px/1 ui-monospace,Menlo,monospace;padding:4px 7px;border-radius:7px;background:var(--azul3);color:var(--azul)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--linha);vertical-align:top}
+th{font-size:12.5px;color:var(--suave);border-top:0}
+tr.clica{cursor:pointer}tr.clica:hover td{background:var(--fundo)}
+.rolar{overflow-x:auto}
+.opcs{display:grid;gap:6px;margin:8px 0}
+.opcs div{padding:8px 10px;border-radius:10px;border:2px solid var(--linha)}
+.opcs div.certa{border-color:var(--verde);background:var(--ok)}
+.perfil{display:grid;grid-template-columns:120px 90px 1fr;gap:8px;padding:6px 0;border-top:1px solid var(--linha);font-size:14px}
+.barra{height:10px;border-radius:99px;background:var(--linha);overflow:hidden}.barra i{display:block;height:100%;background:var(--verde2)}
+details summary{cursor:pointer;font-weight:800}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:50;max-width:min(560px,92vw)}
+.sombra-modal{position:fixed;inset:0;background:rgba(10,15,30,.5);display:grid;place-items:center;z-index:40;padding:16px}
+.modal{background:var(--card);border-radius:18px;padding:18px;max-width:640px;width:100%;max-height:90vh;overflow:auto}
+.qr{background:#fff;padding:10px;border-radius:12px;display:inline-block}
+.entrada{max-width:420px;margin:40px auto}
+</style>
+</head>
+<body>
+<header class="topo"><div class="in">
+  <a class="marca" href="#/painel"><i></i>Aventurma <small>console</small></a>
+  <div class="dir"><span id="quem"></span><button id="sair" hidden>Sair</button></div>
+</div></header>
+<div id="raiz"></div>
+<div id="toast" class="toast" hidden></div>
+<script src="../vendor/supabase-2.119.0.js"></script>
+<script src="../config.js?v=3.0"></script>
+<script src="../js/gerador-mat.js?v=3.0"></script>
+<script src="console.js?v=3.0"></script>
+</body>
+</html>
