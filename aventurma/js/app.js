@@ -148,13 +148,13 @@
     return `<section class="card pilha">
       <div class="barra-passos" aria-hidden="true"><i class="on" id="bp1"></i><i id="bp2"></i></div>
       <h2>${modo === 'crianca' ? '🔒 Modo criança' : 'Entrar ou criar conta'}</h2>
-      <p class="muted" id="sub">${modo === 'crianca' ? 'Um adulto digita o e-mail dele. O código chega no e-mail do adulto, e só ele libera a criança.' : 'Sem senha: mandamos um código de 6 números para o seu e-mail. Se ainda não tem conta, ela é criada agora.'}</p>
+      <p class="muted" id="sub">${modo === 'crianca' ? 'Um adulto digita o e-mail dele. O código chega no e-mail do adulto, e só ele libera a criança.' : 'Sem senha: mandamos um código para o seu e-mail. Se ainda não tem conta, ela é criada agora.'}</p>
       <form id="f-email" class="pilha">
         <div><label class="r" for="email">E-mail do responsável</label><input type="email" id="email" required autocomplete="email" inputmode="email" value="${esc(email)}" placeholder="voce@exemplo.com"></div>
         <button class="btn azul" type="submit">Receber código</button>
       </form>
       <form id="f-codigo" class="pilha" hidden>
-        <div><label class="r" for="codigo">Digite o código</label><input class="codigo" type="text" id="codigo" inputmode="numeric" pattern="[0-9]*" size="6" autocomplete="one-time-code" maxlength="8" required placeholder="······"></div>
+        <div><label class="r" for="codigo">Digite o código</label><input class="codigo" type="text" id="codigo" inputmode="numeric" pattern="[0-9]*" size="8" autocomplete="one-time-code" maxlength="8" minlength="6" required placeholder="········"></div>
         <p class="muted" id="enviado"></p>
         <button class="btn" type="submit">Entrar</button>
         <button class="link" type="button" id="outro">Usar outro e-mail ou pedir novo código</button>
@@ -178,7 +178,8 @@
       if (modo === 'crianca') { location.hash = '#/escolher-crianca'; return }
       location.hash = next ? '#' + next : '#/painel' };
     fc.onsubmit = ev => { ev.preventDefault(); verificar() };
-    fc.codigo.oninput = () => { if (fc.codigo.value.replace(/\D/g, '').length === 6) verificar() };
+    // Confere sozinho só quando o código está completo (8 números). Com 6, a pessoa ainda pode estar digitando: espera o botão Entrar.
+    fc.codigo.oninput = () => { if (fc.codigo.value.replace(/\D/g, '').length === 8) verificar() };
   }
 
   // ---------------------------------------------------------------- cadastro do responsável (consentimento)
