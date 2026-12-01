@@ -1993,7 +1993,9 @@ $$;
 
 create or replace function public._ia_config() returns jsonb language sql stable security definer set search_path = public as $$
   select public._cfg('ia') || jsonb_build_object('gasto_mes', (select coalesce(sum(custo_usd), 0) from ia_chamadas where em >= date_trunc('month', now())),
-    'chaves', (select coalesce(jsonb_agg(provedor || '/' || tipo), '[]') from ia_chaves))
+    'chaves', (select coalesce(jsonb_agg(provedor || '/' || tipo), '[]') from ia_chaves),
+    'gerados_hoje', (select count(*) from perguntas where origem = 'ia' and criado_em >= (public._hoje())::timestamp at time zone 'America/Sao_Paulo'),
+    'revisados_hoje', (select count(*) from pergunta_versoes where parecer_em >= (public._hoje())::timestamp at time zone 'America/Sao_Paulo'))
 $$;
 
 create or replace function public._ia_registrar_chamada(p_provedor text, p_modelo text, p_tarefa text, p_topico text, p_in int, p_out int, p_custo numeric, p_ok bool, p_erro text) returns void
