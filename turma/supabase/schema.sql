@@ -44,9 +44,12 @@ create table if not exists public.olimpiadas (
   inicio date not null,
   fim date not null,
   premio text check (char_length(premio) <= 120),
+  tema text not null default 'praia',
   criado_em timestamptz not null default now(),
   check (fim >= inicio and fim - inicio <= 62)
 );
+-- v2: ambiente do mapa da trilha (praia, parque, floresta, espaco)
+alter table public.olimpiadas add column if not exists tema text not null default 'praia';
 
 create table if not exists public.olimpiada_topicos (
   olimpiada_id uuid not null references public.olimpiadas(id) on delete cascade,
@@ -114,6 +117,18 @@ create table if not exists public.alertas (
   criado_em timestamptz not null default now()
 );
 
+-- v2: mural do time. Só mensagens prontas (código de uma lista fixa), nunca texto livre: sem contato aberto entre crianças nem com adultos de fora da família.
+create table if not exists public.mensagens (
+  id bigint generated always as identity primary key,
+  olimpiada_id uuid not null references public.olimpiadas(id) on delete cascade,
+  de_crianca uuid references public.criancas(id) on delete cascade,
+  de_responsavel uuid not null references public.perfis(id) on delete cascade,
+  para_crianca uuid references public.criancas(id) on delete cascade,
+  codigo text not null check (char_length(codigo) <= 30),
+  criado_em timestamptz not null default now()
+);
+create index if not exists mensagens_olimp_idx on public.mensagens(olimpiada_id, criado_em desc);
+
 -- RLS ligado e sem políticas: acesso direto às tabelas fica proibido para o app.
 alter table public.perfis enable row level security;
 alter table public.criancas enable row level security;
@@ -125,6 +140,7 @@ alter table public.convites enable row level security;
 alter table public.sessoes enable row level security;
 alter table public.respostas enable row level security;
 alter table public.alertas enable row level security;
+alter table public.mensagens enable row level security;
 revoke all on all tables in schema public from anon, authenticated;
 
 -- ---------------------------------------------------------------- regras do jogo (constantes)
@@ -269,7 +285,7 @@ begin
         'olimpiada_atual', public._olimpiada_atual(k.id)
       ) order by k.criado_em) from criancas k where k.responsavel_id = u), '[]'::json),
     'olimpiadas', coalesce((select json_agg(json_build_object(
-        'id', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'inicio', o.inicio, 'fim', o.fim,
+        'id', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'tema', o.tema, 'inicio', o.inicio, 'fim', o.fim,
         'papel', f.papel, 'status', f.status,
         'pendentes', case when f.papel = 'dono' then (select count(*) from olimpiada_familias x where x.olimpiada_id = o.id and x.status = 'pendente')
                           + (select count(*) from olimpiada_criancas y where y.olimpiada_id = o.id and y.status = 'pendente'
@@ -339,16 +355,21 @@ begin
   if n > 4 then raise exception 'materias_demais'; end if;
 end $$;
 
+create or replace function public._tema(t text) returns text language sql immutable as $$
+  select case when t in ('praia', 'parque', 'floresta', 'espaco') then t else 'praia' end
+$$;
+
+drop function if exists public.criar_olimpiada(text, text, text, date, date, text, text[], uuid[]);
 create or replace function public.criar_olimpiada(p_titulo text, p_nome_time text, p_mascote text, p_inicio date, p_fim date,
-  p_premio text, p_topicos text[], p_criancas uuid[]) returns uuid
+  p_premio text, p_topicos text[], p_criancas uuid[], p_tema text default 'praia') returns uuid
 language plpgsql security definer set search_path = public as $$
 declare u uuid := public._exige_perfil(); o uuid; c uuid;
 begin
   perform public._checa_topicos(p_topicos);
   if p_fim < p_inicio or p_fim - p_inicio < 6 then raise exception 'periodo_invalido'; end if;
   if p_inicio < public._hoje() - 1 then raise exception 'periodo_invalido'; end if;
-  insert into olimpiadas (criado_por, titulo, nome_time, mascote, inicio, fim, premio)
-  values (u, trim(p_titulo), trim(p_nome_time), p_mascote, p_inicio, p_fim, nullif(trim(p_premio), '')) returning id into o;
+  insert into olimpiadas (criado_por, titulo, nome_time, mascote, inicio, fim, premio, tema)
+  values (u, trim(p_titulo), trim(p_nome_time), p_mascote, p_inicio, p_fim, nullif(trim(p_premio), ''), public._tema(p_tema)) returning id into o;
   insert into olimpiada_topicos select o, t from unnest(p_topicos) t on conflict do nothing;
   insert into olimpiada_familias values (o, u, 'dono', 'aprovada', now());
   foreach c in array coalesce(p_criancas, '{}') loop
@@ -358,8 +379,9 @@ begin
   return o;
 end $$;
 
+drop function if exists public.editar_olimpiada(uuid, text, text, text, date, text, text[]);
 create or replace function public.editar_olimpiada(p_id uuid, p_titulo text, p_nome_time text, p_mascote text, p_fim date,
-  p_premio text, p_topicos text[]) returns void
+  p_premio text, p_topicos text[], p_tema text default null) returns void
 language plpgsql security definer set search_path = public as $$
 declare u uuid := public._exige_perfil(); ini date;
 begin
@@ -368,7 +390,7 @@ begin
   select inicio into ini from olimpiadas where id = p_id;
   if p_fim < ini + 6 or p_fim - ini > 62 then raise exception 'periodo_invalido'; end if;
   update olimpiadas set titulo = trim(p_titulo), nome_time = trim(p_nome_time), mascote = p_mascote, fim = p_fim,
-    premio = nullif(trim(p_premio), '') where id = p_id;
+    premio = nullif(trim(p_premio), ''), tema = coalesce(public._tema(p_tema), tema) where id = p_id;
   delete from olimpiada_topicos where olimpiada_id = p_id and topico_id <> all(p_topicos);
   insert into olimpiada_topicos select p_id, t from unnest(p_topicos) t on conflict do nothing;
 end $$;
@@ -406,7 +428,7 @@ begin
   if auth.uid() is not null then
     select status into meu from olimpiada_familias where olimpiada_id = o.id and responsavel_id = auth.uid();
   end if;
-  return json_build_object('valido', true, 'olimpiada', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote,
+  return json_build_object('valido', true, 'olimpiada', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'tema', o.tema,
     'inicio', o.inicio, 'fim', o.fim, 'dono', dono, 'meu_status', meu,
     'topicos', (select json_agg(topico_id) from olimpiada_topicos where olimpiada_id = o.id),
     'familias', (select count(*) from olimpiada_familias where olimpiada_id = o.id and status = 'aprovada'));
@@ -492,6 +514,7 @@ begin
       public._pontos_time(o, k.id) pontos,
       public._dias_liberados(k.id, greatest(ol.inicio, k.criado_em::date), ol.fim) * public._meta_dia() meta,
       public._dias_semana(k.id) dias_semana,
+      exists (select 1 from respostas x where x.crianca_id = k.id and x.olimpiada_id = o and x.dia = public._hoje()) jogou_hoje,
       (select count(*) from generate_series(date_trunc('week', public._hoje())::date, date_trunc('week', public._hoje())::date + 6, interval '1 day') g(d)
         where extract(isodow from g.d)::smallint = any(k.dias)) meta_semana
     from olimpiada_criancas oc join criancas k on k.id = oc.crianca_id
@@ -499,7 +522,7 @@ begin
   select json_build_object(
     'pontos', coalesce(sum(pontos), 0), 'meta', greatest(coalesce(sum(meta), 0), 1),
     'criancas', coalesce(json_agg(json_build_object('id', id, 'apelido', apelido, 'avatar', avatar, 'ano', ano, 'responsavel', responsavel_id,
-       'pontos', pontos, 'meta', meta, 'dias_semana', dias_semana, 'meta_semana', meta_semana) order by apelido), '[]'::json))
+       'pontos', pontos, 'meta', meta, 'dias_semana', dias_semana, 'meta_semana', meta_semana, 'hoje', jogou_hoje) order by apelido), '[]'::json))
   into r from ks;
   return r;
 end $$;
@@ -513,11 +536,11 @@ begin
   select * into o from olimpiadas where id = p_id;
   dono := public._dono(p_id, u);
   if st <> 'aprovada' then
-    return json_build_object('id', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'inicio', o.inicio, 'fim', o.fim, 'status', st);
+    return json_build_object('id', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'tema', o.tema, 'inicio', o.inicio, 'fim', o.fim, 'status', st);
   end if;
   placar := public._placar(p_id);
   return json_build_object(
-    'id', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'inicio', o.inicio, 'fim', o.fim,
+    'id', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'tema', o.tema, 'inicio', o.inicio, 'fim', o.fim,
     'premio', o.premio, 'status', st, 'dono', dono, 'hoje', public._hoje(),
     'topicos', (select coalesce(json_agg(topico_id order by topico_id), '[]'::json) from olimpiada_topicos where olimpiada_id = p_id),
     'placar', placar,
@@ -544,7 +567,7 @@ begin
     -- a criança vê o time (apelido, avatar, dias da semana) e só os PRÓPRIOS pontos: nada de ranking entre amigas
     placar := json_build_object('pontos', placar->'pontos', 'meta', placar->'meta',
       'criancas', (select json_agg(json_build_object('id', e->'id', 'apelido', e->'apelido', 'avatar', e->'avatar',
-                     'dias_semana', e->'dias_semana', 'meta_semana', e->'meta_semana', 'eu', (e->>'id')::uuid = p_id))
+                     'dias_semana', e->'dias_semana', 'meta_semana', e->'meta_semana', 'hoje', e->'hoje', 'eu', (e->>'id')::uuid = p_id))
                    from json_array_elements(placar->'criancas') e));
     meus := public._pontos_time(o, p_id);
   end if;
@@ -554,7 +577,7 @@ begin
     'segundos_hoje', public._segundos_hoje(p_id),
     'bloqueio', public._bloqueio(p_id),
     'hoje', public._hoje(),
-    'olimpiada', case when o is null then null else json_build_object('id', ol.id, 'titulo', ol.titulo, 'nome_time', ol.nome_time, 'mascote', ol.mascote,
+    'olimpiada', case when o is null then null else json_build_object('id', ol.id, 'titulo', ol.titulo, 'nome_time', ol.nome_time, 'mascote', ol.mascote, 'tema', ol.tema,
         'inicio', ol.inicio, 'fim', ol.fim, 'encerrada', ol.fim < public._hoje(),
         'premio', case when ol.fim < public._hoje() then ol.premio end,
         'topicos', (select json_agg(topico_id) from olimpiada_topicos where olimpiada_id = o),
@@ -658,6 +681,54 @@ begin
   update alertas a set lido = true from criancas k where a.id = p_id and k.id = a.crianca_id and k.responsavel_id = public._uid();
 end $$;
 
+-- ---------------------------------------------------------------- mural do time (v2)
+-- Só mensagens prontas. Limite de 10 por dia por autor e sem repetir a mesma mensagem para a mesma pessoa no dia.
+create or replace function public._codigos_mural() returns text[] language sql immutable as $$
+  select array['bora','te_espero','mandou_bem','parabens_time','falta_pouco','valeu','juntos','fiz_minha_parte','sticker_fogo','sticker_palmas','sticker_estrela','sticker_foguete','sticker_coracao','sticker_forca']
+$$;
+
+create or replace function public.enviar_incentivo(p_olimpiada uuid, p_de_crianca uuid, p_para uuid, p_codigo text) returns json
+language plpgsql security definer set search_path = public as $$
+declare u uuid := public._exige_perfil(); n int;
+begin
+  if not public._familia_aprovada(p_olimpiada, u) then raise exception 'nao_participa'; end if;
+  if p_codigo <> all(public._codigos_mural()) then raise exception 'codigo_invalido'; end if;
+  if p_de_crianca is not null then
+    perform public._minha_crianca(p_de_crianca);
+    if not exists (select 1 from olimpiada_criancas where olimpiada_id = p_olimpiada and crianca_id = p_de_crianca and status = 'aprovada') then raise exception 'nao_participa'; end if;
+  end if;
+  if p_para is not null and (p_para is not distinct from p_de_crianca
+     or not exists (select 1 from olimpiada_criancas where olimpiada_id = p_olimpiada and crianca_id = p_para and status = 'aprovada')) then
+    raise exception 'crianca_nao_encontrada';
+  end if;
+  if exists (select 1 from mensagens where olimpiada_id = p_olimpiada and de_responsavel = u and de_crianca is not distinct from p_de_crianca
+             and para_crianca is not distinct from p_para and codigo = p_codigo and (criado_em at time zone 'America/Sao_Paulo')::date = public._hoje()) then
+    return json_build_object('ok', true, 'repetida', true);
+  end if;
+  select count(*) into n from mensagens where olimpiada_id = p_olimpiada and de_responsavel = u and de_crianca is not distinct from p_de_crianca
+    and (criado_em at time zone 'America/Sao_Paulo')::date = public._hoje();
+  if n >= 10 then raise exception 'limite_mensagens'; end if;
+  insert into mensagens (olimpiada_id, de_crianca, de_responsavel, para_crianca, codigo) values (p_olimpiada, p_de_crianca, u, p_para, p_codigo);
+  return json_build_object('ok', true);
+end $$;
+
+-- últimas 30 mensagens do time. A família de um adulto aparece como "Família da <apelido do filho>", sem nome nem e-mail do adulto para as crianças.
+create or replace function public.mural_time(p_olimpiada uuid, p_crianca uuid default null) returns json
+language plpgsql security definer set search_path = public as $$
+declare u uuid := public._exige_perfil();
+begin
+  if not public._familia_aprovada(p_olimpiada, u) then raise exception 'nao_participa'; end if;
+  if p_crianca is not null then perform public._minha_crianca(p_crianca); end if;
+  return coalesce((select json_agg(x order by x.em desc) from (
+    select m.id, m.codigo, m.criado_em em,
+      case when m.de_crianca is not null then k.apelido else coalesce('Família de ' || (select string_agg(k2.apelido, ' e ' order by k2.apelido) from olimpiada_criancas oc2 join criancas k2 on k2.id = oc2.crianca_id
+            where oc2.olimpiada_id = m.olimpiada_id and oc2.status = 'aprovada' and k2.responsavel_id = m.de_responsavel), 'Uma família do time') end de_nome,
+      case when m.de_crianca is not null then k.avatar else '👨‍👩‍👧' end de_avatar,
+      m.de_crianca = p_crianca eu, p.apelido para_nome, m.para_crianca = p_crianca para_mim
+    from mensagens m left join criancas k on k.id = m.de_crianca left join criancas p on p.id = m.para_crianca
+    where m.olimpiada_id = p_olimpiada order by m.criado_em desc limit 30) x), '[]'::json);
+end $$;
+
 -- ---------------------------------------------------------------- direitos do titular (LGPD, art. 18)
 create or replace function public.exportar_meus_dados() returns json
 language plpgsql security definer set search_path = public as $$
@@ -671,7 +742,9 @@ begin
     'sessoes', (select json_agg(json_build_object('crianca', s.crianca_id, 'inicio', s.inicio, 'segundos', s.segundos))
                 from sessoes s join criancas k on k.id = s.crianca_id where k.responsavel_id = u),
     'olimpiadas', (select json_agg(json_build_object('titulo', o.titulo, 'papel', f.papel, 'status', f.status, 'inicio', o.inicio, 'fim', o.fim))
-                   from olimpiada_familias f join olimpiadas o on o.id = f.olimpiada_id where f.responsavel_id = u)
+                   from olimpiada_familias f join olimpiadas o on o.id = f.olimpiada_id where f.responsavel_id = u),
+    'mensagens_enviadas', (select json_agg(json_build_object('olimpiada', m.olimpiada_id, 'crianca', m.de_crianca, 'para', m.para_crianca, 'codigo', m.codigo, 'em', m.criado_em))
+                   from mensagens m where m.de_responsavel = u)
   );
 end $$;
 
@@ -690,7 +763,8 @@ do $$
 declare f record;
 begin
   for f in select p.oid::regprocedure sig, p.proname from pg_proc p join pg_namespace n on n.oid = p.pronamespace
-           where n.nspname = 'public' and p.prokind = 'f' loop
+           where n.nspname = 'public' and p.prokind = 'f'
+             and p.prorettype not in ('trigger'::regtype, 'event_trigger'::regtype) loop
     execute format('revoke all on function %s from public, anon, authenticated', f.sig);
     if left(f.proname, 1) <> '_' then
       execute format('grant execute on function %s to authenticated', f.sig);
