@@ -1,4 +1,4 @@
-// Mapas da trilha da Olimpíada, com perspectiva e profundidade (2,5D): céu, horizonte, camadas de fundo,
+// Mapas da trilha da Temporada, com perspectiva e profundidade (2,5D): céu, horizonte, camadas de fundo,
 // trilha que afina ao longe, sombras, neblina e um leve movimento de câmera ao inclinar o celular.
 // Tudo em SVG desenhado no código, sem imagens externas, para ficar leve no celular.
 (function () {
@@ -147,7 +147,7 @@
   const tema = t => TEMAS[t] ? t : 'praia';
   const PARADAS = [[0, '🏁', 'Largada'], [.25, '🥉', 'Bronze'], [.5, '🥈', 'Prata'], [.75, '🥇', 'Ouro'], [1, '🏆', 'Pódio']];
 
-  // progresso: fração do caminho (0 a 1); o Pódio fica no fim (80% da meta do time)
+  // progresso: fração do caminho (0 a 1); o Pódio fica no fim (80% da meta da turma)
   function mapa(opts) {
     const k = tema(opts.tema), t = TEMAS[k]; const f = Math.max(0, Math.min(1, opts.fracao || 0)); const [cTr, cBorda, cLuz] = t.trilha;
     const camadas = t.cena();

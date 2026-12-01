@@ -1,6 +1,6 @@
-// Catálogo de conteúdo do Turma: matérias e assuntos do 4º e 5º ano, mapeados na BNCC.
+// Catálogo de conteúdo do Aventurma: matérias e assuntos do 4º e 5º ano, mapeados na BNCC.
 // A BNCC é ato oficial (Lei 9.610/98, art. 8º): o texto das habilidades pode ser reproduzido.
-// As questões são próprias (escritas para o Turma); revisão pedagógica ainda pendente.
+// As questões são próprias (escritas para o Aventurma); revisão pedagógica ainda pendente.
 // anos: [4], [5] ou [4,5] (habilidade comum do 3º ao 5º ano). O id usa 0 quando vale para os dois anos.
 window.CATALOGO = {
   versao: '2026-11-30',

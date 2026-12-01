@@ -1,4 +1,4 @@
--- Turma (projeto SOFIA, ESPX) · esquema do banco no Supabase
+-- Aventurma (projeto SOFIA, ESPX) · esquema do banco no Supabase
 -- Rode este arquivo inteiro no SQL Editor do Supabase. Pode rodar de novo: ele recria as funções.
 --
 -- Modelo de segurança
@@ -737,7 +737,7 @@ begin
   return coalesce((select json_agg(x order by x.em desc) from (
     select m.id, m.codigo, m.criado_em em,
       case when m.de_crianca is not null then k.apelido else coalesce('Família de ' || (select string_agg(k2.apelido, ' e ' order by k2.apelido) from olimpiada_criancas oc2 join criancas k2 on k2.id = oc2.crianca_id
-            where oc2.olimpiada_id = m.olimpiada_id and oc2.status = 'aprovada' and k2.responsavel_id = m.de_responsavel), 'Uma família do time') end de_nome,
+            where oc2.olimpiada_id = m.olimpiada_id and oc2.status = 'aprovada' and k2.responsavel_id = m.de_responsavel), 'Uma família da turma') end de_nome,
       case when m.de_crianca is not null then k.avatar else '👨‍👩‍👧' end de_avatar,
       m.de_crianca = p_crianca eu, p.apelido para_nome, m.para_crianca = p_crianca para_mim
     from mensagens m left join criancas k on k.id = m.de_crianca left join criancas p on p.id = m.para_crianca
