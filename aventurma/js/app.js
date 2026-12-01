@@ -3,10 +3,16 @@
   'use strict';
   const CFG = window.TURMA_CONFIG || {};
   const sb = window.supabase.createClient(CFG.url, CFG.anonKey, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false, storageKey: 'turma-auth' } });
-  const C = window.CATALOGO, Q = window.QUESTOES || {}, GM = window.GERADOR_MAT;
+  const GM = window.GERADOR_MAT;
   const $app = document.getElementById('app'), $nav = document.getElementById('nav');
-  const TOP = Object.fromEntries(C.topicos.map(t => [t.id, t]));
-  const MAT = Object.fromEntries(C.materias.map(m => [m.id, m]));
+  // v3: o conteúdo vem do banco, só o que o administrador aprovou e ligou (catalogo_publico)
+  const C = { versao: '', materias: [], topicos: [], habilidades: {}, fontes: {} };
+  const TOP = {}, MAT = {};
+  async function carregarCatalogo() {
+    const { data, error } = await sb.rpc('catalogo_publico'); if (error) throw error;
+    Object.assign(C, data); for (const k in TOP) delete TOP[k]; for (const k in MAT) delete MAT[k];
+    C.topicos.forEach(t => TOP[t.id] = t); C.materias.forEach(m => MAT[m.id] = m);
+  }
   const DIAS = ['', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'];
   const AVATARES = ['🦊', '🐼', '🐯', '🐸', '🦄', '🐙', '🐧', '🦁', '🐨', '🐰', '🐶', '🐱'];
   const MASCOTES = ['☀️', '🦉', '🐢', '🚀', '🌈', '🐝', '🐬', '⭐'];
@@ -32,7 +38,7 @@
     so_dono: 'Só quem criou a Temporada pode fazer isso.', convite_invalido: 'Este convite não vale mais. Peça um novo link.', limite_criancas: 'O limite é de 6 crianças por conta.',
     periodo_invalido: 'A Temporada precisa durar de 7 a 62 dias e começar a partir de hoje.', materias_demais: 'Escolha no máximo 4 matérias.', sem_topicos: 'Escolha pelo menos um assunto.',
     horario_invalido: 'O horário de fim precisa ser depois do início.', pin_invalido: 'O PIN tem 4 números.', nao_participa: 'Você não participa desta Temporada.', dono_nao_sai: 'Quem criou a Temporada não pode sair dela; pode excluí-la.',
-    consentimento_obrigatorio: 'Para continuar, é preciso aceitar o termo.', limite_mensagens: 'Já foram 10 mensagens hoje. Amanhã tem mais!', codigo_invalido: 'Mensagem inválida.'
+    consentimento_obrigatorio: 'Para continuar, é preciso aceitar o termo.', limite_pedidos: 'Você já fez 20 pedidos hoje. Amanhã dá para fazer mais.', topico_desligado: 'Algum assunto escolhido não está mais disponível. Escolha de novo.', limite_mensagens: 'Já foram 10 mensagens hoje. Amanhã tem mais!', codigo_invalido: 'Mensagem inválida.'
   };
   function msgErro(e) { const m = (e && (e.message || e.error_description || e.msg)) || String(e); for (const k in ERROS) if (m.includes(k)) return ERROS[k];
     if (/rate limit|security purposes|only request this/i.test(m)) return 'Muitos pedidos de código seguidos. Espere um minuto e tente de novo.';
@@ -42,7 +48,7 @@
   async function rpc(fn, args) { let { data, error } = await sb.rpc(fn, args || {});
     // banco ainda sem a v2 (mapa por tema): tenta de novo sem o parâmetro novo
     // banco sem a v2.4 (temporizador): tenta sem os parâmetros novos, um de cada vez
-    for (const novo of ['p_temporizador', 'p_no_tempo', 'p_tema']) {
+    for (const novo of ['p_temporizador', 'p_no_tempo', 'p_tema', 'p_tempo_ms', 'p_escolha', 'p_versao']) {
       if (!(error && error.code === 'PGRST202' && args && novo in args)) continue;
       const { [novo]: _, ...resto } = args; args = resto; ({ data, error } = await sb.rpc(fn, args)) }
     if (error) { if (/nao_autenticado|JWT/.test(error.message)) { await sair(true) } throw error } return data }
@@ -204,10 +210,12 @@
     <div class="linha"><span><b>Sem ranking entre crianças:</b> a criança vê o total da turma e os próprios pontos. Os pais veem o placar só dos próprios filhos.</span></div>
     <div class="linha"><span><b>Tempo controlado:</b> o responsável define minutos por dia, dias da semana e horário; fora disso o app não deixa estudar. Supervisão visível para a criança.</span></div>
     <div class="linha"><span><b>Sem pressão:</b> sem notificações, sem contagem regressiva, sem sequência que se perde, sem compras, sem anúncios.</span></div>
+    <div class="linha"><span><b>Perguntas com curadoria:</b> toda pergunta passa por checagens automáticas e é aprovada antes de chegar à criança. Uma inteligência artificial ajuda a escrever rascunhos e a revisar, só no console do administrador: ela nunca conversa com a criança e nenhum dado de criança é enviado a ela.</span></div>
+    <div class="linha"><span><b>O que guardamos do estudo:</b> cada resposta (a alternativa escolhida, se acertou e quanto tempo levou), para não repetir o que a criança já sabe, trazer de volta o que ela errou e montar o relatório que só você vê. Sem uso por 12 meses, esse histórico detalhado é apagado.</span></div>
     <div class="linha"><span><b>Seus direitos:</b> na tela Conta você baixa todos os dados ou apaga a conta e tudo o que está nela.</span></div>
     <div class="linha"><span><b>Onde ficam os dados:</b> banco de dados do Supabase na região de São Paulo, com acesso apenas por funções que conferem quem está pedindo.</span></div>
     <div class="linha"><span><b>Avisar um adulto:</b> a criança tem um botão para avisar o responsável se algo a incomodar. Denúncias e dúvidas: contato@espxtecnologia.com.br.</span></div>
-    <p class="muted">Versão do termo: v1, 30/11/2026. Piloto fechado, ainda em avaliação jurídica antes de abrir ao público.</p></section>`);
+    <p class="muted">Versão do termo: v1, 30/11/2026, com atualização de 01/12/2026 (curadoria e relatório). Piloto fechado, ainda em avaliação jurídica antes de abrir ao público.</p></section>`);
 
   // ---------------------------------------------------------------- painel do responsável
   function primeirosPassos(P) {
@@ -273,7 +281,9 @@
       </section>
       <button class="btn azul" type="submit">${novo ? 'Salvar perfil' : 'Salvar alterações'}</button>
       </form>
-      ${novo ? '' : `${resumo}<button class="btn perigo" data-acao="remover-filho" data-id="${k.id}" data-nome="${esc(k.apelido)}">Remover ${esc(k.apelido)} e todos os dados</button>`}`;
+      ${novo ? '' : `<section class="card pilha"><h3>Acompanhar de perto</h3><p class="muted">Veja tudo o que ${esc(k.apelido)} respondeu e as perguntas que pode receber. Se algo não estiver bom, peça revisão: a pergunta some na hora para a sua família.</p>
+        <div class="lado"><a class="btn mini azul" href="#/filho/${k.id}/relatorio">Relatório completo</a><a class="btn mini sec" href="#/filho/${k.id}/perguntas">Perguntas da Temporada</a></div></section>
+      ${resumo}<button class="btn perigo" data-acao="remover-filho" data-id="${k.id}" data-nome="${esc(k.apelido)}">Remover ${esc(k.apelido)} e todos os dados</button>`}`;
   }, { pai: true });
   function ligarFilho(id, k, next) {
     const f = document.getElementById('f-filho'); if (!f) return; let avatar = k.avatar;
@@ -294,6 +304,78 @@
       <p class="dica">O que a criança erra volta para revisão alguns dias depois. Use o acerto para conversar, não para cobrar.</p></section>`;
   }
 
+  // ---------------------------------------------------------------- área dos pais: relatório completo, perguntas e pedidos de revisão
+  // As respostas certas aparecem aqui, então a tela pede o PIN do responsável (vale por 15 minutos neste aparelho).
+  function portaPin(volta) {
+    const P = S.painel; if (!P.perfil.pin || (S.pinAte && Date.now() < S.pinAte)) return null;
+    setTimeout(() => { const f = document.getElementById('f-portapin'); if (!f) return; f.pin.focus(); f.onsubmit = async ev => { ev.preventDefault();
+      try { const r = await rpc('verificar_pin', { p_pin: f.pin.value }); if (r.ok) { S.pinAte = Date.now() + 15 * 60000; navegar() } else toast(r.motivo === 'bloqueado' ? 'Muitas tentativas. Espere 5 minutos.' : 'PIN errado.') } catch (e) { toast(msgErro(e)) } } }, 0);
+    return `<section class="card pilha centro"><div style="font-size:40px">🔒</div><h2>Área do responsável</h2><p class="muted">Aqui aparecem as respostas certas. Digite seu PIN.</p>
+      <form id="f-portapin" class="pilha"><input class="codigo" type="password" name="pin" inputmode="numeric" maxlength="4" autocomplete="off" required><button class="btn azul">Entrar</button></form><a href="#${volta}">Voltar</a></section>`;
+  }
+  const APROV = a => !a ? '' : a.por === 'administrador' ? `Aprovada pela curadoria do Aventurma em ${dataBR(a.em)}` : `Aprovada por revisão automática supervisionada em ${dataBR(a.em)}`;
+  const habsHtml = hs => (hs || []).map(h => `<span class="cod" title="${esc(h.texto)}">${esc(h.codigo)}</span>`).join(' ');
+  // pergunta do gerador de Matemática: o id g:<assunto>:<semente> recria exatamente a mesma conta
+  function conteudoResposta(r) {
+    if (r.e) return { e: r.e, certa: r.o && r.o[0], x: r.x };
+    if (String(r.id).startsWith('g:')) { const [, t, sd] = r.id.split(':'); if (GM.tem(t)) { const q = GM.gerar(t, +sd); return { e: q.e, certa: q.o[q.c], x: q.x } } }
+    return { e: '(pergunta não está mais disponível)', certa: '', x: '' };
+  }
+  rota('/filho/:id/relatorio', async (id) => {
+    const P = S.painel; const k = P.criancas.find(x => x.id === id); if (!k) return erroCard('crianca_nao_encontrada');
+    const porta = portaPin('/filho/' + id); if (porta) return porta;
+    const r = await rpc('relatorio_crianca', { p_id: id }); const res = r.resumo;
+    const temps = r.temporadas.map(o => `<section class="card pilha relatorio-temp"><div class="entre"><h2>${esc(o.titulo)}</h2><span class="selo azul">${o.pontos} pts de ${esc(k.apelido)}</span></div>
+      <p class="muted">Turma ${esc(o.nome_time)} · ${dataBR(o.inicio)} a ${dataBR(o.fim)}</p>
+      <p class="peq">${o.topicos.map(t => `${esc(t.titulo)} ${(t.habilidades || []).map(c => `<span class="cod">${esc(c)}</span>`).join(' ')}`).join(' · ')}</p>
+      ${o.rodadas.map((rd, n) => `<details class="rodada" ${n === o.rodadas.length - 1 ? 'open' : ''}><summary><b>Rodada ${n + 1}</b> · ${dataBR(rd.inicio)} · ${rd.perguntas.length} perguntas · ${rd.perguntas.filter(x => x.acertou).length} certas de primeira</summary>
+        ${rd.perguntas.map(x => { const c = conteudoResposta(x); return `<div class="resp ${x.acertou ? 'ok' : 'erro'}"><p><b>${x.acertou ? '✓' : '✗'}</b> ${esc(c.e)}${x.revisao ? ' <span class="selo azul">revisão</span>' : ''}</p>
+          <p class="peq">Respondeu: <b>${esc(x.escolha || '(não registrado)')}</b>${x.acertou ? '' : ` · Certa: <b>${esc(c.certa)}</b>`}${x.tempo_ms ? ` · ${Math.round(x.tempo_ms / 1000)} s` : ''}${x.no_tempo === false ? ' · depois do tempo' : ''} · ${x.pontos} pts</p>
+          ${c.x ? `<p class="peq muted">${esc(c.x)}</p>` : ''}<p class="peq">${habsHtml(x.habilidades)} <span class="muted">${esc(APROV(x.aprovacao))}${String(x.id).startsWith('g:') ? 'Conta gerada por modelo de Matemática aprovado' : ''}</span></p>
+          <button class="link peq nao-imprime" data-acao="pedir" data-q="${esc(x.id)}" data-k="${id}">Pedir revisão desta pergunta</button></div>` }).join('')}</details>`).join('') || '<p class="muted">Ainda sem rodadas nesta Temporada.</p>'}</section>`).join('');
+    return `<section class="entre nao-imprime"><a href="#/filho/${id}">← ${esc(k.apelido)}</a><button class="btn mini sec" onclick="document.querySelectorAll('details.rodada').forEach(d=>d.open=true);window.print()">Baixar PDF</button></section>
+      <section><h1>Relatório de ${esc(k.apelido)}</h1><p class="muted">${k.ano}º ano · gerado em ${new Date(r.gerado_em).toLocaleString('pt-BR')}</p></section>
+      <section class="card"><div class="stats"><div><b>${res.dominadas + res.aprendidas}</b><small>aprendidas</small></div><div><b>${res.caixa1 + res.caixa2}</b><small>voltam para revisar</small></div><div><b>${res.por_materia.reduce((a, m) => a + m.tentativas, 0)}</b><small>respostas</small></div></div>
+        ${res.por_materia.map(m => `<div class="linha"><span>${MAT[m.materia] ? MAT[m.materia].icone + ' ' + esc(MAT[m.materia].nome) : esc(m.materia)}</span><span class="selo">${m.acertos} de ${m.tentativas} certas de primeira</span></div>`).join('')}
+        <p class="dica">O que a criança erra ou demora para responder volta para revisão depois de 2 rodadas e pelo menos 1 dia; se acertar, volta mais uma vez depois de 4 rodadas e 3 dias. O que acertou de primeira não se repete.</p></section>
+      ${temps || '<section class="card"><p class="muted">Ainda não há rodadas.</p></section>'}
+      ${pedidosHtml(r.pedidos)}
+      <p class="rodape">Relatório do Aventurma. As perguntas passam por curadoria antes de chegar às crianças. Os dados ficam guardados enquanto a conta estiver ativa e o histórico detalhado é apagado após 12 meses sem uso.</p>`;
+  }, { pai: true });
+  rota('/filho/:id/perguntas', async (id) => {
+    const P = S.painel; const k = P.criancas.find(x => x.id === id); if (!k) return erroCard('crianca_nao_encontrada');
+    const porta = portaPin('/filho/' + id); if (porta) return porta;
+    const [r, peds] = await Promise.all([rpc('perguntas_da_temporada', { p_crianca: id }), rpc('meus_pedidos')]);
+    if (!r.olimpiada) return `<a href="#/filho/${id}">← ${esc(k.apelido)}</a><section class="card"><h2>Sem Temporada ativa</h2><p class="muted">Quando ${esc(k.apelido)} estiver numa Temporada, as perguntas dela aparecem aqui.</p></section>`;
+    return `<a href="#/filho/${id}">← ${esc(k.apelido)}</a><section><h1>Perguntas da Temporada</h1><p class="muted">${esc(r.olimpiada.titulo)} · tudo o que ${esc(k.apelido)} pode receber, com a resposta certa e de onde vem.</p></section>
+      ${r.topicos.map(t => `<details class="card mat"><summary><span class="sum"><span class="t"><b>${esc(t.titulo)}</b><small>${t.gerador ? 'contas geradas por modelo aprovado + ' : ''}${t.perguntas.length} perguntas</small></span></span></summary>
+        <div class="fonte">${t.habilidades.map(h => `<p class="hab"><b>${esc(h.codigo)}</b> ${esc(h.texto)} <span class="muted">(${esc(h.fonte || '')})</span></p>`).join('')}</div>
+        ${t.gerador ? `<p class="peq muted">Em Matemática, parte das perguntas nasce de um modelo que sorteia os números e calcula a resposta. Exemplo: <i>${esc((pegarQuestao(t.id, 7) || {}).e || '')}</i></p>` : ''}
+        ${t.perguntas.map(q => `<div class="resp ${q.oculta ? 'oculta' : ''}"><p>${esc(q.e)}</p><p class="peq">Certa: <b>${esc(q.o[0])}</b> · outras: ${q.o.slice(1).map(esc).join(', ')}</p>
+          <p class="peq muted">${esc(q.x)}</p><p class="peq muted">${esc(APROV(q.aprovacao))}${q.respondida ? ' · já respondida' : ''}</p>
+          ${q.oculta ? '<p class="peq"><span class="selo">escondida para a sua família (pedido enviado)</span></p>' : `<button class="link peq" data-acao="pedir" data-q="${esc(q.id)}" data-k="${id}">Pedir revisão ou cancelamento</button>`}</div>`).join('')}</details>`).join('')}
+      ${pedidosHtml(peds)}`;
+  }, { pai: true });
+  function pedidosHtml(ps) {
+    if (!ps || !ps.length) return '';
+    const DEC = { corrigida: 'A pergunta foi corrigida', mantida: 'A pergunta foi revisada e mantida', aposentada: 'A pergunta saiu do Aventurma' };
+    return `<section class="card pilha"><h3>Seus pedidos</h3>${ps.map(d => `<div class="linha" style="display:block"><p class="peq"><b>${d.tipo === 'cancelamento' ? 'Cancelamento' : 'Revisão'}</b> · ${dataBR(d.criado_em)} · ${d.status === 'aberto' ? '<span class="selo">em análise</span>' : '<span class="selo verde">respondido</span>'}</p>
+      <p class="peq muted">${esc(d.enunciado || '')}</p>${d.resposta ? `<p class="peq">${esc(DEC[d.decisao] || '')}: ${esc(d.resposta)}</p>` : ''}</div>`).join('')}
+      <p class="dica">Pedidos de revisão são respondidos em até 7 dias. Pedidos sobre pergunta imprópria, ofensiva ou assustadora tiram a pergunta do ar para todas as crianças na hora e são respondidos em até 2 dias.</p></section>`;
+  }
+  function pedirModal(q, k) {
+    const MOT = { revisao: [['resposta_errada', 'A resposta está errada'], ['confusa', 'Está confusa'], ['dificil_demais', 'Difícil demais para a idade'], ['erro_portugues', 'Tem erro de português'], ['outro', 'Outro motivo']],
+      cancelamento: [['impropria', 'É imprópria para crianças'], ['ofensiva', 'É ofensiva'], ['assustadora', 'Pode assustar'], ['valores_familia', 'Vai contra os valores da minha família'], ['outro', 'Outro motivo']] };
+    modal(`<h3>Pedir revisão</h3><p class="muted">A pergunta some na hora para os seus filhos. A curadoria do Aventurma responde aqui na sua área.</p>
+      <div class="chips" id="ptipo"><button type="button" class="chip" data-t="revisao" aria-pressed="true">Revisar</button><button type="button" class="chip" data-t="cancelamento" aria-pressed="false">Cancelar</button></div>
+      <select id="pmot"></select><textarea id="pcom" maxlength="500" rows="3" placeholder="Comentário (opcional). Não escreva dados pessoais."></textarea>
+      <div class="lado"><button class="btn mini azul" data-ok>Enviar pedido</button><button class="btn mini sec" data-fechar>Cancelar</button></div>`, (d, fechar) => {
+      let tipo = 'revisao'; const pinta = () => { d.querySelector('#pmot').innerHTML = MOT[tipo].map(([v, t]) => `<option value="${v}">${t}</option>`).join('') }; pinta();
+      d.querySelector('#ptipo').onclick = e => { const b = e.target.closest('[data-t]'); if (!b) return; tipo = b.dataset.t; d.querySelectorAll('#ptipo [data-t]').forEach(x => x.setAttribute('aria-pressed', x === b)); pinta() };
+      d.querySelector('[data-ok]').onclick = async () => { try { const r = await rpc('pedir_revisao', { p_pergunta: q, p_tipo: tipo, p_motivo: d.querySelector('#pmot').value, p_comentario: d.querySelector('#pcom').value, p_crianca: k });
+        fechar(); toast(r.grave ? 'Obrigado. A pergunta saiu do ar para todas as crianças até a curadoria revisar.' : 'Pedido enviado. A pergunta não aparece mais para os seus filhos.'); navegar() } catch (e) { toast(msgErro(e)) } } });
+  }
+
   // ---------------------------------------------------------------- catálogo em acordeão (uma matéria por vez)
   const topicosDe = (m, anos) => C.topicos.filter(t => t.materia === m && (!anos || t.anos.some(a => anos.includes(a))));
   const BNCC_PDF = 'http://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf';
@@ -301,12 +383,14 @@
   // referência sempre visível: código oficial da habilidade na BNCC + ano escolar
   const refTopico = t => `<span class="ref">${t.bncc.map(b => `<span class="cod">${b}</span>`).join('')}<span class="cod ano">${anosTxt(t)}</span></span>`;
   function detalheTopico(t) {
-    const q = pegarQuestao(t.id, 1); const nq = t.gerador ? 'Questões geradas pelo Aventurma a partir da habilidade, sem repetir' : `${(Q[t.id] || []).length} questões escritas pela equipe do Aventurma a partir da habilidade`;
-    return `<div class="fonte"><b>O que diz a BNCC (texto oficial do MEC)</b>
-      ${t.bncc.map(b => `<p class="hab"><b>${b}</b> ${esc(C.habilidades[b] || '')}</p>`).join('')}
-      <p class="hab"><b>Origem:</b> Base Nacional Comum Curricular, Ministério da Educação, versão homologada de 2018, ${esc(MAT[t.materia].nome)}, ${anosTxt(t)}. <a href="${BNCC_PDF}" target="_blank" rel="noopener">Abrir a BNCC oficial</a></p>
-      <p class="hab"><b>Questões:</b> ${nq}. Revisão por pedagogo em andamento.</p></div>
-      ${q ? `<div class="exemplo">Exemplo de questão: <i>${esc(q.e)}</i></div>` : ''}`;
+    const q = t.gerador ? pegarQuestao(t.id, 1) : null; const ex = q ? q.e : t.exemplo;
+    const nq = t.gerador ? 'Contas geradas por um modelo de Matemática aprovado pela curadoria: os números mudam a cada vez e a resposta é sempre calculada' : `${t.aprovadas} perguntas próprias do Aventurma, aprovadas pela curadoria antes de chegar à criança`;
+    const outras = t.bncc.filter(b => C.fontes[b]);
+    return `<div class="fonte"><b>${outras.length === t.bncc.length ? 'Referências oficiais' : 'O que diz a BNCC (texto oficial do MEC)'}</b>
+      ${t.bncc.map(b => `<p class="hab"><b>${b}</b> ${esc(C.habilidades[b] || '')}${C.fontes[b] ? ` <span class="muted">(${esc(C.fontes[b].fonte || '')})</span>` : ''}</p>`).join('')}
+      <p class="hab"><b>Origem:</b> ${outras.length === t.bncc.length ? 'documentos oficiais citados acima' : `Base Nacional Comum Curricular, Ministério da Educação, versão homologada de 2018, ${esc(MAT[t.materia].nome)}, ${anosTxt(t)}`}. <a href="${BNCC_PDF}" target="_blank" rel="noopener">Abrir a BNCC oficial</a></p>
+      <p class="hab"><b>Perguntas:</b> ${nq}.</p></div>
+      ${ex ? `<div class="exemplo">Exemplo de pergunta: <i>${esc(ex)}</i></div>` : ''}`;
   }
   function acordeaoLeitura(materias, anos, abrirPrimeira) {
     return materias.map((mid, i) => { const m = MAT[mid]; const ts = topicosDe(mid, anos); if (!ts.length) return '';
@@ -317,10 +401,10 @@
     const ano = p.get('ano'); const anos = ano ? [+ano] : null;
     return `<section class="pilha"><h1>O que dá para estudar</h1>
       <p class="muted">Matérias e assuntos do 4º e do 5º ano. Toque numa matéria para abrir e num assunto para ver a habilidade oficial.</p>
-      <div class="aviso info peq" style="font-weight:600"><b>De onde vem o conteúdo</b><br>Cada assunto corresponde a uma ou mais habilidades da <b>BNCC</b> (Base Nacional Comum Curricular, do MEC, 2018), identificadas pelo código oficial, como <span class="cod">EF05MA03</span>: EF = Ensino Fundamental, 05 = 5º ano, MA = Matemática, 03 = número da habilidade. As questões são escritas pela equipe do Aventurma a partir dessas habilidades. <a href="${BNCC_PDF}" target="_blank" rel="noopener">Abrir a BNCC oficial</a></div>
+      <div class="aviso info peq" style="font-weight:600"><b>De onde vem o conteúdo</b><br>Cada assunto corresponde a uma ou mais habilidades da <b>BNCC</b> (Base Nacional Comum Curricular, do MEC, 2018), identificadas pelo código oficial, como <span class="cod">EF05MA03</span>: EF = Ensino Fundamental, 05 = 5º ano, MA = Matemática, 03 = número da habilidade. As perguntas são escritas a partir dessas habilidades e só chegam às crianças depois de aprovadas pela curadoria do Aventurma. <a href="${BNCC_PDF}" target="_blank" rel="noopener">Abrir a BNCC oficial</a></div>
       <div class="chips">${[['', 'Todos'], ['4', '4º ano'], ['5', '5º ano']].map(([v, t]) => `<a class="chip" style="text-decoration:none;color:inherit" href="#/catalogo${v ? '?ano=' + v : ''}" aria-pressed="${(ano || '') === v}">${t}</a>`).join('')}</div></section>
     ${acordeaoLeitura(C.materias.map(m => m.id), anos)}
-    <p class="rodape">Catálogo versão ${C.versao} · ${C.topicos.length} assuntos. As questões são próprias do Aventurma; a revisão por pedagogo está em andamento. Inglês entra na BNCC só a partir do 6º ano.</p>`;
+    <p class="rodape">Catálogo de ${C.versao ? dataBR(C.versao) : 'hoje'} · ${C.topicos.length} assuntos no ar. As perguntas são próprias do Aventurma e passam por curadoria: checagens automáticas, parecer de um revisor automático e aprovação humana. Inglês entra na BNCC só a partir do 6º ano.</p>`;
   });
 
   // ---------------------------------------------------------------- temporada: assistente de criação e edição (4 passos)
@@ -675,13 +759,14 @@
   }
 
   // ---------------------------------------------------------------- modo criança: rodada
-  function pegarQuestao(topico, seed) {
-    if (GM.tem(topico)) return GM.gerar(topico, seed);
-    const lista = Q[topico]; if (!lista || !lista.length) return null; const i = (seed - 1) % lista.length; const [e, ops, x] = lista[i];
-    const ordem = ops.map((_, j) => j); let a = seed * 9301 + 49297; for (let j = ordem.length - 1; j > 0; j--) { a = (a * 9301 + 49297) % 233280; const r = Math.floor(a / 233280 * (j + 1)); [ordem[j], ordem[r]] = [ordem[r], ordem[j]] }
-    return { id: `${topico}:${i + 1}`, topico, e, o: ordem.map(j => ops[j]), c: ordem.indexOf(0), x };
+  // Matemática por gerador: a pergunta nasce da semente; o modelo do assunto precisa estar aprovado no console
+  function pegarQuestao(topico, seed) { return GM.tem(topico) ? GM.gerar(topico, seed) : null }
+  // pergunta aprovada vinda do servidor: a primeira alternativa é a certa; aqui embaralha
+  function itemServidor(it) {
+    const ordem = it.o.map((_, j) => j).sort(() => Math.random() - .5);
+    return { id: it.id, versao: it.versao, topico: it.topico, e: it.e, o: ordem.map(j => it.o[j]), c: ordem.indexOf(0), x: it.x };
   }
-  function questaoPorId(qid) { if (qid.startsWith('g:')) { const [, t, s] = qid.split(':'); return TOP[t] && GM.tem(t) ? GM.gerar(t, +s) : null } const [t, n] = qid.split(':'); return TOP[t] ? pegarQuestao(t, +n) : null }
+  const semente = () => 1 + Math.floor(Math.random() * 1e9);
   // Time com anos misturados: a criança recebe os assuntos escolhidos do ano dela; se o assunto foi escolhido para outro ano,
   // usa o equivalente do ano dela (mesmo nome); se uma matéria escolhida não tem nada do ano dela, usa todos os assuntos daquela matéria no ano dela.
   function topicosDaCrianca(sel, ano) {
@@ -692,15 +777,21 @@
       if (![...r].some(t => TOP[t].materia === m)) C.topicos.filter(x => x.materia === m && x.anos.includes(ano)).forEach(x => r.add(x.id));
     return [...r];
   }
-  function montarRodada(st, ano, n) {
+  // v3: o servidor escolhe o que pode entrar (só aprovadas, de assuntos ligados, sem as escondidas pela família) e as revisões vencidas;
+  // aqui só se monta a ordem: até 3 revisões, depois novidades alternando matérias, e as antigas só se faltar novidade.
+  async function montarRodada(st, ano, n) {
     let tops = topicosDaCrianca(st.topicos || [], ano); if (!tops.length) tops = (st.topicos || []).filter(t => TOP[t]);
-    const recentes = new Set(st.recentes || []); const fila = [];
-    for (const qid of st.revisoes || []) { const q = questaoPorId(qid); if (q) fila.push({ ...q, revisao: true }) }
-    // alterna entre matérias para a rodada ficar variada
-    const porMat = {}; tops.forEach(t => (porMat[t.split('-')[0]] = porMat[t.split('-')[0]] || []).push(t)); const mats = Object.keys(porMat).sort(() => Math.random() - .5);
-    let tent = 0; while (fila.length < n && tent++ < 400) { const m = mats[fila.length % mats.length]; const t = porMat[m][Math.floor(Math.random() * porMat[m].length)];
-      const seed = GM.tem(t) ? 1 + Math.floor(Math.random() * 1e9) : 1 + Math.floor(Math.random() * Q[t].length); const q = pegarQuestao(t, seed);
-      if (!q || (recentes.has(q.id) && tent < 300) || fila.some(f => f.id === q.id)) continue; fila.push(q) }
+    const r = await rpc('montar_rodada', { p_sessao: st.sessao, p_topicos: tops, p_n: n });
+    const fila = [];
+    for (const it of r.revisoes || []) { const q = it.gen ? (GM.tem(it.gen) ? GM.gerar(it.gen, semente()) : null) : itemServidor(it); if (q) fila.push({ ...q, revisao: true }) }
+    const mat = t => t.split('-')[0]; const porMat = {};
+    for (const it of r.novas || []) (porMat[mat(it.topico)] = porMat[mat(it.topico)] || []).push(() => itemServidor(it));
+    for (const t of r.geradores || []) if (GM.tem(t)) for (let i = 0; i < 4; i++) (porMat[mat(t)] = porMat[mat(t)] || []).push(() => GM.gerar(t, semente()));
+    for (const l of Object.values(porMat)) l.sort(() => Math.random() - .5);
+    const mats = Object.keys(porMat).sort(() => Math.random() - .5);
+    let i = 0, vazias = 0;
+    while (fila.length < n && mats.length && vazias < mats.length) { const l = porMat[mats[i++ % mats.length]]; const f = l.shift(); if (!f) { vazias++; continue } vazias = 0; const q = f(); if (q && !fila.some(x => x.id === q.id)) fila.push(q) }
+    for (const it of r.antigas || []) { if (fila.length >= n) break; if (!fila.some(x => x.id === it.id)) fila.push(itemServidor(it)) }
     return fila;
   }
   let R = null; // rodada em andamento
@@ -708,7 +799,9 @@
     const id = modoCrianca(); if (!S.sessao || !id) { location.hash = '#/'; return }
     const e = S.estado || await rpc('estado_crianca', { p_id: id }); const st = await rpc('iniciar_sessao', { p_crianca: id });
     if (!st.ok) return bloqHtml(st.bloqueio, e.crianca) + `<a class="btn" href="#/crianca">Voltar para a turma</a>`;
-    const fila = montarRodada(st, e.crianca.ano, 8); aplicarTema(e.olimpiada && e.olimpiada.tema);
+    const fila = await montarRodada(st, e.crianca.ano, 8); aplicarTema(e.olimpiada && e.olimpiada.tema);
+    if (!fila.length) { rpc('encerrar_sessao', { p_sessao: st.sessao }).catch(() => { }); return `<section class="card heroi pilha centro"><div class="v-centro">${window.VENTURA.svg({ pose: 'acena', tam: 100 })}</div>
+      <h2>A Ventura está preparando novas missões!</h2><p>As perguntas desta Temporada estão passando pela curadoria. Volte daqui a pouco.</p></section><a class="btn sec" href="#/crianca">Voltar para a turma</a>` }
     R = { sessao: st.sessao, fila, i: 0, pontos: 0, primeira: 0, seq: 0, res: [], tentou: false, erros: 0, fim: Date.now() + st.segundos_restantes * 1000, crianca: e.crianca,
       mascote: e.olimpiada ? e.olimpiada.mascote : '🦉', relogio: (e.olimpiada && +e.olimpiada.temporizador) || 0, tema: window.MAPA.tema(e.olimpiada && e.olimpiada.tema), meta: window.MAPA.TEMAS[window.MAPA.tema(e.olimpiada && e.olimpiada.tema)].meta };
     return questaoHtml();
@@ -719,6 +812,7 @@
     if (R.i >= R.fila.length || Date.now() >= R.fim) return fimRodada();
     const q = R.fila[R.i]; const tp = TOP[q.topico]; const m = tp ? MAT[tp.materia] : null;
     if (R.relogio) setTimeout(iniciarRelogio, 0);
+    R.t0 = Date.now();
     return `<section class="q-topo"><button class="ico" data-acao="parar" aria-label="Parar a rodada" title="Parar">✕</button>
       ${miniTrilha()}
       <button class="ico" data-acao="som" aria-label="${store.get('turma-som') === '0' ? 'Som desligado' : 'Som ligado'}">${store.get('turma-som') === '0' ? '🔇' : '🔊'}</button></section>
@@ -776,7 +870,8 @@
     if ('speechSynthesis' in window) speechSynthesis.cancel();
     btn.classList.add(certo ? 'certa' : 'errada'); btn.disabled = true;
     if (!R.tentou) { R.tentou = true; R.res[R.i] = certo; if (certo) { R.primeira++; R.seq++ } else R.seq = 0;
-      rpc('registrar_resposta', { p_sessao: R.sessao, p_questao: q.id, p_topico: q.topico, p_acertou: certo, p_revisao: !!q.revisao, ...(R.relogio ? { p_no_tempo: !R.atrasou } : {}) })
+      rpc('registrar_resposta', { p_sessao: R.sessao, p_questao: q.id, p_topico: q.topico, p_acertou: certo, p_revisao: !!q.revisao, ...(R.relogio ? { p_no_tempo: !R.atrasou } : {}),
+        p_versao: q.versao || null, p_escolha: q.o[i], p_tempo_ms: Math.max(0, Date.now() - (R.t0 || Date.now())) })
         .then(r => { R.pontos += r.pontos || 0; ganho(r.pontos); if (r.segundos_restantes != null) R.fim = Date.now() + r.segundos_restantes * 1000; if (!r.ok) { R.fim = Date.now() } }).catch(e => toast(msgErro(e))) }
     if (certo) { window.VENTURA.animar(document.querySelector('.balao.missao'), 'comemora'); som('ok'); const rb = btn.getBoundingClientRect(); estouro(rb.left + rb.width / 2, rb.top + rb.height / 2, 8); folha(q, true, R.seq >= 3 && R.erros === 0 ? `🔥 ${R.seq} seguidas!` : sorteia(BOAS)); }
     else { R.erros++; btn.classList.add('treme'); som('quase'); window.VENTURA.animar(document.querySelector('.balao.missao'), 'encoraja');
@@ -824,6 +919,7 @@
     const t = ev.target.closest('[data-acao]'); if (!t) return; const a = t.dataset.acao;
     try {
       if (a === 'resp') return responder(+t.dataset.i, t);
+      if (a === 'pedir') return pedirModal(t.dataset.q, t.dataset.k);
       if (a === 'proxima') { document.querySelectorAll('.folha').forEach(x => x.remove()); R.i++; R.tentou = false; R.erros = 0; tela(questaoHtml()); window.scrollTo(0, 0); return }
       if (a === 'parar') return confirmarParar();
       if (a === 'ler') { const semEmoji = x => String(x).replace(/[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}\u200D\uFE0F]/gu, '').trim(); const u = new SpeechSynthesisUtterance(semEmoji(R.fila[R.i].e) + '. ' + R.fila[R.i].o.map((o, i) => LETRAS[i] + ': ' + semEmoji(o)).join('. ')); u.lang = 'pt-BR'; u.rate = .95; speechSynthesis.cancel(); speechSynthesis.speak(u); return }
@@ -860,5 +956,6 @@
   }
 
   sb.auth.onAuthStateChange((ev) => { if (ev === 'SIGNED_OUT') { S.painel = null } });
-  if (!CFG.url || !CFG.anonKey) { $app.innerHTML = '<div class="card"><h2>Configuração pendente</h2><p>Falta preencher config.js com o endereço e a chave pública do Supabase.</p></div>' } else navegar();
+  if (!CFG.url || !CFG.anonKey) { $app.innerHTML = '<div class="card"><h2>Configuração pendente</h2><p>Falta preencher config.js com o endereço e a chave pública do Supabase.</p></div>' }
+  else carregarCatalogo().catch(e => { console.error(e); toast('Não deu para carregar o conteúdo. Confira a internet.') }).then(navegar);
 })();

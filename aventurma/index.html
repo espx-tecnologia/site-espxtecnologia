@@ -339,6 +339,14 @@ details.mais-info[open]>summary::before{content:"－ "}
 .preset:focus-visible,.stickers button:focus-visible{outline:3px solid var(--sol)}
 @media (max-width:380px){h1{font-size:26px}.q{font-size:21px}.ilus small{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.confete,.ganho,.contagem{display:none}}
+
+/* v3: área dos pais (relatório e perguntas) */
+.resp{border-top:1px solid var(--linha);padding:10px 0;display:grid;gap:3px}
+.resp.ok>p:first-child b{color:var(--verde)}.resp.erro>p:first-child b{color:var(--coral)}
+.resp.oculta{opacity:.55}
+details.rodada{border-top:1px solid var(--linha);padding-top:8px}
+details.rodada>summary{cursor:pointer;font-size:15px}
+@media print{.topo,nav,#nav,.nao-imprime,.toast,[data-acao]{display:none!important}body{background:#fff}.card{box-shadow:none;break-inside:avoid-page}main{max-width:none;padding:0}}
 </style>
 </head>
 <body>
@@ -346,14 +354,11 @@ details.mais-info[open]>summary::before{content:"－ "}
 <main id="app"><div class="carregando">Carregando...</div></main>
 <script src="vendor/supabase-2.119.0.js"></script>
 <script>window.TURMA_MAPAS_FOTO = []; // temas que já têm arte realista em img/mapas/<tema>.webp</script>
-<script src="config.js?v=2.7"></script>
-<script src="js/catalogo.js?v=2.7"></script>
-<script src="js/gerador-mat.js?v=2.7"></script>
-<script src="js/questoes-por.js?v=2.7"></script>
-<script src="js/questoes-cie-geo-his.js?v=2.7"></script>
-<script src="js/mapa.js?v=2.7"></script>
-<script src="js/missoes.js?v=2.7"></script>
-<script src="js/ventura.js?v=2.7"></script>
-<script src="js/app.js?v=2.7"></script>
+<script src="config.js?v=3.0"></script>
+<script src="js/gerador-mat.js?v=3.0"></script>
+<script src="js/mapa.js?v=3.0"></script>
+<script src="js/missoes.js?v=3.0"></script>
+<script src="js/ventura.js?v=3.0"></script>
+<script src="js/app.js?v=3.0"></script>
 </body>
 </html>
