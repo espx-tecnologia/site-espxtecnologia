@@ -140,6 +140,10 @@
         [1, `${pedra(30, 452, 1.1, '#7a7e8e')}${pedra(332, 410, .9, '#6d7181')}${cratera(300, 470, 1.1)}
         <g transform="translate(38 360)">${sombra(0, 0, .8, 16)}<line x1="0" y1="0" x2="0" y2="-46" stroke="#ccd" stroke-width="2"/><rect x="0" y="-46" width="26" height="16" fill="#ffc93c"/><path d="M4 -42 l 6 4 l -6 4 z" fill="#2f6cf0"/></g>`]] }
   };
+  // arte realista opcional: quando existir img/mapas/<tema>.webp, ela entra por cima do cenário desenhado
+  // (se a imagem não carregar, o desenho continua aparecendo por baixo)
+  const FOTOS = (window.TURMA_MAPAS_FOTO || []);
+  FOTOS.forEach(k => { if (TEMAS[k]) TEMAS[k].foto = `img/mapas/${k}.webp?v=1` });
   const tema = t => TEMAS[t] ? t : 'praia';
   const PARADAS = [[0, '🏁', 'Largada'], [.25, '🥉', 'Bronze'], [.5, '🥈', 'Prata'], [.75, '🥇', 'Ouro'], [1, '🏆', 'Pódio']];
 
@@ -164,8 +168,9 @@
     return `<div class="mapa" data-fracao="${f}" data-tema="${k}"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${opts.rotulo || 'Mapa da trilha'}">
       <defs>${DEFS_COMUNS}<linearGradient id="g-neb-${k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${t.nevoa}" stop-opacity="0"/><stop offset=".45" stop-color="${t.nevoa}" stop-opacity="${t.brilho ? .25 : .45}"/><stop offset="1" stop-color="${t.nevoa}" stop-opacity="0"/></linearGradient><filter id="g-brilho" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
       <g class="palco">${fundo.map(cam).join('')}
+      ${t.foto ? `<g class="cam" data-d=".15"><image href="${t.foto}" x="-12" y="-12" width="${W + 24}" height="${H + 24}" preserveAspectRatio="xMidYMid slice"/></g>` : ''}
       <g class="cam" data-d=".6">${trilha}${marcos}${masc}</g>
-      ${frente.map(cam).join('')}
+      ${t.foto ? '' : frente.map(cam).join('')}
       <rect x="-20" y="${HOR - 30}" width="${W + 40}" height="80" fill="url(#g-neb-${k})" pointer-events="none"/>
       <rect x="-20" y="-20" width="${W + 40}" height="${H + 40}" fill="url(#g-vinheta)" pointer-events="none"/></g>
       <text x="${f1(ponto(1).x)}" y="${f1(ponto(1).y - 40)}" font-size="16" text-anchor="middle" opacity=".9">${t.meta}</text>
