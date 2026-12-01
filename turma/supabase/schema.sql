@@ -50,6 +50,9 @@ create table if not exists public.olimpiadas (
 );
 -- v2: ambiente do mapa da trilha (praia, parque, floresta, espaco)
 alter table public.olimpiadas add column if not exists tema text not null default 'praia';
+-- temporizador por pergunta, em segundos (0 = desligado). Ligado pelo responsável na criação.
+alter table public.olimpiadas add column if not exists temporizador smallint not null default 0;
+alter table public.respostas add column if not exists no_tempo bool not null default true;
 
 create table if not exists public.olimpiada_topicos (
   olimpiada_id uuid not null references public.olimpiadas(id) on delete cascade,
@@ -285,7 +288,7 @@ begin
         'olimpiada_atual', public._olimpiada_atual(k.id)
       ) order by k.criado_em) from criancas k where k.responsavel_id = u), '[]'::json),
     'olimpiadas', coalesce((select json_agg(json_build_object(
-        'id', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'tema', o.tema, 'inicio', o.inicio, 'fim', o.fim,
+        'id', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'tema', o.tema, 'temporizador', o.temporizador, 'inicio', o.inicio, 'fim', o.fim,
         'papel', f.papel, 'status', f.status,
         'pendentes', case when f.papel = 'dono' then (select count(*) from olimpiada_familias x where x.olimpiada_id = o.id and x.status = 'pendente')
                           + (select count(*) from olimpiada_criancas y where y.olimpiada_id = o.id and y.status = 'pendente'
@@ -355,21 +358,26 @@ begin
   if n > 4 then raise exception 'materias_demais'; end if;
 end $$;
 
+-- só 0 (desligado) ou 30 segundos por enquanto
+create or replace function public._temporizador(t int) returns smallint language sql immutable as $$
+  select case when t is null then null when t > 0 then 30 else 0 end::smallint $$;
+
 create or replace function public._tema(t text) returns text language sql immutable as $$
   select case when t in ('praia', 'parque', 'floresta', 'espaco') then t else 'praia' end
 $$;
 
 drop function if exists public.criar_olimpiada(text, text, text, date, date, text, text[], uuid[]);
+drop function if exists public.criar_olimpiada(text, text, text, date, date, text, text[], uuid[], text);
 create or replace function public.criar_olimpiada(p_titulo text, p_nome_time text, p_mascote text, p_inicio date, p_fim date,
-  p_premio text, p_topicos text[], p_criancas uuid[], p_tema text default 'praia') returns uuid
+  p_premio text, p_topicos text[], p_criancas uuid[], p_tema text default 'praia', p_temporizador int default 0) returns uuid
 language plpgsql security definer set search_path = public as $$
 declare u uuid := public._exige_perfil(); o uuid; c uuid;
 begin
   perform public._checa_topicos(p_topicos);
   if p_fim < p_inicio or p_fim - p_inicio < 6 then raise exception 'periodo_invalido'; end if;
   if p_inicio < public._hoje() - 1 then raise exception 'periodo_invalido'; end if;
-  insert into olimpiadas (criado_por, titulo, nome_time, mascote, inicio, fim, premio, tema)
-  values (u, trim(p_titulo), trim(p_nome_time), p_mascote, p_inicio, p_fim, nullif(trim(p_premio), ''), public._tema(p_tema)) returning id into o;
+  insert into olimpiadas (criado_por, titulo, nome_time, mascote, inicio, fim, premio, tema, temporizador)
+  values (u, trim(p_titulo), trim(p_nome_time), p_mascote, p_inicio, p_fim, nullif(trim(p_premio), ''), public._tema(p_tema), public._temporizador(p_temporizador)) returning id into o;
   insert into olimpiada_topicos select o, t from unnest(p_topicos) t on conflict do nothing;
   insert into olimpiada_familias values (o, u, 'dono', 'aprovada', now());
   foreach c in array coalesce(p_criancas, '{}') loop
@@ -380,8 +388,9 @@ begin
 end $$;
 
 drop function if exists public.editar_olimpiada(uuid, text, text, text, date, text, text[]);
+drop function if exists public.editar_olimpiada(uuid, text, text, text, date, text, text[], text);
 create or replace function public.editar_olimpiada(p_id uuid, p_titulo text, p_nome_time text, p_mascote text, p_fim date,
-  p_premio text, p_topicos text[], p_tema text default null) returns void
+  p_premio text, p_topicos text[], p_tema text default null, p_temporizador int default null) returns void
 language plpgsql security definer set search_path = public as $$
 declare u uuid := public._exige_perfil(); ini date;
 begin
@@ -390,7 +399,8 @@ begin
   select inicio into ini from olimpiadas where id = p_id;
   if p_fim < ini + 6 or p_fim - ini > 62 then raise exception 'periodo_invalido'; end if;
   update olimpiadas set titulo = trim(p_titulo), nome_time = trim(p_nome_time), mascote = p_mascote, fim = p_fim,
-    premio = nullif(trim(p_premio), ''), tema = coalesce(public._tema(p_tema), tema) where id = p_id;
+    premio = nullif(trim(p_premio), ''), tema = coalesce(public._tema(p_tema), tema),
+    temporizador = coalesce(public._temporizador(p_temporizador), temporizador) where id = p_id;
   delete from olimpiada_topicos where olimpiada_id = p_id and topico_id <> all(p_topicos);
   insert into olimpiada_topicos select p_id, t from unnest(p_topicos) t on conflict do nothing;
 end $$;
@@ -428,7 +438,7 @@ begin
   if auth.uid() is not null then
     select status into meu from olimpiada_familias where olimpiada_id = o.id and responsavel_id = auth.uid();
   end if;
-  return json_build_object('valido', true, 'olimpiada', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'tema', o.tema,
+  return json_build_object('valido', true, 'olimpiada', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'tema', o.tema, 'temporizador', o.temporizador,
     'inicio', o.inicio, 'fim', o.fim, 'dono', dono, 'meu_status', meu,
     'topicos', (select json_agg(topico_id) from olimpiada_topicos where olimpiada_id = o.id),
     'familias', (select count(*) from olimpiada_familias where olimpiada_id = o.id and status = 'aprovada'));
@@ -536,11 +546,11 @@ begin
   select * into o from olimpiadas where id = p_id;
   dono := public._dono(p_id, u);
   if st <> 'aprovada' then
-    return json_build_object('id', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'tema', o.tema, 'inicio', o.inicio, 'fim', o.fim, 'status', st);
+    return json_build_object('id', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'tema', o.tema, 'temporizador', o.temporizador, 'inicio', o.inicio, 'fim', o.fim, 'status', st);
   end if;
   placar := public._placar(p_id);
   return json_build_object(
-    'id', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'tema', o.tema, 'inicio', o.inicio, 'fim', o.fim,
+    'id', o.id, 'titulo', o.titulo, 'nome_time', o.nome_time, 'mascote', o.mascote, 'tema', o.tema, 'temporizador', o.temporizador, 'inicio', o.inicio, 'fim', o.fim,
     'premio', o.premio, 'status', st, 'dono', dono, 'hoje', public._hoje(),
     'topicos', (select coalesce(json_agg(topico_id order by topico_id), '[]'::json) from olimpiada_topicos where olimpiada_id = p_id),
     'placar', placar,
@@ -577,7 +587,7 @@ begin
     'segundos_hoje', public._segundos_hoje(p_id),
     'bloqueio', public._bloqueio(p_id),
     'hoje', public._hoje(),
-    'olimpiada', case when o is null then null else json_build_object('id', ol.id, 'titulo', ol.titulo, 'nome_time', ol.nome_time, 'mascote', ol.mascote, 'tema', ol.tema,
+    'olimpiada', case when o is null then null else json_build_object('id', ol.id, 'titulo', ol.titulo, 'nome_time', ol.nome_time, 'mascote', ol.mascote, 'tema', ol.tema, 'temporizador', ol.temporizador,
         'inicio', ol.inicio, 'fim', ol.fim, 'encerrada', ol.fim < public._hoje(),
         'premio', case when ol.fim < public._hoje() then ol.premio end,
         'topicos', (select json_agg(topico_id) from olimpiada_topicos where olimpiada_id = o),
@@ -627,9 +637,12 @@ begin
   );
 end $$;
 
-create or replace function public.registrar_resposta(p_sessao uuid, p_questao text, p_topico text, p_acertou bool, p_revisao bool) returns json
+drop function if exists public.registrar_resposta(uuid, text, text, bool, bool);
+-- p_no_tempo: com temporizador ligado, resposta depois do tempo vale cerca de metade
+-- (5 por tentar + 3 se acertar de primeira; revisão certa 3). Sem temporizador, é sempre true.
+create or replace function public.registrar_resposta(p_sessao uuid, p_questao text, p_topico text, p_acertou bool, p_revisao bool, p_no_tempo bool default true) returns json
 language plpgsql security definer set search_path = public as $$
-declare s sessoes; k criancas; pts int := 0; seg int; restante int;
+declare s sessoes; k criancas; pts int := 0; seg int; restante int; atrasou bool;
 begin
   select * into s from sessoes where id = p_sessao;
   if s is null then raise exception 'sessao_invalida'; end if;
@@ -643,13 +656,15 @@ begin
     return json_build_object('ok', false, 'bloqueio', 'tempo', 'pontos', 0, 'segundos_restantes', greatest(restante, 0));
   end if;
   -- uma questão só pontua uma vez por dia (evita repetir a mesma para somar pontos)
+  atrasou := not coalesce(p_no_tempo, true) and coalesce((select temporizador from olimpiadas where id = s.olimpiada_id), 0) > 0;
   if p_revisao then
-    pts := case when p_acertou then 5 else 0 end;
+    pts := case when not p_acertou then 0 when atrasou then 3 else 5 end;
   elsif not exists (select 1 from respostas where crianca_id = s.crianca_id and questao_id = p_questao and dia = public._hoje()) then
-    pts := 10 + case when p_acertou then 5 else 0 end;
+    pts := case when atrasou then 5 + case when p_acertou then 3 else 0 end
+                else 10 + case when p_acertou then 5 else 0 end end;
   end if;
-  insert into respostas (sessao_id, crianca_id, olimpiada_id, questao_id, topico_id, acertou, revisao, pontos)
-  values (p_sessao, s.crianca_id, s.olimpiada_id, p_questao, p_topico, p_acertou, p_revisao, pts);
+  insert into respostas (sessao_id, crianca_id, olimpiada_id, questao_id, topico_id, acertou, revisao, pontos, no_tempo)
+  values (p_sessao, s.crianca_id, s.olimpiada_id, p_questao, p_topico, p_acertou, p_revisao, pts, not atrasou);
   return json_build_object('ok', true, 'pontos', pts, 'segundos_restantes', greatest(restante, 0));
 end $$;
 
