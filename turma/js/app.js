@@ -10,31 +10,39 @@
   const DIAS = ['', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'];
   const AVATARES = ['🦊', '🐼', '🐯', '🐸', '🦄', '🐙', '🐧', '🦁', '🐨', '🐰', '🐶', '🐱'];
   const MASCOTES = ['☀️', '🦉', '🐢', '🚀', '🌈', '🐝', '🐬', '⭐'];
-  const ETAPAS = [['Bronze', .2], ['Prata', .4], ['Ouro', .6], ['Pódio', .8]];
+  const ETAPAS = [['Bronze', .2, '🥉'], ['Prata', .4, '🥈'], ['Ouro', .6, '🥇'], ['Pódio', .8, '🏆']];
   const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+  const META_DIA = 100; // meta pessoal por dia liberado (igual ao banco: _meta_dia)
 
   // ---------------------------------------------------------------- utilidades
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const store = { get(k) { try { return localStorage.getItem(k) } catch { return null } }, set(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v) } catch { } } };
   const dataBR = d => { if (!d) return ''; const [a, m, dd] = String(d).slice(0, 10).split('-'); return `${dd}/${m}/${a}` };
+  const dataCurta = d => { if (!d) return ''; const [, m, dd] = String(d).slice(0, 10).split('-'); return `${+dd} de ${MESES[+m - 1].slice(0, 3)}` };
   const minutos = s => Math.round((s || 0) / 60);
   const hojeISO = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10) };
   const somaDias = (iso, n) => { const d = new Date(iso + 'T12:00:00'); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10) };
+  const difDias = (a, b) => Math.round((new Date(b + 'T12:00:00') - new Date(a + 'T12:00:00')) / 864e5);
   const diasTexto = ds => { const s = [...ds].sort().join(','); if (s === '1,2,3,4,5') return 'de segunda a sexta'; if (s === '1,2,3,4,5,6,7') return 'todos os dias'; return ds.map(d => DIAS[d]).join(', ') };
+  const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+  const sorteia = l => l[Math.floor(Math.random() * l.length)];
   let toastT; function toast(msg) { document.querySelectorAll('.toast').forEach(e => e.remove()); const t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg; document.body.appendChild(t); clearTimeout(toastT); toastT = setTimeout(() => t.remove(), 3500) }
   const ERROS = {
     nao_autenticado: 'Sua sessão expirou. Entre de novo.', perfil_incompleto: 'Complete seu cadastro primeiro.', crianca_nao_encontrada: 'Criança não encontrada nesta conta.',
     so_dono: 'Só quem criou a Olimpíada pode fazer isso.', convite_invalido: 'Este convite não vale mais. Peça um novo link.', limite_criancas: 'O limite é de 6 crianças por conta.',
     periodo_invalido: 'A Olimpíada precisa durar de 7 a 62 dias e começar a partir de hoje.', materias_demais: 'Escolha no máximo 4 matérias.', sem_topicos: 'Escolha pelo menos um assunto.',
     horario_invalido: 'O horário de fim precisa ser depois do início.', pin_invalido: 'O PIN tem 4 números.', nao_participa: 'Você não participa desta Olimpíada.', dono_nao_sai: 'Quem criou a Olimpíada não pode sair dela; pode excluí-la.',
-    consentimento_obrigatorio: 'Para continuar, é preciso aceitar o termo.'
+    consentimento_obrigatorio: 'Para continuar, é preciso aceitar o termo.', limite_mensagens: 'Já foram 10 mensagens hoje. Amanhã tem mais!', codigo_invalido: 'Mensagem inválida.'
   };
   function msgErro(e) { const m = (e && (e.message || e.error_description || e.msg)) || String(e); for (const k in ERROS) if (m.includes(k)) return ERROS[k];
     if (/rate limit|security purposes|only request this/i.test(m)) return 'Muitos pedidos de código seguidos. Espere um minuto e tente de novo.';
     if (/expired|invalid/i.test(m) && /otp|token/i.test(m)) return 'Código errado ou vencido. Confira o e-mail ou peça um novo.';
     if (/Failed to fetch|NetworkError/i.test(m)) return 'Sem conexão. Confira a internet e tente de novo.';
     return 'Algo deu errado: ' + m }
-  async function rpc(fn, args) { const { data, error } = await sb.rpc(fn, args || {}); if (error) { if (/nao_autenticado|JWT/.test(error.message)) { await sair(true) } throw error } return data }
+  async function rpc(fn, args) { let { data, error } = await sb.rpc(fn, args || {});
+    // banco ainda sem a v2 (mapa por tema): tenta de novo sem o parâmetro novo
+    if (error && error.code === 'PGRST202' && args && 'p_tema' in args) { const { p_tema, ...resto } = args; ({ data, error } = await sb.rpc(fn, resto)) }
+    if (error) { if (/nao_autenticado|JWT/.test(error.message)) { await sair(true) } throw error } return data }
 
   // ---------------------------------------------------------------- estado
   const S = { sessao: null, painel: null };
@@ -48,41 +56,53 @@
   let renderId = 0;
   async function navegar() {
     const id = ++renderId; const [caminho, qs] = (location.hash.slice(1) || '/').split('?'); const params = new URLSearchParams(qs || '');
+    document.querySelectorAll('.folha,.fundo-modal,.confete,.ganho').forEach(e => e.remove());
     const { data } = await sb.auth.getSession(); S.sessao = data.session;
     // modo criança trava o aparelho nas telas da criança
     if (modoCrianca() && S.sessao && !caminho.startsWith('/crianca')) { location.hash = '#/crianca'; return }
     if (modoCrianca() && !S.sessao) store.set('turma-crianca', null);
+    document.body.classList.toggle('kid', !!(modoCrianca() && caminho.startsWith('/crianca')));
     for (const r of rotas) { const m = caminho.match(r.re); if (!m) continue;
       if (r.opts.pai && !S.sessao) { location.hash = '#/entrar?next=' + encodeURIComponent(caminho); return }
       if (r.opts.pai) { try { if (!S.painel) await carregarPainel() } catch (e) { return tela(erroCard(e)) } if (!S.painel.perfil || !S.painel.perfil.consentimento_em) { location.hash = '#/cadastro?next=' + encodeURIComponent(caminho); return } }
-      desenharNav();
+      desenharNav(caminho);
       try { const html = await r.fn(...m.slice(1).map(decodeURIComponent), params); if (id === renderId && html !== undefined) tela(html) } catch (e) { console.error(e); if (id === renderId) tela(erroCard(e)) }
       window.scrollTo(0, 0); return }
-    tela(`<div class="card"><h2>Página não encontrada</h2><p><a href="#/">Voltar ao início</a></p></div>`);
+    tela(`<div class="card pilha"><h2>Página não encontrada</h2><a href="#/">Voltar ao início</a></div>`);
   }
-  function tela(html) { $app.innerHTML = html; const h = $app.querySelector('h1,h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }) } }
-  function desenharNav() {
+  function tela(html) { $app.innerHTML = html; window.MAPA.posicionar($app); const h = $app.querySelector('h1,h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }) } }
+  function desenharNav(caminho) {
     if (modoCrianca()) { $nav.innerHTML = ''; return }
-    $nav.innerHTML = S.sessao ? `<a href="#/painel">Painel</a><a href="#/catalogo">Catálogo</a><a href="#/conta">Conta</a>` : `<a href="#/catalogo">Catálogo</a><a href="#/entrar">Entrar</a>`;
+    const it = (href, txt) => `<a href="#${href}" ${caminho && caminho.startsWith(href) ? 'aria-current="page"' : ''}>${txt}</a>`;
+    $nav.innerHTML = S.sessao ? it('/painel', 'Início') + it('/catalogo', 'Conteúdo') + it('/conta', 'Conta') : it('/catalogo', 'Conteúdo') + it('/entrar', 'Entrar');
   }
-  const erroCard = e => `<div class="card"><h2>Ops</h2><p class="aviso erro">${esc(msgErro(e))}</p><p><a href="#/">Voltar ao início</a></p></div>`;
+  const erroCard = e => `<div class="card pilha"><h2>Ops</h2><p class="aviso erro">${esc(msgErro(e))}</p><a href="#/">Voltar ao início</a></div>`;
   window.addEventListener('hashchange', navegar);
 
   // ---------------------------------------------------------------- início
   rota('/', async () => {
     if (S.sessao) { location.hash = modoCrianca() ? '#/crianca' : '#/painel'; return }
     return `<section class="card heroi pilha">
-      <h1>Estudar junto, vencer o mês em time</h1>
-      <p style="margin:0">Os pais montam uma Olimpíada de estudo com os amigos dos filhos. Cada criança cumpre a sua meta e todo mundo soma pontos para o mesmo time. Ninguém compete com a amiga: o time inteiro contra o desafio do mês.</p>
+      <div style="font-size:40px;letter-spacing:4px">🦉🚀🌈</div>
+      <h1>Estudar junto.<br>Vencer em time.</h1>
+      <p>Os pais montam uma Olimpíada de estudo com os amigos dos filhos. Cada criança faz a sua parte e todo mundo soma pontos para o mesmo time.</p>
     </section>
-    <a class="btn" href="#/entrar">Sou responsável: entrar ou criar conta</a>
-    <a class="btn sec" href="#/entrar?modo=crianca">Abrir o modo criança neste aparelho</a>
+    <section class="ilus">
+      <div><span class="e">👨‍👩‍👧</span><b>Pais montam</b><small>escolhem matérias e convidam outras famílias</small></div>
+      <div><span class="e">📚</span><b>Crianças jogam</b><small>rodadas curtas de 8 perguntas</small></div>
+      <div><span class="e">🏆</span><b>O time vence</b><small>juntos, do Bronze ao Pódio</small></div>
+    </section>
+    <a class="btn azul" href="#/entrar">Começar: sou pai, mãe ou responsável</a>
+    <a class="btn sec" href="#/entrar?modo=crianca">Abrir o modo criança</a>
     <section class="card pilha">
-      <h3>Como funciona</h3>
-      <div class="linha"><span>1. O responsável cria a conta com o próprio e-mail e cadastra os filhos (só apelido e ano escolar).</span></div>
-      <div class="linha"><span>2. Cria uma Olimpíada, escolhe as matérias e os assuntos da BNCC e convida outros pais pelo link.</span></div>
-      <div class="linha"><span>3. A criança entra com um código que chega no e-mail do responsável e estuda só nos dias e horários combinados.</span></div>
-      <p class="muted" style="margin:0">Sem anúncios, sem chat livre, sem ranking entre crianças. <a href="#/privacidade">Como cuidamos dos dados</a>.</p>
+      <h3>Feito para crianças de 9 a 11 anos</h3>
+      <div class="passos">
+        <div class="passo"><span class="n">✓</span><span class="t">Ninguém compete com o amigo: é o time inteiro contra o desafio.</span></div>
+        <div class="passo"><span class="n">✓</span><span class="t">Os pais decidem dias, horário e minutos por dia.</span></div>
+        <div class="passo"><span class="n">✓</span><span class="t">Sem anúncios, sem chat, sem compras.</span></div>
+        <div class="passo"><span class="n">✓</span><span class="t">Conteúdo do 4º e 5º ano, alinhado à BNCC. <a href="#/catalogo">Ver o conteúdo</a></span></div>
+      </div>
+      <a class="muted" href="#/privacidade">Como cuidamos dos dados</a>
     </section>`;
   });
 
@@ -94,17 +114,18 @@
     const email = store.get('turma-email') || '';
     setTimeout(() => ligarEntrar(modo, next), 0);
     return `<section class="card pilha">
-      <h2>${modo === 'crianca' ? 'Modo criança' : 'Entrar ou criar conta'}</h2>
-      <p class="muted" style="margin:0">${modo === 'crianca' ? 'O responsável digita o e-mail dele. Um código chega na caixa de entrada dele; só com esse código a criança entra.' : 'Sem senha: mandamos um código para o seu e-mail. Se ainda não tem conta, ela é criada agora.'}</p>
+      <div class="barra-passos" aria-hidden="true"><i class="on" id="bp1"></i><i id="bp2"></i></div>
+      <h2>${modo === 'crianca' ? '🔒 Modo criança' : 'Entrar ou criar conta'}</h2>
+      <p class="muted" id="sub">${modo === 'crianca' ? 'Um adulto digita o e-mail dele. O código chega no e-mail do adulto, e só ele libera a criança.' : 'Sem senha: mandamos um código de 6 números para o seu e-mail. Se ainda não tem conta, ela é criada agora.'}</p>
       <form id="f-email" class="pilha">
         <div><label class="r" for="email">E-mail do responsável</label><input type="email" id="email" required autocomplete="email" inputmode="email" value="${esc(email)}" placeholder="voce@exemplo.com"></div>
-        <button class="btn azul" type="submit">Enviar código</button>
+        <button class="btn azul" type="submit">Receber código</button>
       </form>
       <form id="f-codigo" class="pilha" hidden>
-        <div><label class="r" for="codigo">Código que chegou no e-mail</label><input class="codigo" id="codigo" inputmode="numeric" autocomplete="one-time-code" maxlength="8" required></div>
-        <p class="muted" style="margin:0" id="enviado"></p>
+        <div><label class="r" for="codigo">Digite o código</label><input class="codigo" id="codigo" inputmode="numeric" autocomplete="one-time-code" maxlength="8" required placeholder="······"></div>
+        <p class="muted" id="enviado"></p>
         <button class="btn" type="submit">Entrar</button>
-        <button class="btn sec" type="button" id="outro">Usar outro e-mail</button>
+        <button class="link" type="button" id="outro">Usar outro e-mail ou pedir novo código</button>
       </form>
       <p class="aviso erro" id="err" hidden></p>
     </section>`;
@@ -112,16 +133,20 @@
   function ligarEntrar(modo, next) {
     const fe = document.getElementById('f-email'), fc = document.getElementById('f-codigo'), err = document.getElementById('err'); if (!fe) return;
     const erro = m => { err.textContent = m; err.hidden = !m };
-    fe.onsubmit = async ev => { ev.preventDefault(); erro(''); const b = fe.querySelector('button'); b.disabled = true; const email = fe.email.value.trim().toLowerCase();
-      const { error } = await sb.auth.signInWithOtp({ email, options: { shouldCreateUser: true } }); b.disabled = false;
-      if (error) return erro(msgErro(error)); store.set('turma-email', email); fe.hidden = true; fc.hidden = false;
-      document.getElementById('enviado').textContent = `Enviamos para ${email}. Pode levar até 1 minuto; olhe também o spam.`; fc.codigo.focus() };
-    document.getElementById('outro').onclick = () => { fc.hidden = true; fe.hidden = false; erro('') };
-    fc.onsubmit = async ev => { ev.preventDefault(); erro(''); const b = fc.querySelector('button'); b.disabled = true;
-      const { error } = await sb.auth.verifyOtp({ email: fe.email.value.trim().toLowerCase(), token: fc.codigo.value.replace(/\D/g, ''), type: 'email' }); b.disabled = false;
+    fe.onsubmit = async ev => { ev.preventDefault(); erro(''); const b = fe.querySelector('button'); b.disabled = true; b.textContent = 'Enviando...'; const email = fe.email.value.trim().toLowerCase();
+      const { error } = await sb.auth.signInWithOtp({ email, options: { shouldCreateUser: true } }); b.disabled = false; b.textContent = 'Receber código';
+      if (error) return erro(msgErro(error)); store.set('turma-email', email); fe.hidden = true; fc.hidden = false; document.getElementById('bp2').classList.add('on');
+      document.getElementById('sub').hidden = true;
+      document.getElementById('enviado').innerHTML = `Mandamos para <b>${esc(email)}</b>. Pode levar até 1 minuto. Não chegou? Olhe o spam ou a aba Promoções.`; fc.codigo.focus() };
+    document.getElementById('outro').onclick = () => { fc.hidden = true; fe.hidden = false; document.getElementById('sub').hidden = false; document.getElementById('bp2').classList.remove('on'); erro('') };
+    let enviando = false;
+    const verificar = async () => { if (enviando) return; enviando = true; erro(''); const b = fc.querySelector('button[type=submit]'); b.disabled = true; b.textContent = 'Conferindo...';
+      const { error } = await sb.auth.verifyOtp({ email: fe.email.value.trim().toLowerCase(), token: fc.codigo.value.replace(/\D/g, ''), type: 'email' }); b.disabled = false; b.textContent = 'Entrar'; enviando = false;
       if (error) return erro(msgErro(error)); S.painel = null;
       if (modo === 'crianca') { location.hash = '#/escolher-crianca'; return }
       location.hash = next ? '#' + next : '#/painel' };
+    fc.onsubmit = ev => { ev.preventDefault(); verificar() };
+    fc.codigo.oninput = () => { if (fc.codigo.value.replace(/\D/g, '').length === 6) verificar() };
   }
 
   // ---------------------------------------------------------------- cadastro do responsável (consentimento)
@@ -130,10 +155,10 @@
     const next = p.get('next') || '/painel'; const atual = (S.painel && S.painel.perfil) || {};
     setTimeout(() => { const f = document.getElementById('f-cad'); if (!f) return; f.onsubmit = async ev => { ev.preventDefault(); const b = f.querySelector('button'); b.disabled = true;
       try { S.painel = await rpc('salvar_perfil', { p_nome: f.nome.value.trim(), p_aceito: f.aceito.checked }); location.hash = '#' + next } catch (e) { b.disabled = false; toast(msgErro(e)) } } }, 0);
-    return `<section class="card pilha"><h2>Seu cadastro</h2>
+    return `<section class="card pilha"><h2>${atual.nome ? 'Seu nome' : 'Bem-vindo ao Turma!'}</h2>
       <form id="f-cad" class="pilha">
-        <div><label class="r" for="nome">Seu nome (os outros pais da Olimpíada veem)</label><input type="text" id="nome" required maxlength="60" autocomplete="name" value="${esc(atual.nome || '')}"></div>
-        <div class="aviso info peq">
+        <div><label class="r" for="nome">Como os outros pais vão te ver</label><input type="text" id="nome" required maxlength="60" autocomplete="name" value="${esc(atual.nome || '')}" placeholder="Ex.: Ana, mãe da Sofia"></div>
+        <div class="aviso info peq" style="font-weight:600">
           <b>Termo de consentimento do responsável</b><br>
           Declaro que sou pai, mãe ou responsável legal pelas crianças que vou cadastrar e autorizo o Turma, da ESPX Tecnologia, a tratar os dados delas só para fazer o app funcionar (LGPD, art. 14):
           apelido, ano escolar, avatar, respostas às questões, tempo de uso e pontos. Não pedimos foto, sobrenome, escola nem localização; não há anúncios nem venda de dados.
@@ -149,7 +174,7 @@
     <p>O Turma foi desenhado seguindo o ECA Digital (Lei 15.211/2025) e a LGPD (Lei 13.709/2018, art. 14). Em resumo:</p>
     <div class="linha"><span><b>Só adulto tem conta.</b> A criança é um perfil dentro da conta do responsável e entra com um código enviado ao e-mail dele.</span></div>
     <div class="linha"><span><b>Mínimo de dados da criança:</b> apelido, ano escolar e um avatar. Sem foto, sobrenome, escola, localização ou contato.</span></div>
-    <div class="linha"><span><b>Grupo fechado:</b> só entra numa Olimpíada a família que quem a criou aprovar. Não existe busca de pessoas nem chat livre.</span></div>
+    <div class="linha"><span><b>Grupo fechado:</b> só entra numa Olimpíada a família que quem a criou aprovar. Não existe busca de pessoas nem chat livre: o mural do time só aceita mensagens e figurinhas prontas, sempre positivas.</span></div>
     <div class="linha"><span><b>Sem ranking entre crianças:</b> a criança vê o total do time e os próprios pontos. Os pais veem o placar só dos próprios filhos.</span></div>
     <div class="linha"><span><b>Tempo controlado:</b> o responsável define minutos por dia, dias da semana e horário; fora disso o app não deixa estudar. Supervisão visível para a criança.</span></div>
     <div class="linha"><span><b>Sem pressão:</b> sem notificações, sem contagem regressiva, sem sequência que se perde, sem compras, sem anúncios.</span></div>
@@ -159,22 +184,38 @@
     <p class="muted">Versão do termo: v1, 30/11/2026. Piloto fechado, ainda em avaliação jurídica antes de abrir ao público.</p></section>`);
 
   // ---------------------------------------------------------------- painel do responsável
+  function primeirosPassos(P) {
+    const ks = P.criancas, os = P.olimpiadas.filter(o => o.status === 'aprovada');
+    const dono = os.find(o => o.papel === 'dono' && o.fim >= P.hoje);
+    const convidou = !dono || store.get('turma-convidou-' + dono.id) || os.some(o => o.papel !== 'dono');
+    const passos = [
+      [ks.length > 0, 'Cadastre seu filho ou filha', 'Só apelido, ano escolar e os limites de tempo.', `<a class="btn mini azul" href="#/filho/novo">Cadastrar</a>`],
+      [P.olimpiadas.length > 0, 'Crie uma Olimpíada', 'Escolha as matérias e o nome do time. Se recebeu um convite, é só abrir o link.', `<a class="btn mini azul" href="#/olimpiada/nova">Criar Olimpíada</a>`],
+      [!!(P.olimpiadas.length && convidou), 'Convide os pais dos amigos', 'Mande o link pelo WhatsApp. Você aprova quem entra.', dono ? `<a class="btn mini azul" href="#/olimpiada/${dono.id}">Convidar</a>` : ''],
+      [!!P.perfil.pin && !!store.get('turma-usou-modo'), 'Entregue o aparelho para a criança', 'Abra o modo criança. Para sair dele, só com o seu PIN.', `<a class="btn mini azul" href="#/escolher-crianca">Abrir modo criança</a>`]
+    ];
+    const feitos = passos.filter(x => x[0]).length; if (feitos === passos.length) return '';
+    const agora = passos.findIndex(x => !x[0]);
+    return `<section class="card pilha"><div class="titulo-sec"><h2>Primeiros passos</h2><span class="selo azul">${feitos} de ${passos.length}</span></div>
+      <div class="passos">${passos.map(([ok, t, d, b], i) => `<div class="passo ${ok ? 'feito' : i === agora ? 'agora' : ''}"><span class="n">${ok ? '✓' : i + 1}</span><span class="t"><b>${t}</b>${i === agora ? `<br><span class="muted">${d}</span><div style="margin-top:8px">${b}</div>` : ''}</span></div>`).join('')}</div></section>`;
+  }
   rota('/painel', async () => {
-    const P = await carregarPainel(); const nome = (P.perfil.nome || '').split(' ')[0];
+    const P = await carregarPainel(); const nome = (P.perfil.nome || '').split(/[ ,]/)[0];
     const ks = P.criancas, os = P.olimpiadas;
-    return `<section class="pilha"><h1>Olá, ${esc(nome)}!</h1></section>
-    ${P.alertas.length ? `<section class="card pilha"><h3>Avisos dos seus filhos</h3>${P.alertas.map(a => `<div class="linha"><span><b>${esc(a.crianca)}</b>: ${esc(a.motivo)}<br><span class="muted">${new Date(a.criado_em).toLocaleString('pt-BR')}</span></span><button class="btn mini sec" data-acao="alerta-lido" data-id="${a.id}">Visto</button></div>`).join('')}</section>` : ''}
-    <section class="card pilha"><div class="lado" style="justify-content:space-between"><h2>Filhos</h2><a class="btn mini azul" href="#/filho/novo">+ Adicionar</a></div>
-      ${ks.length ? ks.map(k => `<a class="linha" style="text-decoration:none;color:inherit" href="#/filho/${k.id}">
-        <span class="lado"><span class="av">${esc(k.avatar)}</span><span><b>${esc(k.apelido)}</b> · ${k.ano}º ano<br><span class="muted">${k.minutos_dia} min por dia, ${diasTexto(k.dias)}, das ${k.hora_inicio} às ${k.hora_fim}</span></span></span>
-        <span class="muted" style="text-align:right">hoje ${minutos(k.segundos_hoje)} min<br>${k.dias_semana} dia(s) na semana</span></a>`).join('') : `<p class="muted" style="margin:0">Cadastre seu filho ou filha para participar de uma Olimpíada.</p>`}
-    </section>
-    <section class="card pilha"><div class="lado" style="justify-content:space-between"><h2>Olimpíadas</h2><a class="btn mini azul" href="#/olimpiada/nova">+ Criar</a></div>
-      ${os.length ? os.map(o => `<a class="linha" style="text-decoration:none;color:inherit" href="#/olimpiada/${o.id}">
-        <span class="lado"><span class="av">${esc(o.mascote)}</span><span><b>${esc(o.titulo)}</b><br><span class="muted">Time ${esc(o.nome_time)} · ${dataBR(o.inicio)} a ${dataBR(o.fim)}</span></span></span>
-        <span>${o.status === 'pendente' ? '<span class="selo">aguardando aprovação</span>' : o.pendentes ? `<span class="selo coral">${o.pendentes} para aprovar</span>` : o.papel === 'dono' ? '<span class="selo verde">você criou</span>' : ''}</span></a>`).join('') : `<p class="muted" style="margin:0">Crie a primeira Olimpíada e convide os pais dos amigos. Se recebeu um convite, abra o link que mandaram para você.</p>`}
-    </section>
-    ${ks.length ? `<section class="card pilha"><h3>Modo criança</h3><p class="muted" style="margin:0">Para a criança estudar neste aparelho. Para sair do modo criança, é preciso o seu PIN.</p><a class="btn sec" href="#/escolher-crianca">Abrir o modo criança aqui</a></section>` : ''}`;
+    return `<section><h1>Olá, ${esc(nome)}!</h1></section>
+    ${P.alertas.length ? `<section class="card pilha" style="border:2px solid var(--coral)"><h3>🙋 Seu filho pediu ajuda</h3>${P.alertas.map(a => `<div class="linha"><span><b>${esc(a.crianca)}</b>: ${esc(a.motivo)}<br><span class="muted">${new Date(a.criado_em).toLocaleString('pt-BR')}</span></span><button class="btn mini sec" data-acao="alerta-lido" data-id="${a.id}">Visto</button></div>`).join('')}</section>` : ''}
+    ${primeirosPassos(P)}
+    ${os.length ? `<section class="pilha"><div class="titulo-sec"><h2>Olimpíadas</h2><a class="btn mini sec" href="#/olimpiada/nova">+ Nova</a></div>
+      ${os.map(o => { const fim = o.fim < P.hoje; const falta = difDias(P.hoje, o.fim);
+        return `<a class="card linha" style="padding:16px;border-top:1px solid var(--linha)" href="#/olimpiada/${o.id}">
+        <span class="lado" style="flex-wrap:nowrap"><span class="av">${esc(o.mascote)}</span><span><b style="font:800 18px 'Baloo 2'">${esc(o.titulo)}</b><br><span class="muted">Time ${esc(o.nome_time)} · ${fim ? 'encerrada' : o.inicio > P.hoje ? 'começa em ' + dataCurta(o.inicio) : falta === 0 ? 'último dia' : 'faltam ' + plural(falta, 'dia', 'dias')}</span></span></span>
+        <span>${o.status === 'pendente' ? '<span class="selo">aguardando</span>' : o.pendentes ? `<span class="selo coral">${o.pendentes} pedido(s)</span>` : '<span class="muted" style="font-size:22px">›</span>'}</span></a>` }).join('')}</section>` : ''}
+    <section class="pilha"><div class="titulo-sec"><h2>Filhos</h2>${ks.length ? `<a class="btn mini sec" href="#/filho/novo">+ Adicionar</a>` : ''}</div>
+      ${ks.length ? ks.map(k => `<div class="card pilha" style="padding:16px">
+        <div class="lado" style="flex-wrap:nowrap"><span class="av">${esc(k.avatar)}</span><span style="flex:1"><b style="font:800 19px 'Baloo 2'">${esc(k.apelido)}</b> <span class="muted">· ${k.ano}º ano</span><br><span class="muted">Hoje: ${minutos(k.segundos_hoje)} de ${k.minutos_dia} min · ${plural(k.dias_semana, 'dia', 'dias')} de estudo na semana</span></span></div>
+        <div class="lado"><button class="btn mini azul" data-acao="abrir-modo" data-id="${k.id}">▶ Modo criança</button><a class="btn mini sec" href="#/filho/${k.id}">Limites e progresso</a></div></div>`).join('')
+        : `<div class="card"><p class="muted">Nenhum filho cadastrado ainda.</p></div>`}
+    </section>`;
   }, { pai: true });
 
   // ---------------------------------------------------------------- filho: cadastro, limites e resumo
@@ -185,163 +226,272 @@
     let resumo = ''; if (!novo) { try { const r = await rpc('resumo_crianca', { p_id: id }); resumo = resumoHtml(r) } catch (e) { resumo = '' } }
     setTimeout(() => ligarFilho(id, k, next), 0);
     const horas = Array.from({ length: 33 }, (_, i) => { const h = 6 + Math.floor(i / 2), m = i % 2 ? '30' : '00'; return `${String(h).padStart(2, '0')}:${m}` });
-    return `<section class="card pilha"><h2>${novo ? 'Adicionar filho ou filha' : esc(k.apelido)}</h2>
+    const mins = [10, 15, 20, 30, 40]; if (!mins.includes(k.minutos_dia)) mins.push(k.minutos_dia);
+    return `<section><h1>${novo ? 'Novo perfil' : esc(k.apelido)}</h1></section>
+      ${novo ? '' : `<section class="card"><div class="stats"><div><b>${minutos(k.segundos_hoje)}</b><small>min hoje</small></div><div><b>${minutos(k.segundos_semana)}</b><small>min na semana</small></div><div><b>${k.dias_semana}</b><small>dias de estudo</small></div></div></section>`}
       <form id="f-filho" class="pilha">
-        <div><label class="r" for="apelido">Apelido (como a criança aparece para o time)</label><input type="text" id="apelido" maxlength="20" required value="${esc(k.apelido)}" placeholder="Ex.: Sofi">
-          <p class="muted peq" style="margin:4px 0 0">Use só o apelido. Não coloque sobrenome.</p></div>
-        <div><label class="r" for="ano">Ano escolar</label><select id="ano">${[3, 4, 5, 6].map(a => `<option value="${a}" ${a === k.ano ? 'selected' : ''}>${a}º ano</option>`).join('')}</select></div>
-        <div><span class="r" style="display:block;font-weight:800;font-size:14px;margin:12px 0 6px">Avatar</span><div class="chips" id="avatares">${AVATARES.map(a => `<button type="button" class="chip emoji" data-av="${a}" aria-pressed="${a === k.avatar}" aria-label="avatar ${a}">${a}</button>`).join('')}</div></div>
-        <div class="card" style="background:var(--fundo)"><h3>Limites de uso</h3>
-          <label class="r" for="minutos">Tempo por dia: <span id="min-v">${k.minutos_dia} min</span></label><input type="range" id="minutos" min="10" max="40" step="5" value="${k.minutos_dia}">
-          <p class="muted peq" style="margin:0">A Sociedade Brasileira de Pediatria recomenda de 1 a 2 horas de tela por dia, somando tudo, entre 6 e 10 anos. Sessões curtas e frequentes rendem mais que uma longa.</p>
-          <span class="r" style="display:block;font-weight:800;font-size:14px;margin:12px 0 6px">Dias liberados</span><div class="chips" id="dias">${[1, 2, 3, 4, 5, 6, 7].map(d => `<button type="button" class="chip" data-dia="${d}" aria-pressed="${k.dias.includes(d)}">${DIAS[d]}</button>`).join('')}</div>
-          <div class="lado" style="margin-top:6px"><div style="flex:1"><label class="r" for="h1">Das</label><select id="h1">${horas.map(h => `<option ${h === k.hora_inicio ? 'selected' : ''}>${h}</option>`).join('')}</select></div>
+      <section class="card pilha"><h3>Quem é</h3>
+        <div><label class="r" for="apelido">Apelido</label><input type="text" id="apelido" maxlength="20" required value="${esc(k.apelido)}" placeholder="Ex.: Sofi">
+          <p class="dica">É assim que o time vai ver. Sem sobrenome.</p></div>
+        <div><span class="r">Ano escolar</span><div class="chips" id="anos">${[3, 4, 5, 6].map(a => `<button type="button" class="chip" data-ano="${a}" aria-pressed="${a === k.ano}">${a}º ano</button>`).join('')}</div>
+          <p class="dica">O conteúdo do Turma é do 4º e do 5º ano.</p></div>
+        <div><span class="r">Avatar</span><div class="chips" id="avatares">${AVATARES.map(a => `<button type="button" class="chip emoji" data-av="${a}" aria-pressed="${a === k.avatar}" aria-label="avatar ${a}">${a}</button>`).join('')}</div></div>
+      </section>
+      <section class="card pilha"><h3>Quando pode estudar</h3>
+        <div><span class="r">Minutos por dia</span><div class="chips" id="mins">${mins.sort((a, b) => a - b).map(m => `<button type="button" class="chip" data-min="${m}" aria-pressed="${m === k.minutos_dia}">${m} min</button>`).join('')}</div>
+          <p class="dica">Recomendamos 15 a 20 minutos: sessões curtas e frequentes rendem mais. A Sociedade Brasileira de Pediatria recomenda até 1 a 2 horas de tela por dia, somando tudo, entre 6 e 10 anos.</p></div>
+        <div><span class="r">Dias da semana</span><div class="chips" id="dias">${[1, 2, 3, 4, 5, 6, 7].map(d => `<button type="button" class="chip" data-dia="${d}" aria-pressed="${k.dias.includes(d)}">${DIAS[d]}</button>`).join('')}</div></div>
+        <div class="lado" style="flex-wrap:nowrap"><div style="flex:1"><label class="r" for="h1">Das</label><select id="h1">${horas.map(h => `<option ${h === k.hora_inicio ? 'selected' : ''}>${h}</option>`).join('')}</select></div>
           <div style="flex:1"><label class="r" for="h2">Até</label><select id="h2">${horas.map(h => `<option ${h === k.hora_fim ? 'selected' : ''}>${h}</option>`).join('')}</select></div></div>
-          <p class="muted peq" style="margin:8px 0 0">Fora desses dias e horários o app não deixa a criança estudar, e ela vê um aviso de que a supervisão está ativa.</p>
-        </div>
-        <button class="btn azul" type="submit">${novo ? 'Adicionar' : 'Salvar'}</button>
-      </form></section>
-      ${novo ? '' : `<section class="card"><h3>Esta semana</h3><div class="stats"><div><b>${minutos(k.segundos_hoje)}</b><small>min hoje</small></div><div><b>${minutos(k.segundos_semana)}</b><small>min na semana</small></div><div><b>${k.dias_semana}</b><small>dias de estudo</small></div></div></section>${resumo}
-      <section class="card pilha"><button class="btn perigo" data-acao="remover-filho" data-id="${k.id}" data-nome="${esc(k.apelido)}">Remover ${esc(k.apelido)} e todos os dados</button></section>`}`;
+        <p class="dica" style="margin:0">Fora disso o app não deixa estudar, e a criança vê que a supervisão está ativa.</p>
+      </section>
+      <button class="btn azul" type="submit">${novo ? 'Salvar perfil' : 'Salvar alterações'}</button>
+      </form>
+      ${novo ? '' : `${resumo}<button class="btn perigo" data-acao="remover-filho" data-id="${k.id}" data-nome="${esc(k.apelido)}">Remover ${esc(k.apelido)} e todos os dados</button>`}`;
   }, { pai: true });
   function ligarFilho(id, k, next) {
     const f = document.getElementById('f-filho'); if (!f) return; let avatar = k.avatar;
-    f.minutos.oninput = () => document.getElementById('min-v').textContent = f.minutos.value + ' min';
-    document.getElementById('avatares').onclick = e => { const b = e.target.closest('[data-av]'); if (!b) return; avatar = b.dataset.av; f.querySelectorAll('[data-av]').forEach(x => x.setAttribute('aria-pressed', x === b)) };
+    const unico = (sel, attr) => document.getElementById(sel).onclick = e => { const b = e.target.closest(`[${attr}]`); if (!b) return; b.parentNode.querySelectorAll(`[${attr}]`).forEach(x => x.setAttribute('aria-pressed', x === b)); if (attr === 'data-av') avatar = b.dataset.av };
+    unico('avatares', 'data-av'); unico('anos', 'data-ano'); unico('mins', 'data-min');
     document.getElementById('dias').onclick = e => { const b = e.target.closest('[data-dia]'); if (!b) return; b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true') };
     f.onsubmit = async ev => { ev.preventDefault(); const dias = [...f.querySelectorAll('[data-dia][aria-pressed=true]')].map(b => +b.dataset.dia);
       if (!dias.length) return toast('Escolha pelo menos um dia.');
+      const ano = +f.querySelector('[data-ano][aria-pressed=true]').dataset.ano, min = +f.querySelector('[data-min][aria-pressed=true]').dataset.min;
       const b = f.querySelector('button[type=submit]'); b.disabled = true;
-      try { await rpc('salvar_crianca', { p_id: id === 'novo' ? null : id, p_apelido: f.apelido.value.trim(), p_ano: +f.ano.value, p_avatar: avatar, p_minutos: +f.minutos.value, p_dias: dias, p_hora_inicio: f.h1.value, p_hora_fim: f.h2.value });
-        S.painel = null; toast('Salvo.'); location.hash = next ? '#' + next : '#/painel' } catch (e) { b.disabled = false; toast(msgErro(e)) } };
+      try { await rpc('salvar_crianca', { p_id: id === 'novo' ? null : id, p_apelido: f.apelido.value.trim(), p_ano: ano, p_avatar: avatar, p_minutos: min, p_dias: dias, p_hora_inicio: f.h1.value, p_hora_fim: f.h2.value });
+        S.painel = null; toast(id === 'novo' ? `${f.apelido.value.trim()} cadastrado!` : 'Salvo.'); location.hash = next ? '#' + next : '#/painel' } catch (e) { b.disabled = false; toast(msgErro(e)) } };
   }
   function resumoHtml(r) {
-    if (!r || !r.por_topico.length) return `<section class="card"><h3>O que estudou</h3><p class="muted" style="margin:0">Ainda não há respostas. Assim que a criança estudar, aparece aqui o desempenho por assunto.</p></section>`;
-    return `<section class="card"><h3>O que estudou (últimos registros)</h3>${r.por_topico.slice(0, 12).map(t => { const tp = TOP[t.topico]; const pct = Math.round(100 * t.acertos / Math.max(t.tentativas, 1));
+    if (!r || !r.por_topico.length) return `<section class="card pilha"><h3>O que estudou</h3><p class="muted">Ainda não há respostas. Assim que a criança jogar, aparece aqui o desempenho por assunto.</p></section>`;
+    return `<section class="card"><h3>O que estudou</h3>${r.por_topico.slice(0, 12).map(t => { const tp = TOP[t.topico]; const pct = Math.round(100 * t.acertos / Math.max(t.tentativas, 1));
       return `<div class="linha"><span>${tp ? `${MAT[tp.materia].icone} ${esc(tp.titulo)}` : esc(t.topico)}<br><span class="muted">${t.tentativas} questões · última em ${dataBR(t.ultima)}</span></span><span class="selo ${pct >= 70 ? 'verde' : pct < 50 ? 'coral' : ''}">${pct}% de acerto</span></div>` }).join('')}
-      <p class="muted peq" style="margin:8px 0 0">O que ela erra volta para revisão alguns dias depois. Use o acerto para conversar, não para cobrar.</p></section>`;
+      <p class="dica">O que a criança erra volta para revisão alguns dias depois. Use o acerto para conversar, não para cobrar.</p></section>`;
   }
 
-  // ---------------------------------------------------------------- catálogo
-  function catalogoHtml(sel, opts) {
-    opts = opts || {}; const anos = opts.anos; const marcados = new Set(sel || []);
-    return C.materias.map(m => { const ts = C.topicos.filter(t => t.materia === m.id && (!anos || t.anos.some(a => anos.includes(a))));
-      if (!ts.length) return '';
-      return `<section class="card" data-materia="${m.id}"><div class="lado" style="justify-content:space-between"><h3>${m.icone} ${esc(m.nome)}</h3>${opts.escolher ? `<button type="button" class="btn mini sec" data-acao="todos-materia" data-m="${m.id}">Marcar todos</button>` : ''}</div>
-        ${ts.map(t => { const nq = t.gerador ? 'questões geradas, sem repetir' : `${(Q[t.id] || []).length} questões`;
-          return `<details class="topico"><summary>${opts.escolher ? `<input type="checkbox" data-top="${t.id}" ${marcados.has(t.id) ? 'checked' : ''} aria-label="Incluir ${esc(t.titulo)}" style="width:22px;height:22px;accent-color:var(--azul);flex:none" onclick="event.stopPropagation()">` : ''}
-            <span class="t">${esc(t.titulo)}<br><span class="muted" style="font-weight:600">${t.anos.map(a => a + 'º').join(' e ')} ano · ${esc(t.resumo)}</span></span></summary>
-            <div style="padding-left:${opts.escolher ? 32 : 0}px">
-              ${t.bncc.map(b => `<p class="hab"><b>${b}</b> ${esc(C.habilidades[b] || '')}</p>`).join('')}
-              <p class="hab"><span class="selo">${nq}</span> ${exemplo(t)}</p>
-            </div></details>` }).join('')}</section>` }).join('');
+  // ---------------------------------------------------------------- catálogo em acordeão (uma matéria por vez)
+  const topicosDe = (m, anos) => C.topicos.filter(t => t.materia === m && (!anos || t.anos.some(a => anos.includes(a))));
+  function detalheTopico(t) {
+    const q = pegarQuestao(t.id, 1); const nq = t.gerador ? 'questões geradas, sem repetir' : `${(Q[t.id] || []).length} questões`;
+    return `${t.bncc.map(b => `<p class="hab"><b>${b}</b> ${esc(C.habilidades[b] || '')}</p>`).join('')}
+      ${q ? `<div class="exemplo"><span class="selo">${nq}</span><br>Exemplo: <i>${esc(q.e)}</i></div>` : ''}`;
   }
-  function exemplo(t) { const q = pegarQuestao(t.id, 1); return q ? `<br>Exemplo: <i>${esc(q.e)}</i>` : '' }
-  rota('/catalogo', async () => `<section class="pilha"><h1>Catálogo de conteúdo</h1>
-      <p class="muted" style="margin:0">Matérias e assuntos do 4º e do 5º ano, organizados pela BNCC (Base Nacional Comum Curricular, do MEC). Toque num assunto para ver as habilidades da BNCC e um exemplo de questão. As questões são próprias do Turma; a revisão por pedagogo está em andamento.</p></section>
-    ${catalogoHtml()}
-    <p class="rodape">Catálogo versão ${C.versao} · ${C.topicos.length} assuntos. Inglês entra na BNCC só a partir do 6º ano.</p>`);
+  function acordeaoLeitura(materias, anos, abrirPrimeira) {
+    return materias.map((mid, i) => { const m = MAT[mid]; const ts = topicosDe(mid, anos); if (!ts.length) return '';
+      return `<details class="mat" style="--cor:${m.cor}" ${abrirPrimeira && i === 0 ? 'open' : ''}><summary><span class="e">${m.icone}</span><span class="t"><b>${esc(m.nome)}</b><small>${plural(ts.length, 'assunto', 'assuntos')}</small></span></summary>
+        <div class="corpo">${ts.map(t => `<details class="topico"><summary><span class="t">${esc(t.titulo)}<br><span class="muted" style="font-weight:600">${t.anos.map(a => a + 'º').join(' e ')} ano · ${esc(t.resumo)}</span></span><span class="mais">ver</span></summary>${detalheTopico(t)}</details>`).join('')}</div></details>` }).join('');
+  }
+  rota('/catalogo', async (p) => {
+    const ano = p.get('ano'); const anos = ano ? [+ano] : null;
+    return `<section class="pilha"><h1>O que dá para estudar</h1>
+      <p class="muted">Matérias e assuntos do 4º e do 5º ano, organizados pela BNCC, a base curricular do MEC. Toque numa matéria para abrir.</p>
+      <div class="chips">${[['', 'Todos'], ['4', '4º ano'], ['5', '5º ano']].map(([v, t]) => `<a class="chip" style="text-decoration:none;color:inherit" href="#/catalogo${v ? '?ano=' + v : ''}" aria-pressed="${(ano || '') === v}">${t}</a>`).join('')}</div></section>
+    ${acordeaoLeitura(C.materias.map(m => m.id), anos)}
+    <p class="rodape">Catálogo versão ${C.versao} · ${C.topicos.length} assuntos. As questões são próprias do Turma; a revisão por pedagogo está em andamento. Inglês entra na BNCC só a partir do 6º ano.</p>`;
+  });
 
-  // ---------------------------------------------------------------- olimpíada: criar e editar
-  rota('/olimpiada/nova', async () => formOlimpiada(null), { pai: true });
-  rota('/olimpiada/:id/editar', async (id) => { const o = await rpc('painel_olimpiada', { p_id: id }); if (!o.dono) return erroCard('so_dono'); return formOlimpiada(o) }, { pai: true });
-  function formOlimpiada(o) {
+  // ---------------------------------------------------------------- olimpíada: assistente de criação e edição (4 passos)
+  rota('/olimpiada/nova', async () => assistente(null), { pai: true });
+  rota('/olimpiada/:id/editar', async (id) => { const o = await rpc('painel_olimpiada', { p_id: id }); if (!o.dono) return erroCard('so_dono'); return assistente(o) }, { pai: true });
+  const PASSOS = ['Matérias', 'Assuntos', 'Time', 'Conferir'];
+  function assistente(o) {
     const P = S.painel; const hoje = P.hoje || hojeISO(); const ed = !!o;
     const mesNome = MESES[new Date(somaDias(hoje, 14) + 'T12:00:00').getMonth()];
-    const v = o || { titulo: `Olimpíada de ${mesNome[0].toUpperCase() + mesNome.slice(1)}`, nome_time: '', mascote: MASCOTES[0], inicio: hoje, fim: somaDias(hoje, 27), premio: '', topicos: [] };
-    const anos = [...new Set(P.criancas.map(k => k.ano))];
-    setTimeout(() => ligarOlimpiada(o), 0);
-    return `<section class="pilha"><h1>${ed ? 'Editar Olimpíada' : 'Nova Olimpíada'}</h1><p class="muted" style="margin:0">O time inteiro contra o desafio do mês: cada criança tem a própria meta e todas somam pontos para o time.</p></section>
-    <form id="f-olimp" class="pilha">
-      <section class="card pilha">
-        <div><label class="r" for="titulo">Nome da Olimpíada</label><input type="text" id="titulo" maxlength="60" required value="${esc(v.titulo)}"></div>
-        <div><label class="r" for="time">Nome do time</label><input type="text" id="time" maxlength="30" required value="${esc(v.nome_time)}" placeholder="Ex.: As Estrelas"></div>
-        <div><span class="r" style="display:block;font-weight:800;font-size:14px;margin:12px 0 6px">Mascote do time</span><div class="chips" id="mascotes">${MASCOTES.map(m => `<button type="button" class="chip emoji" data-masc="${m}" aria-pressed="${m === v.mascote}">${m}</button>`).join('')}</div></div>
-        <div class="lado"><div style="flex:1"><label class="r" for="inicio">Começa</label><input type="date" id="inicio" value="${v.inicio}" ${ed ? 'disabled' : `min="${hoje}"`} required></div>
-        <div style="flex:1"><label class="r" for="fim">Termina</label><input type="date" id="fim" value="${v.fim}" required></div></div>
-        <p class="muted peq" style="margin:0">De 1 a 2 meses de duração. Recomendamos 4 semanas: ciclos curtos mantêm o time animado.</p>
+    const v = o || { titulo: `Olimpíada de ${mesNome[0].toUpperCase() + mesNome.slice(1)}`, nome_time: '', mascote: MASCOTES[0], tema: 'praia', inicio: hoje, fim: somaDias(hoje, 27), premio: '', topicos: [] };
+    const anosK = [...new Set(P.criancas.map(k => k.ano))].filter(a => a === 4 || a === 5);
+    const anos = anosK.length ? anosK : null; const sel = new Set(v.topicos);
+    const matsSel = new Set(v.topicos.map(t => t.split('-')[0]));
+    setTimeout(() => ligarAssistente(o, anos), 0);
+    const tiles = C.materias.map(m => `<button type="button" class="tile" style="--cor:${m.cor}" data-tile="${m.id}" aria-pressed="${matsSel.has(m.id)}"><span class="e">${m.icone}</span><b>${esc(m.nome)}</b><small>${plural(topicosDe(m.id, anos).length, 'assunto', 'assuntos')}</small></button>`).join('');
+    const acc = C.materias.map(m => { const ts = topicosDe(m.id, null);
+      return `<details class="mat" style="--cor:${m.cor}" data-mat="${m.id}" ${matsSel.has(m.id) ? '' : 'hidden'}><summary><span class="e">${m.icone}</span><span class="t"><b>${esc(m.nome)}</b><small data-cont="${m.id}"></small></span></summary>
+        <div class="corpo"><div class="ferr"><button type="button" class="link" data-acao="todos-materia" data-m="${m.id}">Marcar todos</button>${anos ? `<span class="muted peq">${anos.map(a => a + 'º').join(' e ')} ano</span>` : ''}</div>
+        ${ts.map(t => { const fora = anos && !t.anos.some(a => anos.includes(a));
+          return `<div class="topico" data-anos="${t.anos.join(',')}" ${fora && !sel.has(t.id) ? 'hidden' : ''} style="border-top:1px solid var(--linha);padding:10px 0">
+            <label class="lado" style="flex-wrap:nowrap;align-items:flex-start;cursor:pointer"><input type="checkbox" data-top="${t.id}" ${sel.has(t.id) ? 'checked' : ''} style="width:24px;height:24px;accent-color:var(--azul);flex:none;margin:2px 0 0">
+            <span><b>${esc(t.titulo)}</b><br><span class="muted">${t.anos.map(a => a + 'º').join(' e ')} ano · ${esc(t.resumo)}</span></span></label>
+            <details class="mais-info" style="margin:6px 0 0 34px"><summary class="peq">BNCC e exemplo</summary>${detalheTopico(t)}</details></div>` }).join('')}
+        ${anos ? `<button type="button" class="link peq" data-acao="outros-anos" data-m="${m.id}" style="margin-top:8px">Mostrar assuntos de outros anos</button>` : ''}</div></details>` }).join('');
+    return `<section class="pilha"><div class="entre"><h1>${ed ? 'Editar Olimpíada' : 'Nova Olimpíada'}</h1><span class="selo azul" id="wiz-n">1 de 4</span></div>
+      <div class="barra-passos" aria-hidden="true">${PASSOS.map((_, i) => `<i data-bp="${i}"></i>`).join('')}</div></section>
+    <form id="f-olimp" class="pilha" novalidate>
+      <section class="etapa-wiz" data-passo="0">
+        <div><h2>O que o time vai estudar?</h2><p class="muted">Escolha até 4 matérias. Recomendamos 2 ou 3 para o mês ficar leve.</p></div>
+        <div class="tiles">${tiles}</div>
+        <a class="muted peq" href="#/catalogo" target="_blank" rel="noopener">Ver todo o conteúdo em outra aba</a>
       </section>
-      ${ed ? '' : `<section class="card pilha"><h3>Quem do seu lado participa</h3>${P.criancas.length ? P.criancas.map(k => `<label class="check"><input type="checkbox" data-crianca="${k.id}" checked><span>${esc(k.avatar)} ${esc(k.apelido)} · ${k.ano}º ano</span></label>`).join('') : `<p class="aviso info" style="margin:0">Você ainda não cadastrou filhos. Pode criar a Olimpíada e colocar seus filhos depois, ou <a href="#/filho/novo?next=/olimpiada/nova">adicionar agora</a>.</p>`}</section>`}
-      <section class="pilha"><h2>Matérias e assuntos</h2><p class="muted" style="margin:0">Escolha de 2 a 4 matérias e marque os assuntos. ${anos.length ? `Mostrando os assuntos do ${anos.sort().map(a => a + 'º').join(' e do ')} ano.` : ''} <a href="#" data-acao="todos-anos">Ver todos os anos</a>. Cada criança recebe as questões do próprio ano: se o time tiver crianças de anos diferentes, cada uma estuda o assunto equivalente do ano dela.</p>
-      <p class="aviso info" id="resumo-sel" style="margin:0"></p></section>
-      <div id="cat">${catalogoHtml(v.topicos, { escolher: true, anos: anos.length ? anos : null })}</div>
-      <section class="card pilha"><h3>Prêmio do time (opcional)</h3>
-        <input type="text" id="premio" maxlength="120" value="${esc(v.premio || '')}" placeholder="Ex.: Festa do pijama do time">
-        <p class="muted peq" style="margin:0">Uma experiência para o time inteiro, combinada entre os pais. As crianças só descobrem no pódio: prêmio surpresa motiva mais que prêmio prometido, e o app nunca mostra prêmio material antes.</p></section>
-      <button class="btn azul" type="submit">${ed ? 'Salvar alterações' : 'Criar Olimpíada'}</button>
+      <section class="etapa-wiz" data-passo="1" hidden>
+        <div><h2>Quais assuntos?</h2><p class="muted">Já marcamos todos os assuntos do ano ${anos ? (anos.length > 1 ? 'das crianças' : 'da criança') : 'escolar'}. Abra uma matéria para tirar o que não quiser.${anos && anos.length > 1 ? ' Cada criança recebe as questões do próprio ano.' : ''}</p></div>
+        <div class="pilha" id="acc">${acc}</div>
+      </section>
+      <section class="etapa-wiz" data-passo="2" hidden>
+        <div><h2>Monte o time</h2></div>
+        <section class="card pilha">
+          <div><label class="r" for="time">Nome do time</label><input type="text" id="time" maxlength="30" required value="${esc(v.nome_time)}" placeholder="Ex.: As Estrelas"><p class="dica">Dica: deixe as crianças escolherem o nome juntas.</p></div>
+          <div><span class="r">Mascote</span><div class="chips" id="mascotes">${MASCOTES.map(m => `<button type="button" class="chip emoji" data-masc="${m}" aria-pressed="${m === v.mascote}">${m}</button>`).join('')}</div></div>
+          <div><label class="r" for="titulo">Nome da Olimpíada</label><input type="text" id="titulo" maxlength="60" required value="${esc(v.titulo)}"></div>
+        </section>
+        <section class="card pilha"><h3>Onde fica a trilha?</h3><p class="muted">O mapa onde o time avança até o Pódio.</p>
+          <div class="temas" id="temas">${Object.entries(window.MAPA.TEMAS).map(([k, t]) => `<button type="button" class="tile" data-tema="${k}" aria-pressed="${k === window.MAPA.tema(v.tema)}"><span class="e">${t.icone}</span><b>${esc(t.nome)}</b></button>`).join('')}</div>
+          <div class="mapa mini" id="prev-mapa" style="border:0;box-shadow:none"></div></section>
+        <section class="card pilha"><h3>Quanto tempo dura</h3>
+          <div class="chips" id="duracao">${[[2, '2 semanas'], [3, '3 semanas'], [4, '4 semanas'], [6, '6 semanas'], [8, '8 semanas']].map(([w, t]) => `<button type="button" class="chip" data-sem="${w}" aria-pressed="false">${t}</button>`).join('')}</div>
+          <div class="lado" style="flex-wrap:nowrap"><div style="flex:1"><label class="r" for="inicio">Começa</label><input type="date" id="inicio" value="${v.inicio}" ${ed ? 'disabled' : `min="${hoje}"`} required></div>
+          <div style="flex:1"><label class="r" for="fim">Termina</label><input type="date" id="fim" value="${v.fim}" required></div></div>
+          <p class="dica" style="margin:0">Recomendamos 4 semanas: ciclos curtos mantêm o time animado.</p></section>
+        ${ed ? '' : `<section class="card pilha"><h3>Quem da sua família joga</h3>${P.criancas.length ? P.criancas.map(k => `<label class="check"><input type="checkbox" data-crianca="${k.id}" checked><span class="av p">${esc(k.avatar)}</span><span>${esc(k.apelido)} · ${k.ano}º ano</span></label>`).join('') : `<p class="aviso info">Você ainda não cadastrou filhos. Pode criar a Olimpíada agora e colocar depois, ou <a href="#/filho/novo?next=/olimpiada/nova">cadastrar agora</a>.</p>`}</section>`}
+        <details class="card mais-info" ${v.premio ? 'open' : ''}><summary>Prêmio surpresa do time (opcional)</summary>
+          <div class="pilha" style="margin-top:10px"><input type="text" id="premio" maxlength="120" value="${esc(v.premio || '')}" placeholder="Ex.: Festa do pijama do time">
+          <p class="dica" style="margin:0">Uma experiência para o time inteiro, combinada entre os pais. As crianças só descobrem no fim: prêmio surpresa motiva mais que prêmio prometido.</p></div></details>
+      </section>
+      <section class="etapa-wiz" data-passo="3" hidden>
+        <div><h2>Tudo certo?</h2></div>
+        <div id="revisao" class="card pilha"></div>
+      </section>
+      <p class="aviso erro" id="wiz-err" hidden></p>
+      <div class="acoes-wiz"><button type="button" class="btn sec" id="wiz-volta">Voltar</button><button type="button" class="btn azul" id="wiz-vai">Continuar</button></div>
     </form>`;
   }
-  function ligarOlimpiada(o) {
-    const f = document.getElementById('f-olimp'); if (!f) return; let masc = (o && o.mascote) || MASCOTES[0];
-    const atualizar = () => { const sel = [...f.querySelectorAll('[data-top]:checked')].map(x => x.dataset.top); const ms = new Set(sel.map(s => s.split('-')[0]));
-      const el = document.getElementById('resumo-sel'); el.textContent = sel.length ? `${sel.length} assunto(s) em ${ms.size} matéria(s): ${[...ms].map(m => MAT[m].nome).join(', ')}.` : 'Nenhum assunto marcado ainda.';
-      el.className = 'aviso ' + (ms.size > 4 ? 'erro' : 'info'); if (ms.size > 4) el.textContent += ' O máximo é 4 matérias.' };
-    f.addEventListener('change', e => { if (e.target.dataset.top) atualizar() }); atualizar();
-    document.getElementById('mascotes').onclick = e => { const b = e.target.closest('[data-masc]'); if (!b) return; masc = b.dataset.masc; f.querySelectorAll('[data-masc]').forEach(x => x.setAttribute('aria-pressed', x === b)) };
-    f.addEventListener('click', e => { const t = e.target.closest('[data-acao]'); if (!t) return;
-      if (t.dataset.acao === 'todos-materia') { e.preventDefault(); const cs = f.querySelectorAll(`[data-materia=${t.dataset.m}] [data-top]`); const todos = [...cs].every(c => c.checked); cs.forEach(c => c.checked = !todos); atualizar() }
-      if (t.dataset.acao === 'todos-anos') { e.preventDefault(); const sel = [...f.querySelectorAll('[data-top]:checked')].map(x => x.dataset.top); document.getElementById('cat').innerHTML = catalogoHtml(sel, { escolher: true }); t.remove(); atualizar() } });
-    f.onsubmit = async ev => { ev.preventDefault(); const sel = [...f.querySelectorAll('[data-top]:checked')].map(x => x.dataset.top);
-      const ms = new Set(sel.map(s => s.split('-')[0])); if (!sel.length) return toast('Marque pelo menos um assunto.'); if (ms.size > 4) return toast('Escolha no máximo 4 matérias.');
-      const b = f.querySelector('button[type=submit]'); b.disabled = true;
+  function ligarAssistente(o, anos) {
+    const f = document.getElementById('f-olimp'); if (!f) return; let masc = (o && o.mascote) || MASCOTES[0]; let passo = 0; let tema = window.MAPA.tema(o && o.tema);
+    const prev = () => { const el = document.getElementById('prev-mapa'); el.outerHTML = `<div id="prev-mapa">${window.MAPA.mapa({ tema, fracao: .3, mascote: masc }).replace('class="mapa"', 'class="mapa mini"')}</div>`; window.MAPA.posicionar(document.getElementById('prev-mapa')) };
+    document.getElementById('temas').onclick = e => { const b = e.target.closest('[data-tema]'); if (!b) return; tema = b.dataset.tema; f.querySelectorAll('[data-tema]').forEach(x => x.setAttribute('aria-pressed', x === b)); prev() };
+    const err = document.getElementById('wiz-err'); const erro = m => { err.textContent = m || ''; err.hidden = !m; if (m) err.scrollIntoView({ block: 'center', behavior: 'smooth' }) };
+    const mats = () => [...f.querySelectorAll('[data-tile][aria-pressed=true]')].map(b => b.dataset.tile);
+    const sel = () => { const ms = new Set(mats()); return [...f.querySelectorAll('[data-top]:checked')].map(x => x.dataset.top).filter(t => ms.has(t.split('-')[0])) };
+    const contar = () => C.materias.forEach(m => { const el = f.querySelector(`[data-cont="${m.id}"]`); if (!el) return;
+      const vis = [...f.querySelectorAll(`[data-mat="${m.id}"] .topico:not([hidden]) [data-top]`)]; const n = vis.filter(x => x.checked).length;
+      el.textContent = n ? `${n} de ${vis.length} assuntos marcados` : 'nenhum assunto marcado';
+      const bt = f.querySelector(`[data-acao=todos-materia][data-m="${m.id}"]`); if (bt) bt.textContent = n === vis.length ? 'Desmarcar todos' : 'Marcar todos' });
+    const ir = n => {
+      passo = n; f.querySelectorAll('[data-passo]').forEach(s => s.hidden = +s.dataset.passo !== n);
+      f.querySelectorAll('[data-bp]').forEach(b => b.classList.toggle('on', +b.dataset.bp <= n));
+      document.getElementById('wiz-n').textContent = `${n + 1} de ${PASSOS.length}`;
+      document.getElementById('wiz-volta').textContent = n === 0 ? 'Cancelar' : 'Voltar';
+      document.getElementById('wiz-vai').textContent = n === 3 ? (o ? 'Salvar alterações' : 'Criar Olimpíada 🎉') : 'Continuar';
+      if (n === 1) { // ao entrar, marca tudo do ano das crianças nas matérias novas
+        const ms = mats(); f.querySelectorAll('[data-mat]').forEach(d => { d.hidden = !ms.includes(d.dataset.mat) });
+        for (const m of ms) { const cs = [...f.querySelectorAll(`[data-mat="${m}"] .topico:not([hidden]) [data-top]`)]; if (!cs.some(c => c.checked)) cs.forEach(c => c.checked = true) }
+        const abertos = f.querySelectorAll('[data-mat]:not([hidden])'); if (abertos.length === 1) abertos[0].open = true; contar() }
+      if (n === 2) prev();
+      if (n === 3) revisar();
+      erro(''); window.scrollTo(0, 0) };
+    const revisar = () => { const s = sel(); const ini = f.inicio.value, fim = f.fim.value; const dias = difDias(ini, fim) + 1;
+      const ks = [...f.querySelectorAll('[data-crianca]:checked')].map(x => S.painel.criancas.find(k => k.id === x.dataset.crianca));
+      document.getElementById('revisao').innerHTML = `<div class="lado" style="flex-wrap:nowrap"><span class="av g" style="box-shadow:none;background:var(--azul3)">${esc(masc)}</span><div><h3>${esc(f.titulo.value)}</h3><p class="muted">Time ${esc(f.time.value)}</p></div></div>
+        <div class="linha"><span>📅 ${dataCurta(ini)} a ${dataCurta(fim)}</span><span class="muted">${dias} dias</span></div>
+        <div class="linha"><span>${window.MAPA.TEMAS[tema].icone} Trilha: ${esc(window.MAPA.TEMAS[tema].nome)}</span></div>
+        ${mats().map(m => { const ts = s.filter(t => t.startsWith(m + '-')); return `<div class="linha"><span>${MAT[m].icone} <b>${esc(MAT[m].nome)}</b><br><span class="muted">${ts.map(t => esc(TOP[t].titulo)).join(' · ')}</span></span><span class="selo">${ts.length}</span></div>` }).join('')}
+        ${o ? '' : `<div class="linha"><span>👧 ${ks.length ? ks.map(k => esc(k.avatar + ' ' + k.apelido)).join(', ') : 'Nenhuma criança sua ainda'}</span></div>`}
+        ${f.premio.value.trim() ? `<div class="linha"><span>🎁 Prêmio surpresa: ${esc(f.premio.value)}</span></div>` : ''}
+        ${o ? '' : `<p class="aviso info peq">Depois de criar, você recebe um link para chamar os outros pais pelo WhatsApp.</p>`}` };
+    const valida = n => {
+      if (n === 0) { const m = mats(); if (!m.length) return 'Escolha pelo menos uma matéria.'; if (m.length > 4) return 'Escolha no máximo 4 matérias.' }
+      if (n === 1) { if (!sel().length) return 'Marque pelo menos um assunto.'; for (const m of mats()) if (!sel().some(t => t.startsWith(m + '-'))) return `Marque pelo menos um assunto de ${MAT[m].nome}, ou volte e tire a matéria.` }
+      if (n === 2) { if (!f.time.value.trim()) return 'Dê um nome ao time.'; if (!f.titulo.value.trim()) return 'Dê um nome à Olimpíada.'; const d = difDias(f.inicio.value, f.fim.value) + 1; if (!(d >= 7 && d <= 62)) return 'A Olimpíada precisa durar de 1 semana a 2 meses.' }
+      return '' };
+    // duração rápida
+    const marcarDuracao = () => { const d = difDias(f.inicio.value, f.fim.value) + 1; f.querySelectorAll('[data-sem]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.sem * 7 === d)) };
+    document.getElementById('duracao').onclick = e => { const b = e.target.closest('[data-sem]'); if (!b) return; f.fim.value = somaDias(f.inicio.value, +b.dataset.sem * 7 - 1); marcarDuracao() };
+    f.inicio.onchange = f.fim.onchange = marcarDuracao; marcarDuracao();
+    document.getElementById('mascotes').onclick = e => { const b = e.target.closest('[data-masc]'); if (!b) return; masc = b.dataset.masc; f.querySelectorAll('[data-masc]').forEach(x => x.setAttribute('aria-pressed', x === b)); prev() };
+    f.addEventListener('change', e => { if (e.target.dataset.top) contar() });
+    f.addEventListener('click', e => {
+      const tl = e.target.closest('[data-tile]'); if (tl) { const on = tl.getAttribute('aria-pressed') !== 'true'; if (on && mats().length >= 4) return erro('Escolha no máximo 4 matérias.'); tl.setAttribute('aria-pressed', on); erro(''); return }
+      const t = e.target.closest('[data-acao]'); if (!t) return;
+      if (t.dataset.acao === 'todos-materia') { e.preventDefault(); const cs = [...f.querySelectorAll(`[data-mat="${t.dataset.m}"] .topico:not([hidden]) [data-top]`)]; const todos = cs.every(c => c.checked); cs.forEach(c => c.checked = !todos); contar() }
+      if (t.dataset.acao === 'outros-anos') { e.preventDefault(); f.querySelectorAll(`[data-mat="${t.dataset.m}"] .topico`).forEach(x => x.hidden = false); t.remove(); contar() } });
+    document.getElementById('wiz-volta').onclick = () => { if (passo === 0) { history.length > 1 ? history.back() : (location.hash = '#/painel'); return } ir(passo - 1) };
+    document.getElementById('wiz-vai').onclick = async () => {
+      const m = valida(passo); if (m) return erro(m);
+      if (passo < 3) return ir(passo + 1);
+      const s = sel(); const b = document.getElementById('wiz-vai'); b.disabled = true;
       try {
-        if (o) { await rpc('editar_olimpiada', { p_id: o.id, p_titulo: f.titulo.value, p_nome_time: f.time.value, p_mascote: masc, p_fim: f.fim.value, p_premio: f.premio.value, p_topicos: sel }); S.painel = null; toast('Olimpíada atualizada.'); location.hash = '#/olimpiada/' + o.id }
+        if (o) { await rpc('editar_olimpiada', { p_id: o.id, p_titulo: f.titulo.value.trim(), p_nome_time: f.time.value.trim(), p_mascote: masc, p_fim: f.fim.value, p_premio: f.premio.value, p_topicos: s, p_tema: tema }); S.painel = null; toast('Olimpíada atualizada.'); location.hash = '#/olimpiada/' + o.id }
         else { const ks = [...f.querySelectorAll('[data-crianca]:checked')].map(x => x.dataset.crianca);
-          const id = await rpc('criar_olimpiada', { p_titulo: f.titulo.value, p_nome_time: f.time.value, p_mascote: masc, p_inicio: f.inicio.value, p_fim: f.fim.value, p_premio: f.premio.value, p_topicos: sel, p_criancas: ks });
-          S.painel = null; toast('Olimpíada criada! Agora convide os outros pais.'); location.hash = '#/olimpiada/' + id }
-      } catch (e) { b.disabled = false; toast(msgErro(e)) } };
+          const id = await rpc('criar_olimpiada', { p_titulo: f.titulo.value.trim(), p_nome_time: f.time.value.trim(), p_mascote: masc, p_inicio: f.inicio.value, p_fim: f.fim.value, p_premio: f.premio.value, p_topicos: s, p_criancas: ks, p_tema: tema });
+          S.painel = null; location.hash = '#/olimpiada/' + id + '?nova=1' }
+      } catch (e) { b.disabled = false; erro(msgErro(e)) } };
+    ir(0);
   }
 
-  // ---------------------------------------------------------------- olimpíada: painel
+  // ---------------------------------------------------------------- olimpíada: painel dos pais
   function etapa(p, meta) { let n = -1; ETAPAS.forEach((e, i) => { if (p >= e[1] * meta) n = i }); return n }
-  function trilha(placar, mascote) {
-    const pct = Math.min(placar.pontos / placar.meta / .8, 1); const st = etapa(placar.pontos, placar.meta);
-    return `<div class="trilha" role="img" aria-label="Time com ${placar.pontos} de ${Math.round(placar.meta * .8)} pontos para o pódio, etapa ${st >= 0 ? ETAPAS[st][0] : 'inicial'}">
-      <div class="barra"></div><div class="enche" style="width:${pct * 100}%"></div><div class="masc" style="left:${Math.max(pct * 100, 4)}%">${esc(mascote)}</div>
-      ${ETAPAS.map((e, i) => `<div class="marco ${st >= i ? 'on' : ''}" style="left:${(i + 1) * 25 - (i === 3 ? 4 : 0)}%"><i></i>${e[0]}</div>`).join('')}</div>`;
+  const fracao = pl => Math.min(pl.pontos / pl.meta / .8, 1);
+  function trilha(placar, mascote, tema) { const st = etapa(placar.pontos, placar.meta);
+    return window.MAPA.mapa({ tema, fracao: fracao(placar), mascote, rotulo: `Mapa da trilha: time com ${placar.pontos} de ${Math.round(placar.meta * .8)} pontos para o Pódio, etapa ${st >= 0 ? ETAPAS[st][0] : 'inicial'}` }) }
+  const proxEtapa = pl => { const st = etapa(pl.pontos, pl.meta); if (st >= 3) return ''; const e = ETAPAS[st + 1]; return `Faltam <b>${Math.max(1, Math.ceil(e[1] * pl.meta - pl.pontos))}</b> pontos para o ${e[0]} ${e[2]}` };
+  function materiasLeitura(topicos) {
+    return C.materias.map(m => { const ts = topicos.filter(t => t.startsWith(m.id + '-')); if (!ts.length) return '';
+      return `<details class="mat" style="--cor:${m.cor}"><summary><span class="e">${m.icone}</span><span class="t"><b>${esc(m.nome)}</b><small>${plural(ts.length, 'assunto', 'assuntos')}</small></span></summary>
+        <div class="corpo">${ts.map(t => TOP[t] ? `<details class="topico"><summary><span class="t">${esc(TOP[t].titulo)}<br><span class="muted" style="font-weight:600">${TOP[t].anos.map(a => a + 'º').join(' e ')} ano · ${esc(TOP[t].resumo)}</span></span><span class="mais">ver</span></summary>${detalheTopico(TOP[t])}</details>` : '').join('')}</div></details>` }).join('');
   }
-  rota('/olimpiada/:id', async (id) => {
+  rota('/olimpiada/:id', async (id, p) => {
     const o = await rpc('painel_olimpiada', { p_id: id });
-    if (o.status === 'pendente') return `<section class="card pilha"><h2>${esc(o.mascote)} ${esc(o.titulo)}</h2><p class="aviso info" style="margin:0">Seu pedido para entrar no time ${esc(o.nome_time)} está aguardando a aprovação de quem criou a Olimpíada.</p><button class="btn sec" data-acao="sair-olimp" data-id="${o.id}">Cancelar pedido</button></section>`;
+    const mural = o.status === 'aprovada' ? await rpc('mural_time', { p_olimpiada: id }).catch(() => []) : [];
+    if (o.status === 'pendente') return `<section class="card heroi pilha centro"><div style="font-size:56px">${esc(o.mascote)}</div><h2>${esc(o.titulo)}</h2><p>Pedido enviado! Agora é só esperar quem criou a Olimpíada aprovar sua família no time <b>${esc(o.nome_time)}</b>.</p></section>
+      <p class="muted centro">Quando aprovarem, seus filhos já podem jogar.</p><button class="btn sec" data-acao="sair-olimp" data-id="${o.id}">Cancelar pedido</button>`;
     const pl = o.placar; const st = etapa(pl.pontos, pl.meta); const eu = o.familias.find(f => f.eu); const P = S.painel;
-    const encerrada = o.fim < o.hoje; const meusIds = new Set(eu.criancas.map(k => k.id));
+    const encerrada = o.fim < o.hoje; const meusIds = new Set(eu.criancas.map(k => k.id)); const nova = p.get('nova') === '1';
     const pend = o.familias.filter(f => f.status === 'pendente'); const kidsPend = o.dono ? o.familias.filter(f => f.status === 'aprovada' && !f.eu).flatMap(f => f.criancas.filter(k => k.status === 'pendente').map(k => ({ ...k, familia: f.nome }))) : [];
     let convite = ''; if (o.dono && !encerrada) { try { const c = await rpc('gerar_convite', { p_olimpiada: id }); convite = location.origin + location.pathname + '#/convite/' + c } catch (e) { } }
-    const minhas = pl.criancas.filter(k => meusIds.has(k.id));
-    return `<section class="card heroi pilha"><h2>${esc(o.mascote)} ${esc(o.titulo)}</h2><p class="muted" style="margin:0">Time ${esc(o.nome_time)} · ${dataBR(o.inicio)} a ${dataBR(o.fim)}${encerrada ? ' · encerrada' : ''}</p>
-      ${trilha(pl, o.mascote)}
-      <p style="margin:0"><b>${pl.pontos}</b> de <b>${pl.meta}</b> pontos da meta do time. ${st >= 0 ? `Etapa ${ETAPAS[st][0]} alcançada!` : 'Rumo ao Bronze.'}</p></section>
-    ${pend.length || kidsPend.length ? `<section class="card pilha"><h3>Pedidos para entrar</h3><p class="muted" style="margin:0">Só aprove famílias que você conhece. Ao aprovar, as crianças que elas inscreveram entram no time.</p>
+    const minhas = pl.criancas.filter(k => meusIds.has(k.id)); const sozinho = o.familias.filter(f => f.status === 'aprovada').length < 2;
+    const falta = difDias(o.hoje, o.fim);
+    if (nova) { setTimeout(() => confete(), 200); history.replaceState(null, '', location.pathname + '#/olimpiada/' + id) }
+    const zap = convite ? `https://wa.me/?text=${encodeURIComponent(`Oi! Montei uma Olimpíada de estudo em time para as crianças no Turma: "${o.titulo}", time ${o.nome_time}. Cada uma estuda no próprio ritmo, uns 15 minutos por dia, e todas somam pontos para o mesmo time. Para entrar, abra: ${convite}`)}` : '';
+    const cardConvite = convite ? `<section class="card pilha" ${sozinho || nova ? 'style="border:2px solid var(--verde2)"' : ''}>
+      <h3>${sozinho ? 'Agora chame os amigos 👋' : 'Convidar mais famílias'}</h3>
+      <p class="muted">Mande o link para os pais que você conhece. Você aprova cada família antes de ela entrar. O link vale por 14 dias.</p>
+      <a class="btn verde" target="_blank" rel="noopener" href="${zap}" data-acao="convidou" data-o="${id}">Enviar pelo WhatsApp</a>
+      <div class="lado"><button class="btn mini sec" data-acao="copiar" data-o="${id}" data-txt="${esc(convite)}">Copiar link</button>${navigator.share ? `<button class="btn mini sec" data-acao="compartilhar" data-o="${id}" data-txt="${esc(convite)}" data-t="${esc(o.titulo)}">Outros apps</button>` : ''}</div>
+      <div class="convite" id="link-convite" hidden>${esc(convite)}</div></section>` : '';
+    return `${nova ? `<p class="aviso ok centro">🎉 Olimpíada criada!</p>` : ''}
+    <section class="card heroi pilha"><div class="entre"><h2>${esc(o.titulo)}</h2><span class="selo" style="background:rgba(255,255,255,.18);color:#fff;border:0">${encerrada ? 'encerrada' : o.inicio > o.hoje ? 'começa ' + dataCurta(o.inicio) : falta === 0 ? 'último dia' : 'faltam ' + plural(falta, 'dia', 'dias')}</span></div>
+      <p class="muted">Time ${esc(o.nome_time)} ${esc(o.mascote)} · ${dataCurta(o.inicio)} a ${dataCurta(o.fim)}</p>
+      <p><b style="font:800 26px 'Baloo 2'">${pl.pontos}</b> pontos do time. ${st >= 3 ? 'Pódio alcançado! 🏆' : proxEtapa(pl)}.</p></section>
+    ${trilha(pl, o.mascote, o.tema)}
+    ${encerrada ? '' : `<section class="card pilha">${hojeTime(pl.criancas.map(c => ({ ...c, eu: meusIds.has(c.id) })), {})}</section>`}
+    <section class="card pilha" id="mural">${muralHtml(mural, { o: id, kid: false, encerrada })}</section>
+    ${pend.length || kidsPend.length ? `<section class="card pilha" style="border:2px solid var(--sol)"><h3>Pedidos para entrar</h3><p class="muted">Só aprove famílias que você conhece. Ao aprovar, as crianças que elas inscreveram entram no time.</p>
       ${pend.map(f => `<div class="linha"><span><b>${esc(f.nome)}</b><br><span class="muted">${f.criancas.map(k => esc(k.avatar + ' ' + k.apelido + ' (' + k.ano + 'º)')).join(', ') || 'sem crianças inscritas ainda'}</span></span>
         <span class="lado"><button class="btn mini azul" data-acao="familia" data-o="${id}" data-r="${f.id}" data-sim="1">Aprovar</button><button class="btn mini sec" data-acao="familia" data-o="${id}" data-r="${f.id}" data-sim="0">Recusar</button></span></div>`).join('')}
       ${kidsPend.map(k => `<div class="linha"><span>${esc(k.avatar)} <b>${esc(k.apelido)}</b> (${k.ano}º)<br><span class="muted">inscrita por ${esc(k.familia)}</span></span>
         <span class="lado"><button class="btn mini azul" data-acao="crianca-olimp" data-o="${id}" data-k="${k.id}" data-sim="1">Aprovar</button><button class="btn mini sec" data-acao="crianca-olimp" data-o="${id}" data-k="${k.id}" data-sim="0">Recusar</button></span></div>`).join('')}</section>` : ''}
-    ${convite ? `<section class="card pilha"><h3>Convidar outros pais</h3><p class="muted" style="margin:0">Mande este link só para pais que você conhece. Vale por 14 dias; quem entrar precisa da sua aprovação.</p>
-      <div class="convite" id="link-convite">${esc(convite)}</div>
-      <div class="lado"><button class="btn mini azul" data-acao="copiar" data-txt="${esc(convite)}">Copiar link</button>
-      <a class="btn mini sec" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(`Oi! Montei uma Olimpíada de estudo em time para as crianças no Turma: "${o.titulo}", time ${o.nome_time}. Cada uma estuda no próprio ritmo e todas somam pontos para o mesmo time. Para entrar, abra: ${convite}`)}">Enviar no WhatsApp</a>
-      ${navigator.share ? `<button class="btn mini sec" data-acao="compartilhar" data-txt="${esc(convite)}" data-t="${esc(o.titulo)}">Compartilhar</button>` : ''}</div></section>` : ''}
-    <section class="card pilha"><h3>Seus filhos nesta Olimpíada</h3>
-      ${minhas.length ? minhas.map(k => `<div class="linha"><span class="lado"><span class="av">${esc(k.avatar)}</span><span><b>${esc(k.apelido)}</b><br><span class="muted">${k.dias_semana} de ${k.meta_semana} dias nesta semana</span></span></span><span style="text-align:right"><b>${k.pontos}</b> de ${k.meta} pts<br><span class="muted">meta pessoal</span></span></div>`).join('') : '<p class="muted" style="margin:0">Nenhum filho seu está no time ainda.</p>'}
-      ${eu.criancas.filter(k => k.status === 'pendente').map(k => `<p class="muted" style="margin:0">${esc(k.avatar + ' ' + k.apelido)} aguarda aprovação.</p>`).join('')}
-      ${P.criancas.length && !encerrada ? `<details><summary class="muted" style="cursor:pointer">Escolher quais filhos participam</summary><form id="f-meus" class="pilha" style="margin-top:8px">${P.criancas.map(k => `<label class="check"><input type="checkbox" name="k" value="${k.id}" ${meusIds.has(k.id) ? 'checked' : ''}><span>${esc(k.avatar)} ${esc(k.apelido)} · ${k.ano}º ano</span></label>`).join('')}<button class="btn mini azul" type="submit">Salvar</button></form></details>` : ''}
-      ${!P.criancas.length ? `<a class="btn mini azul" href="#/filho/novo?next=/olimpiada/${id}">Adicionar filho</a>` : ''}
-      <p class="muted peq" style="margin:0">Cada criança tem uma meta pessoal de 100 pontos por dia liberado, e cada dia conta até 150 pontos para o time: vale mais estudar um pouco em vários dias do que muito num dia só. O pódio do time é 80% da soma das metas.</p></section>
-    <section class="card pilha"><h3>O time</h3><div class="time">${pl.criancas.map(k => `<div><div class="av">${esc(k.avatar)}</div><small>${esc(k.apelido)}</small><div class="bol" aria-label="${k.dias_semana} dias de estudo nesta semana">${Array.from({ length: k.meta_semana }, (_, i) => `<i class="${i < k.dias_semana ? 'on' : ''}"></i>`).join('')}</div></div>`).join('') || '<p class="muted">Ainda sem crianças.</p>'}</div>
-      <p class="muted peq" style="margin:0">Bolinhas: dias de estudo nesta semana. Para preservar as crianças, os pontos individuais de cada uma só aparecem para os próprios pais.</p>
-      ${o.familias.filter(f => f.status === 'aprovada').map(f => `<div class="linha"><span>${esc(f.nome)}${f.papel === 'dono' ? ' <span class="selo">criou</span>' : ''}</span><span class="muted">${f.criancas.filter(k => k.status === 'aprovada').map(k => esc(k.apelido)).join(', ')}</span></div>`).join('')}</section>
-    <section class="card pilha"><h3>Assuntos (${o.topicos.length})</h3>${C.materias.map(m => { const ts = o.topicos.filter(t => t.startsWith(m.id + '-')); return ts.length ? `<p style="margin:0"><b>${m.icone} ${esc(m.nome)}:</b> ${ts.map(t => esc(TOP[t] ? TOP[t].titulo + ' (' + TOP[t].anos.join('º/') + 'º)' : t)).join(' · ')}</p>` : '' }).join('')}
-      ${o.premio ? `<p class="muted" style="margin:0">Prêmio do time (as crianças só veem no pódio): <b>${esc(o.premio)}</b></p>` : ''}</section>
-    <section class="pilha">${o.dono ? `<a class="btn sec" href="#/olimpiada/${id}/editar">Editar Olimpíada</a><button class="btn perigo" data-acao="excluir-olimp" data-id="${id}">Excluir Olimpíada</button>` : `<button class="btn perigo" data-acao="sair-olimp" data-id="${id}">Sair desta Olimpíada</button>`}</section>`;
+    ${sozinho || nova ? cardConvite : ''}
+    <section class="card pilha"><h3>Seus filhos</h3>
+      ${minhas.length ? minhas.map(k => { const pc = Math.min(100, Math.round(100 * k.pontos / Math.max(k.meta, 1)));
+        return `<div class="pilha" style="gap:6px"><div class="entre"><span class="lado"><span class="av p">${esc(k.avatar)}</span><b>${esc(k.apelido)}</b></span><span class="muted">${k.pontos} de ${k.meta} pts</span></div>
+        <div style="height:10px;border-radius:99px;background:var(--linha);overflow:hidden"><span style="display:block;height:100%;width:${pc}%;background:var(--verde2)"></span></div>
+        <span class="muted peq">${k.dias_semana} de ${k.meta_semana} dias nesta semana</span></div>` }).join('') : '<p class="muted">Nenhum filho seu está no time ainda.</p>'}
+      ${eu.criancas.filter(k => k.status === 'pendente').map(k => `<p class="muted">${esc(k.avatar + ' ' + k.apelido)} aguarda aprovação.</p>`).join('')}
+      ${P.criancas.length && !encerrada ? `<details class="mais-info"><summary class="peq">Escolher quais filhos participam</summary><form id="f-meus" class="pilha" style="margin-top:8px">${P.criancas.map(k => `<label class="check"><input type="checkbox" name="k" value="${k.id}" ${meusIds.has(k.id) ? 'checked' : ''}><span>${esc(k.avatar)} ${esc(k.apelido)} · ${k.ano}º ano</span></label>`).join('')}<button class="btn mini azul" type="submit">Salvar</button></form></details>` : ''}
+      ${!P.criancas.length ? `<a class="btn mini azul" href="#/filho/novo?next=/olimpiada/${id}">Cadastrar filho</a>` : ''}</section>
+    <section class="card pilha"><h3>Famílias no time</h3>
+      ${o.familias.filter(f => f.status === 'aprovada').map(f => `<div class="linha"><span>${esc(f.nome)}${f.papel === 'dono' ? ' <span class="selo">criou</span>' : ''}</span><span class="muted">${f.criancas.filter(k => k.status === 'aprovada').map(k => esc(k.avatar + ' ' + k.apelido)).join(', ')}</span></div>`).join('')}
+      <p class="dica" style="margin:0">Para proteger as crianças, os pontos de cada uma só aparecem para os próprios pais.</p></section>
+    ${sozinho || nova ? '' : cardConvite}
+    <section class="pilha"><h3>O que o time estuda</h3>${materiasLeitura(o.topicos)}</section>
+    <details class="card mais-info"><summary>Como os pontos funcionam</summary><div class="pilha" style="margin-top:10px">
+      <p>Cada pergunta respondida vale <b>10 pontos</b>; acertar de primeira vale <b>+5</b>. O que a criança erra volta como revisão dias depois e vale +5 se acertar.</p>
+      <p>A meta pessoal é de <b>${META_DIA} pontos por dia liberado</b>, e cada dia conta até 150 pontos para o time: vale mais estudar um pouco em vários dias do que muito num dia só.</p>
+      <p>O time sobe de etapa com 20% (Bronze), 40% (Prata), 60% (Ouro) e 80% (Pódio) da soma das metas.</p>
+      ${o.premio ? `<p class="muted">Prêmio surpresa (as crianças só veem no fim): <b>${esc(o.premio)}</b></p>` : ''}</div></details>
+    <section class="pilha">${o.dono ? `<a class="btn sec" href="#/olimpiada/${id}/editar">Editar matérias, datas ou nome</a><button class="btn perigo" data-acao="excluir-olimp" data-id="${id}">Excluir Olimpíada</button>` : `<button class="btn perigo" data-acao="sair-olimp" data-id="${id}">Sair desta Olimpíada</button>`}</section>`;
   }, { pai: true });
 
   // ---------------------------------------------------------------- convite
   rota('/convite/:codigo', async (codigo) => {
     const v = await rpc('ver_convite', { p_codigo: codigo });
-    if (!v.valido) return `<section class="card pilha"><h2>Convite expirado</h2><p>Este link não vale mais. Peça um novo a quem te convidou.</p></section>`;
-    const cab = `<section class="card heroi pilha"><h2>${esc(v.mascote)} ${esc(v.titulo)}</h2><p style="margin:0">${esc(v.dono)} convidou sua família para o time <b>${esc(v.nome_time)}</b>, de ${dataBR(v.inicio)} a ${dataBR(v.fim)}. ${v.familias} família(s) no time.</p></section>
-      <section class="card"><h3>O que as crianças vão estudar</h3>${C.materias.map(m => { const ts = (v.topicos || []).filter(t => t.startsWith(m.id + '-')); return ts.length ? `<p style="margin:4px 0"><b>${m.icone} ${esc(m.nome)}:</b> ${ts.map(t => esc(TOP[t] ? TOP[t].titulo : t)).join(' · ')}</p>` : '' }).join('')}</section>`;
-    if (!S.sessao) return cab + `<a class="btn azul" href="#/entrar?next=${encodeURIComponent('/convite/' + codigo)}">Entrar ou criar conta para participar</a>`;
+    if (!v.valido) return `<section class="card pilha centro"><div style="font-size:48px">⌛</div><h2>Convite expirado</h2><p>Este link não vale mais. Peça um novo a quem te convidou.</p></section>`;
+    const mats = C.materias.filter(m => (v.topicos || []).some(t => t.startsWith(m.id + '-')));
+    const cab = `<section class="card heroi pilha centro"><div style="font-size:56px">${esc(v.mascote)}</div><h2>Vocês foram convidados!</h2>
+        <p><b>${esc(v.dono)}</b> chamou sua família para o time <b>${esc(v.nome_time)}</b> na ${esc(v.titulo)}.</p>
+        <p class="muted">${dataCurta(v.inicio)} a ${dataCurta(v.fim)} · ${plural(v.familias, 'família', 'famílias')} no time</p></section>
+      <section class="ilus" style="grid-template-columns:repeat(${Math.min(mats.length, 4) || 1},1fr)">${mats.map(m => `<div><span class="e">${m.icone}</span><b>${esc(m.nome.replace('Língua ', ''))}</b><small>${plural((v.topicos || []).filter(t => t.startsWith(m.id + '-')).length, 'assunto', 'assuntos')}</small></div>`).join('')}</section>
+      <details class="card mais-info"><summary>Como funciona</summary><div class="passos" style="margin-top:10px">
+        <div class="passo"><span class="n">1</span><span class="t">Você cadastra seu filho (só apelido e ano) e define os dias e minutos.</span></div>
+        <div class="passo"><span class="n">2</span><span class="t">A criança joga rodadas de 8 perguntas no seu celular ou tablet.</span></div>
+        <div class="passo"><span class="n">3</span><span class="t">Cada resposta soma pontos para o time inteiro. Ninguém compete com o amigo.</span></div></div></details>`;
+    if (!S.sessao) return cab + `<a class="btn azul" href="#/entrar?next=${encodeURIComponent('/convite/' + codigo)}">Aceitar convite</a><p class="muted centro peq">Você entra com o seu e-mail, sem senha.</p>`;
     if (!S.painel) await carregarPainel();
     if (!S.painel.perfil || !S.painel.perfil.consentimento_em) { location.hash = '#/cadastro?next=' + encodeURIComponent('/convite/' + codigo); return }
     desenharNav();
@@ -349,22 +499,24 @@
     const ks = S.painel.criancas;
     setTimeout(() => { const f = document.getElementById('f-aceitar'); if (!f) return; f.onsubmit = async ev => { ev.preventDefault(); const sel = [...f.querySelectorAll('input[name=k]:checked')].map(x => x.value);
       if (!sel.length) return toast('Marque pelo menos uma criança.'); const b = f.querySelector('button'); b.disabled = true;
-      try { const oid = await rpc('aceitar_convite', { p_codigo: codigo, p_criancas: sel }); S.painel = null; toast('Pedido enviado!'); location.hash = '#/olimpiada/' + oid } catch (e) { b.disabled = false; toast(msgErro(e)) } } }, 0);
-    return cab + `<section class="card pilha"><h3>Quem vai participar</h3>
-      ${ks.length ? `<form id="f-aceitar" class="pilha">${ks.map(k => `<label class="check"><input type="checkbox" name="k" value="${k.id}" checked><span>${esc(k.avatar)} ${esc(k.apelido)} · ${k.ano}º ano</span></label>`).join('')}
-        <p class="muted peq" style="margin:0">Os outros pais e crianças do time verão só o apelido, o avatar e os dias de estudo na semana.</p>
-        <button class="btn azul" type="submit">Pedir para entrar no time</button></form>` : `<p class="muted" style="margin:0">Primeiro cadastre seu filho ou filha.</p>`}
-      <a class="btn ${ks.length ? 'sec' : 'azul'}" href="#/filho/novo?next=${encodeURIComponent('/convite/' + codigo)}">Adicionar filho ou filha</a></section>`;
+      try { const oid = await rpc('aceitar_convite', { p_codigo: codigo, p_criancas: sel }); S.painel = null; location.hash = '#/olimpiada/' + oid } catch (e) { b.disabled = false; toast(msgErro(e)) } } }, 0);
+    return cab + `<section class="card pilha"><h3>Quem vai jogar</h3>
+      ${ks.length ? `<form id="f-aceitar" class="pilha">${ks.map(k => `<label class="check"><input type="checkbox" name="k" value="${k.id}" checked><span class="av p">${esc(k.avatar)}</span><span>${esc(k.apelido)} · ${k.ano}º ano</span></label>`).join('')}
+        <p class="dica" style="margin:0">O time vê só o apelido, o avatar e os dias de estudo na semana.</p>
+        <button class="btn azul" type="submit">Pedir para entrar no time</button></form>
+        <a class="link" href="#/filho/novo?next=${encodeURIComponent('/convite/' + codigo)}">+ Cadastrar outro filho</a>`
+      : `<p class="muted">Primeiro, cadastre seu filho ou filha. Leva 1 minuto.</p><a class="btn azul" href="#/filho/novo?next=${encodeURIComponent('/convite/' + codigo)}">Cadastrar filho ou filha</a>`}</section>`;
   });
 
   // ---------------------------------------------------------------- conta
   rota('/conta', async () => {
     const P = S.painel;
-    return `<section class="card pilha"><h2>Conta</h2><p style="margin:0"><b>${esc(P.perfil.nome)}</b><br><span class="muted">${esc(S.sessao.user.email)}</span></p>
-      <p class="muted peq" style="margin:0">Consentimento registrado em ${new Date(P.perfil.consentimento_em).toLocaleString('pt-BR')}.</p>
-      <a class="btn sec" href="#/cadastro?next=/conta">Alterar nome</a></section>
-    <section class="card pilha"><h3>PIN do responsável</h3><p class="muted" style="margin:0">4 números para sair do modo criança. ${P.perfil.pin ? 'Já definido.' : 'Ainda não definido.'}</p><a class="btn sec" href="#/pin?next=/conta">${P.perfil.pin ? 'Trocar PIN' : 'Criar PIN'}</a></section>
-    <section class="card pilha"><h3>Seus dados</h3><p class="muted" style="margin:0">Você pode baixar tudo o que o Turma guarda sobre você e seus filhos, ou apagar a conta. Apagar remove também as Olimpíadas que você criou.</p>
+    return `<section><h1>Conta</h1></section>
+    <section class="card pilha"><p><b>${esc(P.perfil.nome)}</b><br><span class="muted">${esc(S.sessao.user.email)}</span></p>
+      <p class="dica" style="margin:0">Consentimento registrado em ${new Date(P.perfil.consentimento_em).toLocaleString('pt-BR')}.</p>
+      <a class="btn mini sec" href="#/cadastro?next=/conta" style="justify-self:start">Alterar nome</a></section>
+    <section class="card pilha"><h3>🔒 PIN do responsável</h3><p class="muted">4 números para sair do modo criança. ${P.perfil.pin ? 'Já definido.' : 'Ainda não definido.'}</p><a class="btn mini sec" href="#/pin?next=/conta" style="justify-self:start">${P.perfil.pin ? 'Trocar PIN' : 'Criar PIN'}</a></section>
+    <section class="card pilha"><h3>Seus dados</h3><p class="muted">Você pode baixar tudo o que o Turma guarda sobre você e seus filhos, ou apagar a conta. Apagar remove também as Olimpíadas que você criou.</p>
       <button class="btn sec" data-acao="exportar">Baixar meus dados</button><button class="btn perigo" data-acao="excluir-conta">Apagar minha conta e todos os dados</button>
       <a href="#/privacidade">Política de privacidade</a></section>
     <button class="btn sec" data-acao="sair">Sair</button>`;
@@ -372,61 +524,117 @@
 
   rota('/pin', async (p) => {
     const next = p.get('next') || '/painel';
-    setTimeout(() => { const f = document.getElementById('f-pin'); if (!f) return; f.pin.focus(); f.onsubmit = async ev => { ev.preventDefault(); if (f.pin.value !== f.pin2.value) return toast('Os PINs não são iguais.');
+    setTimeout(() => { const f = document.getElementById('f-pin'); if (!f) return; f.pin.focus(); f.onsubmit = async ev => { ev.preventDefault(); if (!/^\d{4}$/.test(f.pin.value)) return toast('O PIN tem 4 números.'); if (f.pin.value !== f.pin2.value) return toast('Os PINs não são iguais.');
       try { await rpc('definir_pin', { p_pin: f.pin.value }); S.painel = null; toast('PIN salvo.'); location.hash = '#' + next } catch (e) { toast(msgErro(e)) } } }, 0);
-    return `<section class="card pilha"><h2>PIN do responsável</h2><p class="muted" style="margin:0">Escolha 4 números que a criança não saiba. Ele é pedido para sair do modo criança.</p>
+    return `<section class="card pilha"><div style="font-size:44px">🔒</div><h2>Crie seu PIN</h2><p class="muted">No modo criança, o aparelho fica só com as telas da criança. Para sair, é preciso este PIN. Escolha 4 números que a criança não saiba.</p>
       <form id="f-pin" class="pilha"><div><label class="r" for="pin">PIN</label><input class="codigo" type="password" id="pin" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required autocomplete="new-password"></div>
       <div><label class="r" for="pin2">Repita o PIN</label><input class="codigo" type="password" id="pin2" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required autocomplete="new-password"></div>
       <button class="btn azul" type="submit">Salvar PIN</button></form></section>`;
   }, { pai: true });
 
   // ---------------------------------------------------------------- escolher a criança neste aparelho
-  rota('/escolher-crianca', async () => {
+  rota('/escolher-crianca', async (p) => {
     const P = S.painel;
     if (!P.perfil.pin) { location.hash = '#/pin?next=/escolher-crianca'; return }
-    if (!P.criancas.length) return `<section class="card pilha"><h2>Nenhuma criança cadastrada</h2><a class="btn azul" href="#/filho/novo?next=/escolher-crianca">Adicionar filho ou filha</a></section>`;
-    return `<section class="card pilha"><h2>Quem vai estudar neste aparelho?</h2>
-      ${P.criancas.map(k => `<button class="btn sec" style="text-align:left" data-acao="virar-crianca" data-id="${k.id}"><span class="lado"><span class="av">${esc(k.avatar)}</span>${esc(k.apelido)}</span></button>`).join('')}
-      <p class="muted peq" style="margin:0">O aparelho fica no modo criança até alguém digitar o PIN do responsável.</p></section>`;
+    if (!P.criancas.length) return `<section class="card pilha"><h2>Nenhuma criança cadastrada</h2><a class="btn azul" href="#/filho/novo?next=/escolher-crianca">Cadastrar filho ou filha</a></section>`;
+    return `<section class="pilha centro"><h1>Quem vai jogar?</h1><p class="muted">Depois de tocar, entregue o aparelho. Para sair do modo criança, só com o seu PIN.</p></section>
+      <section class="tiles">${P.criancas.map(k => `<button class="tile centro" style="justify-items:center;padding:18px 10px" data-acao="virar-crianca" data-id="${k.id}"><span class="av g" style="box-shadow:none;background:var(--azul3)">${esc(k.avatar)}</span><b style="font-size:22px">${esc(k.apelido)}</b></button>`).join('')}</section>`;
   }, { pai: true });
 
   // ---------------------------------------------------------------- modo criança: casa do time
   const BLOQ = {
-    dia: k => `Hoje não é dia de estudo. Seus dias combinados: ${diasTexto(k.dias)}.`,
-    horario: k => `Agora está fora do horário combinado. Você pode estudar das ${k.hora_inicio} às ${k.hora_fim}.`,
-    tempo: k => `Você já usou os ${k.minutos_dia} minutos de hoje. Muito bem! Amanhã tem mais.`,
-    sem_olimpiada: () => 'Você ainda não está numa Olimpíada. Peça ao seu responsável para entrar num time.',
-    encerrada: () => 'Esta Olimpíada terminou! Veja como o time foi.'
+    dia: k => ['😴', 'Hoje é dia de descanso', `Seus dias de jogar são ${diasTexto(k.dias)}. Aproveite o dia!`],
+    horario: k => ['🌙', 'Fora do horário', `Você pode jogar das ${k.hora_inicio} às ${k.hora_fim}.`],
+    tempo: k => ['⭐', 'Missão de hoje cumprida!', `Você usou os ${k.minutos_dia} minutos de hoje. Amanhã tem mais.`],
+    sem_olimpiada: () => ['🧭', 'Ainda sem time', 'Peça para seu responsável entrar numa Olimpíada.'],
+    encerrada: () => ['🏁', 'A Olimpíada terminou', 'Veja como o time foi!']
   };
+  const bloqHtml = (b, k) => { const [e, t, d] = BLOQ[b](k); return `<section class="card descanso"><span class="e">${e}</span><h2>${t}</h2><p class="muted" style="font-size:16px">${d}</p></section>` };
+  const FALAS = ['Bora ajudar o time hoje?', 'Cada pergunta conta pontos para todo mundo!', 'Errar faz parte. A gente revisa depois!', 'Uma rodada tem só 8 perguntas. Vamos?'];
   rota('/crianca', async () => {
     const id = modoCrianca(); if (!S.sessao || !id) { location.hash = '#/'; return }
     let e; try { e = await rpc('estado_crianca', { p_id: id }) } catch (err) { store.set('turma-crianca', null); throw err }
     const k = e.crianca, o = e.olimpiada; S.estado = e;
-    const sup = `<p class="aviso info peq" style="margin:0">👀 Supervisão ativa: seu responsável combinou ${k.minutos_dia} min por dia, ${diasTexto(k.dias)}, das ${k.hora_inicio} às ${k.hora_fim}. Hoje você já usou ${minutos(e.segundos_hoje)} min.</p>`;
-    const rod = `<section class="lado" style="justify-content:space-between"><button class="btn mini sec" data-acao="avisar-adulto">🙋 Avisar um adulto</button><button class="btn mini sec" data-acao="sair-crianca">Sair (responsável)</button></section>`;
-    if (o && o.encerrada) return podio(e) + sup + rod;
+    const mural = o && !o.encerrada ? await rpc('mural_time', { p_olimpiada: o.id, p_crianca: id }).catch(() => []) : [];
+    if (!store.get('turma-intro-' + k.id) && o && !o.encerrada) setTimeout(() => intro(k, o), 300);
+    const topo = `<section class="kid-topo"><span class="av g">${esc(k.avatar)}</span><div><h1>Oi, ${esc(k.apelido)}!</h1>${o ? `<span class="muted" style="font-weight:800">Time ${esc(o.nome_time)} ${esc(o.mascote)}</span>` : ''}</div>
+      <div class="acoes"><button class="ico" data-acao="ajuda-crianca" aria-label="Como funciona" title="Como funciona">?</button><button class="ico" data-acao="sair-crianca" aria-label="Sair (só o responsável)" title="Sair (só o responsável)">🔒</button></div></section>`;
+    const sup = `<p class="muted peq centro">👀 Supervisão ativa: ${k.minutos_dia} min por dia, ${diasTexto(k.dias)}, das ${k.hora_inicio} às ${k.hora_fim}.</p>`;
+    const rod = `<button class="btn sec" data-acao="avisar-adulto">🙋 Avisar um adulto</button>`;
+    if (o && o.encerrada) return topo + podio(e) + rod + sup;
     const st = o ? etapa(o.placar.pontos, o.placar.meta) : -1;
-    return `<section class="lado"><span class="av g">${esc(k.avatar)}</span><div><h1>Oi, ${esc(k.apelido)}!</h1>${o ? `<span class="muted">Time ${esc(o.nome_time)}</span>` : ''}</div></section>
-    ${o ? `<section class="card heroi pilha"><h2>${esc(o.mascote)} ${st >= 0 ? `Etapa ${ETAPAS[st][0]}!` : 'Rumo ao Bronze'}</h2>
-      ${trilha(o.placar, o.mascote)}
-      <p style="margin:0">O time tem <b>${o.placar.pontos}</b> pontos. Você já ajudou com <b>${o.meus_pontos}</b>${o.meus_pontos_hoje ? ` (${o.meus_pontos_hoje} hoje)` : ''}.</p></section>
-    <section class="card pilha"><h3>Cada um na sua meta</h3><div class="time">${o.placar.criancas.map(c => `<div class="${c.eu ? 'eu' : ''}"><div class="av">${esc(c.avatar)}</div><small>${esc(c.apelido)}</small><div class="bol">${Array.from({ length: c.meta_semana }, (_, i) => `<i class="${i < c.dias_semana ? 'on' : ''}"></i>`).join('')}</div></div>`).join('')}</div>
-      <p class="muted peq" style="margin:0">Bolinhas verdes: dias de estudo nesta semana. Toda segunda recomeça, sem perder nada.</p></section>` : ''}
-    ${e.bloqueio ? `<p class="aviso info">${esc(BLOQ[e.bloqueio](k))}</p>` : `<a class="btn" href="#/crianca/estudar">Estudar agora</a>`}
-    ${sup}${rod}`;
+    const hojePts = o ? o.meus_pontos_hoje : 0; const pc = Math.min(100, Math.round(100 * hojePts / META_DIA));
+    const restam = Math.max(0, k.minutos_dia - minutos(e.segundos_hoje));
+    return `${topo}
+    ${o ? `<section class="balao"><span class="m">${esc(o.mascote)}</span><p>${hojePts >= META_DIA ? 'Você bateu sua meta de hoje! O time agradece!' : hojePts > 0 ? 'Boa! Mais uma rodada e você chega na meta.' : sorteia(FALAS)}</p></section>` : ''}
+    ${e.bloqueio ? bloqHtml(e.bloqueio, k) : `<section class="card pilha"><div class="meta-hoje"><div class="anel" style="--p:${pc}"><span>${hojePts}<small>de ${META_DIA}</small></span></div>
+        <div><h3>Sua parte hoje</h3><p class="muted">${hojePts >= META_DIA ? 'Meta batida! Pode jogar mais se quiser.' : `Faltam ${META_DIA - hojePts} pontos para a sua meta.`}</p><p class="muted peq">⏱ ${restam} min liberados hoje</p></div></div>
+      <a class="btn gigante" href="#/crianca/estudar">▶ Jogar rodada</a></section>`}
+    ${o ? `<section class="pilha"><div class="entre"><h2>${st >= 0 ? `${ETAPAS[st][2]} Time no ${ETAPAS[st][0]}!` : 'Rumo ao Bronze 🥉'}</h2><span class="selo azul">${o.placar.pontos} pts</span></div>
+      ${trilha(o.placar, o.mascote, o.tema)}
+      <p class="centro">${st >= 3 ? 'Vocês chegaram ao Pódio! 🏆' : proxEtapa(o.placar)}. Você já ajudou com <b>${o.meus_pontos}</b>.</p></section>
+    <section class="card pilha">${hojeTime(o.placar.criancas, { kid: true, o: o.id })}</section>
+    <section class="card pilha" id="mural">${muralHtml(mural, { o: o.id, kid: true })}</section>` : ''}
+    ${rod}${sup}`;
   });
+  // ---------------------------------------------------------------- hoje no time + mural (só mensagens prontas)
+  const MURAL = { bora: ['💪', 'Bora jogar hoje?'], te_espero: ['🙌', 'Te espero no time!'], mandou_bem: ['⭐', 'Mandou bem!'], valeu: ['💛', 'Valeu pela ajuda!'],
+    fiz_minha_parte: ['✅', 'Fiz minha parte hoje!'], juntos: ['🤝', 'Juntos a gente chega lá!'], falta_pouco: ['🚀', 'Falta pouco para a próxima etapa!'], parabens_time: ['🎉', 'Parabéns, time!'],
+    sticker_fogo: ['🔥', ''], sticker_palmas: ['👏', ''], sticker_estrela: ['🌟', ''], sticker_foguete: ['🚀', ''], sticker_coracao: ['💖', ''], sticker_forca: ['💪', ''] };
+  const STICKERS = Object.keys(MURAL).filter(c => c.startsWith('sticker_'));
+  const PRESETS = { kidPara: ['bora', 'te_espero', 'mandou_bem', 'valeu'], kidTime: ['fiz_minha_parte', 'juntos', 'falta_pouco', 'parabens_time'], pai: ['parabens_time', 'juntos', 'falta_pouco', 'mandou_bem'] };
+  const atras = ts => { const m = Math.round((Date.now() - new Date(ts)) / 60000); if (m < 1) return 'agora'; if (m < 60) return `há ${m} min`; if (m < 1440) return `há ${Math.round(m / 60)} h`; return dataCurta(new Date(ts).toISOString()) };
+  function hojeTime(cs, opts) {
+    const fez = cs.filter(c => c.hoje).length;
+    return `<div class="entre"><h3>Hoje no time</h3><span class="selo ${fez ? 'verde' : ''}">${fez} de ${cs.length} já jogaram</span></div>
+      <div class="hoje-time">${cs.map(c => { const quem = c.eu && opts.kid ? 'Você' : esc(c.apelido); const ativo = opts.kid && !c.eu;
+        return `<${ativo ? 'button' : 'div'} class="${c.hoje ? 'fez' : ''}" ${ativo ? `data-acao="incentivar" data-o="${opts.o}" data-para="${c.id}" data-nome="${esc(c.apelido)}" aria-label="Mandar incentivo para ${esc(c.apelido)}${c.hoje ? ', já jogou hoje' : ''}"` : ''} style="display:grid;justify-items:center;gap:2px">
+          <span class="av ${c.eu ? '' : ''}" ${c.eu ? 'style="background:#fff3c4"' : ''}>${esc(c.avatar)}</span><small>${quem}</small>
+          <span class="bol" aria-hidden="true">${Array.from({ length: c.meta_semana }, (_, i) => `<i class="${i < c.dias_semana ? 'on' : ''}"></i>`).join('')}</span></${ativo ? 'button' : 'div'}>` }).join('')}</div>
+      <p class="dica" style="margin:0">${opts.kid ? 'Quem já jogou hoje tem ✓. Toque num amigo para mandar um incentivo.' : 'Quem já jogou hoje tem ✓. Bolinhas: dias de estudo na semana; toda segunda recomeça.'}</p>`;
+  }
+  function muralHtml(ms, opts) {
+    const linha = m => { const [ic, tx] = MURAL[m.codigo] || ['💬', ''];
+      const para = m.para_nome ? ` para <b>${m.para_mim ? 'você' : esc(m.para_nome)}</b>` : ' para o time';
+      return `<div class="msg ${m.para_mim ? 'pra-mim' : ''}"><span class="av p">${esc(m.de_avatar)}</span><span class="t"><b>${m.eu ? 'Você' : esc(m.de_nome)}</b>${para}${tx ? `: ${esc(tx)}` : ''}<br><span class="muted peq">${atras(m.em)}</span></span><span class="big">${ic}</span></div>` };
+    return `<div class="entre"><h3>Mural do time</h3>${opts.encerrada ? '' : `<button class="btn mini azul" data-acao="mural-enviar" data-o="${opts.o}">💌 Mandar</button>`}</div>
+      ${ms.length ? `<div>${ms.slice(0, 5).map(linha).join('')}</div>${ms.length > 5 ? `<details class="mais-info"><summary class="peq">Ver mensagens anteriores</summary>${ms.slice(5).map(linha).join('')}</details>` : ''}`
+        : `<p class="muted">Ainda sem mensagens. ${opts.kid ? 'Que tal animar o time?' : 'Que tal mandar a primeira?'}</p>`}
+      <p class="dica" style="margin:0">${opts.kid ? 'Aqui só dá para mandar mensagens e figurinhas prontas, sempre do bem.' : 'Só mensagens e figurinhas prontas, para as crianças conversarem com segurança. Seus filhos aparecem com o apelido; você aparece como "Família de" seu filho.'}</p>`;
+  }
+  function enviarModal(o, para, nome, kid) {
+    const lista = kid ? (para ? PRESETS.kidPara : PRESETS.kidTime) : PRESETS.pai;
+    modal(`<h3>${para ? `Mandar para ${esc(nome)}` : 'Mandar para o time'}</h3>
+      <div class="presets">${lista.map(c => `<button class="preset" data-cod="${c}"><span class="big">${MURAL[c][0]}</span>${esc(MURAL[c][1])}</button>`).join('')}</div>
+      <p class="muted centro peq">ou uma figurinha</p><div class="stickers">${STICKERS.map(c => `<button data-cod="${c}" aria-label="figurinha ${MURAL[c][0]}">${MURAL[c][0]}</button>`).join('')}</div>
+      <button class="link" data-fechar>Fechar</button>`, (d, fechar) => d.querySelectorAll('[data-cod]').forEach(b => b.onclick = async () => {
+        try { await rpc('enviar_incentivo', { p_olimpiada: o, p_de_crianca: kid ? modoCrianca() : null, p_para: para || null, p_codigo: b.dataset.cod }); fechar(); som('ok'); toast('Enviado! 💌'); navegar() } catch (e) { toast(msgErro(e)) } }));
+  }
+
+  function intro(k, o) {
+    const sl = [[o.mascote, `Bem-vindo ao time ${o.nome_time}!`, 'Aqui ninguém compete com o amigo. É todo mundo junto contra o desafio.'],
+      ['❓', 'Responda perguntas', 'Cada rodada tem 8 perguntas. Toda resposta dá pontos para o time, e acertar de primeira dá mais.'],
+      ['🏆', 'Suba de etapa', 'Juntos vocês passam pelo Bronze, Prata e Ouro até o Pódio. No fim tem surpresa!'],
+      ['🙋', 'Precisa de ajuda?', 'Se algo te incomodar, toque em "Avisar um adulto". Seu responsável vai ver.']];
+    let i = 0;
+    modal(`<div class="slides" id="sl"></div><div class="lado" style="justify-content:space-between;flex-wrap:nowrap"><button class="link" data-fechar>Pular</button><button class="btn azul" id="sl-ok" style="flex:0 0 auto;padding:12px 22px">Próximo</button></div>`, (d, fechar) => {
+      const pinta = () => { const [e, t, x] = sl[i]; d.querySelector('#sl').innerHTML = `<span class="e pula">${esc(e)}</span><h2>${esc(t)}</h2><p style="font-size:17px">${esc(x)}</p><div class="pontinhos">${sl.map((_, j) => `<i class="${j === i ? 'on' : ''}"></i>`).join('')}</div>`; d.querySelector('#sl-ok').textContent = i === sl.length - 1 ? 'Vamos lá!' : 'Próximo' };
+      d.querySelector('#sl-ok').onclick = () => { if (i < sl.length - 1) { i++; pinta() } else fechar() }; pinta();
+      store.set('turma-intro-' + k.id, '1') });
+  }
 
   function podio(e) {
     const o = e.olimpiada, pl = o.placar, st = etapa(pl.pontos, pl.meta); const ds = (o.destaques || []).slice();
-    const cats = [['Mais constância', d => d.dias, d => `estudou em ${d.dias} dias`], ['Mais questões encaradas', d => d.questoes, d => `${d.questoes} questões`], ['Revisão campeã', d => d.revisoes, d => `${d.revisoes} revisões acertadas`], ['Mais matérias exploradas', d => d.materias, d => `${d.materias} matérias`]];
+    const cats = [['Mais constância', d => d.dias, d => `jogou em ${d.dias} dias`], ['Mais perguntas encaradas', d => d.questoes, d => `${d.questoes} perguntas`], ['Revisão campeã', d => d.revisoes, d => `${d.revisoes} revisões acertadas`], ['Mais matérias exploradas', d => d.materias, d => `${d.materias} matérias`]];
     const dado = {}; for (const [nome, f, txt] of cats) { const livres = ds.filter(d => !dado[d.id] && f(d) > 0).sort((a, b) => f(b) - f(a)); if (livres[0]) dado[livres[0].id] = [nome, txt(livres[0])] }
-    return `<section class="card heroi pilha" style="text-align:center"><h1>${esc(o.mascote)} ${st >= 3 ? 'O time chegou ao Pódio!' : st >= 0 ? `O time conquistou o ${ETAPAS[st][0]}!` : 'O time completou a Olimpíada!'}</h1>
-      <p style="margin:0;font:800 30px 'Baloo 2'">${pl.pontos} pontos</p>${o.premio ? `<p style="margin:0">Prêmio do time: <b>${esc(o.premio)}</b> 🎉</p>` : ''}</section>
+    setTimeout(() => confete(), 300);
+    return `<section class="card heroi pilha centro"><div style="font-size:64px" class="pula">${st >= 0 ? ETAPAS[st][2] : esc(o.mascote)}</div><h1>${st >= 3 ? 'O time chegou ao Pódio!' : st >= 0 ? `O time conquistou o ${ETAPAS[st][0]}!` : 'O time completou a Olimpíada!'}</h1>
+      <p class="grande-num">${pl.pontos} pontos</p>${o.premio ? `<p style="font-size:18px">Surpresa do time: <b>${esc(o.premio)}</b> 🎉</p>` : ''}</section>
     <section class="card"><h3>Destaques do time</h3>${ds.map(d => `<div class="linha"><span class="lado"><span class="av">${esc(d.avatar)}</span><b>${esc(d.apelido)}</b></span><span style="text-align:right">${dado[d.id] ? `<b>${dado[d.id][0]}</b><br><span class="muted">${dado[d.id][1]}</span>` : '<b>Parte do time</b>'}</span></div>`).join('')}
-      <p class="muted peq" style="margin:8px 0 0">Todo mundo ganha um destaque. Não existe último lugar.</p></section>`;
+      <p class="dica">Todo mundo ganha um destaque. Não existe último lugar.</p></section>`;
   }
 
-  // ---------------------------------------------------------------- modo criança: sessão de estudo
+  // ---------------------------------------------------------------- modo criança: rodada
   function pegarQuestao(topico, seed) {
     if (GM.tem(topico)) return GM.gerar(topico, seed);
     const lista = Q[topico]; if (!lista || !lista.length) return null; const i = (seed - 1) % lista.length; const [e, ops, x] = lista[i];
@@ -459,57 +667,97 @@
   rota('/crianca/estudar', async () => {
     const id = modoCrianca(); if (!S.sessao || !id) { location.hash = '#/'; return }
     const e = S.estado || await rpc('estado_crianca', { p_id: id }); const st = await rpc('iniciar_sessao', { p_crianca: id });
-    if (!st.ok) return `<p class="aviso info">${esc(BLOQ[st.bloqueio](e.crianca))}</p><a class="btn" href="#/crianca">Voltar para o time</a>`;
+    if (!st.ok) return bloqHtml(st.bloqueio, e.crianca) + `<a class="btn" href="#/crianca">Voltar para o time</a>`;
     const fila = montarRodada(st, e.crianca.ano, 8);
-    R = { sessao: st.sessao, fila, i: 0, pontos: 0, tentou: false, erros: 0, fim: Date.now() + st.segundos_restantes * 1000, crianca: e.crianca };
+    R = { sessao: st.sessao, fila, i: 0, pontos: 0, primeira: 0, seq: 0, res: [], tentou: false, erros: 0, fim: Date.now() + st.segundos_restantes * 1000, crianca: e.crianca,
+      mascote: e.olimpiada ? e.olimpiada.mascote : '🦉', meta: window.MAPA.TEMAS[window.MAPA.tema(e.olimpiada && e.olimpiada.tema)].meta };
     return questaoHtml();
   });
   function restanteMin() { return Math.max(0, Math.ceil((R.fim - Date.now()) / 60000)) }
+  const LETRAS = 'ABCDEF';
   function questaoHtml() {
     if (R.i >= R.fila.length || Date.now() >= R.fim) return fimRodada();
     const q = R.fila[R.i]; const tp = TOP[q.topico]; const m = tp ? MAT[tp.materia] : null;
-    return `<section class="lado" style="justify-content:space-between"><span class="selo">${R.i + 1} de ${R.fila.length}</span><span class="selo">⏱ ${restanteMin()} min restantes hoje</span></section>
-    <div class="prog" aria-hidden="true"><span style="width:${R.i / R.fila.length * 100}%"></span></div>
-    <section class="card"><div class="muted">${m ? m.icone + ' ' + esc(m.nome) : ''}${tp ? ' · ' + esc(tp.titulo) : ''}${q.revisao ? ' · <b>revisão</b>' : ''}</div>
-      <p class="q">${esc(q.e)}</p><div class="opcs">${q.o.map((o, i) => `<button class="opc" data-acao="resp" data-i="${i}">${esc(o)}</button>`).join('')}</div>
-      <p id="fb" aria-live="polite" style="font-weight:800;min-height:24px;margin:12px 0 0"></p><div id="seguir"></div></section>
-    <p class="muted peq" style="margin:0">Cada questão tentada vale 10 pontos para o time; acertar de primeira vale mais 5.${q.revisao ? ' Acertar a revisão vale 5.' : ''}</p>
-    <button class="btn mini sec" data-acao="parar">Parar por hoje</button>`;
+    return `<section class="q-topo"><button class="ico" data-acao="parar" aria-label="Parar a rodada" title="Parar">✕</button>
+      ${miniTrilha()}
+      <button class="ico" data-acao="som" aria-label="${store.get('turma-som') === '0' ? 'Som desligado' : 'Som ligado'}">${store.get('turma-som') === '0' ? '🔇' : '🔊'}</button></section>
+    <p class="muted peq centro" style="margin-top:-8px">Pergunta ${R.i + 1} de ${R.fila.length} · ⏱ ${restanteMin()} min</p>
+    <section class="card" id="cartao"><div class="entre"><span class="materia-tag" style="--cor:${m ? m.cor : 'var(--azul)'}">${m ? m.icone + ' ' + esc(m.nome) : ''}</span>${q.revisao ? '<span class="selo azul">🔁 revisão</span>' : ''}</div>
+      <p class="q" id="enunciado">${esc(q.e)}</p>
+      ${'speechSynthesis' in window ? `<button class="link peq" data-acao="ler" style="margin:-8px 0 14px">🔊 Ouvir a pergunta</button>` : ''}
+      <div class="opcs">${q.o.map((o, i) => `<button class="opc" data-acao="resp" data-i="${i}"><span class="l">${LETRAS[i]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+      <p id="fb" aria-live="polite" style="font-weight:800;min-height:24px;margin:14px 0 0;color:#b35c00"></p></section>
+    <p class="muted peq centro">${esc(tp ? tp.titulo : '')}</p>`;
   }
+  function miniTrilha() { const n = R.fila.length; const pos = i => 4 + i * (82 / Math.max(n - 1, 1));
+    return `<div class="mini-trilha" role="img" aria-label="Pergunta ${R.i + 1} de ${n}"><div class="via"><span style="width:${R.i / Math.max(n - 1, 1) * 100}%"></span></div>
+      ${R.fila.map((_, i) => `<i class="pt ${R.res[i] === true ? 'ok' : R.res[i] === false ? 'x' : ''}" style="left:${pos(i)}%"></i>`).join('')}
+      <span class="eu" id="mini-eu" style="left:${pos(R.i)}%">${esc(R.mascote)}</span><span class="fim">${R.meta}</span></div>` }
+  let ctx; function som(tipo) { if (store.get('turma-som') === '0') return; try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+    const notas = { ok: [660, 880], quase: [330, 262], fim: [523, 659, 784, 1047] }[tipo] || [660];
+    notas.forEach((f, i) => { const o = ctx.createOscillator(), g = ctx.createGain(); o.type = tipo === 'quase' ? 'sine' : 'triangle'; o.frequency.value = f; const t0 = ctx.currentTime + i * .11;
+      g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(.18, t0 + .02); g.gain.exponentialRampToValueAtTime(.001, t0 + .25); o.connect(g).connect(ctx.destination); o.start(t0); o.stop(t0 + .3) }) } catch { } }
+  const BOAS = ['Mandou bem!', 'Isso aí!', 'Acertou!', 'Boa! O time agradece.', 'Show!', 'Arrasou!'];
+  function ganho(n) { if (!n) return; const g = document.createElement('div'); g.className = 'ganho'; g.textContent = '+' + n; document.body.appendChild(g); setTimeout(() => g.remove(), 1100) }
   async function responder(i, btn) {
     const q = R.fila[R.i]; const certo = i === q.c; const fb = document.getElementById('fb');
+    if ('speechSynthesis' in window) speechSynthesis.cancel();
     btn.classList.add(certo ? 'certa' : 'errada'); btn.disabled = true;
-    if (!R.tentou) { R.tentou = true;
+    if (!R.tentou) { R.tentou = true; R.res[R.i] = certo; if (certo) { R.primeira++; R.seq++ } else R.seq = 0;
       rpc('registrar_resposta', { p_sessao: R.sessao, p_questao: q.id, p_topico: q.topico, p_acertou: certo, p_revisao: !!q.revisao })
-        .then(r => { R.pontos += r.pontos || 0; if (r.segundos_restantes != null) R.fim = Date.now() + r.segundos_restantes * 1000; if (!r.ok) { R.fim = Date.now() } }).catch(e => toast(msgErro(e))) }
-    if (certo) { fb.textContent = ['Isso! Mais pontos para o time.', 'Mandou bem!', 'Acertou!', 'Boa! O time agradece.'][Math.floor(Math.random() * 4)]; fb.style.color = 'var(--verde)'; mostrarSeguir(q) }
-    else { R.erros++; if (R.erros >= 2) { document.querySelectorAll('.opc')[q.c].classList.add('certa'); fb.textContent = 'Essa era difícil. A certa está em verde, e ela volta para você revisar daqui a alguns dias.'; fb.style.color = 'var(--tinta)'; mostrarSeguir(q) }
-      else { fb.textContent = 'Quase! Tente de novo.'; fb.style.color = 'var(--coral)' } }
+        .then(r => { R.pontos += r.pontos || 0; ganho(r.pontos); if (r.segundos_restantes != null) R.fim = Date.now() + r.segundos_restantes * 1000; if (!r.ok) { R.fim = Date.now() } }).catch(e => toast(msgErro(e))) }
+    if (certo) { som('ok'); folha(q, true, R.seq >= 3 && R.erros === 0 ? `🔥 ${R.seq} seguidas!` : sorteia(BOAS)); }
+    else { R.erros++; btn.classList.add('treme'); som('quase');
+      if (R.erros >= 2) { document.querySelectorAll('.opc')[q.c].classList.add('certa'); folha(q, false, 'Essa era difícil!') }
+      else { fb.textContent = 'Quase! Tente outra.' } }
   }
-  function mostrarSeguir(q) { document.querySelectorAll('.opc').forEach(b => b.disabled = true); document.getElementById('seguir').innerHTML = `${q.x ? `<p class="muted" style="margin:8px 0">${esc(q.x)}</p>` : ''}<button class="btn azul" data-acao="proxima">Continuar</button>`; document.querySelector('[data-acao=proxima]').focus() }
+  function folha(q, boa, titulo) {
+    document.querySelectorAll('.opc').forEach(b => b.disabled = true); document.getElementById('fb').textContent = '';
+    const d = document.createElement('div'); d.className = 'folha ' + (boa ? 'boa' : 'quase'); d.setAttribute('role', 'status');
+    d.innerHTML = `<div class="in"><h3><span class="${boa ? 'pula' : ''}" style="font-size:34px">${boa ? '🎉' : esc(R.mascote)}</span>${esc(titulo)}</h3>
+      ${!boa ? `<p>A resposta certa está em verde. Ela volta para você revisar daqui a alguns dias.</p>` : ''}
+      ${q.x ? `<p style="font-weight:600">${esc(q.x)}</p>` : ''}
+      <button class="btn ${boa ? 'verde' : 'azul'}" data-acao="proxima">${R.i + 1 >= R.fila.length ? 'Ver resultado' : 'Continuar'}</button></div>`;
+    document.body.appendChild(d); document.getElementById('cartao').style.marginBottom = '220px'; d.querySelector('[data-acao=proxima]').focus();
+  }
+  function confete() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const c = document.createElement('div'); c.className = 'confete'; const e = ['🎉', '⭐', '✨', '🎊', '💛', '💙'];
+    c.innerHTML = Array.from({ length: 36 }, () => `<i style="left:${Math.random() * 100}%;animation-duration:${1.8 + Math.random() * 1.6}s;animation-delay:${Math.random() * .6}s">${sorteia(e)}</i>`).join('');
+    document.body.appendChild(c); setTimeout(() => c.remove(), 4200);
+  }
   function fimRodada() {
     const acabou = Date.now() >= R.fim - 30000; rpc('encerrar_sessao', { p_sessao: R.sessao }).catch(() => { }); S.estado = null;
-    return `<section class="card heroi pilha" style="text-align:center"><h1>${acabou ? 'Tempo de hoje completo!' : 'Rodada completa!'}</h1><p style="margin:0;font:800 40px 'Baloo 2'">+${R.pontos}</p><p style="margin:0">pontos para o time. ${acabou ? 'Até a próxima!' : 'Pode parar aqui ou fazer mais uma rodada.'}</p></section>
-      <a class="btn" href="#/crianca">Ver o time</a>${acabou ? '' : `<a class="btn sec" href="#/crianca/estudar">Mais uma rodada (${restanteMin()} min restantes)</a>`}`;
+    document.querySelectorAll('.folha').forEach(x => x.remove());
+    const resp = Math.min(R.i, R.fila.length);
+    setTimeout(() => { confete(); som('fim'); const n = document.getElementById('pts-rodada'); if (n) n.textContent = '+' + R.pontos }, 250);
+    return `<section class="card heroi pilha centro"><div style="font-size:60px" class="pula">${esc(R.mascote)}</div><h1>${acabou ? 'Tempo de hoje completo!' : 'Rodada completa!'}</h1>
+      <p class="grande-num" id="pts-rodada">+${R.pontos}</p><p style="font-size:18px">pontos para o time</p>
+      ${resp ? `<p class="muted">Você acertou ${R.primeira} de ${resp} de primeira${R.primeira === resp ? '. Perfeito!' : '.'}</p>` : ''}</section>
+      ${acabou ? `<p class="centro muted">Até a próxima! Descansar também faz parte.</p>` : `<a class="btn gigante" href="#/crianca/estudar">▶ Mais uma rodada</a>`}
+      <a class="btn sec" href="#/crianca">Ver o time</a>`;
   }
 
   // ---------------------------------------------------------------- modais
-  function modal(html, ligar) { const d = document.createElement('div'); d.className = 'fundo-modal'; d.innerHTML = `<div class="modal" role="dialog" aria-modal="true">${html}</div>`; document.body.appendChild(d); const fechar = () => d.remove(); d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-fechar]')) fechar() }); ligar(d, fechar); const i = d.querySelector('input,button'); if (i) i.focus() }
-  function confirmar(msg, ok) { modal(`<h3>Tem certeza?</h3><p style="margin:0">${esc(msg)}</p><div class="lado"><button class="btn mini perigo" data-sim>Sim</button><button class="btn mini sec" data-fechar>Cancelar</button></div>`, (d, fechar) => d.querySelector('[data-sim]').onclick = async () => { fechar(); await ok() }) }
+  function modal(html, ligar) { const d = document.createElement('div'); d.className = 'fundo-modal'; d.innerHTML = `<div class="modal" role="dialog" aria-modal="true">${html}</div>`; document.body.appendChild(d); const fechar = () => d.remove(); d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-fechar]')) fechar() }); ligar(d, fechar); const i = d.querySelector('input,button.btn'); if (i) i.focus() }
+  function confirmar(msg, ok) { modal(`<h3>Tem certeza?</h3><p>${esc(msg)}</p><div class="lado"><button class="btn mini perigo" data-sim>Sim</button><button class="btn mini sec" data-fechar>Cancelar</button></div>`, (d, fechar) => d.querySelector('[data-sim]').onclick = async () => { fechar(); await ok() }) }
+  function virarCrianca(id) { store.set('turma-crianca', id); store.set('turma-usou-modo', '1'); S.estado = null; location.hash = '#/crianca' }
 
   // ---------------------------------------------------------------- ações (cliques)
-  document.addEventListener('submit', async ev => { if (ev.target.id !== 'f-meus') return; ev.preventDefault(); const id = location.hash.split('/')[2];
+  document.addEventListener('submit', async ev => { if (ev.target.id !== 'f-meus') return; ev.preventDefault(); const id = location.hash.split('/')[2].split('?')[0];
     try { await rpc('definir_criancas_na_olimpiada', { p_olimpiada: id, p_criancas: [...ev.target.querySelectorAll('input[name=k]:checked')].map(x => x.value) }); S.painel = null; toast('Salvo.'); navegar() } catch (e) { toast(msgErro(e)) } });
   document.addEventListener('click', async ev => {
     const t = ev.target.closest('[data-acao]'); if (!t) return; const a = t.dataset.acao;
     try {
       if (a === 'resp') return responder(+t.dataset.i, t);
-      if (a === 'proxima') { R.i++; R.tentou = false; R.erros = 0; return tela(questaoHtml()) }
-      if (a === 'parar') { R.i = R.fila.length; return tela(fimRodada()) }
+      if (a === 'proxima') { document.querySelectorAll('.folha').forEach(x => x.remove()); R.i++; R.tentou = false; R.erros = 0; tela(questaoHtml()); window.scrollTo(0, 0); return }
+      if (a === 'parar') return confirmarParar();
+      if (a === 'ler') { const u = new SpeechSynthesisUtterance(R.fila[R.i].e + '. ' + R.fila[R.i].o.map((o, i) => LETRAS[i] + ': ' + o).join('. ')); u.lang = 'pt-BR'; u.rate = .95; speechSynthesis.cancel(); speechSynthesis.speak(u); return }
       if (a === 'sair') return sair();
       if (a === 'alerta-lido') { await rpc('marcar_alerta_lido', { p_id: +t.dataset.id }); return navegar() }
-      if (a === 'copiar') { try { await navigator.clipboard.writeText(t.dataset.txt); toast('Link copiado.') } catch { toast('Selecione o link e copie.') } return }
-      if (a === 'compartilhar') { navigator.share({ title: t.dataset.t, text: 'Entre no nosso time de estudo no Turma:', url: t.dataset.txt }).catch(() => { }); return }
+      if (a === 'convidou') { store.set('turma-convidou-' + t.dataset.o, '1'); return }
+      if (a === 'copiar') { store.set('turma-convidou-' + t.dataset.o, '1'); try { await navigator.clipboard.writeText(t.dataset.txt); toast('Link copiado. Cole no grupo dos pais.') } catch { const l = document.getElementById('link-convite'); l.hidden = false; toast('Selecione o link e copie.') } return }
+      if (a === 'compartilhar') { store.set('turma-convidou-' + t.dataset.o, '1'); navigator.share({ title: t.dataset.t, text: 'Entre no nosso time de estudo no Turma:', url: t.dataset.txt }).catch(() => { }); return }
       if (a === 'familia') { await rpc('decidir_familia', { p_olimpiada: t.dataset.o, p_responsavel: t.dataset.r, p_aprovar: t.dataset.sim === '1' }); S.painel = null; toast(t.dataset.sim === '1' ? 'Família aprovada!' : 'Pedido recusado.'); return navegar() }
       if (a === 'crianca-olimp') { await rpc('decidir_crianca', { p_olimpiada: t.dataset.o, p_crianca: t.dataset.k, p_aprovar: t.dataset.sim === '1' }); return navegar() }
       if (a === 'remover-filho') return confirmar(`Remover ${t.dataset.nome} apaga o perfil e todo o histórico de estudo. Não dá para desfazer.`, async () => { await rpc('remover_crianca', { p_id: t.dataset.id }); S.painel = null; toast('Removido.'); location.hash = '#/painel' });
@@ -517,16 +765,25 @@
       if (a === 'sair-olimp') return confirmar('Seus filhos saem do time e os pontos deles deixam de contar.', async () => { await rpc('sair_da_olimpiada', { p_olimpiada: t.dataset.id }); S.painel = null; location.hash = '#/painel' });
       if (a === 'exportar') { const d = await rpc('exportar_meus_dados'); const url = URL.createObjectURL(new Blob([JSON.stringify(d, null, 2)], { type: 'application/json' })); const l = document.createElement('a'); l.href = url; l.download = 'turma-meus-dados.json'; l.click(); setTimeout(() => URL.revokeObjectURL(url), 2000); return }
       if (a === 'excluir-conta') return confirmar('Isso apaga sua conta, seus filhos, o histórico e as Olimpíadas que você criou. Não dá para desfazer.', async () => { await rpc('excluir_minha_conta'); await sair(true); toast('Conta apagada.') });
-      if (a === 'virar-crianca') { store.set('turma-crianca', t.dataset.id); S.estado = null; location.hash = '#/crianca'; return }
-      if (a === 'sair-crianca') return modal(`<h3>Sair do modo criança</h3><p class="muted" style="margin:0">Digite o PIN do responsável.</p><input class="codigo" type="password" inputmode="numeric" maxlength="4" id="pin-sair" autocomplete="off"><p class="aviso erro" id="pin-err" hidden></p><div class="lado"><button class="btn mini azul" data-ok>Sair</button><button class="btn mini sec" data-fechar>Cancelar</button></div>`,
+      if (a === 'abrir-modo') { if (!S.painel.perfil.pin) { store.set('turma-proximo', t.dataset.id); location.hash = '#/pin?next=/escolher-crianca'; return } return virarCrianca(t.dataset.id) }
+      if (a === 'virar-crianca') return virarCrianca(t.dataset.id);
+      if (a === 'incentivar') return enviarModal(t.dataset.o, t.dataset.para, t.dataset.nome, true);
+      if (a === 'mural-enviar') return enviarModal(t.dataset.o, null, null, !!modoCrianca());
+      if (a === 'som') { const on = store.get('turma-som') === '0'; store.set('turma-som', on ? '1' : '0'); t.textContent = on ? '🔊' : '🔇'; t.setAttribute('aria-label', on ? 'Som ligado' : 'Som desligado'); return }
+      if (a === 'ajuda-crianca') { const e = S.estado; if (e && e.olimpiada) intro(e.crianca, e.olimpiada); return }
+      if (a === 'sair-crianca') return modal(`<div style="font-size:40px">🔒</div><h3>Sair do modo criança</h3><p class="muted">Só o responsável. Digite o PIN.</p><input class="codigo" type="password" inputmode="numeric" maxlength="4" id="pin-sair" autocomplete="off"><p class="aviso erro" id="pin-err" hidden></p><div class="lado"><button class="btn mini azul" data-ok>Sair</button><button class="btn mini sec" data-fechar>Cancelar</button></div>`,
         (d, fechar) => { const ir = async () => { const r = await rpc('verificar_pin', { p_pin: d.querySelector('#pin-sair').value }); if (r.ok) { fechar(); store.set('turma-crianca', null); S.painel = null; location.hash = '#/painel' } else { const e = d.querySelector('#pin-err'); e.hidden = false; e.textContent = r.motivo === 'bloqueado' ? 'Muitas tentativas. Espere 5 minutos.' : 'PIN errado.' } };
-          d.querySelector('[data-ok]').onclick = ir; d.querySelector('#pin-sair').onkeydown = e => { if (e.key === 'Enter') ir() } });
-      if (a === 'avisar-adulto') return modal(`<h3>Avisar um adulto</h3><p style="margin:0">Algo te deixou chateado ou com medo? Escolha uma opção. Seu responsável vai ver o aviso.</p>
+          d.querySelector('[data-ok]').onclick = ir; d.querySelector('#pin-sair').onkeydown = e => { if (e.key === 'Enter') ir() }; d.querySelector('#pin-sair').focus() });
+      if (a === 'avisar-adulto') return modal(`<div style="font-size:40px">🙋</div><h3>Avisar um adulto</h3><p>Algo te deixou chateado ou com medo? Escolha uma opção. Seu responsável vai ver o aviso.</p>
         ${['Alguém me tratou mal', 'Vi algo que me deixou com medo', 'Estou cansado ou chateado', 'Preciso de ajuda com o app'].map(m => `<button class="btn sec" data-motivo="${m}">${m}</button>`).join('')}
-        <p class="muted peq" style="margin:0">Se for urgente, chame agora um adulto perto de você.</p><button class="btn mini sec" data-fechar>Fechar</button>`,
+        <p class="dica" style="margin:0">Se for urgente, chame agora um adulto perto de você.</p><button class="link" data-fechar>Fechar</button>`,
         (d, fechar) => d.querySelectorAll('[data-motivo]').forEach(b => b.onclick = async () => { await rpc('criar_alerta', { p_crianca: modoCrianca(), p_motivo: b.dataset.motivo }); fechar(); toast('Pronto! Seu responsável vai ver o aviso.') }));
     } catch (e) { toast(msgErro(e)) }
   });
+  function confirmarParar() {
+    modal(`<div style="font-size:40px">${esc(R.mascote)}</div><h3>Parar a rodada?</h3><p>Os pontos que você já fez continuam valendo para o time.</p><div class="lado"><button class="btn mini azul" data-fechar>Continuar jogando</button><button class="btn mini sec" data-sim>Parar</button></div>`,
+      (d, fechar) => d.querySelector('[data-sim]').onclick = () => { fechar(); document.querySelectorAll('.folha').forEach(x => x.remove()); R.i = R.tentou ? R.i + 1 : R.i; R.fila = R.fila.slice(0, R.i); tela(fimRodada()) });
+  }
 
   sb.auth.onAuthStateChange((ev) => { if (ev === 'SIGNED_OUT') { S.painel = null } });
   if (!CFG.url || !CFG.anonKey) { $app.innerHTML = '<div class="card"><h2>Configuração pendente</h2><p>Falta preencher config.js com o endereço e a chave pública do Supabase.</p></div>' } else navegar();
