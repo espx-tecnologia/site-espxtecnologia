@@ -10,7 +10,7 @@ import Anthropic from 'npm:@anthropic-ai/sdk@1.9.0';
 import { createClient } from 'npm:@supabase/supabase-js@2.119.0';
 
 const env = (k: string) => Deno.env.get(k) || '';
-const SUPA_URL = env('SUPABASE_URL'), SERVICO = env('SUPABASE_SERVICE_ROLE_KEY'), ANON = env('SUPABASE_ANON_KEY');
+const SUPA_URL = env('SUPABASE_URL'), SERVICO = env('SUPABASE_SECRET_KEY') || env('SUPABASE_SERVICE_ROLE_KEY'), ANON = env('SUPABASE_PUBLISHABLE_KEY') || env('SUPABASE_ANON_KEY');
 const ROTINA = env('ROTINA_SEGREDO');
 // só para testes locais: aponta os provedores para um servidor de mentira
 const BASE_ANTHROPIC = env('IA_TESTE_ANTHROPIC') || undefined, BASE_OPENAI = env('IA_TESTE_OPENAI') || 'https://api.openai.com';

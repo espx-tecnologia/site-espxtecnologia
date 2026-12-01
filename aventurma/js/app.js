@@ -210,10 +210,12 @@
     <div class="linha"><span><b>Sem ranking entre crianças:</b> a criança vê o total da turma e os próprios pontos. Os pais veem o placar só dos próprios filhos.</span></div>
     <div class="linha"><span><b>Tempo controlado:</b> o responsável define minutos por dia, dias da semana e horário; fora disso o app não deixa estudar. Supervisão visível para a criança.</span></div>
     <div class="linha"><span><b>Sem pressão:</b> sem notificações, sem contagem regressiva, sem sequência que se perde, sem compras, sem anúncios.</span></div>
+    <div class="linha"><span><b>Perguntas com curadoria:</b> toda pergunta passa por checagens automáticas e é aprovada antes de chegar à criança. Uma inteligência artificial ajuda a escrever rascunhos e a revisar, só no console do administrador: ela nunca conversa com a criança e nenhum dado de criança é enviado a ela.</span></div>
+    <div class="linha"><span><b>O que guardamos do estudo:</b> cada resposta (a alternativa escolhida, se acertou e quanto tempo levou), para não repetir o que a criança já sabe, trazer de volta o que ela errou e montar o relatório que só você vê. Sem uso por 12 meses, esse histórico detalhado é apagado.</span></div>
     <div class="linha"><span><b>Seus direitos:</b> na tela Conta você baixa todos os dados ou apaga a conta e tudo o que está nela.</span></div>
     <div class="linha"><span><b>Onde ficam os dados:</b> banco de dados do Supabase na região de São Paulo, com acesso apenas por funções que conferem quem está pedindo.</span></div>
     <div class="linha"><span><b>Avisar um adulto:</b> a criança tem um botão para avisar o responsável se algo a incomodar. Denúncias e dúvidas: contato@espxtecnologia.com.br.</span></div>
-    <p class="muted">Versão do termo: v1, 30/11/2026. Piloto fechado, ainda em avaliação jurídica antes de abrir ao público.</p></section>`);
+    <p class="muted">Versão do termo: v1, 30/11/2026, com atualização de 01/12/2026 (curadoria e relatório). Piloto fechado, ainda em avaliação jurídica antes de abrir ao público.</p></section>`);
 
   // ---------------------------------------------------------------- painel do responsável
   function primeirosPassos(P) {
