@@ -122,7 +122,7 @@
         <button class="btn azul" type="submit">Receber código</button>
       </form>
       <form id="f-codigo" class="pilha" hidden>
-        <div><label class="r" for="codigo">Digite o código</label><input class="codigo" id="codigo" inputmode="numeric" autocomplete="one-time-code" maxlength="8" required placeholder="······"></div>
+        <div><label class="r" for="codigo">Digite o código</label><input class="codigo" type="text" id="codigo" inputmode="numeric" pattern="[0-9]*" size="6" autocomplete="one-time-code" maxlength="8" required placeholder="······"></div>
         <p class="muted" id="enviado"></p>
         <button class="btn" type="submit">Entrar</button>
         <button class="link" type="button" id="outro">Usar outro e-mail ou pedir novo código</button>
@@ -527,7 +527,7 @@
     <section class="card pilha"><h3>Seus dados</h3><p class="muted">Você pode baixar tudo o que o Turma guarda sobre você e seus filhos, ou apagar a conta. Apagar remove também as Olimpíadas que você criou.</p>
       <button class="btn sec" data-acao="exportar">Baixar meus dados</button><button class="btn perigo" data-acao="excluir-conta">Apagar minha conta e todos os dados</button>
       <a href="#/privacidade">Política de privacidade</a></section>
-    <button class="btn sec" data-acao="sair">Sair</button><p class="rodape">Turma versão 2.2</p>`;
+    <button class="btn sec" data-acao="sair">Sair</button><p class="rodape">Turma versão 2.3</p>`;
   }, { pai: true });
 
   rota('/pin', async (p) => {
@@ -535,8 +535,8 @@
     setTimeout(() => { const f = document.getElementById('f-pin'); if (!f) return; f.pin.focus(); f.onsubmit = async ev => { ev.preventDefault(); if (!/^\d{4}$/.test(f.pin.value)) return toast('O PIN tem 4 números.'); if (f.pin.value !== f.pin2.value) return toast('Os PINs não são iguais.');
       try { await rpc('definir_pin', { p_pin: f.pin.value }); S.painel = null; toast('PIN salvo.'); location.hash = '#' + next } catch (e) { toast(msgErro(e)) } } }, 0);
     return `<section class="card pilha"><div style="font-size:44px">🔒</div><h2>Crie seu PIN</h2><p class="muted">No modo criança, o aparelho fica só com as telas da criança. Para sair, é preciso este PIN. Escolha 4 números que a criança não saiba.</p>
-      <form id="f-pin" class="pilha"><div><label class="r" for="pin">PIN</label><input class="codigo" type="password" id="pin" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required autocomplete="new-password"></div>
-      <div><label class="r" for="pin2">Repita o PIN</label><input class="codigo" type="password" id="pin2" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required autocomplete="new-password"></div>
+      <form id="f-pin" class="pilha"><div><label class="r" for="pin">PIN</label><input class="codigo" type="password" size="4" id="pin" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required autocomplete="new-password"></div>
+      <div><label class="r" for="pin2">Repita o PIN</label><input class="codigo" type="password" size="4" id="pin2" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required autocomplete="new-password"></div>
       <button class="btn azul" type="submit">Salvar PIN</button></form></section>`;
   }, { pai: true });
 
@@ -764,7 +764,7 @@
       if (a === 'resp') return responder(+t.dataset.i, t);
       if (a === 'proxima') { document.querySelectorAll('.folha').forEach(x => x.remove()); R.i++; R.tentou = false; R.erros = 0; tela(questaoHtml()); window.scrollTo(0, 0); return }
       if (a === 'parar') return confirmarParar();
-      if (a === 'ler') { const u = new SpeechSynthesisUtterance(R.fila[R.i].e + '. ' + R.fila[R.i].o.map((o, i) => LETRAS[i] + ': ' + o).join('. ')); u.lang = 'pt-BR'; u.rate = .95; speechSynthesis.cancel(); speechSynthesis.speak(u); return }
+      if (a === 'ler') { const semEmoji = x => String(x).replace(/[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}\u200D\uFE0F]/gu, '').trim(); const u = new SpeechSynthesisUtterance(semEmoji(R.fila[R.i].e) + '. ' + R.fila[R.i].o.map((o, i) => LETRAS[i] + ': ' + semEmoji(o)).join('. ')); u.lang = 'pt-BR'; u.rate = .95; speechSynthesis.cancel(); speechSynthesis.speak(u); return }
       if (a === 'sair') return sair();
       if (a === 'alerta-lido') { await rpc('marcar_alerta_lido', { p_id: +t.dataset.id }); return navegar() }
       if (a === 'convidou') { store.set('turma-convidou-' + t.dataset.o, '1'); return }
@@ -783,7 +783,7 @@
       if (a === 'mural-enviar') return enviarModal(t.dataset.o, null, null, !!modoCrianca());
       if (a === 'som') { const on = store.get('turma-som') === '0'; store.set('turma-som', on ? '1' : '0'); t.textContent = on ? '🔊' : '🔇'; t.setAttribute('aria-label', on ? 'Som ligado' : 'Som desligado'); return }
       if (a === 'ajuda-crianca') { const e = S.estado; if (e && e.olimpiada) intro(e.crianca, e.olimpiada); return }
-      if (a === 'sair-crianca') return modal(`<div style="font-size:40px">🔒</div><h3>Sair do modo criança</h3><p class="muted">Só o responsável. Digite o PIN.</p><input class="codigo" type="password" inputmode="numeric" maxlength="4" id="pin-sair" autocomplete="off"><p class="aviso erro" id="pin-err" hidden></p><div class="lado"><button class="btn mini azul" data-ok>Sair</button><button class="btn mini sec" data-fechar>Cancelar</button></div>`,
+      if (a === 'sair-crianca') return modal(`<div style="font-size:40px">🔒</div><h3>Sair do modo criança</h3><p class="muted">Só o responsável. Digite o PIN.</p><input class="codigo" type="password" size="4" inputmode="numeric" maxlength="4" id="pin-sair" autocomplete="off"><p class="aviso erro" id="pin-err" hidden></p><div class="lado"><button class="btn mini azul" data-ok>Sair</button><button class="btn mini sec" data-fechar>Cancelar</button></div>`,
         (d, fechar) => { const ir = async () => { const r = await rpc('verificar_pin', { p_pin: d.querySelector('#pin-sair').value }); if (r.ok) { fechar(); store.set('turma-crianca', null); S.painel = null; location.hash = '#/painel' } else { const e = d.querySelector('#pin-err'); e.hidden = false; e.textContent = r.motivo === 'bloqueado' ? 'Muitas tentativas. Espere 5 minutos.' : 'PIN errado.' } };
           d.querySelector('[data-ok]').onclick = ir; d.querySelector('#pin-sair').onkeydown = e => { if (e.key === 'Enter') ir() }; d.querySelector('#pin-sair').focus() });
       if (a === 'avisar-adulto') return modal(`<div style="font-size:40px">🙋</div><h3>Avisar um adulto</h3><p>Algo te deixou chateado ou com medo? Escolha uma opção. Seu responsável vai ver o aviso.</p>
