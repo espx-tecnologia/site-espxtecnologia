@@ -196,12 +196,140 @@
     }
   };
 
+
+  // ---------------------------------------------------------------- formatos divertidos (enigmas, detetive do erro, intruso, dia a dia)
+  // Mesmas habilidades da BNCC de cada assunto, em formato de brincadeira. Cada semente sorteia entre o formato clássico e um destes.
+  const fr = (n, d) => `${n}/${d}`;
+  const DIV = {
+    'mat-4-numeros'(x) {
+      if (x.int(0, 1)) { const a = x.int(1, 9), b = x.int(0, 9), c = x.int(1, 9), e = x.int(1, 9); const n = a * 10000 + b * 1000 + c * 100 + e;
+        return { e: `🕵️ Enigma: sou um número com ${a} dezena${a > 1 ? 's' : ''} de milhar, ${b} unidade${b === 1 ? '' : 's'} de milhar, ${c} centena${c > 1 ? 's' : ''}, nenhuma dezena e ${e} unidade${e > 1 ? 's' : ''}. Quem sou eu?`, ...alt(n, [n + 10 * e - e, a * 10000 + c * 1000 + b * 100 + e, a * 1000 + b * 100 + c * 10 + e]), x: `${N(a * 10000)} + ${N(b * 1000)} + ${c * 100} + ${e} = ${N(n)}` } }
+      const p = x.pick(nomes); let q; do { q = x.pick(nomes) } while (q === p); const base = x.int(20, 90) * 1000 + x.int(100, 899); const a = base, b = base + x.pick([9, 90, 900]) * (x.int(0, 1) ? 1 : -1);
+      const venc = a > b ? p : q; return { e: `🎮 No videogame, ${p} fez ${N(a)} pontos e ${q} fez ${N(b)}. Quem fez MAIS pontos?`, ...alt(venc, [venc === p ? q : p, 'Empataram', 'Não dá para saber']), x: `Compare casa por casa, da esquerda para a direita: ${N(Math.max(a, b))} é maior.` };
+    },
+    'mat-4-adicao-subtracao'(x) {
+      const n = x.pick(nomes), a = x.int(120, 2500), b = x.int(80, 1500);
+      if (x.int(0, 1)) { const errado = a + b + x.pick([10, 100, -10, -100]); return { e: `🔍 Detetive do erro: ${n} somou ${N(a)} + ${N(b)} e achou ${N(errado)}. Errou! Qual é o resultado certo?`, ...alt(a + b, [errado, a + b + 1000, Math.abs(a - b)]), x: `${N(a)} + ${N(b)} = ${N(a + b)}. Confira somando as unidades, depois as dezenas, as centenas...` } }
+      const s = a + b, perto = Math.round(s / 100) * 100; return { e: `⚡ Desafio relâmpago, sem conta exata: ${N(a)} + ${N(b)} fica mais perto de qual número?`, ...alt(perto, [perto + 200, perto - 200 > 0 ? perto - 200 : perto + 300, perto + 500]), x: `Arredonde: ${N(Math.round(a / 100) * 100)} + ${N(Math.round(b / 100) * 100)} ≈ ${N(perto)}.` };
+    },
+    'mat-4-multiplicacao'(x) {
+      const n = x.pick(nomes), a = x.int(6, 25), b = x.int(3, 9);
+      if (x.int(0, 1)) { const errado = a * b + b; return { e: `🔍 Detetive do erro: ${n} disse que ${a} × ${b} = ${errado}. Ops! Qual é o resultado certo?`, ...alt(a * b, [errado, a + b, a * b - a]), x: `${a} × ${b} = ${a * b}. ${n} somou ${b} a mais.` } }
+      const f = x.int(3, 9), j = x.int(4, 12); return { e: `🌙 À noite, todas as janelas de um prédio acenderam. São ${f} andares com ${j} janelas em cada um. Quantas janelas acesas?`, ...alt(f * j, [f + j, f * j + j, f * (j - 1)]), x: `${f} × ${j} = ${f * j}` };
+    },
+    'mat-4-divisao'(x) {
+      const n = x.pick(nomes), k = x.int(3, 8), q = x.int(4, 12), resto = x.int(1, k - 1), tot = k * q + resto;
+      if (x.int(0, 1)) return { e: `📒 ${n} tem ${tot} figurinhas e cola ${k} em cada página do álbum. Quantas páginas ficam COMPLETAS?`, ...alt(q, [q + 1, resto, tot - k]), x: `${tot} ÷ ${k} = ${q} e sobra ${resto}. As ${resto} que sobram não completam outra página.` };
+      const p = x.int(2, 6) * k; return { e: `🍕 A pizza do time foi cortada em ${p} pedaços para ${k} crianças, e todo mundo come igual. Quantos pedaços cada uma come?`, ...alt(p / k, [p / k + 1, p - k, k, p / k + 2]), x: `${p} ÷ ${k} = ${p / k}` };
+    },
+    'mat-4-multiplos'(x) {
+      const m = x.int(3, 9);
+      if (x.int(0, 1)) { const mult = [1, 2, 3].map(() => m * x.int(2, 12)); let intruso; do { intruso = x.int(10, 99) } while (intruso % m === 0); const u = [...new Set(mult)]; while (u.length < 3) u.push(m * (13 + u.length));
+        return { e: `🧩 Qual é o intruso? Só um destes NÃO é múltiplo de ${m}.`, ...alt(intruso, u), x: `${u.map(v => `${v} = ${m} × ${v / m}`).join('; ')}. Já ${intruso} não está na tabuada do ${m}.` } }
+      const casa = m * x.int(4, 11); let o1; do { o1 = casa + x.int(1, m - 1) } while (o1 % m === 0);
+      return { e: `🐸 Um sapo sai do 0 e pula sempre de ${m} em ${m} casas. Em qual destas casas ele vai pisar?`, ...alt(casa, [o1, casa + 1, casa - 1].filter(v => v % m !== 0)), x: `${casa} = ${m} × ${casa / m}: o sapo chega lá no pulo número ${casa / m}.` };
+    },
+    'mat-4-igualdades'(x) {
+      const a = x.int(5, 60), b = x.int(5, 60);
+      if (x.int(0, 1)) return { e: `⚖️ A balança está equilibrada: de um lado ${a} kg e uma caixa misteriosa, do outro ${a + b} kg. Quanto pesa a caixa?`, ...alt(b, [a + b, b + 10, a]), x: `${a} + ${b} = ${a + b}, então a caixa pesa ${b} kg.` };
+      return { e: `🎩 Mágica: pensei num número, somei ${a} e deu ${a + b}. Que número eu pensei?`, ...alt(b, [a + b + a, b + 1, a]), x: `Faça ao contrário: ${a + b} − ${a} = ${b}.` };
+    },
+    'mat-4-fracoes'(x) {
+      const n = x.pick(nomes), d = x.pick([2, 3, 4, 5, 6, 8, 10]);
+      return { e: `🍫 Uma barra de chocolate tem ${d} pedaços iguais. ${n} comeu 1 pedaço. Que fração da barra ${n} comeu?`, ...alt(fr(1, d), [fr(d, 1), fr(1, d + 1), fr(d - 1, d)]), x: `1 pedaço de ${d} iguais é 1/${d}.` };
+    },
+    'mat-4-dinheiro'(x) {
+      const preco = x.int(3, 18) * 50 / 100 + x.int(0, 1) * .25, pago = preco < 5 ? 5 : preco < 10 ? 10 : 20, troco = Math.round((pago - preco) * 100) / 100;
+      return { e: `🍦 Você comprou um sorvete de ${R(preco)} e pagou com uma nota de ${R(pago)}. Quanto recebe de troco?`, ...alt(troco, [troco + 1, Math.max(.25, troco - .5), troco + .5], R), x: `${R(pago)} − ${R(preco)} = ${R(troco)}` };
+    },
+    'mat-4-tempo'(x) {
+      const h = x.int(13, 19), m = x.pick([0, 10, 15, 20, 30, 40]), d = x.pick([45, 50, 75, 90, 95, 110]); const t = h * 60 + m + d; const hh = Math.floor(t / 60), mm = t % 60;
+      const f = (H, M) => `${String(H).padStart(2, '0')}h${String(M).padStart(2, '0')}`;
+      return { e: `🎬 O filme começou às ${f(h, m)} e durou ${d} minutos. A que horas terminou?`, ...alt(f(hh, mm), [f(h + 1, m), f(hh, (mm + 10) % 60), f(h, (m + d) % 60)]), x: `${d} minutos = ${Math.floor(d / 60)} h e ${d % 60} min. ${f(h, m)} + ${Math.floor(d / 60)}h${String(d % 60).padStart(2, '0')} = ${f(hh, mm)}.` };
+    },
+    'mat-4-medidas'(x) {
+      if (x.int(0, 1)) { const L = x.pick([1, 2, 3]), c = x.pick([200, 250, 500]); const n = L * 1000 / c; if (!Number.isInteger(n)) return null;
+        return { e: `🥤 Uma garrafa tem ${L} litro${L > 1 ? 's' : ''} de suco. Quantos copos de ${c} mL dá para encher?`, ...alt(n, [n + 1, n * 2, L * 2]), x: `${L} L = ${L * 1000} mL; ${L * 1000} ÷ ${c} = ${n}.` } }
+      const k = x.pick([1, 2, 5]); return { e: `🤔 Pegadinha: o que pesa mais, ${k} kg de algodão ou ${k} kg de ferro?`, ...alt('Os dois pesam igual', ['O ferro', 'O algodão', 'Depende do dia']), x: `${k} kg é ${k} kg! O ferro ocupa menos espaço, mas o peso é o mesmo.` };
+    },
+    'mat-4-area-perimetro'(x) {
+      const a = x.int(3, 12), b = x.int(2, 9); if (a === b) return null;
+      if (x.int(0, 1)) return { e: `🥕 Uma horta retangular tem ${a} m de um lado e ${b} m do outro. Quantos metros de cerca são precisos para dar a volta toda?`, ...alt(2 * (a + b), [a * b, a + b, 2 * a + b]), x: `${a} + ${b} + ${a} + ${b} = ${2 * (a + b)} m (perímetro).` };
+      return { e: `🧱 Um piso tem ${a} fileiras de ${b} azulejos quadrados. Quantos azulejos cobrem o piso?`, ...alt(a * b, [2 * (a + b), a + b, a * b + a]), x: `${a} × ${b} = ${a * b} azulejos (área).` };
+    },
+    'mat-4-tabelas'(x) {
+      const v = x.int(2, 9); let az; do { az = x.int(2, 9) } while (az === v); const mais = v > az ? 'Vermelha' : 'Azul';
+      return { e: `🍬 Num saquinho há ${v} balas vermelhas e ${az} azuis. Sem olhar, qual cor tem MAIS chance de sair?`, ...alt(mais, [mais === 'Azul' ? 'Vermelha' : 'Azul', 'As duas têm a mesma chance', 'Nenhuma pode sair']), x: `Tem mais balas ${mais === 'Azul' ? 'azuis' : 'vermelhas'} (${Math.max(v, az)} contra ${Math.min(v, az)}), então a chance é maior.` };
+    },
+    'mat-5-numeros'(x) {
+      const a = x.int(1, 9), b = x.int(0, 9), c = x.int(1, 9); const n = a * 100000 + b * 10000 + c * 1000;
+      if (x.int(0, 1)) return { e: `🕵️ Enigma: sou um número com ${a} centena${a > 1 ? 's' : ''} de milhar, ${b} dezena${b === 1 ? '' : 's'} de milhar e ${c} unidade${c > 1 ? 's' : ''} de milhar. O resto é zero. Quem sou eu?`, ...alt(n, [a * 10000 + b * 1000 + c * 100, n + c * 100, a * 100000 + c * 10000 + b * 1000]), x: `${N(a * 100000)} + ${N(b * 10000)} + ${N(c * 1000)} = ${N(n)}` };
+      const lo = x.int(100, 899) * 1000, hi = lo + 1000, meio = lo + x.int(1, 9) * 100; return { e: `🧭 Qual destes números está ENTRE ${N(lo)} e ${N(hi)}?`, ...alt(meio, [hi + 100, lo - 100, hi * 10]), x: `${N(meio)} é maior que ${N(lo)} e menor que ${N(hi)}.` };
+    },
+    'mat-5-decimais'(x) {
+      const p = x.pick(nomes); let q; do { q = x.pick(nomes) } while (q === p); const a = x.int(110, 160) / 10, b = Math.round((a - x.pick([.05, .15, .3])) * 100) / 100;
+      const veloz = b < a ? q : p; return { e: `🏃 Na corrida, ${p} fez ${D(a, 1)} segundos e ${q} fez ${D(b, 2)} segundos. Quem foi mais rápido?`, ...alt(veloz, [veloz === p ? q : p, 'Empataram', 'Quem fez o número maior']), x: `Mais rápido é quem gasta MENOS tempo: ${D(Math.min(a, b), 2)} < ${D(Math.max(a, b), 2)}.` };
+    },
+    'mat-5-fracoes'(x) {
+      const n = x.pick(nomes), d = x.pick([4, 6, 8, 10, 12]), k = x.pick([2, 3, 4].filter(v => d % v === 0 && v < d)); const p = d / k;
+      return { e: `🍕 A pizza foi cortada em ${d} pedaços iguais e ${n} comeu ${p}. Que fração MAIS SIMPLES mostra quanto ${n} comeu?`, ...alt(fr(1, k), [fr(p, k), fr(1, d), fr(k, d)]), x: `${p}/${d} = 1/${k}: frações equivalentes.` };
+    },
+    'mat-5-porcentagem'(x) {
+      if (x.int(0, 1)) { const p = x.int(4, 30) * 10; return { e: `🏷️ Promoção relâmpago: tudo com 50% de desconto! Um jogo de ${R(p)} sai por quanto?`, ...alt(p / 2, [p - 50, p * .25, p - 5], R), x: `50% é a metade: ${R(p)} ÷ 2 = ${R(p / 2)}.` } }
+      const pc = x.pick([10, 20, 25, 50]), t = pc === 25 ? x.pick([8, 12, 20]) : pc === 50 ? x.pick([6, 10, 14]) : x.pick([10, 20, 30]); const r = t * pc / 100;
+      return { e: `📊 Das ${t} crianças do time, ${pc}% já jogaram hoje. Quantas jogaram?`, ...alt(r, [r + 1, pc, t - r]), x: `${pc}% de ${t} = ${t} × ${pc} ÷ 100 = ${r}.` };
+    },
+    'mat-5-operacoes'(x) {
+      const n = x.pick(nomes), q = x.int(2, 5), c = x.int(4, 15), d = x.int(2, 9);
+      if (x.int(0, 1)) return { e: `🛒 ${n} comprou ${q} cadernos de ${R(c)} cada e uma caneta de ${R(d)}. Quanto gastou ao todo?`, ...alt(q * c + d, [q * (c + d), q * c, c + d], R), x: `${q} × ${R(c)} = ${R(q * c)}; + ${R(d)} = ${R(q * c + d)}.` };
+      const a = x.int(12, 60), b = x.int(3, 9), errado = a * b - b; return { e: `🔍 Detetive do erro: ${n} fez ${a} × ${b} e achou ${errado}. Qual é o certo?`, ...alt(a * b, [errado, a * b + 10, a + b]), x: `${a} × ${b} = ${a * b}.` };
+    },
+    'mat-5-contagem'(x) {
+      const c = x.int(2, 6), b = x.int(2, 5);
+      if (x.int(0, 1)) return { e: `👕 Para o passeio do time, você tem ${c} camisetas e ${b} bermudas. Quantos jeitos diferentes de se vestir (1 camiseta + 1 bermuda)?`, ...alt(c * b, [c + b, c * b + 1, c * c]), x: `Para cada camiseta há ${b} bermudas: ${c} × ${b} = ${c * b}.` };
+      return { e: `🍨 A sorveteria tem ${c} sabores e ${b} coberturas. Escolhendo 1 sabor e 1 cobertura, quantas casquinhas diferentes dá para montar?`, ...alt(c * b, [c + b, c * b - 1, b * b]), x: `${c} × ${b} = ${c * b} combinações.` };
+    },
+    'mat-5-igualdades'(x) {
+      const k = x.int(2, 6), w = x.int(3, 15);
+      if (x.int(0, 1)) return { e: `⚖️ A balança está equilibrada: ${k} caixas iguais de um lado e ${k * w} kg do outro. Quanto pesa cada caixa?`, ...alt(w, [k * w - k, w + k, k]), x: `${k * w} ÷ ${k} = ${w} kg.` };
+      const a = x.int(2, 20); return { e: `🎩 Mágica: pensei num número, multipliquei por ${k} e somei ${a}. Deu ${w * k + a}. Que número pensei?`, ...alt(w, [w + 1, w * k, (w * k + a) - a - 1]), x: `Ao contrário: ${w * k + a} − ${a} = ${w * k}; ${w * k} ÷ ${k} = ${w}.` };
+    },
+    'mat-5-proporcao'(x) {
+      const ov = x.int(2, 4), p = x.pick([4, 6, 8]), m = x.pick([2, 3]);
+      return { e: `🎂 Uma receita de bolo usa ${ov} ovos para ${p} pessoas. Quantos ovos para ${p * m} pessoas?`, ...alt(ov * m, [ov + m, ov * m + 1, ov + p]), x: `${p * m} pessoas é ${m} vezes ${p}, então ${ov} × ${m} = ${ov * m} ovos.` };
+    },
+    'mat-5-medidas'(x) {
+      if (x.int(0, 1)) { const m = x.int(2, 40); return { e: `🏊 Na piscina, ${x.pick(nomes)} nadou ${m} metros. Quantos centímetros são?`, ...alt(m * 100, [m * 10, m * 1000, m]), x: `1 m = 100 cm; ${m} × 100 = ${N(m * 100)} cm.` } }
+      const g = x.pick([250, 500, 750, 1500, 2500]); return { e: `🧺 Na feira, uma sacola de frutas pesou ${N(g)} gramas. Quanto é isso em quilos?`, ...alt(D(g / 1000), [D(g / 100), D(g / 10), String(g)]), x: `1 kg = 1.000 g; ${N(g)} ÷ 1.000 = ${D(g / 1000)} kg.` };
+    },
+    'mat-5-area-volume'(x) {
+      const a = x.int(2, 6), b = x.int(2, 5), c = x.int(2, 4);
+      return { e: `📦 Uma caixa é preenchida com cubinhos: ${a} no comprimento, ${b} na largura e ${c} na altura. Quantos cubinhos cabem?`, ...alt(a * b * c, [a + b + c, a * b, a * b * c + a]), x: `${a} × ${b} × ${c} = ${a * b * c} cubinhos (volume).` };
+    },
+    'mat-5-geometria'(x) {
+      const fig = x.pick([[3, 'Triângulo'], [4, 'Quadrilátero'], [5, 'Pentágono'], [6, 'Hexágono']]);
+      return { e: `🕵️ Enigma: sou um polígono com ${fig[0]} lados e ${fig[0]} vértices. Quem sou eu?`, ...alt(fig[1], ['Triângulo', 'Quadrilátero', 'Pentágono', 'Hexágono', 'Círculo'].filter(v => v !== fig[1])), x: `${fig[1]}: ${fig[0]} lados.` };
+    },
+    'mat-5-probabilidade'(x) {
+      const t = x.int(0, 1);
+      if (t) return { e: `🎲 Jogando um dado comum (de 1 a 6), qual é a chance de sair um número PAR?`, ...alt('3 em 6', ['1 em 6', '2 em 6', '6 em 6']), x: 'Pares: 2, 4 e 6. São 3 de 6 resultados possíveis.' };
+      const n = x.int(3, 8); return { e: `🎡 Uma roleta tem ${n} partes iguais e só 1 é dourada. Qual a chance de parar na dourada?`, ...alt(`1 em ${n}`, [`${n} em 1`, `1 em ${n + 1}`, `${n - 1} em ${n}`]), x: `1 parte dourada entre ${n} iguais: 1 em ${n}.` };
+    },
+    'mat-5-graficos'(x) {
+      const ms = ['🦉 Coruja', '🐢 Tartaruga', '🚀 Foguete']; const vs = [x.int(5, 20), x.int(5, 20), x.int(5, 20)]; if (new Set(vs).size < 3) return null;
+      const ord = vs.slice().sort((a, b) => b - a); const dif = ord[0] - ord[1];
+      return { e: `🗳️ Votação do mascote do time: ${ms.map((m, i) => `${m}: ${vs[i]}`).join(' · ')}. Quantos votos a mais o vencedor teve em relação ao segundo lugar?`, ...alt(dif, [ord[0] - ord[2], ord[0], dif + 1]), x: `${ord[0]} − ${ord[1]} = ${dif}.` };
+    }
+  };
+
   window.GERADOR_MAT = {
     tem: id => !!G[id],
     gerar(topico, seed) {
       const r = rng(seed); let q, n = 0;
       // se sair alternativa repetida, sorteia de novo (continua determinístico pela mesma semente)
-      do { q = G[topico](ctx(r)); n++ } while (n < 20 && !(q.o.length === 4 && new Set(q.o).size === 4 && q.c >= 0 && q.c < 4));
+      // 6 em cada 10 perguntas saem num formato divertido (enigma, detetive do erro, intruso, situação do dia a dia)
+      const fn = DIV[topico] && r() < .6 ? DIV[topico] : G[topico];
+      do { q = fn(ctx(r)) || G[topico](ctx(r)); n++ } while (n < 20 && !(q.o.length === 4 && new Set(q.o).size === 4 && q.c >= 0 && q.c < 4));
       // embaralha as alternativas de forma determinística
       const ordem = q.o.map((_, i) => i); for (let i = ordem.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [ordem[i], ordem[j]] = [ordem[j], ordem[i]] }
       return { id: `g:${topico}:${seed}`, topico, e: q.e, o: ordem.map(i => q.o[i]), c: ordem.indexOf(q.c), x: q.x };
