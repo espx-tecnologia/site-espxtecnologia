@@ -527,7 +527,7 @@
     <section class="card pilha"><h3>Seus dados</h3><p class="muted">Você pode baixar tudo o que o Turma guarda sobre você e seus filhos, ou apagar a conta. Apagar remove também as Olimpíadas que você criou.</p>
       <button class="btn sec" data-acao="exportar">Baixar meus dados</button><button class="btn perigo" data-acao="excluir-conta">Apagar minha conta e todos os dados</button>
       <a href="#/privacidade">Política de privacidade</a></section>
-    <button class="btn sec" data-acao="sair">Sair</button><p class="rodape">Turma versão 2.1</p>`;
+    <button class="btn sec" data-acao="sair">Sair</button><p class="rodape">Turma versão 2.2</p>`;
   }, { pai: true });
 
   rota('/pin', async (p) => {
