@@ -109,7 +109,7 @@
   rota('/', async () => {
     if (S.sessao) { location.hash = modoCrianca() ? '#/crianca' : '#/painel'; return }
     return `<section class="card heroi pilha">
-      <div style="font-size:40px;letter-spacing:4px">🦉🚀🌈</div>
+      <div class="v-hero">${window.VENTURA.svg({ pose: 'acena', tam: 96 })}</div>
       <h1>Aprender é divertido.<br>Em turma, é aventura.</h1>
       <p>Os pais montam uma Temporada de estudo com os amigos dos filhos. Cada criança faz a sua parte e todo mundo soma pontos para a mesma turma.</p>
     </section>
@@ -558,7 +558,7 @@
     <section class="card pilha"><h3>Seus dados</h3><p class="muted">Você pode baixar tudo o que o Aventurma guarda sobre você e seus filhos, ou apagar a conta. Apagar remove também as Temporadas que você criou.</p>
       <button class="btn sec" data-acao="exportar">Baixar meus dados</button><button class="btn perigo" data-acao="excluir-conta">Apagar minha conta e todos os dados</button>
       <a href="#/privacidade">Política de privacidade</a></section>
-    <button class="btn sec" data-acao="sair">Sair</button><p class="rodape">Aventurma versão 2.6</p>`;
+    <button class="btn sec" data-acao="sair">Sair</button><p class="rodape">Aventurma versão 2.7</p>`;
   }, { pai: true });
 
   rota('/pin', async (p) => {
@@ -605,7 +605,7 @@
     const hojePts = o ? o.meus_pontos_hoje : 0; const pc = Math.min(100, Math.round(100 * hojePts / META_DIA));
     const restam = Math.max(0, k.minutos_dia - minutos(e.segundos_hoje));
     return `${topo}
-    ${o ? `<section class="balao"><span class="m">${esc(o.mascote)}</span><p>${hojePts >= META_DIA ? 'Você bateu sua meta de hoje! A turma agradece!' : hojePts > 0 ? 'Boa! Mais uma rodada e você chega na meta.' : sorteia(FALAS)}</p></section>` : ''}
+    ${o ? `<section class="balao"><span class="m v">${window.VENTURA.svg({ pose: 'acena', tam: 64 })}</span><p>${hojePts >= META_DIA ? 'Você bateu sua meta de hoje! A turma agradece!' : hojePts > 0 ? 'Boa! Mais uma rodada e você chega na meta.' : sorteia(FALAS)}</p></section>` : ''}
     ${e.bloqueio ? bloqHtml(e.bloqueio, k) : `<section class="card pilha"><div class="meta-hoje"><div class="anel" style="--p:${pc}"><span>${hojePts}<small>de ${META_DIA}</small></span></div>
         <div><h3>Sua parte hoje</h3><p class="muted">${hojePts >= META_DIA ? 'Meta batida! Pode jogar mais se quiser.' : `Faltam ${META_DIA - hojePts} pontos para a sua meta.`}</p><p class="muted peq">⏱ ${restam} min liberados hoje</p></div></div>
       <a class="btn gigante" href="#/crianca/estudar">▶ Jogar rodada</a></section>`}
@@ -651,13 +651,14 @@
   }
 
   function intro(k, o) {
-    const sl = [[o.mascote, `Bem-vindo à turma ${o.nome_time}!`, 'Aqui ninguém compete com o amigo. É todo mundo junto contra o desafio.'],
+    const sl = [['@ventura', 'Oi! Eu sou a Ventura.', `Já viajei o mundo com muitas turmas, e cada uma me deu um emblema para a mochila. Agora vou junto com a turma ${o.nome_time}!`],
+      [o.mascote, `Bem-vindo à turma ${o.nome_time}!`, 'Aqui ninguém compete com o amigo. É todo mundo junto contra o desafio.'],
       ['❓', 'Responda perguntas', 'Cada rodada tem 8 perguntas. Toda resposta dá pontos para a turma, e acertar de primeira dá mais.'],
       ['🏆', 'Alcancem os marcos', 'Juntos vocês passam pelo Bronze, Prata e Ouro até o Pódio. No fim tem surpresa!'],
       ['🙋', 'Precisa de ajuda?', 'Se algo te incomodar, toque em "Avisar um adulto". Seu responsável vai ver.']];
     let i = 0;
     modal(`<div class="slides" id="sl"></div><div class="lado" style="justify-content:space-between;flex-wrap:nowrap"><button class="link" data-fechar>Pular</button><button class="btn azul" id="sl-ok" style="flex:0 0 auto;padding:12px 22px">Próximo</button></div>`, (d, fechar) => {
-      const pinta = () => { const [e, t, x] = sl[i]; d.querySelector('#sl').innerHTML = `<span class="e pula">${esc(e)}</span><h2>${esc(t)}</h2><p style="font-size:17px">${esc(x)}</p><div class="pontinhos">${sl.map((_, j) => `<i class="${j === i ? 'on' : ''}"></i>`).join('')}</div>`; d.querySelector('#sl-ok').textContent = i === sl.length - 1 ? 'Vamos lá!' : 'Próximo' };
+      const pinta = () => { const [e, t, x] = sl[i]; d.querySelector('#sl').innerHTML = `${e === '@ventura' ? `<span class="v-centro">${window.VENTURA.svg({ pose: 'acena', tam: 100 })}</span>` : `<span class="e pula">${esc(e)}</span>`}<h2>${esc(t)}</h2><p style="font-size:17px">${esc(x)}</p><div class="pontinhos">${sl.map((_, j) => `<i class="${j === i ? 'on' : ''}"></i>`).join('')}</div>`; d.querySelector('#sl-ok').textContent = i === sl.length - 1 ? 'Vamos lá!' : 'Próximo' };
       d.querySelector('#sl-ok').onclick = () => { if (i < sl.length - 1) { i++; pinta() } else fechar() }; pinta();
       store.set('turma-intro-' + k.id, '1') });
   }
@@ -667,7 +668,7 @@
     const cats = [['Mais constância', d => d.dias, d => `jogou em ${d.dias} dias`], ['Mais perguntas encaradas', d => d.questoes, d => `${d.questoes} perguntas`], ['Revisão campeã', d => d.revisoes, d => `${d.revisoes} revisões acertadas`], ['Mais matérias exploradas', d => d.materias, d => `${d.materias} matérias`]];
     const dado = {}; for (const [nome, f, txt] of cats) { const livres = ds.filter(d => !dado[d.id] && f(d) > 0).sort((a, b) => f(b) - f(a)); if (livres[0]) dado[livres[0].id] = [nome, txt(livres[0])] }
     setTimeout(() => confete(), 300);
-    return `<section class="card heroi pilha centro"><div style="font-size:64px" class="pula">${st >= 0 ? ETAPAS[st][2] : esc(o.mascote)}</div><h1>${st >= 3 ? 'A turma chegou ao Pódio!' : st >= 0 ? `A turma conquistou o ${ETAPAS[st][0]}!` : 'A turma completou a Temporada!'}</h1>
+    return `<section class="card heroi pilha centro"><div class="v-centro">${window.VENTURA.svg({ pose: 'emblema', tam: 120 })}</div><p class="balao-fala">O emblema da turma ${esc(o.nome_time)} acabou de entrar na minha mochila! ${st >= 0 ? ETAPAS[st][2] : '🎉'}</p><h1>${st >= 3 ? 'A turma chegou ao Pódio!' : st >= 0 ? `A turma conquistou o ${ETAPAS[st][0]}!` : 'A turma completou a Temporada!'}</h1>
       <p class="grande-num">${pl.pontos} pontos</p>${o.premio ? `<p style="font-size:18px">Surpresa da turma: <b>${esc(o.premio)}</b> 🎉</p>` : ''}</section>
     <section class="card"><h3>Destaques da turma</h3>${ds.map(d => `<div class="linha"><span class="lado"><span class="av">${esc(d.avatar)}</span><b>${esc(d.apelido)}</b></span><span style="text-align:right">${dado[d.id] ? `<b>${dado[d.id][0]}</b><br><span class="muted">${dado[d.id][1]}</span>` : '<b>Parte da turma</b>'}</span></div>`).join('')}
       <p class="dica">Todo mundo ganha um destaque. Não existe último lugar.</p></section>`;
@@ -723,7 +724,7 @@
       <button class="ico" data-acao="som" aria-label="${store.get('turma-som') === '0' ? 'Som desligado' : 'Som ligado'}">${store.get('turma-som') === '0' ? '🔇' : '🔊'}</button></section>
     <p class="muted peq centro" style="margin-top:-8px">Pergunta ${R.i + 1} de ${R.fila.length} · ⏱ ${restanteMin()} min</p>
     ${(() => { const md = window.MISSOES.moldura(R.tema, tp ? tp.materia : 'mat', q.id, R.i, R.fila.length);
-      return `<section class="balao missao"><span class="m">${md.ic}</span><p><span class="selo azul" style="margin-bottom:4px">${esc(md.tipo)}</span><br><b>${esc(md.quem)}${md.quem.includes(',') && !md.quem.endsWith(',') ? ',' : ''}</b> ${esc(md.fala)}</p></section>` })()}
+      return `<section class="balao missao"><span class="m v">${window.VENTURA.svg({ pose: 'parada', tam: 58 })}</span><p><span class="selo azul" style="margin-bottom:4px">${esc(md.tipo)}</span><br><b>${esc(md.quem)}${md.quem.includes(',') && !md.quem.endsWith(',') ? ',' : ''}</b> ${esc(md.fala)}</p></section>` })()}
     <section class="card" id="cartao"><div class="entre"><span class="materia-tag" style="--cor:${m ? m.cor : 'var(--azul)'}">${m ? m.icone + ' ' + esc(m.nome) : ''}</span>${q.revisao ? '<span class="selo azul">🔁 revisão</span>' : ''}${R.relogio ? relogioHtml(R.relogio) : ''}</div>
       ${R.relogio ? '<p class="esgotou" id="esgotou" hidden>⏰ O tempo acabou! Ainda dá para responder, mas agora vale menos pontos.</p>' : ''}
       <p class="q" id="enunciado">${esc(q.e)}</p>
@@ -777,15 +778,15 @@
     if (!R.tentou) { R.tentou = true; R.res[R.i] = certo; if (certo) { R.primeira++; R.seq++ } else R.seq = 0;
       rpc('registrar_resposta', { p_sessao: R.sessao, p_questao: q.id, p_topico: q.topico, p_acertou: certo, p_revisao: !!q.revisao, ...(R.relogio ? { p_no_tempo: !R.atrasou } : {}) })
         .then(r => { R.pontos += r.pontos || 0; ganho(r.pontos); if (r.segundos_restantes != null) R.fim = Date.now() + r.segundos_restantes * 1000; if (!r.ok) { R.fim = Date.now() } }).catch(e => toast(msgErro(e))) }
-    if (certo) { som('ok'); const rb = btn.getBoundingClientRect(); estouro(rb.left + rb.width / 2, rb.top + rb.height / 2, 8); folha(q, true, R.seq >= 3 && R.erros === 0 ? `🔥 ${R.seq} seguidas!` : sorteia(BOAS)); }
-    else { R.erros++; btn.classList.add('treme'); som('quase');
+    if (certo) { window.VENTURA.animar(document.querySelector('.balao.missao'), 'comemora'); som('ok'); const rb = btn.getBoundingClientRect(); estouro(rb.left + rb.width / 2, rb.top + rb.height / 2, 8); folha(q, true, R.seq >= 3 && R.erros === 0 ? `🔥 ${R.seq} seguidas!` : sorteia(BOAS)); }
+    else { R.erros++; btn.classList.add('treme'); som('quase'); window.VENTURA.animar(document.querySelector('.balao.missao'), 'encoraja');
       if (R.erros >= 2) { document.querySelectorAll('.opc')[q.c].classList.add('certa'); folha(q, false, 'Essa era difícil!') }
       else { fb.textContent = 'Quase! Tente outra.' } }
   }
   function folha(q, boa, titulo) {
     document.querySelectorAll('.opc').forEach(b => b.disabled = true); document.getElementById('fb').textContent = '';
     const d = document.createElement('div'); d.className = 'folha ' + (boa ? 'boa' : 'quase'); d.setAttribute('role', 'status');
-    d.innerHTML = `<div class="in"><h3><span class="${boa ? 'pula' : ''}" style="font-size:34px">${boa ? '🎉' : esc(R.mascote)}</span>${esc(titulo)}</h3>
+    d.innerHTML = `<div class="in"><h3><span class="v-folha">${window.VENTURA.svg({ pose: boa ? 'comemora' : 'encoraja', tam: 54 })}</span>${esc(titulo)}</h3>
       ${!boa ? `<p>A resposta certa está em verde. Ela volta para você revisar daqui a alguns dias.</p>` : ''}
       ${q.x ? `<p style="font-weight:600">${esc(q.x)}</p>` : ''}
       <button class="btn ${boa ? 'verde' : 'azul'}" data-acao="proxima">${R.i + 1 >= R.fila.length ? 'Ver resultado' : 'Continuar'}</button></div>`;
@@ -802,7 +803,7 @@
     document.querySelectorAll('.folha').forEach(x => x.remove());
     const resp = Math.min(R.i, R.fila.length);
     setTimeout(() => { confete(); som('fim'); const n = document.getElementById('pts-rodada'); if (n) n.textContent = '+' + R.pontos }, 250);
-    return `<section class="card heroi pilha centro"><div style="font-size:60px" class="pula">${esc(R.mascote)}</div><h1>${acabou ? 'Tempo de hoje completo!' : 'Rodada completa!'}</h1>
+    return `<section class="card heroi pilha centro"><div class="v-centro">${window.VENTURA.svg({ pose: 'aplaude', tam: 110 })}</div><h1>${acabou ? 'Tempo de hoje completo!' : 'Rodada completa!'}</h1>
       <p class="grande-num" id="pts-rodada">+${R.pontos}</p><p style="font-size:18px">pontos para a turma</p>
       ${resp ? `<p class="muted">Você acertou ${R.primeira} de ${resp} de primeira${R.primeira === resp ? '. Perfeito!' : '.'}</p>` : ''}</section>
       ${acabou ? `<p class="centro muted">Até a próxima! Descansar também faz parte.</p>` : `<a class="btn gigante" href="#/crianca/estudar">▶ Mais uma rodada</a>`}
