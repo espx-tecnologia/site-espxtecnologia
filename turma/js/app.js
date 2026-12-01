@@ -53,18 +53,41 @@
   async function carregarPainel() { S.painel = await rpc('meu_painel'); return S.painel }
   async function sair(silencioso) { store.set('turma-crianca', null); await sb.auth.signOut().catch(() => { }); S.sessao = null; S.painel = null; if (!silencioso) toast('Você saiu.'); location.hash = '#/' }
 
+  // ---------------------------------------------------------------- tema do mapa nas telas da criança (cenário, cores, festa e sons)
+  let TEMA = null;
+  function aplicarTema(k) {
+    const el = document.getElementById('cenario');
+    if (!k) { TEMA = null; delete document.body.dataset.tema; if (el) el.remove(); return }
+    k = window.MAPA.tema(k); TEMA = k; document.body.dataset.tema = k;
+    if (el && el.dataset.k === k) return;
+    const d = el || document.createElement('div'); d.id = 'cenario'; d.dataset.k = k; d.setAttribute('aria-hidden', 'true');
+    d.innerHTML = window.MAPA.cenario(k) + '<div class="veu"></div>'; if (!el) document.body.prepend(d); window.MAPA.ligarCamera();
+  }
+  const festaTema = () => TEMA ? window.MAPA.TEMAS[TEMA].festa : ['🎉', '⭐', '✨', '🎊', '💛', '💙'];
+  // estouro de figurinhas do tema num ponto da tela
+  function estouro(x, y, n) { if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const f = festaTema(); for (let i = 0; i < (n || 7); i++) { const s = document.createElement('span'); s.className = 'estouro'; s.textContent = f[i % f.length];
+      const a = Math.random() * Math.PI * 2, r = 50 + Math.random() * 60; s.style.left = x + 'px'; s.style.top = y + 'px';
+      s.style.setProperty('--dx', Math.cos(a) * r + 'px'); s.style.setProperty('--dy', Math.sin(a) * r - 30 + 'px'); document.body.appendChild(s); setTimeout(() => s.remove(), 900) } }
+  // tocar no cenário (fora dos cartões e botões) solta figurinhas do tema
+  let ultToque = 0;
+  document.addEventListener('pointerdown', ev => { if (!TEMA || !document.body.classList.contains('kid')) return;
+    if (ev.target.closest('.card,button,a,input,label,.balao,.folha,.modal,.fundo-modal,.mapa,.kid-topo,.q-topo,.mini-trilha,details')) return;
+    if (Date.now() - ultToque < 180) return; ultToque = Date.now(); estouro(ev.clientX, ev.clientY, 5); som('toque') }, { passive: true });
+
   // ---------------------------------------------------------------- roteador
   const rotas = [];
   const rota = (padrao, fn, opts) => rotas.push({ re: new RegExp('^' + padrao.replace(/:(\w+)/g, '([^/]+)') + '$'), fn, opts: opts || {} });
   let renderId = 0;
   async function navegar() {
     const id = ++renderId; const [caminho, qs] = (location.hash.slice(1) || '/').split('?'); const params = new URLSearchParams(qs || '');
-    document.querySelectorAll('.folha,.fundo-modal,.confete,.ganho,.contagem').forEach(e => e.remove());
+    document.querySelectorAll('.folha,.fundo-modal,.confete,.ganho,.contagem,.estouro').forEach(e => e.remove());
     const { data } = await sb.auth.getSession(); S.sessao = data.session;
     // modo criança trava o aparelho nas telas da criança
     if (modoCrianca() && S.sessao && !caminho.startsWith('/crianca')) { location.hash = '#/crianca'; return }
     if (modoCrianca() && !S.sessao) store.set('turma-crianca', null);
     document.body.classList.toggle('kid', !!(modoCrianca() && caminho.startsWith('/crianca')));
+    if (!document.body.classList.contains('kid')) aplicarTema(null);
     for (const r of rotas) { const m = caminho.match(r.re); if (!m) continue;
       if (r.opts.pai && !S.sessao) { location.hash = '#/entrar?next=' + encodeURIComponent(caminho); return }
       if (r.opts.pai) { try { if (!S.painel) await carregarPainel() } catch (e) { return tela(erroCard(e)) } if (!S.painel.perfil || !S.painel.perfil.consentimento_em) { location.hash = '#/cadastro?next=' + encodeURIComponent(caminho); return } }
@@ -535,7 +558,7 @@
     <section class="card pilha"><h3>Seus dados</h3><p class="muted">Você pode baixar tudo o que o Turma guarda sobre você e seus filhos, ou apagar a conta. Apagar remove também as Olimpíadas que você criou.</p>
       <button class="btn sec" data-acao="exportar">Baixar meus dados</button><button class="btn perigo" data-acao="excluir-conta">Apagar minha conta e todos os dados</button>
       <a href="#/privacidade">Política de privacidade</a></section>
-    <button class="btn sec" data-acao="sair">Sair</button><p class="rodape">Turma versão 2.4</p>`;
+    <button class="btn sec" data-acao="sair">Sair</button><p class="rodape">Turma versão 2.5</p>`;
   }, { pai: true });
 
   rota('/pin', async (p) => {
@@ -570,7 +593,7 @@
   rota('/crianca', async () => {
     const id = modoCrianca(); if (!S.sessao || !id) { location.hash = '#/'; return }
     let e; try { e = await rpc('estado_crianca', { p_id: id }) } catch (err) { store.set('turma-crianca', null); throw err }
-    const k = e.crianca, o = e.olimpiada; S.estado = e;
+    const k = e.crianca, o = e.olimpiada; S.estado = e; aplicarTema(o && o.tema);
     const mural = o && !o.encerrada ? await rpc('mural_time', { p_olimpiada: o.id, p_crianca: id }).catch(() => []) : [];
     if (!store.get('turma-intro-' + k.id) && o && !o.encerrada) setTimeout(() => intro(k, o), 300);
     const topo = `<section class="kid-topo"><span class="av g">${esc(k.avatar)}</span><div><h1>Oi, ${esc(k.apelido)}!</h1>${o ? `<span class="muted" style="font-weight:800">Time ${esc(o.nome_time)} ${esc(o.mascote)}</span>` : ''}</div>
@@ -684,7 +707,7 @@
     const id = modoCrianca(); if (!S.sessao || !id) { location.hash = '#/'; return }
     const e = S.estado || await rpc('estado_crianca', { p_id: id }); const st = await rpc('iniciar_sessao', { p_crianca: id });
     if (!st.ok) return bloqHtml(st.bloqueio, e.crianca) + `<a class="btn" href="#/crianca">Voltar para o time</a>`;
-    const fila = montarRodada(st, e.crianca.ano, 8);
+    const fila = montarRodada(st, e.crianca.ano, 8); aplicarTema(e.olimpiada && e.olimpiada.tema);
     R = { sessao: st.sessao, fila, i: 0, pontos: 0, primeira: 0, seq: 0, res: [], tentou: false, erros: 0, fim: Date.now() + st.segundos_restantes * 1000, crianca: e.crianca,
       mascote: e.olimpiada ? e.olimpiada.mascote : '🦉', relogio: (e.olimpiada && +e.olimpiada.temporizador) || 0, tema: window.MAPA.tema(e.olimpiada && e.olimpiada.tema), meta: window.MAPA.TEMAS[window.MAPA.tema(e.olimpiada && e.olimpiada.tema)].meta };
     return questaoHtml();
@@ -738,9 +761,13 @@
       ${R.fila.map((_, i) => `<i class="pt ${R.res[i] === true ? 'ok' : R.res[i] === false ? 'x' : ''}" style="left:${pos(i)}%"></i>`).join('')}
       <span class="eu" id="mini-eu" style="left:${pos(R.i)}%">${esc(R.mascote)}</span><span class="fim">${R.meta}</span></div>` }
   let ctx; function som(tipo) { if (store.get('turma-som') === '0') return; try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
-    const notas = { ok: [660, 880], quase: [330, 262], fim: [523, 659, 784, 1047], tic: [988] }[tipo] || [660];
-    notas.forEach((f, i) => { const o = ctx.createOscillator(), g = ctx.createGain(); o.type = tipo === 'quase' ? 'sine' : 'triangle'; o.frequency.value = f; const t0 = ctx.currentTime + i * .11;
-      g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(.18, t0 + .02); g.gain.exponentialRampToValueAtTime(.001, t0 + .25); o.connect(g).connect(ctx.destination); o.start(t0); o.stop(t0 + .3) }) } catch { } }
+    // cada tema tem seu timbre: praia suave, parque de quermesse, mata de marimba grave, espaço de sintetizador que sobe
+    const TIMBRE = { praia: ['sine', 1, 0], parque: ['square', 1, 0], floresta: ['triangle', .5, 0], espaco: ['sawtooth', 1, 1.5] }[TEMA] || ['triangle', 1, 0];
+    const notas = { ok: [660, 880], quase: [330, 262], fim: [523, 659, 784, 1047], tic: [988], toque: [784 + Math.random() * 400] }[tipo] || [660];
+    notas.forEach((f0, i) => { const f = f0 * TIMBRE[1]; const o = ctx.createOscillator(), g = ctx.createGain(); o.type = tipo === 'quase' || tipo === 'tic' ? 'sine' : TIMBRE[0]; const t0 = ctx.currentTime + i * .11;
+      o.frequency.setValueAtTime(f, t0); if (TIMBRE[2] && tipo !== 'tic') o.frequency.exponentialRampToValueAtTime(f * TIMBRE[2], t0 + .22);
+      const vol = (TIMBRE[0] === 'square' || TIMBRE[0] === 'sawtooth' ? .07 : .18) * (tipo === 'toque' ? .6 : 1);
+      g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(vol, t0 + .02); g.gain.exponentialRampToValueAtTime(.001, t0 + .25); o.connect(g).connect(ctx.destination); o.start(t0); o.stop(t0 + .3) }) } catch { } }
   const BOAS = ['Mandou bem!', 'Isso aí!', 'Acertou!', 'Boa! O time agradece.', 'Show!', 'Arrasou!'];
   function ganho(n) { if (!n) return; const g = document.createElement('div'); g.className = 'ganho'; g.textContent = '+' + n; document.body.appendChild(g); setTimeout(() => g.remove(), 1100) }
   async function responder(i, btn) {
@@ -750,7 +777,7 @@
     if (!R.tentou) { R.tentou = true; R.res[R.i] = certo; if (certo) { R.primeira++; R.seq++ } else R.seq = 0;
       rpc('registrar_resposta', { p_sessao: R.sessao, p_questao: q.id, p_topico: q.topico, p_acertou: certo, p_revisao: !!q.revisao, ...(R.relogio ? { p_no_tempo: !R.atrasou } : {}) })
         .then(r => { R.pontos += r.pontos || 0; ganho(r.pontos); if (r.segundos_restantes != null) R.fim = Date.now() + r.segundos_restantes * 1000; if (!r.ok) { R.fim = Date.now() } }).catch(e => toast(msgErro(e))) }
-    if (certo) { som('ok'); folha(q, true, R.seq >= 3 && R.erros === 0 ? `🔥 ${R.seq} seguidas!` : sorteia(BOAS)); }
+    if (certo) { som('ok'); const rb = btn.getBoundingClientRect(); estouro(rb.left + rb.width / 2, rb.top + rb.height / 2, 8); folha(q, true, R.seq >= 3 && R.erros === 0 ? `🔥 ${R.seq} seguidas!` : sorteia(BOAS)); }
     else { R.erros++; btn.classList.add('treme'); som('quase');
       if (R.erros >= 2) { document.querySelectorAll('.opc')[q.c].classList.add('certa'); folha(q, false, 'Essa era difícil!') }
       else { fb.textContent = 'Quase! Tente outra.' } }
@@ -766,7 +793,7 @@
   }
   function confete() {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const c = document.createElement('div'); c.className = 'confete'; const e = ['🎉', '⭐', '✨', '🎊', '💛', '💙'];
+    const c = document.createElement('div'); c.className = 'confete'; const e = festaTema();
     c.innerHTML = Array.from({ length: 36 }, () => `<i style="left:${Math.random() * 100}%;animation-duration:${1.8 + Math.random() * 1.6}s;animation-delay:${Math.random() * .6}s">${sorteia(e)}</i>`).join('');
     document.body.appendChild(c); setTimeout(() => c.remove(), 4200);
   }

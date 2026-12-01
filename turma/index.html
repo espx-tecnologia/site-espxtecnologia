@@ -184,6 +184,28 @@ details.topico input{width:24px;height:24px;accent-color:var(--azul);flex:none;m
 body.kid{background:var(--fundo)}
 @supports (background:color-mix(in srgb,red 50%,blue)){body.kid{background:var(--fundo) radial-gradient(circle at 10% 0%,color-mix(in srgb,var(--sol) 22%,transparent),transparent 40%) no-repeat}}
 .kid-topo{display:flex;align-items:center;gap:14px}
+/* tema do mapa espalhado pelas telas da criança */
+#cenario{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#cenario svg{position:absolute;inset:-12px;width:calc(100% + 24px);height:calc(100% + 24px)}
+#cenario .veu{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 0,transparent 30%,var(--veu,rgba(255,255,255,.75)) 62%,var(--veu,rgba(255,255,255,.75)) 100%)}
+#cenario .palco{animation:respira 16s ease-in-out infinite alternate}
+@keyframes respira{from{transform:translate(-4px,0) scale(1.01)}to{transform:translate(4px,-3px) scale(1.03)}}
+#cenario .gira-roda{animation:gira 40s linear infinite;transform-box:view-box}
+#cenario .pisca{animation:pisca 1.2s ease-in-out infinite alternate}
+#cenario .fumaca{animation:sobe 6s ease-in-out infinite alternate}
+body.kid[data-tema] #app{position:relative;z-index:1}
+body.kid[data-tema] .kid-topo{background:var(--card);border-radius:22px;padding:10px 12px;box-shadow:var(--sombra)}
+body.kid[data-tema] .q-topo+p.muted{background:var(--card);border-radius:99px;padding:3px 12px;width:max-content;max-width:100%;margin-inline:auto;margin-top:-4px}
+body.kid[data-tema] #app>.btn.sec,body.kid[data-tema] #app>p.muted{background:var(--card);border-radius:14px;padding:6px 10px}
+body.kid[data-tema] #app>.pilha>.entre h2,body.kid[data-tema] #app>.pilha>p.centro{background:var(--card);border-radius:14px;padding:4px 10px}
+body.kid[data-tema=praia]{--azul:#1590b8;--azul2:#3cb1d6;--azul3:#dff4fb;--veu:rgba(238,248,251,.86)}
+body.kid[data-tema=parque]{--azul:#7a3fc4;--azul2:#9a66db;--azul3:#efe6fb;--veu:rgba(255,244,234,.86)}
+body.kid[data-tema=floresta]{--azul:#2f7a3a;--azul2:#4b9a56;--azul3:#e3f0dc;--veu:rgba(241,246,234,.86)}
+body.kid[data-tema=espaco]{--tinta:#eef2ff;--suave:#a9b3d6;--linha:#2a3658;--fundo:#0f1433;--card:#17213a;--azul:#7d8bff;--azul2:#9aa5ff;--azul3:#252d5c;--ok:#163a2a;--erro:#3a1d1a;--quase:#3a2a14;--verde:#3ccf86;--coral:#ff7a63;--sombra:none;--veu:rgba(15,20,51,.82);color:var(--tinta);color-scheme:dark}
+.estouro{position:fixed;z-index:30;pointer-events:none;font-size:28px;line-height:1;transform:translate(-50%,-50%);animation:estoura .9s cubic-bezier(.2,.7,.4,1) forwards}
+@keyframes estoura{to{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.5) rotate(40deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){#cenario .palco,#cenario .gira-roda,#cenario .pisca,#cenario .fumaca{animation:none}.estouro{display:none}}
+
 .kid-topo h1{font-size:32px}
 .kid-topo .acoes{margin-left:auto;display:flex;gap:8px}
 .ico{all:unset;cursor:pointer;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--card);border:2px solid var(--linha);font-size:20px}
@@ -319,13 +341,13 @@ details.mais-info[open]>summary::before{content:"－ "}
 <main id="app"><div class="carregando">Carregando...</div></main>
 <script src="vendor/supabase-2.119.0.js"></script>
 <script>window.TURMA_MAPAS_FOTO = []; // temas que já têm arte realista em img/mapas/<tema>.webp</script>
-<script src="config.js?v=2.4"></script>
-<script src="js/catalogo.js?v=2.4"></script>
-<script src="js/gerador-mat.js?v=2.4"></script>
-<script src="js/questoes-por.js?v=2.4"></script>
-<script src="js/questoes-cie-geo-his.js?v=2.4"></script>
-<script src="js/mapa.js?v=2.4"></script>
-<script src="js/missoes.js?v=2.4"></script>
-<script src="js/app.js?v=2.4"></script>
+<script src="config.js?v=2.5"></script>
+<script src="js/catalogo.js?v=2.5"></script>
+<script src="js/gerador-mat.js?v=2.5"></script>
+<script src="js/questoes-por.js?v=2.5"></script>
+<script src="js/questoes-cie-geo-his.js?v=2.5"></script>
+<script src="js/mapa.js?v=2.5"></script>
+<script src="js/missoes.js?v=2.5"></script>
+<script src="js/app.js?v=2.5"></script>
 </body>
 </html>

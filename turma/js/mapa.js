@@ -81,7 +81,7 @@
 
   // camadas: [profundidade de câmera, svg] — 0 = céu (mexe pouco), 1 = primeiro plano (mexe mais)
   const TEMAS = {
-    praia: { nome: 'Praia', icone: '🏖️', meta: '🏝️', trilha: ['#c89662', '#8f6236', '#e9c48f'], ouro: '#ffd34d', nevoa: '#fff',
+    praia: { nome: 'Praia', icone: '🏖️', meta: '🏝️', cor: '#1590b8', cor3: '#dff4fb', fundo: '#eef8fb', festa: ['🐚', '🌊', '⭐', '🐠', '🌴', '🦀'], trilha: ['#c89662', '#8f6236', '#e9c48f'], ouro: '#ffd34d', nevoa: '#fff',
       cena: () => [[0, `<defs><linearGradient id="g-ceu-p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb4f0"/><stop offset="1" stop-color="#dff3ff"/></linearGradient>
         <linearGradient id="g-mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6fae"/><stop offset=".55" stop-color="#1aa3c8"/><stop offset="1" stop-color="#5fd6d6"/></linearGradient>
         <linearGradient id="g-areia" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e3b4"/><stop offset="1" stop-color="#e0bb7c"/></linearGradient>
@@ -98,7 +98,7 @@
         ${guardaSol(312, 262, esc(262), '#e8553f', '#fff')}${guardaSol(52, 236, esc(236), '#2f6cf0', '#ffc93c')}${pedra(196, 330, esc(330), '#b49b7a')}`],
         [1, `${palmeira(334, 470, 1.05, true)}${palmeira(26, 410, .82)}${guardaSol(70, 466, .95, '#20b56a', '#fff')}
         <path d="M40 470 l 6 -8 l 6 8 z M206 452 q 6 -8 12 0 z" fill="#f2c6b4"/>`]] },
-    parque: { nome: 'Parque de diversões', icone: '🎡', meta: '🎪', trilha: ['#d98a6a', '#a85a3f', '#f3c2a8'], ouro: '#ffd34d', nevoa: '#ffe6cf',
+    parque: { nome: 'Parque de diversões', icone: '🎡', meta: '🎪', cor: '#7a3fc4', cor3: '#efe6fb', fundo: '#fff4ea', festa: ['🎈', '🍿', '🎟️', '✨', '🍭', '🎉'], trilha: ['#d98a6a', '#a85a3f', '#f3c2a8'], ouro: '#ffd34d', nevoa: '#ffe6cf',
       cena: () => [[0, `<defs><linearGradient id="g-ceu-q" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6fd6"/><stop offset=".55" stop-color="#f6a37a"/><stop offset="1" stop-color="#ffe0b8"/></linearGradient>
         <linearGradient id="g-grama" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ccf74"/><stop offset="1" stop-color="#4f9a46"/></linearGradient>
         <radialGradient id="g-sol-q" cx=".2" cy=".3" r=".4"><stop offset="0" stop-color="#fff1c9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
@@ -110,7 +110,7 @@
         ${arvore(338, 214, esc(214), '#3f8a46')}${arvore(18, 250, esc(250), '#4a9a4f')}${tenda(66, 222, esc(222) * .95)}`],
         [1, `${arvore(342, 452, 1.15, '#3b8442')}${tenda(300, 330, esc(330) * .95)}
         <g>${sombra(42, 470, 1, 18)}<line x1="42" y1="470" x2="42" y2="404" stroke="#ccc" stroke-width="2"/>${['#e8553f', '#ffc93c', '#2f6cf0'].map((c, i) => `<ellipse cx="${30 + i * 12}" cy="${392 - (i % 2) * 10}" rx="10" ry="13" fill="${c}"/><line x1="${30 + i * 12}" y1="${405 - (i % 2) * 10}" x2="42" y2="440" stroke="#bbb"/>`).join('')}</g>`]] },
-    floresta: { nome: 'Mata dos dinossauros', icone: '🦕', meta: '🌋', trilha: ['#a57a4f', '#6d4a2a', '#cfa676'], ouro: '#ffd34d', nevoa: '#e6f2dc',
+    floresta: { nome: 'Mata dos dinossauros', icone: '🦕', meta: '🌋', cor: '#2f7a3a', cor3: '#e3f0dc', fundo: '#f1f6ea', festa: ['🦕', '🍃', '🌿', '🥚', '🦖', '🌋'], trilha: ['#a57a4f', '#6d4a2a', '#cfa676'], ouro: '#ffd34d', nevoa: '#e6f2dc',
       cena: () => [[0, `<defs><linearGradient id="g-ceu-d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb9b0"/><stop offset="1" stop-color="#e8efd8"/></linearGradient>
         <linearGradient id="g-chao-d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fa65a"/><stop offset="1" stop-color="#3d6e33"/></linearGradient>
         <linearGradient id="g-lava" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf5c"/><stop offset="1" stop-color="#e8553f"/></linearGradient></defs>
@@ -124,7 +124,7 @@
         <path d="M${W} ${HOR + 20} C 300 ${HOR + 60}, 350 ${HOR + 120}, 310 ${HOR + 190} S 340 ${H - 40}, 300 ${H} L ${W} ${H} Z" fill="#4f9bb8" opacity=".85"/>
         ${pinheiro(20, 214, esc(214), '#2f5f37')}${pinheiro(48, 200, esc(200), '#386c3f')}${pescocudo(300, 232, esc(232) * .9, '#4a6a50')}${pedra(200, 318, esc(318), '#7a7f73')}`],
         [1, `${rex(64, 444, 1.05, '#3e5a40')}${samambaia(330, 470, 1.2)}${samambaia(14, 330, .8)}${pinheiro(348, 360, esc(360), '#2a5a33')}`]] },
-    espaco: { nome: 'Espaço', icone: '🚀', meta: '🌍', trilha: ['#4c5bd8', '#2b318f', '#9fb0ff'], ouro: '#ffe066', nevoa: '#3a2c7a', brilho: true,
+    espaco: { nome: 'Espaço', icone: '🚀', meta: '🌍', cor: '#7d8bff', cor3: '#252d5c', fundo: '#0f1433', escuro: true, festa: ['⭐', '🌟', '🪐', '☄️', '✨', '👽'], trilha: ['#4c5bd8', '#2b318f', '#9fb0ff'], ouro: '#ffe066', nevoa: '#3a2c7a', brilho: true,
       cena: () => [[0, `<defs><linearGradient id="g-esp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f2e"/><stop offset="1" stop-color="#3a2878"/></linearGradient>
         <radialGradient id="g-planeta" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ffd9a0"/><stop offset=".6" stop-color="#e08a4a"/><stop offset="1" stop-color="#6b2f22"/></radialGradient>
         <radialGradient id="g-terra" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#9fe0ff"/><stop offset=".6" stop-color="#2f6cf0"/><stop offset="1" stop-color="#132a6b"/></radialGradient>
@@ -177,18 +177,25 @@
     </svg></div>`;
   }
 
+  // cenário do tema para o fundo das telas da criança (sem trilha), com as mesmas camadas do mapa
+  function cenario(k) { k = tema(k); const t = TEMAS[k];
+    return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">
+      <defs>${DEFS_COMUNS}<linearGradient id="g-neb2-${k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${t.nevoa}" stop-opacity="0"/><stop offset=".45" stop-color="${t.nevoa}" stop-opacity="${t.brilho ? .25 : .45}"/><stop offset="1" stop-color="${t.nevoa}" stop-opacity="0"/></linearGradient></defs>
+      <g class="palco">${t.cena().map(c => `<g class="cam" data-d="${c[0]}">${c[1]}</g>`).join('')}
+      <rect x="-20" y="${HOR - 30}" width="${W + 40}" height="80" fill="url(#g-neb2-${k})"/></g></svg>` }
+
   // câmera: leve paralaxe ao inclinar o celular ou mover o dedo/mouse (desligada com "reduzir movimento")
   let ligado = false, alvo = [0, 0], atual = [0, 0], raf = 0;
   function animar() { atual = atual.map((v, i) => v + (alvo[i] - v) * .08);
-    document.querySelectorAll('.mapa .cam').forEach(g => { const d = +g.dataset.d; g.setAttribute('transform', `translate(${f1(atual[0] * d * 9)} ${f1(atual[1] * d * 6)})`) });
+    document.querySelectorAll('.mapa .cam, #cenario .cam').forEach(g => { const d = +g.dataset.d; g.setAttribute('transform', `translate(${f1(atual[0] * d * 9)} ${f1(atual[1] * d * 6)})`) });
     raf = Math.abs(alvo[0] - atual[0]) + Math.abs(alvo[1] - atual[1]) > .002 ? requestAnimationFrame(animar) : 0 }
   const mover = (x, y) => { alvo = [Math.max(-1, Math.min(1, x)), Math.max(-1, Math.min(1, y))]; if (!raf) raf = requestAnimationFrame(animar) };
   function ligarCamera() {
     if (ligado || matchMedia('(prefers-reduced-motion: reduce)').matches) return; ligado = true;
     addEventListener('deviceorientation', e => { if (e.gamma == null) return; mover(-e.gamma / 25, -(e.beta - 45) / 35) }, { passive: true });
-    addEventListener('pointermove', e => { const m = e.target.closest && e.target.closest('.mapa'); if (!m) return; const r = m.getBoundingClientRect(); mover(-((e.clientX - r.left) / r.width - .5) * 2, -((e.clientY - r.top) / r.height - .5) * 2) }, { passive: true });
+    addEventListener('pointermove', e => { const m = (e.target.closest && e.target.closest('.mapa')) || document.getElementById('cenario'); if (!m) return; const r = m.closest('#cenario') || m.id === 'cenario' ? { left: 0, top: 0, width: innerWidth, height: innerHeight } : m.getBoundingClientRect(); mover(-((e.clientX - r.left) / r.width - .5) * 2, -((e.clientY - r.top) / r.height - .5) * 2) }, { passive: true });
   }
   // mantido por compatibilidade: as posições agora são calculadas na hora de desenhar
   function posicionar() { ligarCamera() }
-  window.MAPA = { TEMAS, mapa, posicionar, tema };
+  window.MAPA = { TEMAS, mapa, cenario, posicionar, tema, ligarCamera };
 })();
