@@ -678,7 +678,7 @@
     if (!st.ok) return bloqHtml(st.bloqueio, e.crianca) + `<a class="btn" href="#/crianca">Voltar para o time</a>`;
     const fila = montarRodada(st, e.crianca.ano, 8);
     R = { sessao: st.sessao, fila, i: 0, pontos: 0, primeira: 0, seq: 0, res: [], tentou: false, erros: 0, fim: Date.now() + st.segundos_restantes * 1000, crianca: e.crianca,
-      mascote: e.olimpiada ? e.olimpiada.mascote : '🦉', meta: window.MAPA.TEMAS[window.MAPA.tema(e.olimpiada && e.olimpiada.tema)].meta };
+      mascote: e.olimpiada ? e.olimpiada.mascote : '🦉', tema: window.MAPA.tema(e.olimpiada && e.olimpiada.tema), meta: window.MAPA.TEMAS[window.MAPA.tema(e.olimpiada && e.olimpiada.tema)].meta };
     return questaoHtml();
   });
   function restanteMin() { return Math.max(0, Math.ceil((R.fim - Date.now()) / 60000)) }
@@ -690,6 +690,8 @@
       ${miniTrilha()}
       <button class="ico" data-acao="som" aria-label="${store.get('turma-som') === '0' ? 'Som desligado' : 'Som ligado'}">${store.get('turma-som') === '0' ? '🔇' : '🔊'}</button></section>
     <p class="muted peq centro" style="margin-top:-8px">Pergunta ${R.i + 1} de ${R.fila.length} · ⏱ ${restanteMin()} min</p>
+    ${(() => { const md = window.MISSOES.moldura(R.tema, tp ? tp.materia : 'mat', q.id, R.i, R.fila.length);
+      return `<section class="balao missao"><span class="m">${md.ic}</span><p><span class="selo azul" style="margin-bottom:4px">${esc(md.tipo)}</span><br><b>${esc(md.quem)}${md.quem.includes(',') && !md.quem.endsWith(',') ? ',' : ''}</b> ${esc(md.fala)}</p></section>` })()}
     <section class="card" id="cartao"><div class="entre"><span class="materia-tag" style="--cor:${m ? m.cor : 'var(--azul)'}">${m ? m.icone + ' ' + esc(m.nome) : ''}</span>${q.revisao ? '<span class="selo azul">🔁 revisão</span>' : ''}</div>
       <p class="q" id="enunciado">${esc(q.e)}</p>
       ${'speechSynthesis' in window ? `<button class="link peq" data-acao="ler" style="margin:-8px 0 14px">🔊 Ouvir a pergunta</button>` : ''}
