@@ -1,0 +1,748 @@
+{
+"topico": "por-4-pontuacao",
+"autor": "claude",
+"itens": [
+{
+"id": "por-4-pontuacao:c001",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🦁 No zoológico, Davi perguntou ao tratador qual animal era o mais pesado. Qual frase está pontuada certo?",
+"o": [
+"Qual é o animal mais pesado?",
+"Qual é o animal mais pesado.",
+"Qual é o animal mais pesado!",
+"Qual, é o animal mais pesado"
+],
+"x": "Pergunta termina com ponto de interrogação.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c002",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🎉 Ventura ficou muito animada com a festa surpresa. Qual frase mostra essa emoção?",
+"o": [
+"Que festa maravilhosa!",
+"Que festa maravilhosa.",
+"Que festa maravilhosa?",
+"Que, festa maravilhosa"
+],
+"x": "O ponto de exclamação mostra emoção forte.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c003",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "📖 Qual sinal usamos no fim de uma frase que só informa algo, como \"O ônibus chegou\"?",
+"o": [
+"Ponto final",
+"Ponto de interrogação",
+"Travessão",
+"Dois-pontos"
+],
+"x": "O ponto final encerra frases declarativas.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c004",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧺 \"Na feira compramos banana ___ maçã ___ uva e manga.\" Que sinais completam?",
+"o": [
+"Vírgula e vírgula",
+"Ponto e ponto",
+"Interrogação e exclamação",
+"Travessão e ponto"
+],
+"x": "A vírgula separa os itens de uma lista.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c005",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🗣️ Num diálogo escrito, o travessão (—) aparece:",
+"o": [
+"No começo da fala de um personagem",
+"No fim de toda pergunta",
+"Só em listas",
+"No meio de cada palavra"
+],
+"x": "O travessão indica quem está falando.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c006",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🐶 Qual trecho mostra a fala do personagem com travessão?",
+"o": [
+"— Vamos passear? — perguntou Tom.",
+"Vamos passear perguntou Tom.",
+"Tom vamos passear.",
+"Vamos, passear Tom"
+],
+"x": "O travessão abre e separa a fala.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c007",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "📢 \"O diretor avisou ___ amanhã não haverá aula.\" Que sinal pode completar antes do aviso?",
+"o": [
+"Dois-pontos",
+"Ponto de interrogação",
+"Reticências",
+"Exclamação"
+],
+"x": "Os dois-pontos anunciam o que vem depois.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c008",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🎒 \"Na mochila levei ___ estojo, caderno e lanche.\" Que sinal anuncia a lista?",
+"o": [
+"Dois-pontos",
+"Ponto final",
+"Interrogação",
+"Travessão"
+],
+"x": "Os dois-pontos introduzem enumerações.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c009",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧒 \"Pedro ___ venha cá!\" Que sinal separa o nome de quem é chamado?",
+"o": [
+"Vírgula",
+"Ponto final",
+"Dois-pontos",
+"Travessão"
+],
+"x": "O vocativo é separado por vírgula.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c010",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🙋 Na frase \"Ana, traga o livro\", a vírgula separa:",
+"o": [
+"O nome da pessoa chamada",
+"Dois verbos",
+"Duas listas",
+"Uma pergunta"
+],
+"x": "Ana é o vocativo, a pessoa a quem se fala.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c011",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧭 \"Você já foi ao museu ___\" Que sinal termina a frase?",
+"o": [
+"Ponto de interrogação",
+"Ponto final",
+"Vírgula",
+"Dois-pontos"
+],
+"x": "É uma pergunta.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c012",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "😮 \"Uau ___ que gol bonito!\" Que sinal costuma vir depois de \"Uau\"?",
+"o": [
+"Ponto de exclamação ou vírgula",
+"Ponto de interrogação",
+"Dois-pontos",
+"Travessão"
+],
+"x": "Interjeições expressam emoção.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c013",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧩 Mudando só o sinal final, a frase \"Você vai à festa\" pode virar:",
+"o": [
+"Uma pergunta, com ponto de interrogação",
+"Uma lista",
+"Uma fala com travessão",
+"Um título"
+],
+"x": "A pontuação muda o sentido da frase.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c014",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🐱 \"O gato dormiu no sofá ___\" Qual sinal termina essa frase informativa?",
+"o": [
+"Ponto final",
+"Interrogação",
+"Dois-pontos",
+"Travessão"
+],
+"x": "Ela só informa um fato.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c015",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🌧️ \"Será que vai chover hoje ___\" Qual sinal termina a frase?",
+"o": [
+"Ponto de interrogação",
+"Ponto final",
+"Exclamação",
+"Dois-pontos"
+],
+"x": "Será que indica dúvida, uma pergunta.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c016",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🍰 \"Que bolo delicioso ___\" Qual sinal completa a frase?",
+"o": [
+"Ponto de exclamação",
+"Ponto de interrogação",
+"Dois-pontos",
+"Vírgula"
+],
+"x": "A frase expressa admiração.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c017",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "📝 No diálogo, depois da fala vem: \"— Estou com fome ___ disse Leo.\" Que sinal separa a fala do narrador?",
+"o": [
+"Travessão",
+"Dois-pontos",
+"Ponto de interrogação",
+"Aspas simples"
+],
+"x": "Um segundo travessão separa a fala da parte do narrador.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c018",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧑‍🏫 \"A professora perguntou ___ — Quem terminou a tarefa?\" Que sinal vem antes da fala?",
+"o": [
+"Dois-pontos",
+"Vírgula",
+"Ponto final",
+"Exclamação"
+],
+"x": "Os dois-pontos anunciam a fala do personagem.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c019",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🚦 Qual frase está pontuada corretamente?",
+"o": [
+"Cuidado, o sinal está vermelho!",
+"Cuidado o sinal, está vermelho",
+"Cuidado? o sinal está vermelho",
+"Cuidado: o sinal, está, vermelho"
+],
+"x": "A vírgula separa o aviso, e a exclamação mostra alerta.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c020",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🛍️ Qual frase usa as vírgulas do jeito certo numa lista?",
+"o": [
+"Comprei lápis, borracha, régua e cola.",
+"Comprei, lápis borracha régua, e cola.",
+"Comprei lápis borracha, régua, e, cola.",
+"Comprei lápis, borracha régua e, cola."
+],
+"x": "Vírgula entre os itens, e o último ligado por E.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c021",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧪 Antes do E que liga o último item de uma lista simples, normalmente:",
+"o": [
+"Não se usa vírgula",
+"Sempre se usa vírgula",
+"Usa-se dois-pontos",
+"Usa-se ponto final"
+],
+"x": "Ex.: arroz, feijão e salada.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c022",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "💬 Em \"— Você vem? — perguntou Lia.\", quantas vezes aparece o travessão?",
+"o": [
+"2",
+"1",
+"3",
+"0"
+],
+"x": "Um abre a fala e outro separa o narrador.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c023",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧭 Ventura escreveu: \"Onde está meu boné.\" O que precisa mudar?",
+"o": [
+"Trocar o ponto final por ponto de interrogação",
+"Tirar o acento",
+"Colocar vírgula depois de onde",
+"Nada"
+],
+"x": "Onde indica pergunta.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c024",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "✍️ Ventura escreveu: \"Que susto?\" depois de um barulho forte. Qual sinal mostra melhor o susto?",
+"o": [
+"Ponto de exclamação",
+"Ponto final",
+"Vírgula",
+"Dois-pontos"
+],
+"x": "O susto é uma emoção, indicada pela exclamação.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c025",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🎭 No gibi, a fala dos personagens aparece dentro de:",
+"o": [
+"Balões",
+"Travessões sempre",
+"Parênteses",
+"Notas de rodapé"
+],
+"x": "Nos quadrinhos, os balões substituem o travessão.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c026",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🎈 Num balão de quadrinho com contorno tremido ou em zigue-zague, o personagem provavelmente está:",
+"o": [
+"Gritando ou com medo",
+"Sussurrando calmamente",
+"Pensando",
+"Dormindo"
+],
+"x": "O formato do balão também comunica.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c027",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "💭 No gibi, um balão em forma de nuvem, com bolinhas, mostra que o personagem está:",
+"o": [
+"Pensando",
+"Gritando",
+"Cantando",
+"Correndo"
+],
+"x": "É o balão de pensamento.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c028",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧩 \"Ontem, à tarde, fomos ao parque.\" As vírgulas aqui separam:",
+"o": [
+"A indicação de tempo",
+"Uma lista de frutas",
+"Uma pergunta",
+"Uma fala"
+],
+"x": "Expressões de tempo no começo da frase podem vir entre vírgulas.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c029",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🔤 Qual sinal NÃO aparece no fim de frases?",
+"o": [
+"Vírgula",
+"Ponto final",
+"Interrogação",
+"Exclamação"
+],
+"x": "A vírgula indica pausa dentro da frase.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c030",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "📰 Num aviso: \"Atenção ___ a biblioteca fecha às 17 horas.\" Que sinal fica melhor depois de Atenção?",
+"o": [
+"Dois-pontos",
+"Interrogação",
+"Travessão",
+"Reticências"
+],
+"x": "Os dois-pontos anunciam o aviso.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c031",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🐦 \"Bem-te-vi, sabiá e canário cantam cedo.\" Quantas vírgulas há nessa frase?",
+"o": [
+"1",
+"2",
+"3",
+"0"
+],
+"x": "Há uma vírgula entre bem-te-vi e sabiá; o hífen não conta.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c032",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧒 \"Lia, venha jantar!\" Qual sinal mostra que é um chamado animado ou urgente?",
+"o": [
+"Ponto de exclamação",
+"Vírgula",
+"Ponto de interrogação",
+"Dois-pontos"
+],
+"x": "A exclamação dá força ao chamado.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c033",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🍕 \"Mãe, o que tem para o jantar?\" Que tipo de frase é essa?",
+"o": [
+"Interrogativa",
+"Exclamativa",
+"Declarativa",
+"Imperativa sem pergunta"
+],
+"x": "Ela faz uma pergunta.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c034",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "😀 \"Que dia feliz!\" Que tipo de frase é essa?",
+"o": [
+"Exclamativa",
+"Interrogativa",
+"Declarativa",
+"Sem sentido"
+],
+"x": "Ela expressa emoção.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c035",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🌳 \"As árvores dão sombra.\" Que tipo de frase é essa?",
+"o": [
+"Declarativa",
+"Interrogativa",
+"Exclamativa",
+"Fala de personagem"
+],
+"x": "Ela informa algo, com ponto final.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c036",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "📞 Qual trecho está pontuado como um diálogo?",
+"o": [
+"— Alô? — Oi, sou eu!",
+"Alô oi sou eu",
+"Alô. Oi. Sou. Eu.",
+"Alô, oi: sou? eu"
+],
+"x": "Cada fala começa com travessão.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c037",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧭 Ventura quer escrever a fala do pirata no livro. Qual sinal ela usa para abrir a fala?",
+"o": [
+"Travessão",
+"Vírgula",
+"Ponto final",
+"Dois-pontos sozinhos"
+],
+"x": "No discurso direto, o travessão abre a fala.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c038",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🐌 \"A tartaruga, que era lenta, ganhou a corrida.\" O trecho entre vírgulas:",
+"o": [
+"Explica algo sobre a tartaruga",
+"É uma pergunta",
+"É uma lista",
+"É uma fala"
+],
+"x": "Ele acrescenta uma informação.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c039",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🪄 Compare \"Não, quero sorvete.\" com \"Não quero sorvete.\" Na primeira frase, a pessoa:",
+"o": [
+"Quer sorvete",
+"Não quer sorvete",
+"Está brava",
+"Não respondeu"
+],
+"x": "Com a vírgula, o não responde a outra pergunta e a pessoa quer sorvete.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c040",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧁 Em \"Comprei bolo, suco e pipoca.\", o que a vírgula separa?",
+"o": [
+"Itens de uma lista",
+"Duas falas",
+"Duas perguntas",
+"Um nome chamado"
+],
+"x": "Bolo, suco e pipoca são os itens.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c041",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "📬 Num bilhete: \"Querida vovó ___ sinto saudades.\" Que sinal costuma vir depois da saudação?",
+"o": [
+"Vírgula",
+"Interrogação",
+"Ponto de exclamação obrigatório",
+"Travessão"
+],
+"x": "Na saudação de cartas e bilhetes usa-se vírgula ou dois-pontos.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c042",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🔔 \"Ding-dong ___ quem será?\" Que sinal termina a frase?",
+"o": [
+"Ponto de interrogação",
+"Ponto final",
+"Vírgula",
+"Dois-pontos"
+],
+"x": "Quem será é uma pergunta.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c043",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🎤 \"Gente, prestem atenção!\" Por que há vírgula depois de \"Gente\"?",
+"o": [
+"Separa a quem se está falando",
+"Separa itens de lista",
+"Indica pergunta",
+"É obrigatório sempre"
+],
+"x": "Gente é o vocativo.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c044",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧭 Na frase \"Lucas disse: — Vou ajudar!\", os dois-pontos e o travessão indicam:",
+"o": [
+"Que vem a fala de Lucas",
+"Uma lista de nomes",
+"Uma pergunta",
+"O fim do texto"
+],
+"x": "São marcas do discurso direto.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c045",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🌙 \"Era noite. Tudo estava quieto.\" Quantas frases há nesse trecho?",
+"o": [
+"2",
+"1",
+"3",
+"4"
+],
+"x": "Cada ponto final fecha uma frase.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c046",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧮 Quantos pontos de interrogação há em \"Quem? Onde? Quando?\"?",
+"o": [
+"3",
+"1",
+"2",
+"0"
+],
+"x": "Cada pergunta tem o seu.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c047",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🐾 Qual frase tem vírgula separando o vocativo?",
+"o": [
+"Bia, cuidado com o degrau!",
+"Bia cuidado, com o degrau!",
+"Bia cuidado com, o degrau!",
+"Bia cuidado com o, degrau!"
+],
+"x": "Bia é a pessoa chamada.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c048",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧑‍🍳 Na receita: \"Ingredientes ___ farinha, ovos e leite.\" Que sinal fica melhor depois de Ingredientes?",
+"o": [
+"Dois-pontos",
+"Interrogação",
+"Exclamação",
+"Travessão"
+],
+"x": "Os dois-pontos introduzem a lista de ingredientes.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c049",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "📖 Em um livro, Ventura leu: \"— Socorro! — gritou o menino.\" O verbo gritou e a exclamação mostram que ele falou:",
+"o": [
+"Alto e com urgência",
+"Baixinho",
+"Calmamente",
+"Cantando"
+],
+"x": "Pontuação e verbo combinam para mostrar como foi a fala.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c050",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧭 Qual destas frases está SEM erro de pontuação?",
+"o": [
+"Você gosta de música?",
+"Você gosta de música.",
+"Você, gosta de música?",
+"Você gosta, de música!"
+],
+"x": "Pergunta termina com interrogação e sem vírgulas sobrando.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c051",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "✏️ \"Fui à praia ___ mas estava chovendo.\" Que sinal costuma vir antes do mas?",
+"o": [
+"Vírgula",
+"Ponto de interrogação",
+"Dois-pontos",
+"Travessão"
+],
+"x": "Antes de mas, que indica oposição, usa-se vírgula.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c052",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🧸 \"Meus brinquedos favoritos são ___ a bola, o carrinho e o urso.\" Que sinal anuncia a lista?",
+"o": [
+"Dois-pontos",
+"Vírgula",
+"Interrogação",
+"Exclamação"
+],
+"x": "Os dois-pontos anunciam a enumeração.",
+"s": false
+},
+{
+"id": "por-4-pontuacao:c053",
+"topico": "por-4-pontuacao",
+"hab": "EF04LP05",
+"e": "🏁 \"Preparar, apontar, já!\" Quantas vírgulas há nessa frase?",
+"o": [
+"2",
+"1",
+"3",
+"0"
+],
+"x": "Há uma vírgula depois de preparar e outra depois de apontar.",
+"s": false
+}
+]
+}

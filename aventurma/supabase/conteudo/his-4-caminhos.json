@@ -1,0 +1,2036 @@
+{
+"topico": "his-4-caminhos",
+"autor": "claude",
+"itens": [
+{
+"id": "his-4-caminhos:c001",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏙️ Comparando a sua cidade hoje com fotos de 100 anos atrás, o que costuma ter mudado?",
+"o": [
+"Mais ruas asfaltadas, prédios e carros",
+"Nada mudou",
+"As montanhas sumiram",
+"O Sol ficou maior"
+],
+"x": "As cidades se transformam com a ação das pessoas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c002",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🐴 Há cerca de 150 anos, nas ruas das cidades brasileiras, era comum ver:",
+"o": [
+"Carroças e bondes puxados por animais",
+"Metrô e aviões",
+"Patinetes elétricos",
+"Carros elétricos"
+],
+"x": "O transporte urbano mudou muito.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c003",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🚋 Os bondes elétricos que circularam em muitas cidades brasileiras andavam sobre:",
+"o": [
+"Trilhos nas ruas",
+"Rios",
+"Cabos no céu sempre",
+"Areia"
+],
+"x": "Santa Teresa, no Rio, ainda tem bondinho.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c004",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "💡 Antes da luz elétrica, as ruas das cidades eram iluminadas por:",
+"o": [
+"Lampiões a óleo ou a gás",
+"Lâmpadas de LED",
+"Telões",
+"Faróis de carro"
+],
+"x": "O acendedor de lampiões passava todo fim de tarde.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c005",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🚰 Antes da água encanada, muitas famílias buscavam água em:",
+"o": [
+"Chafarizes, fontes e poços",
+"Torneiras de casa",
+"Garrafas de mercado",
+"Caminhões-pipa modernos"
+],
+"x": "Os chafarizes eram pontos de encontro.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c006",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏪 Antes dos supermercados, as compras eram feitas em:",
+"o": [
+"Armazéns, quitandas e feiras",
+"Shoppings",
+"Lojas online",
+"Aplicativos de entrega"
+],
+"x": "O armazém vendia de tudo, a granel.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c007",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🧊 Antes da geladeira elétrica, algumas cidades tinham um entregador que levava:",
+"o": [
+"Barras de gelo para as casas",
+"Celulares",
+"Pizza por aplicativo",
+"Jornais digitais"
+],
+"x": "O gelo conservava os alimentos por algumas horas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c008",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏘️ Quando uma fábrica se instala numa cidade, o modo de vida dos moradores:",
+"o": [
+"Muda, com novos empregos e mais gente chegando",
+"Fica igual para sempre",
+"Volta ao nomadismo",
+"Desaparece"
+],
+"x": "A indústria transforma a cidade.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c009",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🌳 Um rio que passava pelo centro e hoje está embaixo de uma avenida mostra que a cidade:",
+"o": [
+"Transformou a natureza para crescer",
+"Nunca mudou",
+"Criou um rio novo",
+"Parou de crescer"
+],
+"x": "Muitos rios urbanos foram canalizados.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c010",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏚️ O casarão antigo do centro virou um museu. Isso é um exemplo de:",
+"o": [
+"Novo uso para um prédio antigo",
+"Destruição do patrimônio",
+"Construção nova",
+"Mudança de cidade"
+],
+"x": "Prédios antigos podem ganhar novas funções.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c011",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "📍 Para começar a estudar a história da cidade, um bom ponto de partida é:",
+"o": [
+"Observar como ela é hoje e perguntar o que mudou",
+"Decorar nomes de reis",
+"Estudar outro país",
+"Ignorar o presente"
+],
+"x": "O presente ajuda a fazer perguntas sobre o passado.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c012",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🪧 Os nomes das ruas e praças da cidade podem contar:",
+"o": [
+"Fatos e pessoas da história local",
+"Nada",
+"Só números aleatórios",
+"O clima de amanhã"
+],
+"x": "Muitos nomes homenageiam acontecimentos.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c013",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "⛪ Muitas cidades brasileiras começaram como pequenos povoados ao redor de uma:",
+"o": [
+"Igreja ou capela",
+"Estação de metrô",
+"Fábrica de carros",
+"Antena de celular"
+],
+"x": "A praça da igreja era o centro da vila.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c014",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏰 Salvador foi fundada em 1549 para ser a:",
+"o": [
+"Primeira capital do Brasil",
+"Capital da Argentina",
+"Cidade dos imigrantes japoneses",
+"Capital do Paraná"
+],
+"x": "Salvador foi capital até 1763.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c015",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🌴 Antes de a cidade crescer, onde hoje há bairros costumava haver:",
+"o": [
+"Matas, sítios e chácaras",
+"Prédios de vidro",
+"Shoppings",
+"Viadutos"
+],
+"x": "As cidades avançaram sobre áreas rurais.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c016",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🚗 O aumento de carros nas cidades trouxe conforto, mas também:",
+"o": [
+"Trânsito, barulho e poluição",
+"Ruas mais vazias",
+"Ar mais limpo",
+"Menos acidentes"
+],
+"x": "Toda mudança traz efeitos bons e ruins.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c017",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🛝 Hoje, com mais prédios e trânsito, muitas crianças brincam menos:",
+"o": [
+"Na rua",
+"Em casa",
+"Na escola",
+"No celular"
+],
+"x": "Antigamente as ruas eram espaço de brincadeira.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c018",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🧑‍🤝‍🧑 Por que as cidades cresceram tanto no Brasil no século 20?",
+"o": [
+"Muitas pessoas saíram do campo em busca de trabalho",
+"Ninguém se mudou",
+"As pessoas foram para o mar",
+"O campo ficou cheio"
+],
+"x": "O êxodo rural fez as cidades crescerem.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c019",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏗️ O crescimento rápido das cidades, sem planejamento, fez muitas famílias morarem em:",
+"o": [
+"Áreas sem infraestrutura, longe do centro",
+"Castelos",
+"Ilhas desertas",
+"Navios"
+],
+"x": "Faltaram moradia e serviços para todos.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c020",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🗺️ Brasília, Goiânia e Belo Horizonte têm em comum o fato de serem cidades:",
+"o": [
+"Planejadas",
+"Que cresceram sem plano",
+"Coloniais do século 16",
+"Indígenas antigas"
+],
+"x": "Foram desenhadas antes de construídas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c021",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "📚 Uma biblioteca pública, um teatro e um cinema mostram que a cidade oferece:",
+"o": [
+"Cultura e lazer",
+"Apenas fábricas",
+"Só trânsito",
+"Nada"
+],
+"x": "As cidades concentram serviços culturais.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c022",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🕰️ O relógio grande na torre da estação de trem ajudava os moradores a:",
+"o": [
+"Saber a hora antes de terem relógio próprio",
+"Ver o clima",
+"Saber o placar do jogo",
+"Ligar para alguém"
+],
+"x": "Os horários do trem organizavam a cidade.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c023",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🧑‍🏭 Com o crescimento das cidades, surgiram novas profissões como:",
+"o": [
+"Motorneiro de bonde e operário de fábrica",
+"Caçador de mamutes",
+"Coletor nômade",
+"Pastor do deserto"
+],
+"x": "O trabalho urbano criou novas ocupações.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c024",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🔍 A turma de Ventura entrevistou moradores antigos do bairro. Eles contaram que ali havia um campo de futebol de terra. Isso mostra:",
+"o": [
+"Que o bairro se transformou",
+"Que eles inventaram tudo",
+"Que nada mudou",
+"Que não existiu futebol"
+],
+"x": "As memórias revelam mudanças.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c025",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚶 Antes de existirem estradas e veículos, as pessoas se deslocavam principalmente:",
+"o": [
+"A pé",
+"De avião",
+"De metrô",
+"De carro"
+],
+"x": "Os caminhos eram trilhas abertas na mata.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c026",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🌿 O Peabiru era um grande caminho indígena que ligava:",
+"o": [
+"O litoral do Atlântico ao interior da América do Sul",
+"O Brasil à Europa",
+"Duas cidades do Japão",
+"A Lua à Terra"
+],
+"x": "Os portugueses e espanhóis usaram trechos dele.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c027",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🛶 Os povos indígenas usavam canoas para se deslocar pelos:",
+"o": [
+"Rios",
+"Desertos",
+"Céus",
+"Trilhos de trem"
+],
+"x": "Os rios eram as estradas naturais.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c028",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🐂 O carro de boi, com rodas de madeira, era usado para transportar:",
+"o": [
+"Cargas pesadas no campo",
+"Passageiros de avião",
+"Mensagens digitais",
+"Navios"
+],
+"x": "Era comum nas fazendas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c029",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🐎 Os tropeiros viajavam pelo interior com tropas de:",
+"o": [
+"Mulas e cavalos",
+"Camelos",
+"Elefantes",
+"Bicicletas"
+],
+"x": "Eles levavam e traziam mercadorias entre regiões.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c030",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🍖 Durante as longas viagens, os tropeiros preparavam pratos que duravam muito tempo, como o:",
+"o": [
+"Feijão tropeiro e a carne-seca",
+"Sorvete",
+"Salada de folhas frescas",
+"Iogurte"
+],
+"x": "Alimentos secos e salgados resistiam à viagem.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c031",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🏘️ Muitas cidades do Sul e do Sudeste surgiram em pontos de parada dos:",
+"o": [
+"Tropeiros",
+"Astronautas",
+"Pilotos de avião",
+"Surfistas"
+],
+"x": "Os pousos viravam vilas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c032",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚂 Com a chegada do trem, uma viagem que levava dias de mula passou a durar:",
+"o": [
+"Horas",
+"Meses",
+"Anos",
+"Semanas a mais"
+],
+"x": "A ferrovia encurtou distâncias.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c033",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚌 Hoje, nas cidades, muita gente vai ao trabalho de:",
+"o": [
+"Ônibus, metrô, carro, moto ou bicicleta",
+"Carro de boi",
+"Liteira carregada",
+"Canoa"
+],
+"x": "Os meios de transporte mudaram muito.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c034",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🪑 Nas cidades coloniais, pessoas ricas eram carregadas numa cadeira coberta chamada:",
+"o": [
+"Liteira",
+"Bicicleta",
+"Bonde",
+"Trem"
+],
+"x": "As liteiras eram carregadas por trabalhadores escravizados.",
+"s": true
+},
+{
+"id": "his-4-caminhos:c035",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🧳 Com a chegada do avião, uma viagem do Brasil para a Europa passou de semanas para:",
+"o": [
+"Algumas horas",
+"Alguns meses",
+"Um ano",
+"Dez dias a mais"
+],
+"x": "O avião revolucionou as viagens longas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c036",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚗 Quando as rodovias se espalharam pelo Brasil, muitas ferrovias:",
+"o": [
+"Foram desativadas",
+"Ficaram mais cheias",
+"Viraram rios",
+"Foram para o mar"
+],
+"x": "O Brasil passou a usar mais caminhões e carros.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c037",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🏚️ Cidades que ficaram longe das novas estradas e ferrovias muitas vezes:",
+"o": [
+"Perderam movimento e moradores",
+"Cresceram muito",
+"Viraram capitais",
+"Ganharam aeroportos"
+],
+"x": "Ficar fora das rotas pode isolar uma cidade.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c038",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🛵 Os entregadores de aplicativo são um exemplo de como:",
+"o": [
+"O transporte de mercadorias se adaptou à tecnologia",
+"Os tropeiros voltaram",
+"O carro de boi voltou",
+"Nada mudou"
+],
+"x": "Novas formas de trabalho surgem com novas tecnologias.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c039",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "♿ Calçadas sem rampas e ônibus sem elevador deixam de fora pessoas que:",
+"o": [
+"Usam cadeira de rodas",
+"Andam de bicicleta",
+"Dirigem carros",
+"Voam"
+],
+"x": "Quando o transporte não é para todos, alguns ficam marginalizados.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c040",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🏞️ Comunidades que moram longe e não têm transporte público ficam com dificuldade de:",
+"o": [
+"Chegar à escola, ao trabalho e ao posto de saúde",
+"Ver o céu",
+"Respirar",
+"Dormir"
+],
+"x": "A falta de transporte isola as pessoas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c041",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚲 Hoje, muitas cidades criam ciclovias para:",
+"o": [
+"Incentivar um transporte limpo e saudável",
+"Atrapalhar o trânsito",
+"Proibir bicicletas",
+"Aumentar a poluição"
+],
+"x": "A bicicleta é uma alternativa sustentável.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c042",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚤 Na Amazônia, muitas pessoas ainda viajam dias de barco porque:",
+"o": [
+"Os rios são os principais caminhos da região",
+"Não gostam de avião",
+"É proibido ter estrada",
+"É mais rápido que avião"
+],
+"x": "A floresta e os rios dificultam a construção de estradas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c043",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🧑‍🦯 Avisos sonoros nos ônibus e metrôs ajudam pessoas:",
+"o": [
+"Com deficiência visual",
+"Que enxergam bem",
+"Que dirigem",
+"Que estão em casa"
+],
+"x": "A acessibilidade inclui todos no transporte.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c044",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "⚓ No período colonial, a viagem de navio de Portugal ao Brasil levava cerca de:",
+"o": [
+"Dois meses",
+"Duas horas",
+"Um dia",
+"Dez anos"
+],
+"x": "As caravelas dependiam dos ventos.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c045",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🧭 Qual destes meios de transporte é o mais recente?",
+"o": [
+"Avião",
+"Carro de boi",
+"Canoa",
+"Caravela"
+],
+"x": "O avião surgiu no início do século 20.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c046",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🗓️ Qual destes é o mais antigo?",
+"o": [
+"Canoa",
+"Trem",
+"Bicicleta",
+"Ônibus"
+],
+"x": "Canoas são usadas há milhares de anos.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c047",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🛳️ No século 19, os navios a vapor tinham uma vantagem sobre os navios a vela:",
+"o": [
+"Não dependiam do vento",
+"Eram movidos a remo",
+"Voavam",
+"Eram de papel"
+],
+"x": "O vapor deixou as viagens mais regulares.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c048",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🌉 A construção de uma ponte sobre um rio largo mudou a vida da cidade porque:",
+"o": [
+"Facilitou a passagem de pessoas e mercadorias",
+"Impediu a travessia",
+"Secou o rio",
+"Fechou a cidade"
+],
+"x": "Antes era preciso atravessar de balsa.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c049",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "⛴️ Uma balsa é usada para:",
+"o": [
+"Atravessar rios ou baías levando carros e pessoas",
+"Voar",
+"Andar em trilhos",
+"Escavar túneis"
+],
+"x": "É comum onde não há ponte.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c050",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚇 O primeiro metrô do Brasil começou a funcionar em 1974, na cidade de:",
+"o": [
+"São Paulo",
+"Manaus",
+"Florianópolis",
+"Natal"
+],
+"x": "Depois veio o metrô do Rio, em 1979.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c051",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚉 Os trens de subúrbio ajudaram trabalhadores a:",
+"o": [
+"Morar mais longe e chegar ao centro para trabalhar",
+"Viajar para outro país",
+"Não sair de casa",
+"Viajar de graça para a praia"
+],
+"x": "Os bairros cresceram ao longo dos trilhos.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c052",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🧑‍🌾 Antes das estradas, o agricultor do interior levava sua produção à cidade:",
+"o": [
+"No lombo de animais ou em carroças",
+"De caminhão refrigerado",
+"De avião",
+"De metrô"
+],
+"x": "O transporte era lento e difícil.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c053",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🛤️ Caminhos terrestres são feitos:",
+"o": [
+"Por terra, como trilhas, estradas e ferrovias",
+"Pelos rios",
+"Pelo mar",
+"Pelo ar"
+],
+"x": "Eles ligam lugares por solo firme.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c054",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🌊 Caminhos marítimos são feitos:",
+"o": [
+"Pelo mar",
+"Pelos rios",
+"Por estradas",
+"Por trilhos"
+],
+"x": "Navios cruzam oceanos levando mercadorias.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c055",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🏞️ O rio São Francisco foi um caminho importante para levar gado e pessoas pelo interior. Ele é chamado de:",
+"o": [
+"Rio da integração nacional",
+"Rio da neve",
+"Rio do petróleo",
+"Rio dos vulcões"
+],
+"x": "O Velho Chico liga o Sudeste ao Nordeste.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c056",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🧭 Os bandeirantes paulistas usavam os rios Tietê e Paraná para:",
+"o": [
+"Entrar no interior do Brasil",
+"Ir para a Europa",
+"Chegar ao Japão",
+"Voltar a Portugal"
+],
+"x": "Essas expedições fluviais se chamavam monções.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c057",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "⛵ No século 15, os portugueses buscavam um caminho marítimo para as Índias porque queriam:",
+"o": [
+"Comprar especiarias, como pimenta e canela",
+"Fugir do frio",
+"Plantar café",
+"Fundar o Brasil de propósito"
+],
+"x": "As especiarias valiam muito na Europa.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c058",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🌶️ Por que as especiarias eram tão valiosas na Europa?",
+"o": [
+"Davam sabor e ajudavam a conservar alimentos",
+"Eram de ouro",
+"Serviam de combustível",
+"Eram brinquedos"
+],
+"x": "Elas vinham de muito longe.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c059",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🗺️ Vasco da Gama chegou às Índias por mar em 1498, contornando o:",
+"o": [
+"Sul da África",
+"Polo Norte",
+"Brasil",
+"Japão"
+],
+"x": "Ele abriu uma rota marítima para o Oriente.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c060",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🚢 Em 1500, a esquadra de Pedro Álvares Cabral, que ia para as Índias, chegou ao:",
+"o": [
+"Brasil",
+"Japão",
+"Canadá",
+"Egito"
+],
+"x": "Os portugueses desembarcaram no litoral da atual Bahia.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c061",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🐫 Antes das grandes navegações, as especiarias chegavam à Europa principalmente por:",
+"o": [
+"Rotas terrestres com caravanas",
+"Avião",
+"Trem",
+"Internet"
+],
+"x": "A Rota da Seda e outras rotas cruzavam a Ásia.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c062",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🛍️ Os portos coloniais, como Salvador e Recife, eram importantes porque:",
+"o": [
+"Por eles saíam açúcar e entravam mercadorias",
+"Não tinham navios",
+"Ficavam no deserto",
+"Eram só para pescar"
+],
+"x": "O comércio colonial dependia do mar.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c063",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "⛏️ No século 18, o ouro de Minas Gerais era levado até o porto do:",
+"o": [
+"Rio de Janeiro",
+"Manaus",
+"Belém",
+"Porto Alegre"
+],
+"x": "O Caminho Novo ligava as minas ao Rio.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c064",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🛣️ A Estrada Real ligava as minas de ouro de Minas Gerais aos portos do:",
+"o": [
+"Rio de Janeiro e de Paraty",
+"Amazonas",
+"Rio Grande do Sul",
+"Ceará"
+],
+"x": "Hoje ela é uma rota turística.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c065",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🏔️ A Estrada da Graciosa, no Paraná, liga Curitiba ao litoral descendo a:",
+"o": [
+"Serra do Mar",
+"Serra da Capivara",
+"Chapada Diamantina",
+"Serra do Roncador"
+],
+"x": "Ela é uma das estradas mais antigas do estado.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c066",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🚂 A ferrovia Madeira-Mamoré, em Rondônia, foi construída para escoar:",
+"o": [
+"Borracha da Amazônia",
+"Café do Paraná",
+"Ouro de Minas",
+"Soja do Sul"
+],
+"x": "Ela ligava Porto Velho a Guajará-Mirim, contornando trechos de cachoeiras do rio.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c067",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🏙️ Cidades que ficam em encontros de caminhos, como entroncamentos de estradas, costumam:",
+"o": [
+"Crescer com o comércio",
+"Ficar isoladas",
+"Diminuir",
+"Sumir"
+],
+"x": "Onde se cruzam caminhos, há troca de mercadorias.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c068",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🌊 Manaus fica no encontro dos rios Negro e Solimões. Isso fez dela um importante:",
+"o": [
+"Porto da Amazônia",
+"Polo de esqui",
+"Deserto",
+"Vulcão"
+],
+"x": "Os rios ligam Manaus a muitas cidades.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c069",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🛳️ Hoje, o maior porto do Brasil em movimentação de contêineres fica em:",
+"o": [
+"Santos",
+"Manaus",
+"Brasília",
+"Belo Horizonte"
+],
+"x": "Por Santos passa grande parte do comércio exterior.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c070",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "📦 Um contêiner é:",
+"o": [
+"Uma caixa grande de metal para transportar mercadorias",
+"Um tipo de barco a remo",
+"Um trem de passageiros",
+"Uma estrada"
+],
+"x": "Os contêineres facilitam carregar navios e caminhões.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c071",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🧂 Na Antiguidade, o sal era tão valioso que era usado até como:",
+"o": [
+"Pagamento",
+"Combustível",
+"Tinta",
+"Brinquedo"
+],
+"x": "A palavra salário pode ter relação com o sal.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c072",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🪙 As feiras medievais aconteciam em cruzamentos de caminhos porque:",
+"o": [
+"Era fácil para os comerciantes chegarem",
+"Era proibido em outros lugares",
+"Ninguém passava por lá",
+"O rei mandava"
+],
+"x": "O comércio acompanha as rotas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c073",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "⚓ O Canal do Panamá encurtou a viagem de navios entre os oceanos:",
+"o": [
+"Atlântico e Pacífico",
+"Índico e Ártico",
+"Atlântico e Índico",
+"Pacífico e Ártico"
+],
+"x": "Antes, os navios contornavam a América do Sul.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c074",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🐪 Na Rota da Seda, além de tecidos, circulavam também:",
+"o": [
+"Ideias, línguas e conhecimentos",
+"Só areia",
+"Apenas camelos vazios",
+"Celulares"
+],
+"x": "O comércio aproximava culturas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c075",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🛶 Os povos indígenas do Brasil já tinham rotas de troca entre aldeias distantes usando:",
+"o": [
+"Rios e trilhas",
+"Rodovias asfaltadas",
+"Aviões",
+"Ferrovias"
+],
+"x": "O comércio indígena existia antes de 1500.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c076",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🚚 Hoje, a maior parte das mercadorias dentro do Brasil viaja por:",
+"o": [
+"Rodovias",
+"Rios apenas",
+"Ar",
+"Trilhas a pé"
+],
+"x": "O transporte rodoviário é o mais usado.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c077",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🌾 Para a soja do Mato Grosso chegar à China, ela usa caminhos:",
+"o": [
+"Terrestres, fluviais e marítimos",
+"Só aéreos",
+"Só a pé",
+"Nenhum"
+],
+"x": "Caminhões, barcaças e navios levam a soja.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c078",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🧭 Por que um porto precisa de boas estradas e ferrovias?",
+"o": [
+"Para as mercadorias chegarem e saírem dele",
+"Para os navios andarem na estrada",
+"Para enfeitar",
+"Não precisa"
+],
+"x": "Os caminhos se completam.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c079",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "💰 Quando uma estrada nova liga uma cidade pequena à capital, o comércio local tende a:",
+"o": [
+"Crescer, com mais compradores e vendedores",
+"Acabar",
+"Ficar igual",
+"Proibir vendas"
+],
+"x": "Melhores caminhos facilitam as trocas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c080",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🏝️ Ilhas como Fernando de Noronha recebem a maior parte das mercadorias por:",
+"o": [
+"Navio ou avião",
+"Trem",
+"Caminhão direto",
+"Carro de boi"
+],
+"x": "Não há ponte ligando a ilha ao continente.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c081",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🗺️ Ventura comparou três caminhos: trilha, rio e mar. Qual liga continentes diferentes?",
+"o": [
+"O mar",
+"A trilha",
+"O rio",
+"Nenhum"
+],
+"x": "Os oceanos ligam continentes.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c082",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏫 A escola do bairro de Ventura tem 80 anos. Uma forma de conhecer sua história é:",
+"o": [
+"Ver fotos e documentos guardados na secretaria",
+"Inventar uma história",
+"Perguntar a um turista",
+"Ler um gibi qualquer"
+],
+"x": "Os arquivos da escola são fontes históricas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c083",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🚿 Antigamente, muitas casas não tinham banheiro dentro. A chegada da rede de esgoto mudou:",
+"o": [
+"A saúde e o conforto dos moradores",
+"O formato das nuvens",
+"As estações do ano",
+"O nome da cidade"
+],
+"x": "O saneamento transformou a vida urbana.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c084",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "📺 A chegada da televisão às casas mudou o modo de vida porque:",
+"o": [
+"As famílias passaram a se reunir para ver programas",
+"As pessoas pararam de falar",
+"Acabou a luz",
+"Proibiu o rádio"
+],
+"x": "Novos aparelhos mudam os hábitos.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c085",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🛒 Os shoppings centers mudaram o comércio das cidades porque reuniram:",
+"o": [
+"Muitas lojas num só lugar fechado",
+"Fazendas",
+"Fábricas de navio",
+"Rios"
+],
+"x": "Antes, as lojas ficavam nas ruas do centro.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c086",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏃 O que permaneceu na cidade ao longo do tempo, mesmo com tantas mudanças?",
+"o": [
+"Praças, igrejas antigas e algumas festas",
+"Os bondes puxados por animais",
+"Os lampiões a óleo",
+"As carroças de gelo"
+],
+"x": "Algumas coisas permanecem e ligam o passado ao presente.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c087",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🎡 A festa da padroeira ou do aniversário da cidade é uma tradição que:",
+"o": [
+"Permanece e reúne moradores há muitos anos",
+"Começou ontem",
+"Ninguém conhece",
+"É proibida"
+],
+"x": "As festas mantêm a memória coletiva.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c088",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🌃 Hoje as cidades funcionam também à noite, com luz elétrica. Antes disso, a vida noturna era:",
+"o": [
+"Bem menor, porque era difícil iluminar",
+"Igual à de hoje",
+"Maior",
+"Proibida por lei"
+],
+"x": "A luz elétrica mudou os horários das pessoas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c089",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚴 No começo do século 20, a bicicleta ficou popular entre trabalhadores porque:",
+"o": [
+"Era barata e mais rápida que andar a pé",
+"Voava",
+"Era movida a gasolina",
+"Só os ricos tinham"
+],
+"x": "Ela facilitou o deslocamento diário.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c090",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚕 Hoje, aplicativos de transporte mudaram o modo de:",
+"o": [
+"Chamar um carro e pagar a corrida",
+"Plantar",
+"Pescar",
+"Construir pontes"
+],
+"x": "A tecnologia criou novas formas de se deslocar.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c091",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🏃‍♀️ Quando o ônibus para de passar num bairro afastado, os moradores:",
+"o": [
+"Ficam mais isolados e com dificuldade de se deslocar",
+"Ganham mais transporte",
+"Não sentem diferença",
+"Viajam de avião"
+],
+"x": "O transporte público garante o direito de ir e vir.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c092",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🧑‍🦽 Ônibus com piso baixo e elevador são uma forma de:",
+"o": [
+"Incluir pessoas com mobilidade reduzida",
+"Excluir passageiros",
+"Atrasar a viagem",
+"Gastar mais combustível"
+],
+"x": "A adaptação torna o transporte acessível.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c093",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🐴 Com a chegada dos carros e caminhões, muitos tropeiros:",
+"o": [
+"Precisaram mudar de trabalho",
+"Ficaram mais ricos",
+"Viraram pilotos de avião",
+"Continuaram igual"
+],
+"x": "Novas tecnologias mudam profissões.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c094",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🛳️ No século 19, o café brasileiro saía pelo porto de Santos rumo a:",
+"o": [
+"Europa e Estados Unidos",
+"Lua",
+"Antártida",
+"Interior do Amazonas"
+],
+"x": "O café era o principal produto de exportação.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c095",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🗺️ Cidades portuárias costumam ter muita mistura de culturas porque:",
+"o": [
+"Recebem gente e mercadorias de vários lugares",
+"Ninguém chega lá",
+"Ficam isoladas",
+"São no deserto"
+],
+"x": "Portos são portas de entrada.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c096",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🚂 Muitas cidades do interior de São Paulo cresceram ao redor das estações de trem porque:",
+"o": [
+"A ferrovia levava o café e trazia mercadorias",
+"O trem trazia neve",
+"Era proibido morar longe",
+"A estação era um shopping"
+],
+"x": "Os trilhos atraíam moradores e comércio.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c097",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🌍 Hoje, mercadorias do mundo todo chegam ao Brasil pelos portos. Isso mostra que os caminhos marítimos:",
+"o": [
+"Continuam muito importantes para o comércio",
+"Acabaram",
+"Só servem para turismo",
+"Ficaram proibidos"
+],
+"x": "O mar segue como grande via de comércio.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c098",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🧱 As casas antigas do centro eram feitas de taipa e adobe. Hoje se usa mais:",
+"o": [
+"Tijolo, cimento e concreto",
+"Palha e folhas",
+"Gelo",
+"Papelão"
+],
+"x": "Os materiais de construção mudaram com o tempo.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c099",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🪟 Os sobrados coloniais tinham a loja embaixo e a moradia em cima. Isso mostra que:",
+"o": [
+"Trabalho e casa ficavam no mesmo prédio",
+"Ninguém morava no centro",
+"As lojas ficavam no telhado",
+"Não havia comércio"
+],
+"x": "O jeito de usar os prédios mudou ao longo do tempo.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c100",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "📮 Antigamente, as notícias chegavam à cidade pelo jornal impresso e pelo:",
+"o": [
+"Correio",
+"Aplicativo de mensagens",
+"Rede social",
+"Podcast"
+],
+"x": "As cartas levavam dias para chegar.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c101",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🧒 Há 100 anos, muitas crianças da cidade iam para a escola:",
+"o": [
+"A pé, pelas ruas de terra ou de pedra",
+"De metrô",
+"De patinete elétrico",
+"De carro por aplicativo"
+],
+"x": "O caminho até a escola também mudou.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c102",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🛍️ O mercado municipal, que existe há muitos anos no centro de várias cidades, é um exemplo de:",
+"o": [
+"Permanência na vida da cidade",
+"Construção de ontem",
+"Shopping moderno",
+"Fábrica"
+],
+"x": "Mercados antigos continuam funcionando.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c103",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🌆 Os prédios altos começaram a aparecer nas cidades brasileiras com:",
+"o": [
+"O uso do concreto armado e dos elevadores",
+"A invenção da roda",
+"O controle do fogo",
+"As caravelas"
+],
+"x": "Sem elevador, prédios muito altos seriam difíceis de usar.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c104",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏞️ Um parque criado onde antes era um lixão mostra que a cidade pode:",
+"o": [
+"Recuperar espaços para os moradores",
+"Só piorar",
+"Nunca mudar",
+"Destruir tudo"
+],
+"x": "As transformações podem melhorar a vida urbana.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c105",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🧑‍🏫 Para saber como era o bairro antes, a turma pode visitar:",
+"o": [
+"O arquivo público ou o museu da cidade",
+"A sorveteria",
+"A loja de celular",
+"O estacionamento"
+],
+"x": "Arquivos e museus guardam fontes sobre a cidade.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c106",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🛺 Antes dos ônibus, nas grandes cidades, as pessoas usavam carruagens de aluguel chamadas:",
+"o": [
+"Tílburis",
+"Metrôs",
+"Patinetes",
+"Aviões"
+],
+"x": "Eram puxadas por cavalos, como um táxi antigo.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c107",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚡 O bondinho do Pão de Açúcar, inaugurado em 1912, foi um dos primeiros teleféricos do:",
+"o": [
+"Brasil",
+"Japão",
+"Egito",
+"Canadá"
+],
+"x": "Ele liga a Praia Vermelha ao alto do morro.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c108",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🛵 Os motoboys surgiram nas grandes cidades para levar documentos e encomendas mais rápido porque:",
+"o": [
+"O trânsito de carros ficou lento",
+"Os aviões pararam",
+"Não havia estradas",
+"Ninguém tinha pressa"
+],
+"x": "O transporte se adapta às necessidades da cidade.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c109",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚌 A primeira linha de ônibus de uma cidade mudou a vida dos bairros afastados porque:",
+"o": [
+"Os moradores passaram a chegar ao centro com mais facilidade",
+"Os bairros sumiram",
+"Acabaram as ruas",
+"Ninguém usou"
+],
+"x": "O transporte coletivo aproxima os lugares.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c110",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🧭 Comparando a carroça e o caminhão, qual leva mais carga em menos tempo?",
+"o": [
+"O caminhão",
+"A carroça",
+"Os dois iguais",
+"Nenhum dos dois"
+],
+"x": "O motor aumentou a velocidade e a capacidade.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c111",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🧳 Nos anos 1950, muitos migrantes nordestinos viajavam até São Paulo em caminhões com bancos de madeira. A viagem levava:",
+"o": [
+"Vários dias",
+"Poucos minutos",
+"Uma hora",
+"Meio dia"
+],
+"x": "As estradas eram ruins e as distâncias, enormes.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c112",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🛤️ Quando a ferrovia chegou, as tropas de mulas deixaram de ser tão necessárias. Isso é um exemplo de:",
+"o": [
+"Mudança provocada por uma nova tecnologia",
+"Permanência",
+"Volta ao passado",
+"Nada"
+],
+"x": "Novos transportes substituem os antigos.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c113",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "⛵ Na América, antes de 1500, povos como os incas também tinham caminhos. Eles construíram:",
+"o": [
+"Estradas de pedra nas montanhas dos Andes",
+"Ferrovias",
+"Rodovias de asfalto",
+"Aeroportos"
+],
+"x": "A rede de caminhos incas tinha milhares de quilômetros.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c114",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🏛️ Os romanos construíram muitas estradas de pedra. Daí vem o ditado:",
+"o": [
+"Todos os caminhos levam a Roma",
+"Quem tem boca vai a Roma de avião",
+"Roma não tem estradas",
+"Roma fica no mar"
+],
+"x": "As estradas ligavam Roma a todo o império.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c115",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🌊 O Brasil tem um litoral muito extenso. Isso favoreceu o comércio:",
+"o": [
+"Marítimo",
+"Só aéreo",
+"Só por trilhas",
+"Nenhum"
+],
+"x": "Muitas cidades nasceram em portos naturais.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c116",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🛶 Na Amazônia, os regatões eram barcos que:",
+"o": [
+"Levavam e vendiam mercadorias pelos rios",
+"Pescavam baleias",
+"Transportavam aviões",
+"Ficavam parados"
+],
+"x": "Eles funcionavam como lojas flutuantes.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c117",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🧭 Por que muitos caminhos antigos seguiam o curso dos rios?",
+"o": [
+"Os rios forneciam água e indicavam a direção",
+"Os rios eram enfeites",
+"Era proibido andar longe",
+"Os rios eram de asfalto"
+],
+"x": "Seguir o rio ajudava a não se perder.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c118",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🏪 Uma cidade com porto, ferrovia e rodovia tende a ter um comércio:",
+"o": [
+"Forte e movimentado",
+"Fraco e isolado",
+"Proibido",
+"Só noturno"
+],
+"x": "Vários caminhos trazem mais trocas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c119",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🗺️ No período colonial, o caminho mais usado para levar o açúcar até a Europa era:",
+"o": [
+"O mar, em navios",
+"O ar",
+"Trilhas pela floresta até a Europa",
+"Ferrovias"
+],
+"x": "O Atlântico ligava a colônia a Portugal.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c120",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏙️ A turma de Ventura comparou o mapa do bairro em 1970 e hoje. Apareceram um viaduto e um terminal de ônibus. Isso mudou a vida dos moradores porque:",
+"o": [
+"Ficou mais fácil se deslocar, mas o barulho aumentou",
+"Nada mudou",
+"Todos se mudaram",
+"O bairro sumiu"
+],
+"x": "Toda mudança tem efeitos diferentes para os moradores.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c121",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🚿 Hoje temos água encanada, luz e coleta de lixo. Esses serviços mudaram a cidade porque:",
+"o": [
+"Melhoraram a saúde e o conforto dos moradores",
+"Pioraram a vida",
+"Não fizeram diferença",
+"Acabaram com as ruas"
+],
+"x": "Os serviços urbanos transformaram o dia a dia.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c122",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏘️ Por que alguns bairros antigos ainda têm ruas estreitas e tortas?",
+"o": [
+"Foram construídos antes dos carros, para pedestres e carroças",
+"Por erro de mapa",
+"Por causa da neve",
+"Por acaso"
+],
+"x": "As ruas guardam marcas do tempo em que foram feitas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c123",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🛒 O comércio de rua, com camelôs e ambulantes, é uma permanência que mostra:",
+"o": [
+"Formas antigas de vender que continuam até hoje",
+"Que não existe comércio",
+"Que tudo é online",
+"Que é proibido vender"
+],
+"x": "Os vendedores ambulantes existem desde o período colonial.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c124",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🧓 Uma moradora antiga diz que antes todos se conheciam no bairro. Hoje, com mais gente, isso mudou. Isso mostra que o crescimento da cidade:",
+"o": [
+"Muda as relações entre os vizinhos",
+"Não muda nada",
+"Acaba com a cidade",
+"Diminui a população"
+],
+"x": "O modo de vida acompanha as mudanças urbanas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c125",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚆 O trem-bala, que existe no Japão e na Europa, é muito mais rápido que o trem comum porque:",
+"o": [
+"Usa tecnologia moderna e trilhos especiais",
+"É puxado por cavalos",
+"Anda na água",
+"Não tem motor"
+],
+"x": "O transporte continua se transformando.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c126",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🛴 Patinetes e bicicletas compartilhadas nas cidades são um exemplo de:",
+"o": [
+"Novas formas de deslocamento urbano",
+"Transporte colonial",
+"Transporte de carga pesada",
+"Transporte marítimo"
+],
+"x": "A mobilidade urbana muda com a tecnologia.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c127",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🧑‍🦽 Um trabalhador que usa cadeira de rodas e não consegue entrar no ônibus fica:",
+"o": [
+"Excluído do direito de ir e vir",
+"Mais rápido",
+"Mais confortável",
+"Sem problema"
+],
+"x": "A acessibilidade combate a marginalização.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c128",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🏚️ Quando a estação de trem de uma cidade fechou, o comércio em volta:",
+"o": [
+"Perdeu clientes e muitas lojas fecharam",
+"Cresceu muito",
+"Virou aeroporto",
+"Não sentiu nada"
+],
+"x": "Mudanças no transporte afetam a economia local.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c129",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚌 Uma linha de ônibus noturna ajuda trabalhadores que:",
+"o": [
+"Voltam para casa tarde da noite",
+"Moram ao lado do trabalho",
+"Não trabalham",
+"Viajam de avião"
+],
+"x": "O transporte deve atender a todos os horários.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c130",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🏝️ No período colonial, as vilas do litoral cresceram mais que as do interior porque:",
+"o": [
+"Estavam perto dos portos e do comércio com a Europa",
+"O interior era proibido",
+"No litoral não chovia",
+"O interior não tinha rios"
+],
+"x": "O comércio marítimo atraía moradores.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c131",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "⛵ As caravelas usadas pelos portugueses tinham velas especiais que permitiam:",
+"o": [
+"Navegar até contra o vento, em zigue-zague",
+"Voar",
+"Navegar sem água",
+"Andar em terra"
+],
+"x": "As velas triangulares davam mais manobra.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c132",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🧭 A bússola e o astrolábio ajudaram os navegadores portugueses a:",
+"o": [
+"Saber a direção e a posição no mar",
+"Pescar baleias",
+"Construir casas",
+"Plantar cana"
+],
+"x": "Instrumentos de navegação tornaram as viagens possíveis.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c133",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🐂 As feiras de gado, como a de Feira de Santana, na Bahia, surgiram em:",
+"o": [
+"Pontos de encontro dos caminhos do gado",
+"Praias de turismo",
+"Portos de navio",
+"Aeroportos"
+],
+"x": "A cidade cresceu com o comércio de gado.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c134",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🧂 No sertão, o sal chegava em lombo de animais e era:",
+"o": [
+"Muito valorizado",
+"Desperdiçado",
+"Sem valor",
+"Proibido"
+],
+"x": "O transporte difícil encarecia os produtos.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c135",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🛳️ O porto de Belém, no Pará, foi muito importante no ciclo da borracha porque:",
+"o": [
+"Exportava a borracha da Amazônia para o mundo",
+"Recebia neve",
+"Exportava trigo",
+"Era um porto de lazer"
+],
+"x": "Belém e Manaus enriqueceram com a borracha.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c136",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🌉 O Brasil tem poucas hidrovias usadas em comparação ao tamanho de seus rios. Uma hidrovia importante é a:",
+"o": [
+"Tietê-Paraná",
+"Tâmisa",
+"Danúbio",
+"Mississippi"
+],
+"x": "Ela leva grãos pelo interior de São Paulo e do Paraná.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c137",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🧭 Ventura notou que a cidade dela nasceu onde uma estrada cruzava um rio. Isso acontece porque:",
+"o": [
+"Encontros de caminhos favorecem trocas e paradas",
+"Era proibido morar longe",
+"O rio pedia",
+"Por acaso sempre"
+],
+"x": "Muitas cidades nasceram em cruzamentos.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c138",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚀 Hoje se pesquisam carros autônomos, que andam sem motorista. Isso mostra que o transporte:",
+"o": [
+"Continua mudando com a tecnologia",
+"Parou de mudar",
+"Voltou ao passado",
+"Não importa"
+],
+"x": "Novas tecnologias transformam o deslocamento.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c139",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🧭 Ventura perguntou ao avô como ele ia à escola. Ele respondeu: de bonde. Isso mostra que:",
+"o": [
+"Os meios de transporte mudaram de uma geração para outra",
+"O avô inventou",
+"Nada mudou",
+"Bondes são novos"
+],
+"x": "A memória dos mais velhos revela mudanças.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c140",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🛳️ O porto de Paranaguá, no Paraná, é muito importante para exportar:",
+"o": [
+"Grãos, como soja e milho",
+"Neve",
+"Petróleo do deserto",
+"Turistas"
+],
+"x": "O porto liga a produção do campo ao mundo.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c141",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🐪 Na Rota da Seda, as caravanas paravam em hospedarias chamadas:",
+"o": [
+"Caravançarás",
+"Hotéis cinco estrelas",
+"Rodoviárias",
+"Aeroportos"
+],
+"x": "Lá os viajantes descansavam e trocavam produtos.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c142",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏙️ Muitas cidades ganharam calçadões só para pedestres no centro. Essa mudança buscou:",
+"o": [
+"Facilitar as compras e o passeio a pé",
+"Aumentar o trânsito de carros",
+"Fechar as lojas",
+"Esvaziar o centro"
+],
+"x": "A cidade se transforma para atender às pessoas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c143",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🌽 Os tropeiros levavam do Sul para Minas Gerais e São Paulo principalmente:",
+"o": [
+"Mulas e gado",
+"Navios",
+"Petróleo",
+"Celulares"
+],
+"x": "A feira de Sorocaba era famosa pelo comércio de mulas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c144",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🏞️ Os rios da Amazônia continuam sendo o principal caminho para levar mercadorias a muitas cidades porque:",
+"o": [
+"Há poucas estradas na floresta",
+"Os barcos voam",
+"As estradas são proibidas",
+"Não há rios"
+],
+"x": "Os barcos levam alimentos, remédios e pessoas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c145",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🛤️ Uma vantagem do trem de passageiros entre cidades é que ele:",
+"o": [
+"Leva muita gente com menos poluição por pessoa",
+"Polui mais que carros",
+"Anda no mar",
+"Não tem horário"
+],
+"x": "Muitos países investem em trens.",
+"s": false
+}
+]
+}

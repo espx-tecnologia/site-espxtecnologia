@@ -1,0 +1,1672 @@
+{
+"topico": "geo-5-trabalho",
+"autor": "claude",
+"itens": [
+{
+"id": "geo-5-trabalho:c001",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🌾 Agricultura, pecuária, pesca e extrativismo pertencem ao setor:",
+"o": [
+"Primário",
+"Secundário",
+"Terciário",
+"Industrial"
+],
+"x": "O setor primário obtém produtos diretamente da natureza.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c002",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🏭 Transformar matéria-prima em produtos, como nas fábricas e na construção civil, é o setor:",
+"o": [
+"Secundário",
+"Primário",
+"Terciário",
+"Extrativo"
+],
+"x": "A indústria faz parte do setor secundário.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c003",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🏪 Comércio, transporte, saúde, educação e bancos formam o setor:",
+"o": [
+"Terciário",
+"Primário",
+"Secundário",
+"Mineral"
+],
+"x": "O setor terciário oferece serviços e vende produtos.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c004",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "👩‍⚕️ Uma enfermeira trabalha em qual setor da economia?",
+"o": [
+"Terciário",
+"Primário",
+"Secundário",
+"Extrativo"
+],
+"x": "Saúde é um serviço.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c005",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "👨‍🏭 Um operário que monta geladeiras trabalha no setor:",
+"o": [
+"Secundário",
+"Primário",
+"Terciário",
+"Agrícola"
+],
+"x": "Montar produtos é atividade industrial.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c006",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🎣 Um pescador que vende peixe fresco trabalha principalmente no setor:",
+"o": [
+"Primário",
+"Secundário",
+"Terciário",
+"Industrial"
+],
+"x": "A pesca obtém recursos da natureza.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c007",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🚌 O motorista de ônibus trabalha no setor de:",
+"o": [
+"Serviços, o terciário",
+"Indústria",
+"Agricultura",
+"Mineração"
+],
+"x": "Transporte de pessoas é um serviço.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c008",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "📊 Hoje, a maior parte dos trabalhadores brasileiros está no setor:",
+"o": [
+"Terciário",
+"Primário",
+"Secundário",
+"Extrativo"
+],
+"x": "Comércio e serviços empregam mais gente.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c009",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🚜 Com as máquinas no campo, o número de trabalhadores nas lavouras:",
+"o": [
+"Diminuiu",
+"Aumentou muito",
+"Dobrou",
+"Nunca mudou"
+],
+"x": "Uma máquina faz o trabalho de muitas pessoas.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c010",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🛰️ Drones e satélites ajudam o agricultor a:",
+"o": [
+"Ver quais partes da plantação precisam de cuidado",
+"Plantar no espaço",
+"Fazer chover",
+"Mudar as estações"
+],
+"x": "É a chamada agricultura de precisão.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c011",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🧪 Pesquisas da Embrapa ajudaram o Brasil a:",
+"o": [
+"Produzir mais alimentos com novas técnicas",
+"Fechar fazendas",
+"Proibir a soja",
+"Parar de plantar"
+],
+"x": "A Embrapa é a empresa pública de pesquisa agropecuária.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c012",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🌱 Antigamente se plantava com enxada. Hoje, muitas fazendas usam:",
+"o": [
+"Plantadeiras e colheitadeiras",
+"Só as mãos",
+"Pedras lascadas",
+"Nada"
+],
+"x": "A tecnologia mudou o trabalho rural.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c013",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🤖 Nas fábricas modernas, muitas tarefas repetitivas são feitas por:",
+"o": [
+"Robôs",
+"Cavalos",
+"Bois",
+"Rodas d'água"
+],
+"x": "A automação mudou o trabalho industrial.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c014",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "👨‍🔧 Com robôs nas fábricas, os trabalhadores precisam aprender a:",
+"o": [
+"Programar e cuidar das máquinas",
+"Fazer tudo à mão",
+"Nunca estudar",
+"Desligar a energia"
+],
+"x": "Novas tecnologias exigem novas habilidades.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c015",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🧵 Antes das fábricas, os produtos eram feitos um a um pelos:",
+"o": [
+"Artesãos",
+"Robôs",
+"Computadores",
+"Drones"
+],
+"x": "O artesanato era a principal forma de produção.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c016",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "⚙️ A Revolução Industrial começou na Inglaterra com máquinas movidas a:",
+"o": [
+"Vapor",
+"Energia solar",
+"Internet",
+"Gasolina de avião"
+],
+"x": "As máquinas a vapor mudaram a produção no século 18.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c017",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🛒 Comprar pela internet e receber em casa mudou o trabalho de:",
+"o": [
+"Entregadores e lojas",
+"Pescadores do mar",
+"Mineradores de ferro",
+"Agricultores de arroz"
+],
+"x": "O comércio eletrônico cresceu muito.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c018",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "💳 Pagar com cartão e Pix diminuiu o uso de:",
+"o": [
+"Dinheiro em papel",
+"Celulares",
+"Computadores",
+"Internet"
+],
+"x": "As formas de pagamento mudaram com a tecnologia.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c019",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🏧 Antes dos caixas eletrônicos e aplicativos, para tirar dinheiro do banco era preciso:",
+"o": [
+"Ir ao banco e falar com o caixa",
+"Mandar um drone",
+"Usar o Pix",
+"Apertar um botão na TV"
+],
+"x": "A tecnologia mudou os serviços bancários.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c020",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "💻 Trabalhar de casa pelo computador é chamado de:",
+"o": [
+"Teletrabalho ou trabalho remoto",
+"Trabalho rural",
+"Extrativismo",
+"Trabalho braçal"
+],
+"x": "A internet permitiu novas formas de trabalho.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c021",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🧑‍💻 Uma profissão que surgiu com a tecnologia é:",
+"o": [
+"Desenvolvedor de aplicativos",
+"Ferreiro",
+"Tropeiro",
+"Lavadeira de rio"
+],
+"x": "Profissões novas surgem com as novas tecnologias.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c022",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "☎️ Uma profissão que quase acabou com a tecnologia é a de:",
+"o": [
+"Telefonista que ligava as chamadas à mão",
+"Médico",
+"Professor",
+"Agricultor"
+],
+"x": "As centrais telefônicas viraram automáticas.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c023",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🏗️ A construção de casas e prédios faz parte da indústria da:",
+"o": [
+"Construção civil",
+"Pesca",
+"Pecuária",
+"Mineração de ouro"
+],
+"x": "É um dos setores que mais emprega.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c024",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🍫 Uma fábrica de chocolate usa cacau. Ela liga quais setores?",
+"o": [
+"Primário e secundário",
+"Terciário e nenhum",
+"Só primário",
+"Só terciário"
+],
+"x": "A matéria-prima vem do campo e é transformada na fábrica.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c025",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🍞 Uma padaria que faz e vende pães atua em quais setores?",
+"o": [
+"Secundário e terciário",
+"Só primário",
+"Só extrativo",
+"Nenhum"
+],
+"x": "Ela produz e também vende.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c026",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🐄 Um frigorífico, que prepara carnes para venda, é parte da:",
+"o": [
+"Agroindústria",
+"Pesca artesanal",
+"Mineração",
+"Educação"
+],
+"x": "A agroindústria transforma produtos do campo.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c027",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🧑‍🌾 O trabalho com carteira assinada garante ao trabalhador:",
+"o": [
+"Direitos como férias e 13º salário",
+"Trabalhar sem descanso",
+"Não receber",
+"Nenhum direito"
+],
+"x": "A carteira de trabalho registra direitos trabalhistas.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c028",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🗓️ O Dia do Trabalhador é comemorado em:",
+"o": [
+"1º de maio",
+"7 de setembro",
+"15 de novembro",
+"25 de dezembro"
+],
+"x": "A data lembra as lutas por direitos dos trabalhadores.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c029",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🛑 No Brasil, a idade mínima para trabalhar, exceto como aprendiz, é:",
+"o": [
+"16 anos",
+"8 anos",
+"10 anos",
+"12 anos"
+],
+"x": "Como aprendiz, é possível a partir dos 14 anos.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c030",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🏬 Por que há mais empregos de serviços nas cidades?",
+"o": [
+"Lá vivem mais pessoas que usam lojas, escolas e hospitais",
+"No campo é proibido ter serviços",
+"Na cidade não há fábricas",
+"Porque chove mais"
+],
+"x": "Mais gente, mais serviços.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c031",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🎨 Trabalhos criativos, como design de games e vídeos, fazem parte do setor:",
+"o": [
+"Terciário",
+"Primário",
+"Secundário de metal",
+"Extrativo"
+],
+"x": "São serviços ligados à criatividade e tecnologia.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c032",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "⛏️ Retirar minério de ferro do solo é uma atividade do setor:",
+"o": [
+"Primário",
+"Secundário",
+"Terciário",
+"Comercial"
+],
+"x": "A mineração é extrativismo mineral.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c033",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🛢️ Transformar o petróleo em gasolina numa refinaria é atividade:",
+"o": [
+"Industrial",
+"Agrícola",
+"De pesca",
+"De lazer"
+],
+"x": "A refinaria é uma indústria.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c034",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🐎 Antes dos carros, como as pessoas e mercadorias viajavam por terra no Brasil?",
+"o": [
+"A cavalo, em carroças e em lombo de mulas",
+"De avião",
+"De metrô",
+"De trem-bala"
+],
+"x": "Tropeiros levavam mercadorias pelo interior.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c035",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🚂 As primeiras ferrovias no Brasil serviram principalmente para levar:",
+"o": [
+"Café até os portos",
+"Turistas para a praia",
+"Aviões",
+"Petróleo do mar"
+],
+"x": "A ferrovia Santos–Jundiaí transportava café.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c036",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🛣️ Hoje, a maior parte das cargas no Brasil é transportada por:",
+"o": [
+"Rodovias, em caminhões",
+"Bicicletas",
+"Balões",
+"Carroças"
+],
+"x": "O Brasil depende muito do transporte rodoviário.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c037",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🚆 Para levar muita carga pesada por longas distâncias, gastando menos combustível por tonelada, o melhor é o transporte:",
+"o": [
+"Ferroviário ou hidroviário",
+"De motocicleta",
+"De bicicleta",
+"A pé"
+],
+"x": "Trens e barcos levam muita carga de uma vez.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c038",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "⛴️ O transporte feito pelos rios se chama:",
+"o": [
+"Hidroviário",
+"Rodoviário",
+"Aéreo",
+"Ferroviário"
+],
+"x": "Na Amazônia, as hidrovias são muito importantes.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c039",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "✈️ O meio de transporte mais rápido para longas distâncias é o:",
+"o": [
+"Avião",
+"Navio",
+"Trem de carga",
+"Ônibus"
+],
+"x": "O avião encurtou o tempo das viagens.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c040",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🛳️ A maior parte do comércio do Brasil com outros países é feita por:",
+"o": [
+"Navios",
+"Aviões pequenos",
+"Caminhões",
+"Bicicletas"
+],
+"x": "Os navios levam grandes volumes pelos oceanos.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c041",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🚲 Qual meio de transporte não polui o ar?",
+"o": [
+"Bicicleta",
+"Carro a gasolina",
+"Ônibus a diesel",
+"Moto"
+],
+"x": "A bicicleta usa a força das pernas.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c042",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🚇 O metrô ajuda as grandes cidades porque:",
+"o": [
+"Leva muita gente rápido e sem trânsito",
+"Polui mais que carros",
+"Só leva cargas",
+"Anda pelas calçadas"
+],
+"x": "Ele corre em trilhos separados.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c043",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🛵 Viagens que antes duravam dias de carroça hoje levam horas de carro. Isso mostra que o transporte:",
+"o": [
+"Ficou mais rápido com a tecnologia",
+"Ficou mais lento",
+"Não mudou",
+"Acabou"
+],
+"x": "As estradas e os motores reduziram o tempo das viagens.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c044",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "📮 Antes da internet, uma carta levava dias para chegar. Hoje, uma mensagem chega:",
+"o": [
+"Em segundos",
+"Em meses",
+"Em anos",
+"Nunca"
+],
+"x": "A internet tornou a comunicação instantânea.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c045",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "📟 O telégrafo enviava mensagens por fios usando o código:",
+"o": [
+"Morse",
+"Pix",
+"QR",
+"Braile"
+],
+"x": "O código Morse usa pontos e traços.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c046",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "☎️ Quem é considerado o inventor do telefone, patenteado em 1876?",
+"o": [
+"Graham Bell",
+"Santos Dumont",
+"Thomas Edison",
+"Isaac Newton"
+],
+"x": "Dom Pedro II viu o telefone de Bell em uma exposição nos Estados Unidos.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c047",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🛩️ O brasileiro que voou com o 14-Bis em Paris, em 1906, foi:",
+"o": [
+"Santos Dumont",
+"Graham Bell",
+"Oswaldo Cruz",
+"Carlos Chagas"
+],
+"x": "Santos Dumont é considerado o pai da aviação no Brasil.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c048",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "📻 Nos anos 1940 e 1950, as famílias brasileiras se reuniam para ouvir notícias e novelas no:",
+"o": [
+"Rádio",
+"Celular",
+"Computador",
+"Tablet"
+],
+"x": "O rádio foi o principal meio de comunicação por décadas.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c049",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "📺 A televisão chegou ao Brasil em:",
+"o": [
+"1950",
+"1822",
+"1500",
+"2010"
+],
+"x": "A primeira emissora foi a TV Tupi, em São Paulo.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c050",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🌐 A internet permite:",
+"o": [
+"Conversar, estudar e trabalhar com pessoas de longe",
+"Só ligar a luz",
+"Só ver o relógio",
+"Dirigir carros sozinha"
+],
+"x": "Ela conecta pessoas no mundo todo.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c051",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "📱 O celular junta muitas funções que antes eram de aparelhos diferentes, como:",
+"o": [
+"Telefone, câmera, rádio e mapa",
+"Geladeira e fogão",
+"Carro e bicicleta",
+"Cama e mesa"
+],
+"x": "Um só aparelho faz muitas coisas.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c052",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🛰️ Os satélites de comunicação ficam em órbita e ajudam a transmitir:",
+"o": [
+"Sinais de TV, telefone e internet",
+"Água para as cidades",
+"Energia dos rios",
+"Correspondência em papel"
+],
+"x": "Eles ligam lugares distantes.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c053",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🔐 Na internet, não devemos compartilhar com estranhos:",
+"o": [
+"Endereço, senhas e fotos pessoais",
+"Desenhos que fizemos para a escola com a professora",
+"Nome do livro favorito para a turma",
+"Nada"
+],
+"x": "Proteger os dados pessoais é segurança digital.",
+"s": true
+},
+{
+"id": "geo-5-trabalho:c054",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🧑‍🏫 Antes de acreditar numa notícia da internet, o certo é:",
+"o": [
+"Conferir em fontes confiáveis",
+"Compartilhar na hora",
+"Acreditar sempre",
+"Mandar para todos"
+],
+"x": "Notícias falsas se espalham rápido.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c055",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🏝️ Comunidades ribeirinhas da Amazônia muitas vezes recebem internet por:",
+"o": [
+"Satélite",
+"Cabo de metrô",
+"Telégrafo",
+"Carta"
+],
+"x": "Em lugares sem cabos, o satélite leva a conexão.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c056",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "⛽ Um problema de depender só de caminhões para transportar cargas é:",
+"o": [
+"Maior gasto de combustível e mais poluição",
+"Menos estradas",
+"Menos produtos",
+"Mais trens"
+],
+"x": "O transporte rodoviário é caro para longas distâncias.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c057",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🚧 Por que estradas ruins aumentam o preço dos produtos?",
+"o": [
+"Os caminhões gastam mais e demoram mais",
+"Os produtos ficam melhores",
+"A viagem fica mais barata",
+"Não aumentam"
+],
+"x": "O custo do transporte entra no preço.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c058",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🚤 Em Belém e Manaus, muita gente viaja entre cidades usando:",
+"o": [
+"Barcos",
+"Metrô",
+"Trem-bala",
+"Teleférico"
+],
+"x": "Os rios substituem as estradas em muitos trechos.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c059",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🚡 Um teleférico pode ser usado como transporte em:",
+"o": [
+"Morros e áreas de difícil acesso",
+"Alto-mar",
+"Dentro de túneis",
+"Pistas de avião"
+],
+"x": "Ele leva pessoas por cabos suspensos.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c060",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🚌 Um ônibus cheio leva muitas pessoas que usariam carros. Isso ajuda a:",
+"o": [
+"Diminuir o trânsito e a poluição",
+"Aumentar o trânsito",
+"Gastar mais combustível por pessoa",
+"Poluir mais"
+],
+"x": "Transporte coletivo é mais eficiente.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c061",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🗺️ O GPS do carro mudou a forma de viajar porque:",
+"o": [
+"Mostra o caminho em tempo real",
+"Faz o carro voar",
+"Abastece o tanque",
+"Muda o clima"
+],
+"x": "O GPS usa sinais de satélite.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c062",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "📨 Uma vantagem da carta em papel é que ela:",
+"o": [
+"Pode ser guardada como lembrança",
+"Chega em segundos",
+"Funciona sem correio",
+"Mostra vídeos"
+],
+"x": "Cartas antigas são documentos históricos.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c063",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🧭 Comparando telégrafo, rádio, TV e internet, qual chegou por último?",
+"o": [
+"Internet",
+"Telégrafo",
+"Rádio",
+"TV"
+],
+"x": "A internet se popularizou no Brasil nos anos 1990.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c064",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🚗 O primeiro carro fabricado em série no Brasil saiu das fábricas nos anos:",
+"o": [
+"1950",
+"1800",
+"1700",
+"2020"
+],
+"x": "A indústria automobilística chegou ao ABC Paulista nessa época.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c065",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "⚓ Antes dos aviões, quem vinha da Europa para o Brasil viajava:",
+"o": [
+"De navio, por semanas",
+"De trem",
+"De carro",
+"De ônibus"
+],
+"x": "A travessia do Atlântico levava muitos dias.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c066",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🛣️ A rodovia Belém–Brasília foi construída para:",
+"o": [
+"Ligar o Norte ao centro do país",
+"Ligar o Brasil à Europa",
+"Levar navios",
+"Fechar a Amazônia"
+],
+"x": "Ela integrou regiões distantes.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c067",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "💡 A maior parte da energia elétrica do Brasil vem de usinas:",
+"o": [
+"Hidrelétricas",
+"Nucleares",
+"A carvão",
+"A lenha"
+],
+"x": "O Brasil tem muitos rios caudalosos.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c068",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "💧 Uma usina hidrelétrica gera energia com a força da:",
+"o": [
+"Água dos rios",
+"Luz do Sol",
+"Queima do carvão",
+"Força dos animais"
+],
+"x": "A água move as turbinas.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c069",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "☀️ Placas no telhado que transformam a luz do Sol em eletricidade geram energia:",
+"o": [
+"Solar",
+"Eólica",
+"Hidráulica",
+"Nuclear"
+],
+"x": "A energia solar é renovável.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c070",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🌬️ Turbinas com hélices gigantes movidas pelo vento produzem energia:",
+"o": [
+"Eólica",
+"Solar",
+"Nuclear",
+"Térmica a carvão"
+],
+"x": "O Nordeste tem muitos parques eólicos.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c071",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🔥 Usinas que queimam carvão, gás ou óleo para gerar eletricidade são chamadas:",
+"o": [
+"Termelétricas",
+"Hidrelétricas",
+"Eólicas",
+"Solares"
+],
+"x": "Elas poluem mais o ar.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c072",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "☢️ As usinas nucleares do Brasil ficam em Angra dos Reis, no estado do:",
+"o": [
+"Rio de Janeiro",
+"Paraná",
+"Bahia",
+"Amazonas"
+],
+"x": "São as usinas Angra 1 e Angra 2.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c073",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🔋 Uma fonte renovável é aquela que:",
+"o": [
+"Se renova na natureza e não se esgota rapidamente",
+"Acaba depressa",
+"Só existe em fábricas",
+"Nunca é usada"
+],
+"x": "Sol, vento e água são renováveis.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c074",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "⛽ Petróleo, carvão mineral e gás natural são fontes:",
+"o": [
+"Não renováveis",
+"Renováveis",
+"Infinitas",
+"Eólicas"
+],
+"x": "Levam milhões de anos para se formar.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c075",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🌽 O etanol usado nos carros brasileiros é feito principalmente de:",
+"o": [
+"Cana-de-açúcar",
+"Petróleo",
+"Carvão",
+"Areia"
+],
+"x": "O etanol é um biocombustível renovável.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c076",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🚜 O biodiesel pode ser produzido com:",
+"o": [
+"Óleos vegetais, como o de soja",
+"Areia",
+"Água do mar",
+"Pedras"
+],
+"x": "É uma alternativa ao diesel do petróleo.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c077",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🏗️ Itaipu, uma das maiores hidrelétricas do mundo, fica no rio Paraná, na fronteira com o:",
+"o": [
+"Paraguai",
+"Chile",
+"Peru",
+"Uruguai"
+],
+"x": "A usina é dividida entre Brasil e Paraguai.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c078",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🌊 Construir uma hidrelétrica alaga grandes áreas. Um impacto disso é:",
+"o": [
+"Perda de florestas e deslocamento de moradores",
+"Mais terra seca",
+"Menos água",
+"Nenhum impacto"
+],
+"x": "Toda usina tem impactos ambientais e sociais.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c079",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🔌 No dia a dia, usamos energia elétrica para:",
+"o": [
+"Acender lâmpadas e ligar a geladeira",
+"Fazer chover",
+"Mover as nuvens",
+"Fazer o Sol nascer"
+],
+"x": "A eletricidade está em quase tudo em casa.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c080",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🍳 O gás de cozinha usado no fogão é derivado do:",
+"o": [
+"Petróleo",
+"Vento",
+"Sol",
+"Rio"
+],
+"x": "O gás de botijão vem do refino do petróleo.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c081",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🪵 Em muitas áreas rurais, ainda se usa como fonte de energia para cozinhar a:",
+"o": [
+"Lenha",
+"Energia nuclear",
+"Energia eólica",
+"Bateria de celular"
+],
+"x": "O fogão a lenha ainda é comum no interior.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c082",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🏭 As indústrias usam energia para:",
+"o": [
+"Mover máquinas e aquecer fornos",
+"Plantar sementes",
+"Pescar",
+"Fazer turismo"
+],
+"x": "A indústria é grande consumidora de energia.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c083",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🚜 Na agricultura, os tratores e colheitadeiras usam principalmente:",
+"o": [
+"Diesel",
+"Energia solar sempre",
+"Lenha",
+"Vento"
+],
+"x": "O diesel é derivado do petróleo.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c084",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "⛏️ Na mineração, a energia é usada para:",
+"o": [
+"Mover escavadeiras, trens e esteiras",
+"Plantar árvores",
+"Criar abelhas",
+"Pescar"
+],
+"x": "O extrativismo mineral gasta muita energia.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c085",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "💡 Trocar lâmpadas comuns por lâmpadas de LED ajuda a:",
+"o": [
+"Gastar menos energia",
+"Gastar mais",
+"Esquentar a casa",
+"Apagar a cidade"
+],
+"x": "O LED consome menos eletricidade.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c086",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🔌 Uma atitude para economizar energia em casa é:",
+"o": [
+"Desligar luzes e aparelhos que não estão em uso",
+"Deixar a TV ligada sem ninguém",
+"Abrir a geladeira muitas vezes",
+"Tomar banhos muito longos"
+],
+"x": "Economizar energia ajuda o bolso e o ambiente.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c087",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🌞 O Nordeste brasileiro é ótimo para energia solar porque:",
+"o": [
+"Tem muito Sol durante quase o ano todo",
+"Neva muito",
+"É sempre nublado",
+"Não tem dia"
+],
+"x": "A forte insolação favorece as placas solares.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c088",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "💨 Por que o litoral do Nordeste é bom para energia eólica?",
+"o": [
+"Os ventos são fortes e constantes",
+"Não venta nunca",
+"Tem neve",
+"Fica no Polo Sul"
+],
+"x": "Rio Grande do Norte e Bahia lideram a produção eólica.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c089",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🐄 O biogás pode ser produzido a partir de:",
+"o": [
+"Restos orgânicos e esterco",
+"Pedras e areia",
+"Vidro",
+"Plástico"
+],
+"x": "Ao se decompor, a matéria orgânica libera gás que pode gerar energia.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c090",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🚗 O carro elétrico funciona com:",
+"o": [
+"Bateria recarregável",
+"Lenha",
+"Carvão",
+"Vapor"
+],
+"x": "Ele não solta fumaça pelo escapamento.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c091",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "⚡ Por que o Brasil tem uma das matrizes elétricas mais limpas do mundo?",
+"o": [
+"Usa muita energia de rios, vento e Sol",
+"Usa só carvão",
+"Não usa energia",
+"Usa só petróleo"
+],
+"x": "A maior parte da nossa eletricidade é renovável.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c092",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🔥 Antes da eletricidade, as casas eram iluminadas com:",
+"o": [
+"Velas e lamparinas",
+"Lâmpadas de LED",
+"Telas de celular",
+"Holofotes elétricos"
+],
+"x": "A luz elétrica chegou às cidades no fim do século 19.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c093",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🐂 Antigamente, a força usada para mover moinhos e carroças era a:",
+"o": [
+"Força dos animais e da água",
+"Energia nuclear",
+"Energia solar de placas",
+"Bateria"
+],
+"x": "Bois, cavalos e rodas d'água moviam as máquinas.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c094",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🌊 A energia gerada pelo movimento das ondas e marés é chamada de energia:",
+"o": [
+"Maremotriz ou das ondas",
+"Eólica",
+"Nuclear",
+"Térmica"
+],
+"x": "Ainda é pouco usada no Brasil.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c095",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🛢️ O pré-sal é uma camada no fundo do mar onde se encontra:",
+"o": [
+"Petróleo e gás",
+"Água doce",
+"Ouro",
+"Carvão vegetal"
+],
+"x": "Ele fica bem abaixo do leito do oceano.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c096",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🏠 Uma casa com placas solares e cisterna para a chuva é uma casa:",
+"o": [
+"Sustentável",
+"Poluidora",
+"Que gasta mais",
+"Sem energia"
+],
+"x": "Ela aproveita recursos renováveis.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c097",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🍦 Ventura visitou uma fazenda de leite, uma fábrica de sorvete e uma sorveteria. Em ordem, esses lugares são dos setores:",
+"o": [
+"Primário, secundário e terciário",
+"Terciário, primário e secundário",
+"Secundário, secundário e primário",
+"Primário, terciário e secundário"
+],
+"x": "Leite, transformação e venda.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c098",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🧑‍🔬 Uma cientista que pesquisa sementes mais resistentes ajuda o setor:",
+"o": [
+"Primário, com tecnologia",
+"Só o terciário de lojas",
+"Nenhum",
+"Só a mineração"
+],
+"x": "A pesquisa melhora a produção agrícola.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c099",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🗺️ Ventura quer levar soja de Mato Grosso até o porto sem gastar tanto combustível. Qual combinação é mais eficiente?",
+"o": [
+"Ferrovia e hidrovia",
+"Motocicletas",
+"Carroças",
+"Bicicletas de carga"
+],
+"x": "Trens e barcos levam muita carga por menor custo.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c100",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🧭 Ventura listou: Sol, petróleo, vento e carvão. Quais são renováveis?",
+"o": [
+"Sol e vento",
+"Petróleo e carvão",
+"Sol e carvão",
+"Petróleo e vento"
+],
+"x": "Sol e vento não se esgotam.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c101",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🧑‍🍳 Um cozinheiro de restaurante trabalha em qual setor?",
+"o": [
+"Terciário",
+"Primário",
+"Secundário",
+"Extrativo"
+],
+"x": "Restaurantes prestam serviços.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c102",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🪚 Uma marcenaria que transforma madeira em móveis faz parte do setor:",
+"o": [
+"Secundário",
+"Primário",
+"Terciário",
+"Extrativo"
+],
+"x": "Ela transforma matéria-prima em produto.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c103",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🍅 Um feirante que vende tomates trabalha no setor:",
+"o": [
+"Terciário",
+"Primário",
+"Secundário",
+"Mineral"
+],
+"x": "Vender é atividade de comércio.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c104",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🌳 Quem planta eucalipto para fazer papel trabalha na:",
+"o": [
+"Silvicultura",
+"Piscicultura",
+"Apicultura",
+"Avicultura"
+],
+"x": "Silvicultura é o cultivo de florestas.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c105",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🐑 O pastor de ovelhas no Pampa trabalha no setor:",
+"o": [
+"Primário",
+"Secundário",
+"Terciário",
+"Industrial"
+],
+"x": "A criação de animais é pecuária.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c106",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🖨️ Uma impressora 3D permite produzir objetos:",
+"o": [
+"Camada por camada, a partir de um desenho no computador",
+"Sem nenhum material",
+"Só de madeira",
+"Por mágica"
+],
+"x": "É uma tecnologia nova na indústria.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c107",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🧑‍🏫 Com aulas pela internet, o trabalho do professor passou a usar também:",
+"o": [
+"Computadores e plataformas digitais",
+"Só giz",
+"Telégrafo",
+"Pombo-correio"
+],
+"x": "A tecnologia mudou a educação.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c108",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE05",
+"e": "🏦 O trabalho de muitos bancários mudou porque os clientes agora:",
+"o": [
+"Resolvem muita coisa pelo aplicativo",
+"Vão mais vezes à agência",
+"Não usam dinheiro nenhum",
+"Moram no banco"
+],
+"x": "Os serviços ficaram digitais.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c109",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🚀 O Centro de Lançamento de Alcântara, base espacial brasileira, fica no estado do:",
+"o": [
+"Maranhão",
+"Paraná",
+"São Paulo",
+"Rio Grande do Sul"
+],
+"x": "Sua posição perto do Equador favorece lançamentos.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c110",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🗼 Antes da internet, a TV chegava às casas por:",
+"o": [
+"Antenas que recebiam sinais de torres",
+"Cartas",
+"Fios de telégrafo",
+"Navios"
+],
+"x": "As emissoras transmitiam por ondas no ar.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c111",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🚉 Uma vantagem do trem de passageiros é:",
+"o": [
+"Levar muita gente sem pegar trânsito",
+"Poluir mais que carros",
+"Andar nas calçadas",
+"Voar"
+],
+"x": "O trem tem caminho próprio nos trilhos.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c112",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "🛻 Uma desvantagem do transporte rodoviário em estradas de terra é que, na chuva:",
+"o": [
+"Os veículos atolam e a viagem atrasa",
+"As estradas secam",
+"O caminho encurta",
+"Nada muda"
+],
+"x": "Estradas ruins dificultam a circulação.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c113",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE06",
+"e": "📞 O orelhão era um telefone:",
+"o": [
+"Público, usado com fichas ou cartões",
+"De brinquedo",
+"Que mandava fotos",
+"Que ficava no bolso"
+],
+"x": "Os orelhões foram criados no Brasil nos anos 1970.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c114",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🔆 A energia que vem do calor de dentro da Terra se chama:",
+"o": [
+"Geotérmica",
+"Eólica",
+"Solar",
+"Hidráulica"
+],
+"x": "Ela é usada em países com vulcões, como a Islândia.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c115",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🏭 Uma desvantagem das termelétricas a carvão é:",
+"o": [
+"Soltar muita fumaça e gases poluentes",
+"Não gerar energia",
+"Precisar de vento",
+"Funcionar só de dia"
+],
+"x": "A queima do carvão polui o ar.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c116",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🌥️ Uma limitação da energia solar é que ela:",
+"o": [
+"Produz menos à noite e em dias nublados",
+"Polui muito",
+"Acaba logo",
+"Precisa de carvão"
+],
+"x": "Por isso usa-se baterias ou outras fontes juntas.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c117",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🍃 Uma limitação da energia eólica é que ela:",
+"o": [
+"Depende de vento constante",
+"Polui o ar",
+"Usa petróleo",
+"Funciona só com Sol"
+],
+"x": "Parques eólicos ficam em lugares com muito vento.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c118",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "⚡ As linhas de transmissão servem para:",
+"o": [
+"Levar a energia das usinas até as cidades",
+"Guardar água",
+"Produzir vento",
+"Medir a chuva"
+],
+"x": "Torres e cabos ligam usinas aos consumidores.",
+"s": false
+},
+{
+"id": "geo-5-trabalho:c119",
+"topico": "geo-5-trabalho",
+"hab": "EF05GE07",
+"e": "🧊 Deixar a porta da geladeira aberta muito tempo faz:",
+"o": [
+"Gastar mais energia",
+"Economizar energia",
+"Gerar energia",
+"Nada"
+],
+"x": "O motor trabalha mais para resfriar.",
+"s": false
+}
+]
+}

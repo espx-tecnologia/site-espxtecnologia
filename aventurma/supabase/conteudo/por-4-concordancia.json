@@ -1,0 +1,734 @@
+{
+"topico": "por-4-concordancia",
+"autor": "claude",
+"itens": [
+{
+"id": "por-4-concordancia:c001",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🐦 \"Os pássaros ___ de manhã.\" Qual forma do verbo cantar completa certo?",
+"o": [
+"cantam",
+"canta",
+"cantamos",
+"cantas"
+],
+"x": "Os pássaros é plural, então o verbo vai para o plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c002",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🐱 \"A gata ___ no sofá.\" Qual forma do verbo dormir completa?",
+"o": [
+"dorme",
+"dormem",
+"dormimos",
+"dormes"
+],
+"x": "A gata é singular.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c003",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🧒 \"Eu ___ muito de desenhar.\" Qual forma do verbo gostar completa?",
+"o": [
+"gosto",
+"gosta",
+"gostam",
+"gostamos"
+],
+"x": "Com eu, o verbo termina em -o no presente.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c004",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "👫 \"Nós ___ juntos na escola.\" Qual forma do verbo estudar completa?",
+"o": [
+"estudamos",
+"estuda",
+"estudam",
+"estudo"
+],
+"x": "Com nós, o verbo termina em -mos.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c005",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🧑‍🤝‍🧑 \"Você e Lia ___ amigas há muito tempo.\" Qual forma do verbo ser completa?",
+"o": [
+"são",
+"é",
+"sou",
+"somos"
+],
+"x": "Você e Lia são duas pessoas: plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c006",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🐶 \"O cachorro e o gato ___ no quintal.\" Qual forma do verbo brincar completa?",
+"o": [
+"brincam",
+"brinca",
+"brincamos",
+"brinco"
+],
+"x": "Dois animais formam um sujeito no plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c007",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🚌 \"O ônibus ___ cedo hoje.\" Qual forma do verbo chegar no passado completa?",
+"o": [
+"chegou",
+"chegaram",
+"chegamos",
+"cheguei"
+],
+"x": "O ônibus, nessa frase, é um só.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c008",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🌧️ \"As nuvens ___ escuras antes da chuva.\" Qual forma do verbo ficar no passado completa?",
+"o": [
+"ficaram",
+"ficou",
+"fiquei",
+"ficamos"
+],
+"x": "As nuvens é plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c009",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🧑‍🏫 \"A professora e os alunos ___ uma horta.\" Qual forma do verbo plantar no passado completa?",
+"o": [
+"plantaram",
+"plantou",
+"plantei",
+"plantamos"
+],
+"x": "Professora e alunos: sujeito plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c010",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🎒 \"Eu e meu irmão ___ para a escola a pé.\" Qual forma do verbo ir completa?",
+"o": [
+"vamos",
+"vai",
+"vão",
+"vou"
+],
+"x": "Eu e meu irmão equivalem a nós.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c011",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🐝 \"As abelhas ___ mel.\" Qual forma do verbo fazer completa?",
+"o": [
+"fazem",
+"faz",
+"fazemos",
+"faço"
+],
+"x": "As abelhas é plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c012",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🦉 \"A coruja ___ à noite.\" Qual forma do verbo caçar completa?",
+"o": [
+"caça",
+"caçam",
+"caçamos",
+"caço"
+],
+"x": "A coruja é singular.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c013",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🧭 Detetive do erro: qual frase tem o verbo combinando com o sujeito?",
+"o": [
+"Os meninos correram no parque.",
+"Os meninos correu no parque.",
+"O menino correram no parque.",
+"Os menino correram no parque."
+],
+"x": "Sujeito plural, verbo plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c014",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🔎 Qual destas frases tem ERRO de concordância?",
+"o": [
+"As flores cresceu rápido.",
+"As flores cresceram rápido.",
+"A flor cresceu rápido.",
+"A planta cresceu rápido."
+],
+"x": "O certo é as flores cresceram.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c015",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🍎 \"Tu ___ maçã?\" Qual forma do verbo querer completa?",
+"o": [
+"queres",
+"quer",
+"querem",
+"queremos"
+],
+"x": "Com tu, o verbo termina em -s.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c016",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🎤 \"Eles ___ no coral da escola.\" Qual forma do verbo cantar completa?",
+"o": [
+"cantam",
+"canta",
+"cantamos",
+"canto"
+],
+"x": "Eles pede verbo no plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c017",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🏃 \"A turma ___ a corrida.\" Qual forma do verbo vencer no passado completa?",
+"o": [
+"venceu",
+"venceram",
+"vencemos",
+"venci"
+],
+"x": "Turma é uma palavra no singular, mesmo representando muitas pessoas.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c018",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🐟 \"O cardume ___ no rio.\" Qual forma do verbo nadar completa?",
+"o": [
+"nada",
+"nadam",
+"nadamos",
+"nado"
+],
+"x": "Cardume é singular, embora seja um grupo de peixes.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c019",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "👪 \"A família ___ ao cinema.\" Qual forma do verbo ir no passado completa?",
+"o": [
+"foi",
+"foram",
+"fomos",
+"fui"
+],
+"x": "Família é um substantivo no singular.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c020",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🌸 \"As ___ rosas enfeitavam a mesa.\" Qual palavra combina?",
+"o": [
+"lindas",
+"linda",
+"lindos",
+"lindo"
+],
+"x": "Rosas é feminino plural, então o adjetivo também.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c021",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🐕 \"Os cachorros ___ correram.\" Qual palavra combina?",
+"o": [
+"pequenos",
+"pequeno",
+"pequenas",
+"pequena"
+],
+"x": "Cachorros: masculino plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c022",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🏠 \"___ casa nova tem jardim.\" Qual artigo combina?",
+"o": [
+"A",
+"O",
+"Os",
+"As"
+],
+"x": "Casa é feminino singular.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c023",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "📚 \"___ livros estão na estante.\" Qual artigo combina?",
+"o": [
+"Os",
+"O",
+"A",
+"As"
+],
+"x": "Livros é masculino plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c024",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🦋 \"Vi ___ borboletas no jardim.\" Qual palavra combina?",
+"o": [
+"duas",
+"dois",
+"um",
+"uma"
+],
+"x": "Borboletas é feminino plural: duas.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c025",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🍦 \"O sorvete estava ___.\" Qual palavra combina?",
+"o": [
+"gelado",
+"gelada",
+"gelados",
+"geladas"
+],
+"x": "Sorvete é masculino singular.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c026",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🍫 \"As barras de chocolate estavam ___.\" Qual palavra combina?",
+"o": [
+"derretidas",
+"derretido",
+"derretida",
+"derretidos"
+],
+"x": "O adjetivo concorda com barras, feminino plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c027",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🧥 \"Comprei uma blusa ___.\" Qual palavra combina?",
+"o": [
+"vermelha",
+"vermelho",
+"vermelhos",
+"vermelhas"
+],
+"x": "Blusa é feminino singular.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c028",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "👟 \"Meus tênis ___ estão sujos.\" Qual palavra combina?",
+"o": [
+"novos",
+"nova",
+"novas",
+"novo"
+],
+"x": "Tênis aqui está no plural masculino, como indica meus.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c029",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🐣 \"Os filhotes de pato estavam ___.\" Qual palavra combina?",
+"o": [
+"molhados",
+"molhado",
+"molhada",
+"molhadas"
+],
+"x": "Filhotes: masculino plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c030",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🍉 \"A melancia estava ___ e doce.\" Qual palavra combina?",
+"o": [
+"madura",
+"maduro",
+"maduras",
+"maduros"
+],
+"x": "Melancia é feminino singular.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c031",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🧸 \"Este é o ___ urso de pelúcia.\" Qual palavra combina?",
+"o": [
+"meu",
+"minha",
+"meus",
+"minhas"
+],
+"x": "Urso é masculino singular.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c032",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🎈 \"Essas são as ___ bexigas da festa.\" Qual palavra combina?",
+"o": [
+"minhas",
+"meu",
+"meus",
+"minha"
+],
+"x": "Bexigas é feminino plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c033",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🪧 Qual cartaz da quermesse está escrito com concordância certa?",
+"o": [
+"Temos pastéis quentinhos!",
+"Temos pastéis quentinho!",
+"Temos pastel quentinhos!",
+"Temos pastéis quentinha!"
+],
+"x": "Pastéis e quentinhos estão no masculino plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c034",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🌳 \"___ árvore mais alta do parque é um ipê.\" Qual artigo combina?",
+"o": [
+"A",
+"O",
+"Os",
+"Um"
+],
+"x": "Árvore é feminino singular.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c035",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🍞 \"Os pães ___ saíram do forno.\" Qual palavra combina?",
+"o": [
+"quentinhos",
+"quentinho",
+"quentinha",
+"quentinhas"
+],
+"x": "Pães: masculino plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c036",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🧃 \"Bebi dois ___ de suco.\" Qual palavra combina?",
+"o": [
+"copos",
+"copo",
+"copas",
+"copa"
+],
+"x": "Dois pede plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c037",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🐘 \"O elefante é um animal ___.\" Qual palavra combina?",
+"o": [
+"enorme",
+"enormes",
+"enormas",
+"enorma"
+],
+"x": "Enorme serve para masculino e feminino; aqui fica no singular.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c038",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🚲 \"As bicicletas ___ estão na garagem.\" Qual palavra combina?",
+"o": [
+"azuis",
+"azul",
+"azuls",
+"azúis"
+],
+"x": "O plural de azul é azuis.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c039",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🧑‍🎨 \"Pintei três quadros ___.\" Qual palavra combina?",
+"o": [
+"coloridos",
+"colorido",
+"colorida",
+"coloridas"
+],
+"x": "Quadros: masculino plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c040",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🎁 \"Ganhei ___ presentes no aniversário.\" Qual palavra combina?",
+"o": [
+"muitos",
+"muito",
+"muita",
+"muitas"
+],
+"x": "Presentes: masculino plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c041",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🔎 Detetive do erro: qual frase está certa?",
+"o": [
+"As meninas estavam felizes.",
+"As meninas estava felizes.",
+"As menina estavam felizes.",
+"A meninas estavam feliz."
+],
+"x": "Artigo, substantivo, verbo e adjetivo no plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c042",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🧩 Uma das frases sobre os gatos da vizinha está com a concordância errada. Qual é?",
+"o": [
+"Os gatos preto dormiram.",
+"Os gatos pretos dormiram.",
+"O gato preto dormiu.",
+"A gata preta dormiu."
+],
+"x": "O certo é os gatos pretos.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c043",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🍓 \"Comprei morangos ___.\" Qual palavra combina?",
+"o": [
+"frescos",
+"fresco",
+"fresca",
+"frescas"
+],
+"x": "Morangos: masculino plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c044",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🌙 \"A noite estava ___ e silenciosa.\" Qual palavra combina?",
+"o": [
+"escura",
+"escuro",
+"escuros",
+"escuras"
+],
+"x": "Noite é feminino singular.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c045",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🐠 \"Os peixes ___ nadavam no aquário.\" Qual palavra combina?",
+"o": [
+"coloridos",
+"colorida",
+"coloridas",
+"colorido"
+],
+"x": "Peixes: masculino plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c046",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🧭 Ventura escreveu: \"Nós vai ao parque.\" Como fica certo?",
+"o": [
+"Nós vamos ao parque.",
+"Nós vai aos parque.",
+"Nós vou ao parque.",
+"Nós vão ao parque."
+],
+"x": "Com nós, o verbo ir fica vamos.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c047",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "✍️ Ventura escreveu: \"As crianças brincou muito.\" Como fica certo?",
+"o": [
+"As crianças brincaram muito.",
+"A crianças brincaram muito.",
+"As criança brincou muito.",
+"As crianças brincamos muito."
+],
+"x": "Crianças é plural, então brincaram.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c048",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🎶 \"A banda e o coral ___ no evento.\" Qual forma do verbo tocar no passado completa?",
+"o": [
+"tocaram",
+"tocou",
+"tocamos",
+"toquei"
+],
+"x": "Dois elementos no sujeito: plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c049",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🧭 Ventura escreveu: \"Os carro vermelho passaram.\" Como fica certo?",
+"o": [
+"Os carros vermelhos passaram.",
+"O carros vermelho passaram.",
+"Os carro vermelhos passou.",
+"Os carros vermelho passou."
+],
+"x": "Artigo, substantivo e adjetivo concordam no plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c050",
+"topico": "por-4-concordancia",
+"hab": "EF04LP07",
+"e": "🌻 \"O girassol e a margarida estão ___.\" Qual palavra combina melhor?",
+"o": [
+"floridos",
+"florida",
+"floridas",
+"florido"
+],
+"x": "Com um masculino e um feminino, o adjetivo fica no masculino plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c051",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🦜 \"O papagaio e a arara ___ alto.\" Qual forma do verbo gritar completa?",
+"o": [
+"gritam",
+"grita",
+"gritamos",
+"grito"
+],
+"x": "Dois animais: verbo no plural.",
+"s": false
+},
+{
+"id": "por-4-concordancia:c052",
+"topico": "por-4-concordancia",
+"hab": "EF04LP06",
+"e": "🧑‍🚒 \"Os bombeiros ___ o incêndio.\" Qual forma do verbo apagar no passado completa?",
+"o": [
+"apagaram",
+"apagou",
+"apaguei",
+"apagamos"
+],
+"x": "Bombeiros é plural.",
+"s": false
+}
+]
+}

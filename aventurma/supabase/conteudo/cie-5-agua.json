@@ -1,0 +1,1644 @@
+{
+"topico": "cie-5-agua",
+"autor": "claude",
+"itens": [
+{
+"id": "cie-5-agua:c001",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "💧 Quais são os três estados físicos da água?",
+"o": [
+"Sólido, líquido e gasoso",
+"Quente, morno e frio",
+"Doce, salgado e mineral",
+"Chuva, rio e mar"
+],
+"x": "Gelo é sólido, água é líquida e vapor é gasoso.",
+"s": false
+},
+{
+"id": "cie-5-agua:c002",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🧊 A passagem do sólido para o líquido, como o gelo virando água, se chama:",
+"o": [
+"Fusão",
+"Evaporação",
+"Condensação",
+"Solidificação"
+],
+"x": "Fusão é o derretimento.",
+"s": false
+},
+{
+"id": "cie-5-agua:c003",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "❄️ Na forminha do congelador, a água vira gelo. Essa mudança de estado se chama:",
+"o": [
+"Solidificação",
+"Fusão",
+"Evaporação",
+"Precipitação"
+],
+"x": "Solidificar é virar sólido.",
+"s": false
+},
+{
+"id": "cie-5-agua:c004",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "☁️ O vapor de água virando gotinhas na nuvem é a:",
+"o": [
+"Condensação",
+"Evaporação",
+"Fusão",
+"Infiltração"
+],
+"x": "Condensação: gás que vira líquido ao esfriar.",
+"s": false
+},
+{
+"id": "cie-5-agua:c005",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "☀️ Qual é a principal fonte de energia que movimenta o ciclo da água?",
+"o": [
+"O Sol",
+"A Lua",
+"O vento sozinho",
+"O centro da Terra"
+],
+"x": "O calor do Sol evapora a água de mares, rios e plantas.",
+"s": false
+},
+{
+"id": "cie-5-agua:c006",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🔄 Qual é a ordem certa de uma parte do ciclo da água?",
+"o": [
+"Evaporação → condensação → precipitação",
+"Precipitação → fusão → evaporação",
+"Condensação → evaporação → fusão",
+"Infiltração → condensação → fusão"
+],
+"x": "A água evapora, forma nuvens e cai como chuva.",
+"s": false
+},
+{
+"id": "cie-5-agua:c007",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌧️ Quando as gotinhas da nuvem ficam pesadas demais, elas caem. Isso é a:",
+"o": [
+"Precipitação",
+"Evaporação",
+"Transpiração",
+"Condensação"
+],
+"x": "Chuva, granizo e neve são formas de precipitação.",
+"s": false
+},
+{
+"id": "cie-5-agua:c008",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🧊 O granizo que cai em algumas tempestades é formado por:",
+"o": [
+"Pedrinhas de gelo que caem das nuvens",
+"Pedras de verdade",
+"Gotas de óleo",
+"Pedaços de nuvem seca"
+],
+"x": "Dentro de nuvens muito frias, gotas congelam e caem como granizo.",
+"s": false
+},
+{
+"id": "cie-5-agua:c009",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🏞️ Parte da água da chuva entra no solo. Esse processo se chama:",
+"o": [
+"Infiltração",
+"Evaporação",
+"Condensação",
+"Fusão"
+],
+"x": "A água infiltra e abastece os reservatórios subterrâneos.",
+"s": false
+},
+{
+"id": "cie-5-agua:c010",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌊 Água da chuva que corre pela superfície até os rios faz o:",
+"o": [
+"Escoamento superficial",
+"Congelamento",
+"Evaporação",
+"Fotossíntese"
+],
+"x": "A água escorre pelo terreno e chega aos rios.",
+"s": false
+},
+{
+"id": "cie-5-agua:c011",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌍 Por que dizemos que a água da Terra faz um ciclo?",
+"o": [
+"Porque circula sem parar entre mar, ar, solo e seres vivos",
+"Porque gira como roda",
+"Porque some e volta do espaço",
+"Porque só fica no mar"
+],
+"x": "A água muda de estado e de lugar o tempo todo.",
+"s": false
+},
+{
+"id": "cie-5-agua:c012",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌾 Por que a chuva é importante para a agricultura?",
+"o": [
+"Fornece a água que as plantações precisam para crescer",
+"Deixa o solo duro",
+"Espanta os agricultores",
+"Esquenta as plantas"
+],
+"x": "Sem água, as plantas não crescem.",
+"s": false
+},
+{
+"id": "cie-5-agua:c013",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🚿 Na irrigação, o agricultor:",
+"o": [
+"Leva água até a plantação",
+"Tira toda a água do solo",
+"Seca o rio de propósito",
+"Faz chover com fogo"
+],
+"x": "A irrigação complementa a chuva quando falta água.",
+"s": false
+},
+{
+"id": "cie-5-agua:c014",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌵 No sertão nordestino, onde chove pouco em parte do ano, as cisternas servem para:",
+"o": [
+"Guardar a água da chuva para usar na seca",
+"Fazer a chuva parar",
+"Esquentar a água",
+"Criar peixes grandes"
+],
+"x": "As cisternas guardam a água dos telhados para os meses secos.",
+"s": false
+},
+{
+"id": "cie-5-agua:c015",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "💡 Como uma usina hidrelétrica gera energia elétrica?",
+"o": [
+"A água da represa movimenta turbinas",
+"O Sol esquenta a água",
+"O vento empurra a represa",
+"Os peixes giram motores"
+],
+"x": "A força da água em movimento gira as turbinas e o gerador.",
+"s": false
+},
+{
+"id": "cie-5-agua:c016",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "⚡ Por que boa parte da energia elétrica do Brasil vem de hidrelétricas?",
+"o": [
+"O Brasil tem muitos rios caudalosos",
+"O Brasil tem muita neve",
+"O Brasil não tem sol",
+"O Brasil não tem vento"
+],
+"x": "Rios com muita água são ótimos para hidrelétricas.",
+"s": false
+},
+{
+"id": "cie-5-agua:c017",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🏞️ O que acontece com o nível das represas em longos períodos sem chuva?",
+"o": [
+"Diminui",
+"Aumenta",
+"Fica igual",
+"Vira gelo"
+],
+"x": "Sem chuva, entra menos água nas represas.",
+"s": false
+},
+{
+"id": "cie-5-agua:c018",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🚰 Água potável é a água:",
+"o": [
+"Própria para beber",
+"Salgada do mar",
+"De poça",
+"Com sabão"
+],
+"x": "Água potável é limpa e tratada, segura para beber.",
+"s": false
+},
+{
+"id": "cie-5-agua:c019",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🏭 Na estação de tratamento, a água do rio passa por várias etapas para ficar:",
+"o": [
+"Potável, própria para o consumo",
+"Mais suja",
+"Salgada",
+"Gelada"
+],
+"x": "O tratamento remove sujeira e microrganismos.",
+"s": false
+},
+{
+"id": "cie-5-agua:c020",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌊 A maior parte da água do planeta está:",
+"o": [
+"Nos oceanos, e é salgada",
+"Nos rios",
+"Nas nuvens",
+"Dentro das casas"
+],
+"x": "Cerca de 97% da água da Terra é salgada.",
+"s": false
+},
+{
+"id": "cie-5-agua:c021",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🧊 Grande parte da água doce do planeta está:",
+"o": [
+"Congelada nas geleiras e calotas polares",
+"Nos copos das casas",
+"Nas piscinas",
+"Nos oceanos"
+],
+"x": "A maior parte da água doce está congelada.",
+"s": false
+},
+{
+"id": "cie-5-agua:c022",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌡️ Num dia quente, a água evapora:",
+"o": [
+"Mais depressa",
+"Mais devagar",
+"Nada",
+"Só à noite"
+],
+"x": "O calor acelera a evaporação.",
+"s": false
+},
+{
+"id": "cie-5-agua:c023",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "👕 Roupa no varal num dia de vento seca mais rápido porque:",
+"o": [
+"O vento leva o vapor e ajuda a água a evaporar",
+"O vento molha a roupa",
+"O vento esfria a água até virar gelo",
+"O vento empurra a água para o chão"
+],
+"x": "O vento renova o ar em volta e acelera a evaporação.",
+"s": false
+},
+{
+"id": "cie-5-agua:c024",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌫️ Numa manhã de neblina na serra, a neblina é:",
+"o": [
+"Uma nuvem bem perto do chão",
+"Fumaça de fogueira",
+"Poeira",
+"Vapor de panela"
+],
+"x": "A neblina é formada por gotinhas de água suspensas no ar, perto do chão.",
+"s": false
+},
+{
+"id": "cie-5-agua:c025",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌿 Orvalho nas folhas de manhã cedo é água que:",
+"o": [
+"Condensou do ar da noite fria",
+"Caiu da nuvem",
+"Saiu de dentro da terra",
+"Veio do mar de caminhão"
+],
+"x": "O ar esfria durante a noite e o vapor vira gotinhas.",
+"s": false
+},
+{
+"id": "cie-5-agua:c026",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🫗 Experimento: um prato frio colocado sobre uma panela de água fervendo fica com gotinhas embaixo. Isso imita:",
+"o": [
+"A formação das nuvens e da chuva",
+"A formação das montanhas",
+"O congelamento dos rios",
+"O nascer do Sol"
+],
+"x": "O vapor sobe, esfria no prato e vira gotas, como na nuvem.",
+"s": false
+},
+{
+"id": "cie-5-agua:c027",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🧂 Quando a água do mar evapora, o sal:",
+"o": [
+"Fica para trás",
+"Sobe junto para as nuvens",
+"Vira açúcar",
+"Some"
+],
+"x": "Só a água evapora; por isso a chuva é doce.",
+"s": false
+},
+{
+"id": "cie-5-agua:c028",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌧️ Por que a água da chuva é doce, se boa parte dela evaporou do mar?",
+"o": [
+"Porque o sal não evapora junto com a água",
+"Porque as nuvens adoçam a água",
+"Porque a chuva vem dos rios",
+"Porque o vento tira o sal"
+],
+"x": "Na evaporação, o sal fica no mar.",
+"s": false
+},
+{
+"id": "cie-5-agua:c029",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🏔️ Muitos rios nascem:",
+"o": [
+"Em nascentes, onde a água subterrânea brota do solo",
+"Dentro das nuvens",
+"No mar",
+"Em poças de rua"
+],
+"x": "A nascente é onde a água do subsolo aflora.",
+"s": false
+},
+{
+"id": "cie-5-agua:c030",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🕳️ O que é um aquífero?",
+"o": [
+"Uma grande reserva de água debaixo da terra",
+"Um tipo de nuvem",
+"Um peixe",
+"Um rio no céu"
+],
+"x": "Aquíferos guardam água nas rochas do subsolo.",
+"s": false
+},
+{
+"id": "cie-5-agua:c031",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🗺️ O Aquífero Guarani, uma das maiores reservas de água subterrânea do mundo, fica:",
+"o": [
+"Debaixo do solo de partes do Brasil e de países vizinhos",
+"Dentro do oceano Atlântico",
+"No céu da Amazônia",
+"Na Antártida"
+],
+"x": "Ele se estende sob Brasil, Argentina, Paraguai e Uruguai.",
+"s": false
+},
+{
+"id": "cie-5-agua:c032",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌦️ O clima de um lugar tem relação com o ciclo da água porque:",
+"o": [
+"A quantidade de chuva e de vapor no ar muda a umidade e a temperatura",
+"A água não muda o clima",
+"Só o vento decide o clima",
+"O clima depende só da Lua"
+],
+"x": "Lugares com muita evaporação e chuva tendem a ser úmidos.",
+"s": false
+},
+{
+"id": "cie-5-agua:c033",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🐟 Os peixes de um rio dependem do ciclo da água porque:",
+"o": [
+"Sem chuva, o rio baixa e o ambiente deles muda",
+"Os peixes produzem a chuva",
+"Os peixes bebem as nuvens",
+"Os peixes não precisam de água"
+],
+"x": "O nível e a qualidade da água afetam toda a vida do rio.",
+"s": false
+},
+{
+"id": "cie-5-agua:c034",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌀 O Pantanal enche e seca ao longo do ano por causa:",
+"o": [
+"Das chuvas que fazem os rios transbordarem",
+"Das marés do oceano",
+"Da neve",
+"Das usinas"
+],
+"x": "Na época das chuvas, os rios transbordam e alagam a planície.",
+"s": false
+},
+{
+"id": "cie-5-agua:c035",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🐊 Na cheia do Pantanal, muitos animais:",
+"o": [
+"Se espalham pelas áreas alagadas, que ficam cheias de alimento",
+"Vão para o mar",
+"Somem para sempre",
+"Congelam"
+],
+"x": "A cheia renova o ambiente e traz alimento.",
+"s": false
+},
+{
+"id": "cie-5-agua:c036",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌊 Na Amazônia, a época das cheias faz os rios subirem vários metros. As casas de palafita ficam:",
+"o": [
+"Sobre estacas, acima da água",
+"Debaixo da água",
+"Dentro das árvores",
+"Em cima das nuvens"
+],
+"x": "As palafitas são adaptadas às cheias.",
+"s": false
+},
+{
+"id": "cie-5-agua:c037",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🧊 Se você deixar um copo com água no congelador, ela vai:",
+"o": [
+"Solidificar e virar gelo",
+"Evaporar",
+"Condensar",
+"Infiltrar"
+],
+"x": "No frio do congelador, a água vira sólido.",
+"s": false
+},
+{
+"id": "cie-5-agua:c038",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🔥 Água fervendo na panela vira vapor. Esse processo é a:",
+"o": [
+"Ebulição, um tipo de vaporização",
+"Fusão",
+"Condensação",
+"Solidificação"
+],
+"x": "Ferver é passar rapidamente do líquido para o gasoso.",
+"s": false
+},
+{
+"id": "cie-5-agua:c039",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🫖 Uma poça de água some num dia de sol sem ferver. Isso é:",
+"o": [
+"Evaporação lenta",
+"Ebulição",
+"Fusão",
+"Congelamento"
+],
+"x": "A evaporação acontece aos poucos, mesmo sem ferver.",
+"s": false
+},
+{
+"id": "cie-5-agua:c040",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌡️ A água pura ferve, ao nível do mar, a cerca de:",
+"o": [
+"100 °C",
+"0 °C",
+"50 °C",
+"37 °C"
+],
+"x": "A 100 °C a água ferve; a 0 °C congela.",
+"s": false
+},
+{
+"id": "cie-5-agua:c041",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "❄️ A água pura congela a:",
+"o": [
+"0 °C",
+"100 °C",
+"37 °C",
+"20 °C"
+],
+"x": "Abaixo de 0 °C, a água vira gelo.",
+"s": false
+},
+{
+"id": "cie-5-agua:c042",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🚿 Por que economizar água ajuda mesmo quando chove bastante?",
+"o": [
+"Tratar e levar água até as casas gasta energia e recursos",
+"Porque a água acaba no mesmo dia",
+"Porque a chuva é salgada",
+"Porque ninguém usa água"
+],
+"x": "A água potável passa por tratamento e transporte.",
+"s": false
+},
+{
+"id": "cie-5-agua:c043",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🏙️ Nas cidades, o asfalto e o concreto dificultam:",
+"o": [
+"A infiltração da água da chuva no solo",
+"A evaporação do mar",
+"A formação de nuvens no oceano",
+"O derretimento das geleiras"
+],
+"x": "Com o chão impermeável, a água escorre e pode causar enchentes.",
+"s": false
+},
+{
+"id": "cie-5-agua:c044",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌧️ Por que as cidades com pouca área verde alagam mais nas chuvas fortes?",
+"o": [
+"A água não infiltra e escorre de uma vez para as ruas",
+"Porque as árvores puxam a chuva",
+"Porque o asfalto absorve demais",
+"Porque chove mais no concreto"
+],
+"x": "Solo coberto de asfalto não deixa a água entrar.",
+"s": false
+},
+{
+"id": "cie-5-agua:c045",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌱 Telhados verdes e jardins de chuva ajudam a cidade porque:",
+"o": [
+"Seguram e infiltram parte da água da chuva",
+"Aumentam as enchentes",
+"Secam os rios",
+"Esquentam as ruas"
+],
+"x": "Plantas e solo absorvem a água devagar.",
+"s": false
+},
+{
+"id": "cie-5-agua:c046",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🛁 Cair um pouco de água no chão do banheiro quente e ela sumir depois de um tempo mostra a:",
+"o": [
+"Evaporação",
+"Solidificação",
+"Fusão",
+"Precipitação"
+],
+"x": "A água passa para o ar como vapor.",
+"s": false
+},
+{
+"id": "cie-5-agua:c047",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌞 Nas salinas do Rio Grande do Norte, o sal é produzido com a ajuda:",
+"o": [
+"Do sol e do vento, que evaporam a água do mar",
+"Da neve",
+"Das geleiras",
+"Das hidrelétricas"
+],
+"x": "A evaporação deixa o sal nos tanques.",
+"s": false
+},
+{
+"id": "cie-5-agua:c048",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🧑‍🌾 Um agricultor percebe que a seca está forte. Uma boa ideia para economizar água na plantação é:",
+"o": [
+"Irrigar por gotejamento, direto na raiz",
+"Molhar a estrada",
+"Irrigar ao meio-dia com mangueira aberta",
+"Deixar a torneira aberta à noite"
+],
+"x": "O gotejamento perde menos água por evaporação.",
+"s": false
+},
+{
+"id": "cie-5-agua:c049",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "💦 Por que é melhor regar as plantas de manhã cedo ou no fim da tarde?",
+"o": [
+"Menos água evapora antes de chegar às raízes",
+"As plantas dormem ao meio-dia",
+"A água é mais fria ao meio-dia",
+"O Sol bebe a água"
+],
+"x": "Com menos calor, a água evapora menos.",
+"s": false
+},
+{
+"id": "cie-5-agua:c050",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌬️ A umidade do ar é a quantidade de:",
+"o": [
+"Vapor de água no ar",
+"Poeira",
+"Fumaça",
+"Luz"
+],
+"x": "Dias úmidos têm mais vapor no ar.",
+"s": false
+},
+{
+"id": "cie-5-agua:c051",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌈 O arco-íris aparece quando a luz do Sol atravessa:",
+"o": [
+"Gotinhas de água no ar",
+"Pedras",
+"Folhas",
+"Fumaça"
+],
+"x": "As gotas separam a luz branca em cores.",
+"s": false
+},
+{
+"id": "cie-5-agua:c052",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🧊 O gelo derretendo nas geleiras alimenta:",
+"o": [
+"Rios que descem das montanhas",
+"As nuvens diretamente",
+"O centro da Terra",
+"As cavernas secas"
+],
+"x": "Em vários lugares do mundo, rios nascem do derretimento do gelo.",
+"s": false
+},
+{
+"id": "cie-5-agua:c053",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🔁 Desafio: a água que você bebe hoje pode já ter sido:",
+"o": [
+"Chuva, rio, nuvem e mar há muito tempo",
+"Uma pedra",
+"Fogo",
+"Luz do Sol"
+],
+"x": "A água circula no planeta há bilhões de anos.",
+"s": false
+},
+{
+"id": "cie-5-agua:c054",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌩️ Antes de uma chuva forte, o céu fica com nuvens escuras e grossas porque:",
+"o": [
+"Estão carregadas de muitas gotas de água",
+"Estão sujas de tinta",
+"Estão vazias",
+"Estão pegando fogo"
+],
+"x": "Nuvens com muita água bloqueiam a luz e ficam escuras.",
+"s": false
+},
+{
+"id": "cie-5-agua:c055",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🫙 Garrafa de água gelada \"suando\" no calor mostra que o ar tem:",
+"o": [
+"Vapor de água",
+"Sal",
+"Areia",
+"Gelo invisível"
+],
+"x": "O vapor do ar condensa na garrafa gelada.",
+"s": false
+},
+{
+"id": "cie-5-agua:c056",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🚰 De onde vem a água das torneiras da maioria das cidades?",
+"o": [
+"De rios, represas ou poços, depois de tratada",
+"Direto do mar, sem tratar",
+"Das nuvens, por canos",
+"Das geleiras do Polo Sul"
+],
+"x": "A água é captada, tratada e distribuída.",
+"s": false
+},
+{
+"id": "cie-5-agua:c057",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🗺️ O rio São Francisco é importante para o Nordeste porque:",
+"o": [
+"Leva água para regiões secas, para beber, plantar e gerar energia",
+"Fica congelado",
+"É salgado",
+"Só serve para navios"
+],
+"x": "O \"Velho Chico\" atravessa áreas do semiárido.",
+"s": false
+},
+{
+"id": "cie-5-agua:c058",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "💧 Qual atitude ajuda a proteger as nascentes?",
+"o": [
+"Manter a vegetação em volta delas",
+"Desmatar em volta",
+"Jogar lixo perto",
+"Cimentar a nascente"
+],
+"x": "A mata protege o solo e mantém a água brotando.",
+"s": false
+},
+{
+"id": "cie-5-agua:c059",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌡️ Com o aquecimento do planeta, as geleiras derretem mais. Isso pode:",
+"o": [
+"Aumentar o nível do mar",
+"Diminuir a água dos oceanos",
+"Esfriar os rios",
+"Criar mais gelo"
+],
+"x": "A água do gelo derretido vai para os oceanos.",
+"s": false
+},
+{
+"id": "cie-5-agua:c060",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🔬 Evaporação e transpiração das plantas levam água para o ar. Juntas elas formam:",
+"o": [
+"O vapor que depois vira nuvem",
+"O gelo das montanhas",
+"A água subterrânea",
+"O sal do mar"
+],
+"x": "O vapor sobe, esfria e forma nuvens.",
+"s": false
+},
+{
+"id": "cie-5-agua:c061",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🛶 Ribeirinhos da Amazônia usam os rios como:",
+"o": [
+"Estradas, para transporte de pessoas e produtos",
+"Lugar para guardar carros",
+"Pista de avião",
+"Fonte de neve"
+],
+"x": "Na região, muitos caminhos são feitos de barco.",
+"s": false
+},
+{
+"id": "cie-5-agua:c062",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌧️ Chuva ácida acontece quando a água da chuva se mistura com:",
+"o": [
+"Poluição do ar",
+"Açúcar",
+"Sal de cozinha",
+"Pólen de flores"
+],
+"x": "Gases poluentes dissolvidos na chuva a tornam ácida.",
+"s": false
+},
+{
+"id": "cie-5-agua:c063",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🏞️ O que pode acontecer com um rio que recebe esgoto sem tratamento?",
+"o": [
+"A água fica poluída e imprópria para beber",
+"A água fica mais limpa",
+"O rio aumenta de tamanho",
+"Os peixes ficam maiores"
+],
+"x": "Esgoto sem tratamento polui a água.",
+"s": false
+},
+{
+"id": "cie-5-agua:c064",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🧪 Na experiência de Malu, um saquinho plástico amarrado num galho com folhas ficou com gotinhas por dentro depois de algumas horas. De onde veio a água?",
+"o": [
+"Da transpiração das folhas",
+"Da chuva",
+"Do plástico",
+"Do ar do quarto"
+],
+"x": "As plantas soltam vapor pelas folhas.",
+"s": false
+},
+{
+"id": "cie-5-agua:c065",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌊 Qual é a maior fonte de vapor de água do planeta?",
+"o": [
+"Os oceanos",
+"Os rios",
+"As poças de chuva",
+"As geleiras"
+],
+"x": "A enorme área dos oceanos libera muito vapor.",
+"s": false
+},
+{
+"id": "cie-5-agua:c066",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "💧 Uma pessoa que fecha a torneira enquanto ensaboa a louça ajuda a:",
+"o": [
+"Economizar água potável",
+"Gastar mais energia",
+"Poluir o rio",
+"Aumentar a conta"
+],
+"x": "Água tratada é um recurso valioso.",
+"s": false
+},
+{
+"id": "cie-5-agua:c067",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🏞️ Represas guardam água para:",
+"o": [
+"Abastecer cidades, irrigar e gerar energia",
+"Criar neve",
+"Esconder peixes",
+"Esquentar a cidade"
+],
+"x": "Uma represa tem vários usos.",
+"s": false
+},
+{
+"id": "cie-5-agua:c068",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌳 Como a vegetação ajuda o ciclo da água?",
+"o": [
+"As plantas soltam vapor pelas folhas e ajudam a formar chuva",
+"As plantas bebem toda a chuva",
+"As plantas param a evaporação",
+"As plantas esfriam o mar"
+],
+"x": "A transpiração das plantas leva muita água para o ar.",
+"s": false
+},
+{
+"id": "cie-5-agua:c069",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "☁️ Rios voadores são:",
+"o": [
+"Correntes de vapor de água que saem da Amazônia e levam chuva para outras regiões",
+"Rios que ficam nas montanhas",
+"Pássaros que voam sobre rios",
+"Aviões que levam água"
+],
+"x": "A floresta solta tanto vapor que ele viaja pelo céu e chove longe.",
+"s": false
+},
+{
+"id": "cie-5-agua:c070",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌱 As raízes das plantas ajudam o solo porque:",
+"o": [
+"Seguram a terra e evitam a erosão",
+"Deixam a terra solta",
+"Tiram toda a água",
+"Endurecem o solo como pedra"
+],
+"x": "Sem raízes, a chuva arrasta a terra.",
+"s": false
+},
+{
+"id": "cie-5-agua:c071",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🏞️ Mata ciliar é a vegetação:",
+"o": [
+"Na beira dos rios",
+"No alto das montanhas",
+"No meio do deserto",
+"Dentro das cidades"
+],
+"x": "Como os cílios protegem os olhos, essa mata protege os rios.",
+"s": false
+},
+{
+"id": "cie-5-agua:c072",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🪨 Sem a mata ciliar, a terra das margens cai no rio. Isso deixa o rio:",
+"o": [
+"Mais raso, assoreado",
+"Mais fundo",
+"Mais limpo",
+"Mais largo e azul"
+],
+"x": "O acúmulo de terra no fundo é o assoreamento.",
+"s": false
+},
+{
+"id": "cie-5-agua:c073",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "💨 A vegetação ajuda a manter o ar mais limpo porque:",
+"o": [
+"Absorve gás carbônico e segura poeira",
+"Produz fumaça",
+"Solta poluição",
+"Esquenta o ar"
+],
+"x": "As plantas retiram gás carbônico e as folhas retêm partículas.",
+"s": false
+},
+{
+"id": "cie-5-agua:c074",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌧️ Numa encosta sem vegetação, uma chuva forte pode causar:",
+"o": [
+"Deslizamento de terra",
+"Mais sombra",
+"Mais nascentes na hora",
+"Menos lama"
+],
+"x": "Sem raízes segurando, o solo encharcado escorrega.",
+"s": false
+},
+{
+"id": "cie-5-agua:c075",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌿 A camada de folhas no chão da floresta ajuda a água da chuva a:",
+"o": [
+"Infiltrar devagar no solo",
+"Escorrer rápido",
+"Evaporar na hora",
+"Virar gelo"
+],
+"x": "As folhas amortecem a chuva e a água entra aos poucos.",
+"s": false
+},
+{
+"id": "cie-5-agua:c076",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🔥 Queimadas prejudicam o ciclo da água porque:",
+"o": [
+"Destroem a vegetação que solta vapor e protege o solo",
+"Aumentam as nascentes",
+"Fazem chover mais",
+"Limpam o ar"
+],
+"x": "Sem vegetação, há menos vapor e mais erosão.",
+"s": false
+},
+{
+"id": "cie-5-agua:c077",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌳 Uma cidade arborizada costuma ser mais fresca porque as árvores:",
+"o": [
+"Fazem sombra e soltam vapor de água",
+"Esquentam o ar",
+"Refletem calor para as casas",
+"Prendem o calor"
+],
+"x": "Sombra e transpiração refrescam o ambiente.",
+"s": false
+},
+{
+"id": "cie-5-agua:c078",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "💧 Por que é importante preservar a vegetação perto das nascentes?",
+"o": [
+"Ela protege o solo e ajuda a água a continuar brotando",
+"Ela seca a nascente",
+"Ela suja a água",
+"Ela impede a chuva"
+],
+"x": "A vegetação mantém o solo úmido e firme.",
+"s": false
+},
+{
+"id": "cie-5-agua:c079",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌾 Um agricultor planta árvores na beira do córrego da fazenda. Isso ajuda a:",
+"o": [
+"Proteger o córrego da erosão e do assoreamento",
+"Secar o córrego",
+"Sujar a água",
+"Diminuir os peixes"
+],
+"x": "A mata ciliar segura a terra.",
+"s": false
+},
+{
+"id": "cie-5-agua:c080",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🧪 Experimento: dois vasos inclinados, um com grama e outro só com terra. Jogamos água. De qual sai mais terra?",
+"o": [
+"Do vaso só com terra",
+"Do vaso com grama",
+"Dos dois igual",
+"De nenhum"
+],
+"x": "As raízes da grama seguram o solo.",
+"s": false
+},
+{
+"id": "cie-5-agua:c081",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌍 Desmatamento na Amazônia pode diminuir a chuva em outras regiões do Brasil porque:",
+"o": [
+"Menos árvores soltam menos vapor para os rios voadores",
+"As árvores puxam a chuva para o mar",
+"As árvores atrapalham as nuvens",
+"A chuva não depende da floresta"
+],
+"x": "A floresta é uma grande bomba de vapor de água.",
+"s": false
+},
+{
+"id": "cie-5-agua:c082",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🍃 Por que o solo de uma floresta é mais úmido do que o de um pasto sem árvores?",
+"o": [
+"A sombra e as folhas diminuem a evaporação do solo",
+"O pasto tem mais chuva",
+"A floresta tem canos",
+"O pasto não pega sol"
+],
+"x": "A cobertura vegetal protege o solo do sol direto.",
+"s": false
+},
+{
+"id": "cie-5-agua:c083",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🏔️ Plantar árvores em morros ajuda a:",
+"o": [
+"Evitar deslizamentos e erosão",
+"Aumentar deslizamentos",
+"Secar os rios",
+"Esquentar o morro"
+],
+"x": "Raízes firmam o terreno.",
+"s": false
+},
+{
+"id": "cie-5-agua:c084",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🐟 A mata ciliar também ajuda os peixes porque:",
+"o": [
+"Dá sombra, alimento e mantém a água limpa",
+"Esquenta a água",
+"Tira o oxigênio",
+"Joga lixo no rio"
+],
+"x": "Folhas, frutos e insetos que caem servem de alimento e a sombra refresca.",
+"s": false
+},
+{
+"id": "cie-5-agua:c085",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌱 Reflorestar uma área degradada ajuda a:",
+"o": [
+"Recuperar o solo, a água e a vida do lugar",
+"Acabar com os rios",
+"Aumentar a erosão",
+"Poluir o ar"
+],
+"x": "Novas árvores devolvem proteção ao ambiente.",
+"s": false
+},
+{
+"id": "cie-5-agua:c086",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌳 Qual frase explica melhor por que as florestas são importantes para a água?",
+"o": [
+"Elas protegem nascentes e rios e ajudam a formar chuva",
+"Elas gastam toda a água",
+"Elas impedem a chuva",
+"Elas não têm relação com a água"
+],
+"x": "A floresta participa do ciclo da água.",
+"s": false
+},
+{
+"id": "cie-5-agua:c087",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌫️ O ar perto de um parque costuma ter menos poeira porque:",
+"o": [
+"As folhas seguram partículas de poeira",
+"O parque tem ventiladores",
+"A grama aspira o ar",
+"Ninguém vai ao parque"
+],
+"x": "As plantas ajudam a filtrar o ar.",
+"s": false
+},
+{
+"id": "cie-5-agua:c088",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌧️ Quando a chuva cai num solo sem vegetação, a água:",
+"o": [
+"Escorre rápido e leva terra junto",
+"Infiltra toda devagar",
+"Evapora na hora",
+"Vira gelo"
+],
+"x": "Sem proteção, a chuva arranca o solo.",
+"s": false
+},
+{
+"id": "cie-5-agua:c089",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🏞️ Rios assoreados enchem mais rápido nas chuvas e podem causar:",
+"o": [
+"Enchentes",
+"Secas imediatas",
+"Neve",
+"Mais profundidade"
+],
+"x": "Com o fundo raso, cabe menos água no leito.",
+"s": false
+},
+{
+"id": "cie-5-agua:c090",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🍂 Matéria orgânica no solo, como folhas decompostas, ajuda o solo a:",
+"o": [
+"Guardar mais água",
+"Ficar mais seco",
+"Endurecer",
+"Perder nutrientes"
+],
+"x": "Solo rico em matéria orgânica funciona como esponja.",
+"s": false
+},
+{
+"id": "cie-5-agua:c091",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌵 Na Caatinga, muitas plantas perdem as folhas na seca. Isso ajuda a:",
+"o": [
+"Perder menos água",
+"Ganhar mais água",
+"Fazer mais sombra",
+"Esquentar o solo"
+],
+"x": "Sem folhas, a planta transpira menos.",
+"s": false
+},
+{
+"id": "cie-5-agua:c092",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌴 No Cerrado, muitas árvores têm raízes muito profundas. Isso ajuda a:",
+"o": [
+"Alcançar água lá no fundo do solo na época seca",
+"Segurar as nuvens",
+"Fugir do fogo",
+"Crescer para baixo"
+],
+"x": "O Cerrado é chamado de \"berço das águas\" por abastecer rios importantes.",
+"s": false
+},
+{
+"id": "cie-5-agua:c093",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🗺️ O Cerrado é chamado de \"berço das águas\" porque:",
+"o": [
+"Lá nascem rios que abastecem várias bacias do Brasil",
+"Lá chove o ano inteiro",
+"Lá fica o oceano",
+"Lá não tem rios"
+],
+"x": "Nascentes do Cerrado alimentam rios de várias regiões.",
+"s": false
+},
+{
+"id": "cie-5-agua:c094",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌳 Uma árvore grande da Amazônia pode soltar pelas folhas, num dia, uma quantidade de água de:",
+"o": [
+"Centenas de litros",
+"Uma gota",
+"Um copo",
+"Nada"
+],
+"x": "A transpiração das árvores é enorme e alimenta as chuvas.",
+"s": false
+},
+{
+"id": "cie-5-agua:c095",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🧱 Em um terreno sem plantas, a erosão pode formar buracos grandes chamados:",
+"o": [
+"Voçorocas",
+"Cavernas de gelo",
+"Vulcões",
+"Lagoas azuis"
+],
+"x": "A água da chuva escava o solo desprotegido.",
+"s": false
+},
+{
+"id": "cie-5-agua:c096",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌿 Plantar grama em taludes de estradas serve para:",
+"o": [
+"Evitar que a terra escorra com a chuva",
+"Enfeitar sem função",
+"Esquentar a estrada",
+"Atrair carros"
+],
+"x": "As raízes da grama seguram o barranco.",
+"s": false
+},
+{
+"id": "cie-5-agua:c097",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "💨 Grandes áreas verdes ajudam a qualidade do ar das cidades porque:",
+"o": [
+"Absorvem gás carbônico e soltam oxigênio",
+"Produzem fumaça",
+"Aumentam a poeira",
+"Gastam oxigênio do ar sem devolver"
+],
+"x": "Na fotossíntese, as plantas trocam gases com o ar.",
+"s": false
+},
+{
+"id": "cie-5-agua:c098",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌊 Manguezais na beira do mar protegem a costa porque:",
+"o": [
+"Suas raízes seguram o solo e diminuem a força das ondas",
+"Aumentam as ondas",
+"Secam o mar",
+"Tiram a areia da praia"
+],
+"x": "As raízes do mangue funcionam como barreira.",
+"s": false
+},
+{
+"id": "cie-5-agua:c099",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌧️ Por que áreas desmatadas podem ficar mais quentes e secas?",
+"o": [
+"Sem árvores, há menos sombra e menos vapor de água",
+"As árvores esquentam o ar",
+"As árvores impedem o vento",
+"A chuva fica presa nas folhas"
+],
+"x": "A vegetação refresca e umedece o ambiente.",
+"s": false
+},
+{
+"id": "cie-5-agua:c100",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌱 Na horta, cobrir o solo com palha ajuda a:",
+"o": [
+"Manter a umidade e proteger o solo",
+"Secar o solo",
+"Aumentar a erosão",
+"Espantar as minhocas de propósito"
+],
+"x": "A palha diminui a evaporação e protege da chuva forte.",
+"s": false
+},
+{
+"id": "cie-5-agua:c101",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🏞️ Por que é proibido desmatar a beira de rios em muitas áreas?",
+"o": [
+"Para proteger a água, o solo e os seres vivos",
+"Para deixar o rio sem sombra",
+"Para facilitar a erosão",
+"Para os peixes saírem"
+],
+"x": "A lei protege as matas ciliares.",
+"s": false
+},
+{
+"id": "cie-5-agua:c102",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌳 Qual destas é uma consequência do desmatamento?",
+"o": [
+"Mais erosão e rios assoreados",
+"Mais nascentes",
+"Solo mais protegido",
+"Ar mais úmido"
+],
+"x": "Tirar a vegetação expõe o solo.",
+"s": false
+},
+{
+"id": "cie-5-agua:c103",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌿 Por que a água de um rio com mata ciliar costuma ser mais limpa?",
+"o": [
+"A mata filtra a terra e a sujeira antes de chegarem à água",
+"A mata põe sabão no rio",
+"Os peixes limpam tudo",
+"O rio sem mata é mais limpo"
+],
+"x": "A vegetação segura sedimentos e poluentes.",
+"s": false
+},
+{
+"id": "cie-5-agua:c104",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "💧 Em qual solo a chuva infiltra melhor?",
+"o": [
+"Num solo coberto de folhas e plantas",
+"Num chão de cimento",
+"Num asfalto",
+"Num solo compactado por máquinas"
+],
+"x": "A cobertura vegetal e as raízes abrem caminhos para a água.",
+"s": false
+},
+{
+"id": "cie-5-agua:c105",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌍 Por que dizemos que florestas, água e ar estão ligados?",
+"o": [
+"A floresta participa do ciclo da água e das trocas de gases do ar",
+"Porque têm a mesma cor",
+"Porque estão no mesmo mapa",
+"Porque não mudam nunca"
+],
+"x": "Cuidar da floresta é cuidar da água e do ar.",
+"s": false
+},
+{
+"id": "cie-5-agua:c106",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌳 A turma da escola plantou mudas perto do córrego do bairro. Daqui a alguns anos, o córrego deve:",
+"o": [
+"Ficar mais protegido contra erosão",
+"Secar por causa das árvores",
+"Ficar mais sujo",
+"Virar rua"
+],
+"x": "A mata ciliar protege margens e água.",
+"s": false
+},
+{
+"id": "cie-5-agua:c107",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🍃 Folhas largas de árvores tropicais ajudam a floresta a:",
+"o": [
+"Soltar muito vapor de água",
+"Guardar fumaça",
+"Esfriar o Sol",
+"Impedir a chuva"
+],
+"x": "Mais área de folha, mais transpiração.",
+"s": false
+},
+{
+"id": "cie-5-agua:c108",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🐦 Além de proteger água e solo, a vegetação abriga:",
+"o": [
+"Muitos animais que dependem dela",
+"Só pedras",
+"Só carros",
+"Nada"
+],
+"x": "Florestas são casa de milhares de espécies.",
+"s": false
+},
+{
+"id": "cie-5-agua:c109",
+"topico": "cie-5-agua",
+"hab": "EF05CI03",
+"e": "🌧️ Uma floresta preservada funciona como uma esponja porque:",
+"o": [
+"Absorve a chuva e solta a água aos poucos nos rios",
+"Seca a chuva",
+"Joga toda a chuva no mar de uma vez",
+"Faz a chuva evaporar na hora"
+],
+"x": "O solo da floresta guarda a água e alimenta os rios devagar.",
+"s": false
+},
+{
+"id": "cie-5-agua:c110",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🌐 Cerca de quanto da superfície da Terra é coberta por água?",
+"o": [
+"Mais de dois terços",
+"Um décimo",
+"Metade exata",
+"Quase nada"
+],
+"x": "Cerca de 70% da superfície é coberta por água.",
+"s": false
+},
+{
+"id": "cie-5-agua:c111",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🧑‍🔬 Na feira de ciências, Davi colocou água num pote tampado com plástico e um gelo em cima, tudo ao sol. Apareceram gotinhas no plástico. Ele mostrou:",
+"o": [
+"Evaporação e condensação",
+"Fusão e infiltração",
+"Erosão e assoreamento",
+"Precipitação e congelamento"
+],
+"x": "A água evapora com o calor e condensa no plástico frio.",
+"s": false
+},
+{
+"id": "cie-5-agua:c112",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "💧 As gotinhas que pingam do plástico no experimento do Davi representam:",
+"o": [
+"A chuva",
+"O vento",
+"O gelo das geleiras",
+"O sal do mar"
+],
+"x": "Gotas que caem são a precipitação.",
+"s": false
+},
+{
+"id": "cie-5-agua:c113",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🧑‍🌾 Por que a falta de chuva pode aumentar o preço de verduras na feira?",
+"o": [
+"Sem água, a colheita diminui",
+"As verduras ficam mais pesadas",
+"As feiras fecham por causa da chuva",
+"A chuva estraga as verduras"
+],
+"x": "Menos produção pode deixar os alimentos mais caros.",
+"s": false
+},
+{
+"id": "cie-5-agua:c114",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "⚡ Em anos muito secos, o Brasil pode precisar usar mais usinas termelétricas porque:",
+"o": [
+"As hidrelétricas produzem menos energia com represas baixas",
+"Os rios ficam cheios demais",
+"As termelétricas usam chuva",
+"O vento para"
+],
+"x": "Com pouca água nas represas, gera-se menos energia hidrelétrica.",
+"s": false
+},
+{
+"id": "cie-5-agua:c115",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🐠 Num ecossistema de lagoa, se a água evaporar muito numa seca longa, os peixes:",
+"o": [
+"Ficam com menos espaço e menos oxigênio",
+"Ganham mais espaço",
+"Ficam maiores",
+"Não são afetados"
+],
+"x": "A seca muda o ambiente e afeta os seres vivos.",
+"s": false
+},
+{
+"id": "cie-5-agua:c116",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "☁️ Nuvens são formadas por:",
+"o": [
+"Gotinhas de água ou cristais de gelo",
+"Fumaça de fábrica",
+"Algodão",
+"Vapor invisível só"
+],
+"x": "O vapor condensa em gotinhas que formam nuvens.",
+"s": false
+},
+{
+"id": "cie-5-agua:c117",
+"topico": "cie-5-agua",
+"hab": "EF05CI02",
+"e": "🏞️ Rios que correm o ano todo, mesmo sem chuva por semanas, recebem água:",
+"o": [
+"Do subsolo, pelas nascentes",
+"Das nuvens direto",
+"Do mar",
+"Das torneiras"
+],
+"x": "A água subterrânea alimenta os rios na seca.",
+"s": false
+}
+]
+}

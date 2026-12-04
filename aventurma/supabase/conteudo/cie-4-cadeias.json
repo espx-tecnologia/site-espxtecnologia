@@ -1,0 +1,2162 @@
+{
+"topico": "cie-4-cadeias",
+"autor": "claude",
+"itens": [
+{
+"id": "cie-4-cadeias:c001",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌾 Cadeia do Pantanal: capim → capivara → onça-pintada. Qual ser vivo é o produtor?",
+"o": [
+"O capim",
+"A capivara",
+"A onça-pintada",
+"O Sol"
+],
+"x": "O produtor fabrica o próprio alimento com a luz do Sol: aqui é o capim.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c002",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐆 Cadeia do Pantanal: capim → capivara → onça-pintada. A onça-pintada se alimenta de qual ser vivo dessa cadeia?",
+"o": [
+"Da capivara",
+"Do capim",
+"Do Sol",
+"De nenhum"
+],
+"x": "A seta aponta para quem recebe o alimento: a capivara serve de alimento para a onça.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c003",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "➡️ Nas cadeias alimentares, a seta (→) aponta para:",
+"o": [
+"Quem recebe a energia do alimento",
+"Quem é mais forte",
+"Quem é maior",
+"Quem vive mais tempo"
+],
+"x": "A seta mostra o caminho da energia: de quem serve de alimento para quem se alimenta.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c004",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌵 Missão Caatinga! Mandacaru → preá → gavião. Quem é o consumidor primário?",
+"o": [
+"O preá",
+"O mandacaru",
+"O gavião",
+"A chuva"
+],
+"x": "Consumidor primário é quem se alimenta diretamente do produtor: o preá.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c005",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦅 Mandacaru → preá → gavião. O gavião é um consumidor:",
+"o": [
+"Secundário",
+"Primário",
+"Produtor",
+"Decompositor"
+],
+"x": "O gavião se alimenta do preá, que é consumidor primário. Então o gavião é secundário.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c006",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌳 Por que as plantas são chamadas de produtoras?",
+"o": [
+"Fabricam o próprio alimento usando a luz do Sol",
+"Produzem frutas para vender",
+"Crescem mais que os animais",
+"Vivem muitos anos"
+],
+"x": "Na fotossíntese, a planta usa luz, água e gás carbônico para fabricar seu alimento.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c007",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐛 A lagarta se alimenta de folhas de couve. Na cadeia alimentar, a lagarta é:",
+"o": [
+"Consumidora primária",
+"Produtora",
+"Decompositora",
+"Consumidora terciária"
+],
+"x": "Ela se alimenta direto do produtor (a couve), então é consumidora primária.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c008",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐦 O bem-te-vi se alimenta da lagarta que se alimentou da couve. Monte a cadeia certa:",
+"o": [
+"Couve → lagarta → bem-te-vi",
+"Bem-te-vi → lagarta → couve",
+"Lagarta → couve → bem-te-vi",
+"Couve → bem-te-vi → lagarta"
+],
+"x": "A cadeia começa no produtor e as setas seguem quem serve de alimento para quem.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c009",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌊 No mar, as algas microscópicas fazem fotossíntese. Elas são:",
+"o": [
+"Produtoras",
+"Consumidoras",
+"Decompositoras",
+"Predadoras"
+],
+"x": "As algas fabricam alimento com a luz do Sol, como as plantas.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c010",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐟 Algas → camarão → peixe → garça. Quantos consumidores há nessa cadeia?",
+"o": [
+"3",
+"1",
+"2",
+"4"
+],
+"x": "Camarão, peixe e garça são consumidores; as algas são produtoras.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c011",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦒 Animal que se alimenta só de plantas é chamado de:",
+"o": [
+"Herbívoro",
+"Carnívoro",
+"Onívoro",
+"Decompositor"
+],
+"x": "Herbívoro vem de \"erva\": ele se alimenta de plantas.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c012",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦁 Animal que se alimenta de outros animais é chamado de:",
+"o": [
+"Carnívoro",
+"Herbívoro",
+"Produtor",
+"Decompositor"
+],
+"x": "Carnívoros se alimentam de carne de outros animais.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c013",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐻 Animal que se alimenta de plantas e também de outros animais é chamado de:",
+"o": [
+"Onívoro",
+"Herbívoro",
+"Carnívoro",
+"Produtor"
+],
+"x": "Onívoro se alimenta de tudo um pouco: plantas e animais.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c014",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐢 A tartaruga-verde adulta se alimenta de algas e plantas marinhas. Ela é:",
+"o": [
+"Herbívora",
+"Carnívora",
+"Decompositora",
+"Produtora"
+],
+"x": "Quem se alimenta só de plantas e algas é herbívoro.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c015",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐊 O jacaré-do-pantanal se alimenta de peixes, aves e caramujos. Ele é:",
+"o": [
+"Carnívoro",
+"Herbívoro",
+"Produtor",
+"Decompositor"
+],
+"x": "Ele se alimenta de outros animais: é carnívoro.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c016",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🍄 Quem transforma restos de seres vivos em nutrientes para o solo?",
+"o": [
+"Os decompositores, como fungos e bactérias",
+"Os produtores, como as árvores",
+"Os carnívoros, como a onça",
+"O vento e a chuva"
+],
+"x": "Fungos e bactérias decompõem restos e devolvem nutrientes ao solo.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c017",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🍂 Uma folha caiu no chão da mata e, meses depois, sumiu. Quem fez esse trabalho?",
+"o": [
+"Fungos e bactérias decompositores",
+"Os pássaros da mata",
+"A luz da Lua",
+"As pedras do chão"
+],
+"x": "Os decompositores quebram a folha em partes tão pequenas que voltam ao solo.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c018",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌱 Sem os decompositores, o que aconteceria com o chão da floresta?",
+"o": [
+"Ficaria cheio de restos e o solo perderia nutrientes",
+"Ficaria mais limpo",
+"Teria mais flores",
+"Nada mudaria"
+],
+"x": "Os decompositores reciclam os restos; sem eles, os nutrientes não voltariam ao solo.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c019",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦗 Capim → gafanhoto → sapo → cobra. O sapo se alimenta de:",
+"o": [
+"Gafanhoto",
+"Capim",
+"Cobra",
+"Sol"
+],
+"x": "Na cadeia, a seta sai do gafanhoto e chega ao sapo: o sapo se alimenta do gafanhoto.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c020",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐍 Capim → gafanhoto → sapo → cobra. A cobra está em qual posição?",
+"o": [
+"Consumidora terciária",
+"Produtora",
+"Consumidora primária",
+"Decompositora"
+],
+"x": "Gafanhoto é primário, sapo é secundário e a cobra, que se alimenta do sapo, é terciária.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c021",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🔗 Toda cadeia alimentar começa com:",
+"o": [
+"Um produtor",
+"Um carnívoro",
+"Um decompositor",
+"Um animal grande"
+],
+"x": "O primeiro elo é sempre um produtor, que fabrica o próprio alimento.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c022",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐰 Capim → coelho → gavião. Se os coelhos sumissem, o que aconteceria com os gaviões?",
+"o": [
+"Teriam menos alimento",
+"Teriam mais alimento",
+"Virariam herbívoros",
+"Nada mudaria"
+],
+"x": "O gavião depende do coelho como alimento nessa cadeia.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c023",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦅 Numa campina, os gaviões foram embora. Os coelhos, que serviam de alimento para eles, tendem a:",
+"o": [
+"Aumentar em número",
+"Sumir também",
+"Virar carnívoros",
+"Ficar do mesmo jeito"
+],
+"x": "Sem o predador, mais coelhos sobrevivem e se multiplicam.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c024",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🕸️ Várias cadeias alimentares ligadas umas às outras formam uma:",
+"o": [
+"Teia alimentar",
+"Corrente de ar",
+"Pirâmide de pedra",
+"Rede de pesca"
+],
+"x": "Na natureza, os seres vivos participam de várias cadeias ao mesmo tempo: é a teia alimentar.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c025",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦉 A coruja se alimenta de ratos e também de insetos. Isso mostra que ela participa de:",
+"o": [
+"Mais de uma cadeia alimentar",
+"Nenhuma cadeia",
+"Só uma cadeia",
+"Só cadeias do mar"
+],
+"x": "Quem tem vários tipos de alimento está em várias cadeias da teia alimentar.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c026",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐝 A abelha se alimenta do néctar das flores. Na cadeia, a abelha é:",
+"o": [
+"Consumidora primária",
+"Produtora",
+"Decompositora",
+"Consumidora terciária"
+],
+"x": "Ela se alimenta direto de uma parte da planta, o produtor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c027",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐋 A baleia-jubarte se alimenta de krill, pequenos animais do mar. Então a baleia é:",
+"o": [
+"Consumidora",
+"Produtora",
+"Decompositora",
+"Planta"
+],
+"x": "Quem precisa se alimentar de outros seres vivos é consumidor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c028",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌞 De onde vem a energia que entra na cadeia alimentar?",
+"o": [
+"Da luz do Sol",
+"Do solo",
+"Da água do rio",
+"Do vento"
+],
+"x": "Os produtores captam a energia da luz do Sol e ela passa pela cadeia.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c029",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🪱 A minhoca se alimenta de restos de folhas no solo e ajuda a decompô-los. Ela ajuda a:",
+"o": [
+"Devolver nutrientes ao solo",
+"Secar o solo",
+"Fazer fotossíntese",
+"Esquentar a terra"
+],
+"x": "Ao se alimentar de restos, a minhoca ajuda a reciclar nutrientes.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c030",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐸 Inseto → rã → garça. Qual é o problema dessa cadeia?",
+"o": [
+"Falta o produtor no começo",
+"Tem animal demais",
+"A seta está certa e não falta nada",
+"Falta um decompositor no meio"
+],
+"x": "Toda cadeia começa com um produtor; aqui falta uma planta antes do inseto.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c031",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌻 Girassol → pulgão → joaninha. A joaninha é:",
+"o": [
+"Consumidora secundária",
+"Produtora",
+"Consumidora primária",
+"Decompositora"
+],
+"x": "A joaninha se alimenta do pulgão, que se alimentou da planta.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c032",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐞 Na horta, a joaninha ajuda o agricultor porque:",
+"o": [
+"Se alimenta dos pulgões que atacam as plantas",
+"Fabrica adubo com as folhas",
+"Rega as plantas",
+"Espanta a chuva"
+],
+"x": "A joaninha controla os pulgões de forma natural.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c033",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐄 Capim → boi → ser humano. Quem é o produtor?",
+"o": [
+"O capim",
+"O boi",
+"O ser humano",
+"A cerca"
+],
+"x": "O capim faz fotossíntese: é o produtor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c034",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🧑‍🌾 Nas cadeias alimentares, o ser humano costuma ser:",
+"o": [
+"Consumidor",
+"Produtor",
+"Decompositor",
+"Fonte de luz"
+],
+"x": "O ser humano se alimenta de plantas e animais: é consumidor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c035",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🍌 Bananeira → macaco-prego → onça. O macaco-prego é:",
+"o": [
+"Consumidor primário",
+"Produtor",
+"Consumidor secundário",
+"Decompositor"
+],
+"x": "O macaco se alimenta da banana, que vem do produtor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c036",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐠 Num aquário com plantas, peixinhos e caramujos, quem são os produtores?",
+"o": [
+"As plantas aquáticas",
+"Os peixinhos",
+"Os caramujos",
+"As pedrinhas"
+],
+"x": "As plantas fazem fotossíntese com a luz que entra no aquário.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c037",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦜 A arara-azul se alimenta das castanhas de palmeiras, como a do acuri. Ela é:",
+"o": [
+"Herbívora",
+"Carnívora",
+"Decompositora",
+"Produtora"
+],
+"x": "Ela se alimenta de partes de plantas, então é herbívora.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c038",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐺 O lobo-guará se alimenta de frutas, como a lobeira, e também de pequenos animais. Ele é:",
+"o": [
+"Onívoro",
+"Herbívoro",
+"Carnívoro",
+"Produtor"
+],
+"x": "Frutas e animais na mesma dieta: onívoro.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c039",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐜 A formiga-cortadeira leva folhas para o formigueiro e cultiva um fungo nelas. Quem se alimenta desse fungo?",
+"o": [
+"As próprias formigas",
+"As folhas",
+"A chuva",
+"O Sol"
+],
+"x": "As cortadeiras não se alimentam das folhas: elas cultivam um fungo e se alimentam dele.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c040",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐿️ O caxinguelê, um esquilo brasileiro, se alimenta de cocos de palmeiras. Na cadeia, o coco vem do:",
+"o": [
+"Produtor",
+"Consumidor secundário",
+"Decompositor",
+"Carnívoro"
+],
+"x": "A palmeira é a produtora; o caxinguelê é consumidor primário.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c041",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦈 Algas → peixe pequeno → peixe grande → tubarão. O tubarão está no:",
+"o": [
+"Fim da cadeia",
+"Começo da cadeia",
+"Meio da cadeia, como produtor",
+"Lugar das algas"
+],
+"x": "O tubarão se alimenta do peixe grande e ninguém nessa cadeia se alimenta dele.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c042",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌽 Milho → galinha → raposa. Quem é a consumidora primária?",
+"o": [
+"A galinha",
+"O milho",
+"A raposa",
+"O Sol"
+],
+"x": "A galinha se alimenta do milho, que é o produtor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c043",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐦 O beija-flor se alimenta de néctar e também de pequenos insetos. Ele participa de cadeias como:",
+"o": [
+"Consumidor primário e também secundário",
+"Só produtor",
+"Só decompositor",
+"Só consumidor terciário"
+],
+"x": "Com o néctar ele é primário; com os insetos, secundário.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c044",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🍃 Folhas → bicho-preguiça. O bicho-preguiça é:",
+"o": [
+"Herbívoro",
+"Carnívoro",
+"Decompositor",
+"Produtor"
+],
+"x": "O bicho-preguiça se alimenta principalmente de folhas.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c045",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🧩 Qual destes seres vivos NÃO é produtor?",
+"o": [
+"Cogumelo",
+"Capim",
+"Alface",
+"Ipê"
+],
+"x": "O cogumelo é um fungo: ele decompõe restos e não faz fotossíntese.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c046",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🍄 Cogumelos crescendo num tronco caído. Eles estão:",
+"o": [
+"Decompondo o tronco",
+"Fazendo fotossíntese",
+"Caçando insetos",
+"Produzindo luz"
+],
+"x": "Os cogumelos são fungos decompositores: transformam o tronco em nutrientes.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c047",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌾 Por que a cadeia alimentar costuma ter poucos elos, como 3 ou 4?",
+"o": [
+"Porque a energia vai diminuindo a cada elo",
+"Porque os animais são poucos",
+"Porque falta água",
+"Porque a seta acaba"
+],
+"x": "A cada passagem, parte da energia é gasta para viver; sobra pouca para os últimos elos.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c048",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦎 Mosquito → lagartixa → gato. Falta o primeiro elo. Qual é?",
+"o": [
+"Uma planta, de onde o mosquito tira seiva ou néctar",
+"Uma pedra",
+"O gato",
+"A água da chuva"
+],
+"x": "Todo começo de cadeia é um produtor. Mosquitos adultos se alimentam de néctar e seiva das plantas.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c049",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐟 No rio: plantas aquáticas → peixe-boi. O peixe-boi é:",
+"o": [
+"Herbívoro",
+"Carnívoro",
+"Decompositor",
+"Produtor"
+],
+"x": "O peixe-boi se alimenta de plantas aquáticas.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c050",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌿 Na Amazônia, plantas aquáticas → peixe-boi → ninguém. Por que o peixe-boi fica no fim?",
+"o": [
+"Porque na cadeia citada ninguém se alimenta dele",
+"Porque ele é produtor",
+"Porque ele é decompositor",
+"Porque ele é o menor"
+],
+"x": "Ele é o último elo citado: nenhum outro ser se alimenta dele nessa cadeia.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c051",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🍎 A maçã caiu do pé e começou a apodrecer. Quem está agindo nela?",
+"o": [
+"Fungos e bactérias decompositores",
+"Produtores",
+"Carnívoros",
+"Herbívoros"
+],
+"x": "O apodrecimento é a decomposição feita por microrganismos.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c052",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌳 Uma queimada destruiu muitas plantas da floresta. Quem sente a falta delas primeiro?",
+"o": [
+"Os consumidores primários que se alimentam dessas plantas",
+"Ninguém",
+"Só as pedras",
+"Só o Sol"
+],
+"x": "Sem produtores, falta alimento para os herbívoros e, depois, para os carnívoros.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c053",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🧭 Quem ocupa o segundo lugar de toda cadeia alimentar?",
+"o": [
+"Um consumidor primário",
+"Um produtor",
+"Um decompositor",
+"O Sol"
+],
+"x": "Logo depois do produtor vem quem se alimenta dele: o consumidor primário.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c054",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐒 Mico-leão-dourado se alimenta de frutas, insetos e pequenos animais. Ele é:",
+"o": [
+"Onívoro",
+"Herbívoro",
+"Produtor",
+"Decompositor"
+],
+"x": "Frutas e animais: dieta onívora.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c055",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌸 Flor → borboleta → aranha → passarinho. Quem é a consumidora secundária?",
+"o": [
+"A aranha",
+"A flor",
+"A borboleta",
+"O passarinho"
+],
+"x": "A aranha se alimenta da borboleta, que é consumidora primária.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c056",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐿️ Capim → preá → jaguatirica. Se o capim secar numa seca forte, o que acontece?",
+"o": [
+"Falta alimento para o preá e depois para a jaguatirica",
+"Só a jaguatirica fica sem alimento",
+"O preá ganha mais alimento",
+"Nada acontece"
+],
+"x": "A falta de produtor afeta toda a cadeia, de elo em elo.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c057",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦢 Garças se alimentam de peixes. Se um rio for poluído e os peixes diminuírem, as garças:",
+"o": [
+"Terão menos alimento",
+"Terão mais alimento",
+"Virarão produtoras",
+"Não serão afetadas"
+],
+"x": "A falta de um elo afeta quem depende dele.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c058",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🧪 Qual é o papel dos produtores na cadeia?",
+"o": [
+"Transformar a energia do Sol em alimento",
+"Decompor restos",
+"Caçar outros animais",
+"Guardar água da chuva"
+],
+"x": "Os produtores captam a energia do Sol e a guardam no alimento que fabricam.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c059",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐝 Se as abelhas sumissem de uma plantação de maracujá, o que poderia acontecer?",
+"o": [
+"Muitas flores não virariam frutos",
+"Os frutos aumentariam",
+"As plantas cresceriam mais",
+"Nada mudaria"
+],
+"x": "As abelhas levam pólen de flor em flor; sem isso, muitas flores não viram frutos.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c060",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐛 A taturana se alimenta de folhas. Quem é o produtor na cadeia dela?",
+"o": [
+"A planta das folhas",
+"A taturana",
+"O pássaro que se alimenta dela",
+"O fungo"
+],
+"x": "A planta fabrica o alimento e a taturana se alimenta das folhas.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c061",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦉 Semente → rato → coruja. Se um fazendeiro proteger as corujas, o que tende a acontecer com os ratos?",
+"o": [
+"Os ratos tendem a diminuir",
+"Os ratos tendem a aumentar",
+"As sementes somem",
+"Nada muda"
+],
+"x": "Com mais corujas, mais ratos servem de alimento; o número de ratos tende a cair.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c062",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐊 Num lago, plantas → caramujo → peixe → jacaré. Quantos elos há nessa cadeia?",
+"o": [
+"4",
+"3",
+"5",
+"2"
+],
+"x": "Plantas, caramujo, peixe e jacaré: 4 elos.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c063",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐠 Na cadeia \"algas → peixe-palhaço → moreia\", o peixe-palhaço é:",
+"o": [
+"Consumidor primário",
+"Produtor",
+"Consumidor secundário",
+"Decompositor"
+],
+"x": "Ele se alimenta das algas, que são produtoras.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c064",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🧺 Qual destes é um exemplo de consumidor?",
+"o": [
+"Tatu",
+"Mandioca",
+"Ipê-amarelo",
+"Musgo"
+],
+"x": "O tatu precisa se alimentar de outros seres vivos; os outros são plantas.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c065",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌿 Qual destes é um exemplo de produtor?",
+"o": [
+"Musgo",
+"Gafanhoto",
+"Sapo",
+"Cogumelo"
+],
+"x": "O musgo é uma planta: faz fotossíntese.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c066",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐞 Pulgão → joaninha. Se espalharem veneno e as joaninhas sumirem, os pulgões:",
+"o": [
+"Aumentam e prejudicam a plantação",
+"Diminuem também",
+"Viram joaninhas",
+"Somem das folhas"
+],
+"x": "Sem as joaninhas, os pulgões se multiplicam.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c067",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐄 O boi e a vaca têm dentes largos e chatos, bons para triturar capim. Isso combina com que tipo de alimentação?",
+"o": [
+"Herbívora",
+"Carnívora",
+"Decompositora",
+"Nenhuma"
+],
+"x": "Dentes largos ajudam a moer plantas.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c068",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐆 A onça tem dentes caninos longos e pontudos. Isso combina com que tipo de alimentação?",
+"o": [
+"Carnívora",
+"Herbívora",
+"Produtora",
+"Decompositora"
+],
+"x": "Caninos pontudos ajudam a segurar e cortar carne.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c069",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐦 Pássaros de bico curto e forte, como o canário-da-terra, costumam se alimentar de:",
+"o": [
+"Sementes",
+"Peixes grandes",
+"Restos de troncos",
+"Néctar de flores longas"
+],
+"x": "Bico curto e forte quebra a casca das sementes.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c070",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌺 O bico longo e fino do beija-flor combina com qual alimento?",
+"o": [
+"Néctar dentro das flores",
+"Sementes duras",
+"Peixes",
+"Cascas de árvore"
+],
+"x": "O bico fino alcança o néctar no fundo da flor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c071",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🧠 Desafio: um produtor pode ser consumidor ao mesmo tempo?",
+"o": [
+"Não, produtor fabrica o próprio alimento",
+"Sim, sempre",
+"Só à noite",
+"Só no inverno"
+],
+"x": "Produtores fazem fotossíntese; quem depende de outros para se alimentar é consumidor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c072",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦇 Morcegos que se alimentam de frutas espalham sementes pela mata. Eles ajudam:",
+"o": [
+"A floresta a crescer em outros lugares",
+"A floresta a secar",
+"Os rios a poluir",
+"O solo a endurecer"
+],
+"x": "As sementes caem longe e novas árvores nascem.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c073",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐦 O tucano se alimenta de frutas e solta as sementes em outros lugares. Isso é chamado de:",
+"o": [
+"Dispersão de sementes",
+"Decomposição",
+"Fotossíntese",
+"Evaporação"
+],
+"x": "Animais que levam sementes para longe ajudam as plantas a se espalhar.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c074",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌿 Na horta da escola: alface → caracol → sapo. Por que o sapo ajuda a horta?",
+"o": [
+"Ele se alimenta dos caracóis que estragam a alface",
+"Ele fabrica adubo",
+"Ele faz fotossíntese",
+"Ele rega as plantas"
+],
+"x": "O sapo controla os caracóis de forma natural.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c075",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦈 No oceano, quem tem o papel que as plantas têm em terra?",
+"o": [
+"As algas, que fazem fotossíntese",
+"Os tubarões",
+"As conchas vazias",
+"As ondas"
+],
+"x": "Algas microscópicas e outras algas são os produtores do mar.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c076",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐞 Qual alternativa mostra só consumidores?",
+"o": [
+"Sapo, coruja e onça",
+"Capim, sapo e coruja",
+"Alface, laranjeira e musgo",
+"Cogumelo, ipê e alga"
+],
+"x": "Sapo, coruja e onça se alimentam de outros seres vivos.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c077",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌳 Qual alternativa mostra só produtores?",
+"o": [
+"Ipê, capim e alga",
+"Ipê, tatu e capim",
+"Alga, peixe e baleia",
+"Musgo, cogumelo e rato"
+],
+"x": "Ipê, capim e alga fazem fotossíntese.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c078",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🍄 Qual alternativa mostra só decompositores?",
+"o": [
+"Fungos e bactérias",
+"Fungos e plantas",
+"Bactérias e aves",
+"Minhocas e onças"
+],
+"x": "Fungos e bactérias são os principais decompositores.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c079",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦗 O louva-a-deus se alimenta de outros insetos, como moscas. Ele é:",
+"o": [
+"Carnívoro",
+"Herbívoro",
+"Produtor",
+"Decompositor"
+],
+"x": "Ele se alimenta de outros animais: é carnívoro.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c080",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐟 O lambari se alimenta de pequenos insetos e de restos de plantas na água. Ele é:",
+"o": [
+"Onívoro",
+"Produtor",
+"Herbívoro",
+"Decompositor"
+],
+"x": "Insetos e plantas: dieta onívora.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c081",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐝 Na cadeia \"flor → abelha → bem-te-vi\", qual é o caminho da energia?",
+"o": [
+"Da flor para a abelha e da abelha para o bem-te-vi",
+"Do bem-te-vi para a flor",
+"Da abelha para a flor",
+"Do bem-te-vi para a abelha"
+],
+"x": "A energia segue a direção das setas, do produtor para os consumidores.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c082",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🧩 Cada parte de uma cadeia alimentar é chamada de:",
+"o": [
+"Elo",
+"Ponto final",
+"Nó de corda",
+"Galho"
+],
+"x": "Como numa corrente, cada ser vivo é um elo da cadeia.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c083",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌾 Capim → gafanhoto → seriema. A seriema, ave do Cerrado, é:",
+"o": [
+"Consumidora secundária",
+"Produtora",
+"Consumidora primária",
+"Decompositora"
+],
+"x": "Ela se alimenta do gafanhoto, que se alimentou do capim.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c084",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐢 Algas → tartaruga-verde. Se as algas forem cobertas por lixo e não receberem luz, o que pode acontecer?",
+"o": [
+"As tartarugas terão menos alimento",
+"As tartarugas terão mais alimento",
+"As algas crescerão mais",
+"Nada acontecerá"
+],
+"x": "Sem luz, as algas não fazem fotossíntese e o alimento das tartarugas diminui.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c085",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐍 A jiboia se alimenta de roedores e aves. Na teia alimentar, ela ajuda a:",
+"o": [
+"Controlar o número de roedores",
+"Aumentar o número de roedores",
+"Fazer fotossíntese",
+"Decompor folhas"
+],
+"x": "Predadores mantêm o equilíbrio controlando suas presas.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c086",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐛 Lagarta → bem-te-vi. Uma lagarta que vira borboleta continua sendo consumidora?",
+"o": [
+"Sim, a borboleta se alimenta de néctar",
+"Não, vira produtora",
+"Não, vira decompositora",
+"Sim, mas só de outros animais"
+],
+"x": "A borboleta se alimenta de néctar das flores: continua consumidora.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c087",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "♻️ Os nutrientes dos seres vivos voltam ao ambiente graças a quem?",
+"o": [
+"Aos decompositores",
+"Aos predadores",
+"Ao vento",
+"Às pedras"
+],
+"x": "Fungos e bactérias devolvem os nutrientes ao solo, e eles são usados de novo.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c088",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🔁 A matéria na natureza:",
+"o": [
+"É reaproveitada, num ciclo",
+"Some para sempre",
+"Só existe nas plantas",
+"Vem toda do Sol"
+],
+"x": "Os nutrientes passam do solo para as plantas, para os animais e voltam ao solo.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c089",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "☀️ A energia na cadeia alimentar:",
+"o": [
+"Entra pela luz do Sol e vai sendo gasta",
+"Volta inteira para o Sol",
+"Fica guardada no solo para sempre",
+"Nasce das pedras"
+],
+"x": "A energia não volta: ela é usada pelos seres vivos e vai se perdendo como calor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c090",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌱 A planta absorve sais minerais do solo. Para onde esses nutrientes vão depois?",
+"o": [
+"Para os animais que se alimentam da planta",
+"Para o Sol",
+"Para as nuvens",
+"Para lugar nenhum"
+],
+"x": "Os nutrientes passam de elo em elo pela cadeia alimentar.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c091",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🍂 Uma árvore velha caiu no chão da mata. Depois de muitos anos, os nutrientes dela:",
+"o": [
+"Voltaram ao solo pela decomposição",
+"Sumiram do planeta",
+"Viraram luz do Sol",
+"Foram para o espaço"
+],
+"x": "A decomposição devolve a matéria ao solo, onde novas plantas a usam.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c092",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🔄 Qual é a diferença entre matéria e energia na cadeia alimentar?",
+"o": [
+"A matéria circula e é reaproveitada; a energia passa uma vez e se perde",
+"As duas voltam ao Sol",
+"As duas ficam presas no solo",
+"A energia circula e a matéria some"
+],
+"x": "A matéria faz ciclos; a energia do Sol entra, é usada e se dissipa como calor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c093",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌡️ Quando um animal corre, a energia do alimento vira movimento e também:",
+"o": [
+"Calor",
+"Água pura",
+"Luz do Sol",
+"Terra"
+],
+"x": "Parte da energia do alimento é liberada como calor, por isso o corpo esquenta.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c094",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌍 O que é um ecossistema?",
+"o": [
+"Seres vivos e o ambiente onde vivem, funcionando juntos",
+"Só os animais de um lugar",
+"Só as plantas de uma floresta",
+"Só as pedras e a água"
+],
+"x": "Ecossistema reúne os seres vivos e os componentes não vivos, como água, luz e solo.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c095",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "💧 Qual destes é um componente NÃO vivo de um ecossistema?",
+"o": [
+"A água",
+"O capim",
+"O sapo",
+"O fungo"
+],
+"x": "Água, luz, ar e solo são componentes não vivos.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c096",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🪨 Luz do Sol, água, ar e solo são chamados de componentes:",
+"o": [
+"Não vivos",
+"Vivos",
+"Consumidores",
+"Decompositores"
+],
+"x": "Eles não são seres vivos, mas são essenciais para a vida.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c097",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌿 A planta precisa de quais componentes não vivos para fazer fotossíntese?",
+"o": [
+"Luz, água e gás carbônico",
+"Pedras, areia e vento",
+"Só terra",
+"Só calor"
+],
+"x": "Com luz, água e gás carbônico, a planta fabrica seu alimento.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c098",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🍄 Os decompositores ligam os seres vivos ao solo porque:",
+"o": [
+"Transformam restos de seres vivos em nutrientes do solo",
+"Fabricam luz",
+"Produzem chuva",
+"Esfriam o ambiente"
+],
+"x": "Eles fecham o ciclo da matéria, devolvendo nutrientes ao ambiente.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c099",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🔋 Por que um gavião precisa de muitos ratos ao longo da vida?",
+"o": [
+"Porque a cada elo sobra pouca energia",
+"Porque os ratos são pequenos demais para serem vistos",
+"Porque o gavião não gasta energia",
+"Porque os ratos fazem fotossíntese"
+],
+"x": "A energia diminui a cada passagem; quem está no fim da cadeia precisa de mais alimento.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c100",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌾 Numa plantação, há muito mais capim do que bois. Por quê?",
+"o": [
+"A energia diminui de elo em elo, então há menos consumidores que produtores",
+"Os bois não gostam de capim",
+"O capim é mais forte que o boi",
+"É só coincidência"
+],
+"x": "Para sustentar poucos consumidores, é preciso muito produtor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c101",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "♻️ A compostagem transforma cascas e restos em adubo. Isso imita qual processo da natureza?",
+"o": [
+"A decomposição",
+"A fotossíntese",
+"A evaporação",
+"A digestão humana"
+],
+"x": "Na composteira, fungos e bactérias decompõem os restos, como no chão da mata.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c102",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🐄 O esterco do gado vira adubo para o capim. Isso mostra que a matéria:",
+"o": [
+"Circula na natureza",
+"Some da natureza",
+"Vira luz",
+"Fica parada"
+],
+"x": "O que sai de um ser vivo volta ao solo e alimenta outros.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c103",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "💨 Ao respirar, os animais soltam gás carbônico. As plantas usam esse gás para:",
+"o": [
+"Fazer fotossíntese",
+"Decompor folhas",
+"Produzir chuva",
+"Esquentar o solo"
+],
+"x": "O gás carbônico é um dos ingredientes da fotossíntese.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c104",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌳 As plantas soltam oxigênio, e os animais usam o oxigênio para:",
+"o": [
+"Respirar",
+"Fazer fotossíntese",
+"Decompor restos",
+"Produzir sal"
+],
+"x": "Plantas e animais trocam gases: um ciclo que mantém a vida.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c105",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "☀️ Se o Sol parasse de brilhar, o que aconteceria primeiro com as cadeias alimentares?",
+"o": [
+"Os produtores deixariam de fabricar alimento",
+"Os carnívoros cresceriam mais",
+"Os decompositores sumiriam primeiro",
+"Nada mudaria"
+],
+"x": "Sem luz, não há fotossíntese, e a energia deixa de entrar nas cadeias.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c106",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🪱 Na horta, minhocas, fungos e bactérias trabalham juntos para:",
+"o": [
+"Devolver nutrientes ao solo",
+"Tirar a água do solo",
+"Espantar as abelhas",
+"Fazer sombra"
+],
+"x": "Eles decompõem restos e deixam o solo fértil.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c107",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌊 No fundo do mar, restos de peixes e algas são decompostos por bactérias. Os nutrientes que sobram:",
+"o": [
+"Voltam a alimentar as algas",
+"Viram areia para sempre",
+"Viram luz",
+"Somem do oceano"
+],
+"x": "Os nutrientes circulam também no mar.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c108",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🔥 Por que dizemos que a energia \"se perde\" na cadeia alimentar?",
+"o": [
+"Porque boa parte vira calor e não passa para o próximo elo",
+"Porque ela some do universo",
+"Porque os animais guardam tudo",
+"Porque ela volta para o Sol"
+],
+"x": "A energia não desaparece, mas vira calor e sai do alcance dos próximos elos.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c109",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🧃 A fruta que a criança lanchou tinha nutrientes que vieram:",
+"o": [
+"Do solo, da água e do ar, através da planta",
+"Da geladeira",
+"Do supermercado, só",
+"Da luz da Lua"
+],
+"x": "A planta montou a fruta usando nutrientes do solo, água e gás carbônico do ar.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c110",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🔁 Ordem do ciclo da matéria:",
+"o": [
+"Solo → planta → animal → decompositor → solo",
+"Sol → solo → Lua → planta",
+"Animal → Sol → planta → água",
+"Solo → Sol → solo → Sol"
+],
+"x": "Os nutrientes saem do solo, passam pelos seres vivos e voltam ao solo.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c111",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌿 A energia que um sapo usa para pular veio, lá no começo, de onde?",
+"o": [
+"Do Sol, captada pelas plantas",
+"Do próprio sapo",
+"Da água da lagoa",
+"Das pedras"
+],
+"x": "A energia entrou na cadeia pela fotossíntese das plantas e chegou ao sapo pelos alimentos.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c112",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🍂 Folhas caídas formam uma camada no chão da floresta chamada serrapilheira. Ela é importante porque:",
+"o": [
+"Ao se decompor, devolve nutrientes ao solo",
+"Esquenta a floresta",
+"Impede a chuva",
+"Atrai poluição"
+],
+"x": "A serrapilheira é o \"adubo natural\" da floresta.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c113",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌎 Na Amazônia, o solo é pobre, mas a floresta é enorme. O que mantém a floresta viva?",
+"o": [
+"A rápida decomposição das folhas, que recicla nutrientes",
+"A neve que cai no inverno",
+"Os fertilizantes de fábrica",
+"As pedras do rio"
+],
+"x": "Nutrientes circulam rapidamente entre a serrapilheira e as plantas.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c114",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🐟 Num aquário fechado com plantas, peixes e bactérias, por que é preciso deixar luz entrar?",
+"o": [
+"Porque a energia vem da luz e não é reaproveitada",
+"Porque os peixes têm medo do escuro",
+"Para a água evaporar",
+"Para esfriar a água"
+],
+"x": "A matéria pode circular no aquário, mas a energia precisa entrar sempre pela luz.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c115",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦩 No mangue: folhas do mangue → caranguejo → guaxinim. O caranguejo é:",
+"o": [
+"Consumidor primário",
+"Produtor",
+"Consumidor secundário",
+"Decompositor"
+],
+"x": "O caranguejo se alimenta das folhas, que vêm do produtor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c116",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦝 Ainda no mangue, o guaxinim se alimenta do caranguejo, que se alimentou de folhas. Então o guaxinim é:",
+"o": [
+"Consumidor secundário",
+"Produtor",
+"Consumidor primário",
+"Decompositor"
+],
+"x": "Ele se alimenta do caranguejo, que é consumidor primário.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c117",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌾 Na Mata Atlântica: frutos da palmeira-juçara → tucano → gavião. Quem é o produtor?",
+"o": [
+"A palmeira-juçara",
+"O tucano",
+"O gavião",
+"A chuva"
+],
+"x": "A palmeira faz fotossíntese e produz os frutos.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c118",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐦 Frutos da palmeira-juçara → tucano → gavião. Se a palmeira for muito cortada, o tucano:",
+"o": [
+"Terá menos frutos para se alimentar",
+"Terá mais alimento",
+"Virará carnívoro",
+"Não será afetado"
+],
+"x": "A falta do produtor afeta quem depende dele.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c119",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐟 No rio: algas → girino → lambari → martim-pescador. Quantos consumidores há?",
+"o": [
+"3",
+"2",
+"4",
+"1"
+],
+"x": "Girino, lambari e martim-pescador são consumidores.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c120",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐦 O martim-pescador mergulha para pegar peixes. Ele é:",
+"o": [
+"Carnívoro",
+"Herbívoro",
+"Produtor",
+"Decompositor"
+],
+"x": "Ele se alimenta de outros animais, os peixes.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c121",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌵 Na Caatinga: palma → bode → onça-parda. O bode é:",
+"o": [
+"Herbívoro e consumidor primário",
+"Carnívoro",
+"Produtor",
+"Decompositor"
+],
+"x": "O bode se alimenta da palma, uma planta.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c122",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐆 Na Caatinga: palma → bode → onça-parda. A onça-parda está no:",
+"o": [
+"Fim da cadeia",
+"Começo da cadeia",
+"Lugar do produtor",
+"Lugar do decompositor"
+],
+"x": "Ela se alimenta do bode e ninguém se alimenta dela nessa cadeia.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c123",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐜 O tamanduá-bandeira se alimenta de formigas e cupins. Ele é:",
+"o": [
+"Consumidor que se alimenta de insetos",
+"Produtor",
+"Decompositor",
+"Herbívoro"
+],
+"x": "Formigas e cupins são animais: o tamanduá é carnívoro de insetos.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c124",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🍂 Os cupins ajudam a decompor madeira morta no Cerrado. Por isso, eles ajudam a:",
+"o": [
+"Devolver nutrientes ao solo",
+"Secar o solo",
+"Fazer fotossíntese",
+"Produzir luz"
+],
+"x": "Ao quebrar a madeira, eles participam da reciclagem da matéria.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c125",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐄 No pasto, capim → vaca. Por que o pasto precisa de sol?",
+"o": [
+"O capim faz fotossíntese com a luz do Sol",
+"A vaca precisa de sombra",
+"O sol seca a água",
+"O sol espanta moscas"
+],
+"x": "Sem luz, o produtor não fabrica alimento.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c126",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦗 Um gafanhoto se alimentou de folhas de milho. Na cadeia, a energia passou:",
+"o": [
+"Do milho para o gafanhoto",
+"Do gafanhoto para o milho",
+"Do Sol para o gafanhoto direto",
+"Da terra para o gafanhoto"
+],
+"x": "A seta vai do milho para o gafanhoto.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c127",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐸 A rã adulta se alimenta de insetos que pega com a língua. Ela é:",
+"o": [
+"Carnívora",
+"Herbívora",
+"Produtora",
+"Decompositora"
+],
+"x": "Ela se alimenta de outros animais.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c128",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐛 Larvas de borboleta se alimentam de folhas, e as borboletas adultas, de néctar. As duas fases são:",
+"o": [
+"Consumidoras primárias",
+"Produtoras",
+"Decompositoras",
+"Consumidoras terciárias"
+],
+"x": "Folhas e néctar vêm de plantas, os produtores.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c129",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🧑‍🌾 Na horta orgânica, o agricultor cria joaninhas e não usa veneno. Por quê?",
+"o": [
+"As joaninhas controlam os pulgões naturalmente",
+"As joaninhas fazem adubo",
+"As joaninhas regam a horta",
+"O veneno é um alimento"
+],
+"x": "É o controle biológico de pragas.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c130",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐍 Cobras que se alimentam de ratos nas lavouras ajudam porque:",
+"o": [
+"Controlam o número de ratos",
+"Aumentam os ratos",
+"Fazem fotossíntese",
+"Plantam sementes"
+],
+"x": "Predadores mantêm o equilíbrio das cadeias.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c131",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦅 O gavião-real é um dos maiores predadores das florestas brasileiras. Ele fica:",
+"o": [
+"No topo das cadeias alimentares",
+"No começo das cadeias",
+"No lugar dos produtores",
+"No lugar dos decompositores"
+],
+"x": "Poucos animais se alimentam dele.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c132",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🧭 Um consumidor terciário se alimenta de:",
+"o": [
+"Um consumidor secundário",
+"Um produtor",
+"Um decompositor",
+"Luz do Sol"
+],
+"x": "Ele está três elos depois do produtor.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c133",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🌱 Por que as plantas não precisam se alimentar de outros seres vivos?",
+"o": [
+"Porque fabricam o próprio alimento pela fotossíntese",
+"Porque não precisam de energia",
+"Porque bebem só água",
+"Porque se alimentam de pedras"
+],
+"x": "Luz, água e gás carbônico bastam para a planta fabricar seu alimento.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c134",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🍄 Os fungos não são plantas porque:",
+"o": [
+"Não fazem fotossíntese e obtêm alimento decompondo restos",
+"Têm folhas verdes",
+"São animais",
+"Vivem só na água"
+],
+"x": "Os fungos não produzem o próprio alimento.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c135",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐋 No oceano: algas microscópicas → krill → baleia. A baleia é:",
+"o": [
+"Consumidora secundária",
+"Produtora",
+"Consumidora primária",
+"Decompositora"
+],
+"x": "O krill se alimenta das algas; a baleia, do krill.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c136",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦭 No mar gelado: algas → krill → pinguim → foca-leopardo. A foca-leopardo é:",
+"o": [
+"Consumidora terciária",
+"Consumidora primária",
+"Produtora",
+"Decompositora"
+],
+"x": "Ela se alimenta do pinguim, que é consumidor secundário.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c137",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🦉 Uma coruja que se alimenta de ratos que se alimentaram de sementes é:",
+"o": [
+"Consumidora secundária",
+"Consumidora primária",
+"Produtora",
+"Decompositora"
+],
+"x": "Semente → rato → coruja.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c138",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐐 Por que há muito mais plantas do que onças numa floresta?",
+"o": [
+"Muitas plantas sustentam poucos herbívoros, que sustentam ainda menos carnívoros",
+"Porque as onças são pequenas",
+"Porque plantas se mexem",
+"Porque onças não precisam de alimento"
+],
+"x": "A energia diminui a cada elo.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c139",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🕸️ A aranha que se alimenta de moscas é:",
+"o": [
+"Carnívora",
+"Herbívora",
+"Produtora",
+"Decompositora"
+],
+"x": "Moscas são animais; a aranha é carnívora.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c140",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI04",
+"e": "🐞 Na teia alimentar do jardim, um mesmo passarinho pode se alimentar de sementes e de lagartas. Ele é:",
+"o": [
+"Onívoro",
+"Produtor",
+"Decompositor",
+"Herbívoro só"
+],
+"x": "Sementes e animais: dieta onívora.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c141",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "☀️ No ecossistema, quem capta a energia do Sol e a transforma em alimento?",
+"o": [
+"Os produtores",
+"Os decompositores",
+"Os carnívoros",
+"As pedras"
+],
+"x": "Plantas e algas fazem essa transformação.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c142",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🔁 Desafio: qual destas coisas circula e volta a ser usada no ecossistema?",
+"o": [
+"Os nutrientes do solo",
+"A luz do Sol",
+"O calor perdido pelos animais",
+"A energia gasta na corrida"
+],
+"x": "A matéria circula; a energia não volta.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c143",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🍃 Quando uma lagarta se alimenta de uma folha, ela recebe:",
+"o": [
+"Matéria e energia da folha",
+"Só água",
+"Só luz",
+"Nada"
+],
+"x": "O alimento traz matéria para crescer e energia para viver.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c144",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌡️ Quando um animal descansa num dia frio, a energia do alimento ajuda a:",
+"o": [
+"Manter o corpo aquecido",
+"Fazer fotossíntese",
+"Produzir luz do Sol",
+"Criar nutrientes do nada"
+],
+"x": "Parte da energia do alimento vira calor do corpo.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c145",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌍 No terrário fechado da escola, com plantas, terra e minhocas, a água:",
+"o": [
+"Evapora, condensa e volta a molhar a terra",
+"Some para sempre",
+"Vira pedra",
+"Sai pela tampa"
+],
+"x": "No terrário, água e nutrientes circulam.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c146",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "💡 No terrário fechado da escola, por que ele precisa ficar perto da janela?",
+"o": [
+"As plantas precisam de luz para fabricar alimento",
+"Para a terra secar",
+"Para as minhocas verem a rua",
+"Para esfriar o vidro"
+],
+"x": "A energia entra pela luz; sem ela, as plantas não sobrevivem.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c147",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🪨 Pedras, água, ar e luz influenciam os seres vivos. Por exemplo, sem água:",
+"o": [
+"As plantas murcham e os animais ficam sem alimento",
+"Tudo cresce mais",
+"Nada muda",
+"Só as pedras sofrem"
+],
+"x": "Componentes não vivos e seres vivos dependem uns dos outros.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c148",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🐄 O esterco da vaca no pasto é decomposto e alimenta o capim. Depois, a vaca se alimenta do capim. Isso mostra:",
+"o": [
+"O ciclo da matéria",
+"O fluxo de energia voltando ao Sol",
+"Uma cadeia sem produtor",
+"Uma mistura de água e óleo"
+],
+"x": "A matéria passa da vaca ao solo, ao capim e de volta à vaca.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c149",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌧️ A chuva, o solo e o Sol são importantes para a cadeia alimentar porque:",
+"o": [
+"Permitem que os produtores cresçam",
+"Servem de alimento para os carnívoros",
+"São consumidores",
+"São decompositores"
+],
+"x": "Sem esses componentes, não há fotossíntese.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c150",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🍂 O que aconteceria com a matéria de um ecossistema sem decompositores?",
+"o": [
+"Ficaria presa nos restos e faltaria nutriente no solo",
+"Circularia mais rápido",
+"Viraria energia solar",
+"Sumiria do planeta"
+],
+"x": "Os decompositores mantêm o ciclo funcionando.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c151",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🔥 Ao correr no recreio, a energia do lanche vira movimento e calor. Essa energia volta para o lanche?",
+"o": [
+"Não, ela se espalha como calor",
+"Sim, sempre",
+"Só à noite",
+"Só se a criança dormir"
+],
+"x": "A energia não circula como a matéria.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c152",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🌳 Uma árvore de 20 anos tem muita madeira. A matéria dessa madeira veio principalmente:",
+"o": [
+"Do gás carbônico do ar e da água",
+"Da terra só",
+"Das pedras",
+"Do Sol diretamente"
+],
+"x": "Na fotossíntese, a planta usa gás carbônico e água para formar seu corpo.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c153",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "🔄 Na natureza, nada se perde, tudo se transforma. Essa frase combina com:",
+"o": [
+"O ciclo da matéria",
+"O nascer do Sol",
+"O tamanho dos animais",
+"As cores das flores"
+],
+"x": "A matéria muda de forma e volta a ser usada.",
+"s": false
+},
+{
+"id": "cie-4-cadeias:c154",
+"topico": "cie-4-cadeias",
+"hab": "EF04CI05",
+"e": "☀️ Por que a energia precisa entrar todo dia no ecossistema pela luz do Sol?",
+"o": [
+"Porque ela é usada e se perde como calor",
+"Porque a Lua rouba a energia",
+"Porque as plantas guardam tudo",
+"Porque a matéria acaba"
+],
+"x": "A energia flui num sentido só; precisa ser reposta.",
+"s": false
+}
+]
+}

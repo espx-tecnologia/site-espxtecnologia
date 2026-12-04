@@ -1,0 +1,1784 @@
+{
+"topico": "his-4-migracoes",
+"autor": "claude",
+"itens": [
+{
+"id": "his-4-migracoes:c001",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🌍 Os primeiros seres humanos surgiram na África e, aos poucos, migraram para:",
+"o": [
+"Todos os continentes",
+"Só a Europa",
+"Só a Lua",
+"Nenhum lugar"
+],
+"x": "A história humana começa com grandes migrações.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c002",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧊 Muitos cientistas acreditam que os primeiros habitantes da América vieram da Ásia, atravessando a região do:",
+"o": [
+"Estreito de Bering",
+"Canal do Panamá",
+"Cabo da Boa Esperança",
+"Mar Mediterrâneo"
+],
+"x": "Na Era do Gelo, havia uma ponte de terra entre Ásia e América.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c003",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🛶 Outra hipótese diz que povos antigos podem ter chegado à América navegando pelo oceano:",
+"o": [
+"Pacífico",
+"Ártico",
+"Índico",
+"Atlântico Norte em navios a vapor"
+],
+"x": "Existem várias teorias sobre o povoamento da América.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c004",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🍞 Um motivo comum para migrar ao longo da história foi a busca por:",
+"o": [
+"Alimento e melhores condições de vida",
+"Mais trânsito",
+"Menos trabalho para sempre",
+"Neve"
+],
+"x": "As pessoas migram para viver melhor.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c005",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🌵 Secas longas no sertão nordestino levaram muitas famílias a:",
+"o": [
+"Migrar para outras regiões",
+"Ficar sem se mudar sempre",
+"Ir para a Antártida",
+"Morar em navios"
+],
+"x": "Os retirantes buscavam trabalho e água.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c006",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🏗️ Em São Paulo, muitos prédios e avenidas foram construídos com o trabalho de:",
+"o": [
+"Migrantes de várias regiões do Brasil",
+"Robôs",
+"Ninguém",
+"Só turistas"
+],
+"x": "A migração ajudou a construir as cidades.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c007",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧑‍🔧 Uma região que recebe muitos migrantes costuma ganhar:",
+"o": [
+"Mais trabalhadores e novas culturas",
+"Menos gente",
+"Menos comércio",
+"Nenhuma mudança"
+],
+"x": "Os migrantes movimentam a economia e a cultura.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c008",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🏚️ Uma região de onde muitas pessoas saem pode sofrer com:",
+"o": [
+"Falta de trabalhadores e casas vazias",
+"Excesso de gente",
+"Trânsito pesado",
+"Falta de espaço"
+],
+"x": "A saída de pessoas também muda o lugar de origem.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c009",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "💼 A busca por emprego é um motivo:",
+"o": [
+"Econômico para migrar",
+"Climático",
+"Religioso",
+"Esportivo"
+],
+"x": "Muitos migram para trabalhar.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c010",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🌊 Uma enchente que destrói o bairro pode obrigar famílias a migrar por motivo:",
+"o": [
+"Ambiental",
+"Econômico",
+"Turístico",
+"Escolar"
+],
+"x": "Desastres naturais forçam deslocamentos.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c011",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🎓 Um jovem que muda de cidade para fazer faculdade migra por motivo de:",
+"o": [
+"Estudo",
+"Seca",
+"Fuga",
+"Férias"
+],
+"x": "A educação também move pessoas.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c012",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "👨‍👩‍👧 Quando a família se muda para ficar perto dos avós, o motivo é:",
+"o": [
+"Familiar",
+"Econômico",
+"Climático",
+"Esportivo"
+],
+"x": "Laços familiares influenciam as migrações.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c013",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🕊️ Quem é obrigado a deixar seu país por perseguição ou conflito armado e pede proteção em outro é um:",
+"o": [
+"Refugiado",
+"Turista",
+"Emigrante a passeio",
+"Nativo"
+],
+"x": "O Brasil recebe refugiados de vários países.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c014",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧳 Qual é a diferença entre um turista e um migrante?",
+"o": [
+"O turista visita e volta; o migrante muda de moradia",
+"Não há diferença",
+"O migrante nunca trabalha",
+"O turista mora para sempre"
+],
+"x": "Migrar é mudar o lugar onde se vive.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c015",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🚢 No fim do século 19, muitos europeus vieram ao Brasil porque na Europa havia:",
+"o": [
+"Falta de terras e de trabalho",
+"Excesso de empregos",
+"Muito calor",
+"Terras sobrando"
+],
+"x": "Eles buscavam uma vida melhor na América.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c016",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "☕ No fim do século 19, os fazendeiros de café de São Paulo queriam imigrantes para:",
+"o": [
+"Trabalhar nas lavouras",
+"Construir aviões",
+"Fundar escolas de música",
+"Pescar no mar"
+],
+"x": "O governo chegou a pagar passagens para atrair imigrantes.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c017",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🏠 Os imigrantes que chegavam ao porto de Santos ficavam primeiro na:",
+"o": [
+"Hospedaria dos Imigrantes, em São Paulo",
+"Casa do presidente",
+"Estação espacial",
+"Ilha de Marajó"
+],
+"x": "Hoje o prédio é o Museu da Imigração.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c018",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🌳 Durante o ciclo da borracha, a Amazônia recebeu muitos migrantes vindos principalmente do:",
+"o": [
+"Nordeste",
+"Sul",
+"Japão",
+"Canadá"
+],
+"x": "Eles foram trabalhar nos seringais.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c019",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🏛️ A construção de Brasília atraiu trabalhadores de todo o país, conhecidos como:",
+"o": [
+"Candangos",
+"Bandeirantes",
+"Pioneiros da Lua",
+"Tropeiros"
+],
+"x": "Eles construíram a nova capital nos anos 1950.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c020",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🌾 Nos anos 1970 e 1980, muitos agricultores do Sul migraram para:",
+"o": [
+"Mato Grosso, Rondônia e outras áreas do Centro-Oeste e do Norte",
+"A Europa",
+"O Japão",
+"A Antártida"
+],
+"x": "Eles buscavam terras mais baratas.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c021",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧭 Por que muitas cidades do Mato Grosso têm festas com chimarrão e música gaúcha?",
+"o": [
+"Por causa dos migrantes vindos do Sul",
+"Por causa dos japoneses",
+"Porque nevava lá",
+"Por acaso"
+],
+"x": "Os migrantes levaram seus costumes.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c022",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🔁 Hoje, muitos migrantes nordestinos estão voltando para seus estados de origem. Isso é a migração de:",
+"o": [
+"Retorno",
+"Ida",
+"Passeio",
+"Férias"
+],
+"x": "Novas oportunidades surgiram no Nordeste.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c023",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧑‍✈️ Brasileiros que foram morar nos Estados Unidos, em Portugal ou no Japão são, para o Brasil:",
+"o": [
+"Emigrantes",
+"Imigrantes",
+"Turistas",
+"Refugiados sempre"
+],
+"x": "Eles saíram do Brasil.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c024",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🇯🇵 Nos anos 1990, muitos descendentes de japoneses do Brasil foram trabalhar no Japão. Eles ficaram conhecidos como:",
+"o": [
+"Dekasseguis",
+"Candangos",
+"Tropeiros",
+"Bandeirantes"
+],
+"x": "Dekassegui quer dizer quem trabalha longe de casa.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c025",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧭 Um avô italiano chegou ao Brasil em 1900. Seu neto foi morar na Itália em 2010. Isso mostra que:",
+"o": [
+"As migrações acontecem nos dois sentidos",
+"Ninguém migra",
+"Só se migra para o Brasil",
+"Migrar é proibido"
+],
+"x": "Os fluxos mudam ao longo do tempo.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c026",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🪶 Antes de 1500, o território que hoje é o Brasil era habitado por:",
+"o": [
+"Muitos povos indígenas",
+"Ninguém",
+"Só portugueses",
+"Imigrantes japoneses"
+],
+"x": "Eram milhões de pessoas e centenas de povos.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c027",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "⛵ A partir de 1500, chegaram ao Brasil os colonizadores:",
+"o": [
+"Portugueses",
+"Japoneses",
+"Alemães",
+"Árabes"
+],
+"x": "Eles tomaram as terras e organizaram a colônia.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c028",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "⛓️ Entre os séculos 16 e 19, milhões de africanos foram trazidos à força para o Brasil para serem:",
+"o": [
+"Escravizados",
+"Turistas",
+"Imigrantes livres",
+"Estudantes"
+],
+"x": "Essa migração forçada marcou profundamente a história brasileira.",
+"s": true
+},
+{
+"id": "his-4-migracoes:c029",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🌍 Os africanos trazidos ao Brasil vieram de regiões que hoje são países como:",
+"o": [
+"Angola, Congo, Nigéria e Benin",
+"Japão e China",
+"Itália e Alemanha",
+"Canadá e México"
+],
+"x": "Eles pertenciam a povos com línguas e culturas diversas.",
+"s": true
+},
+{
+"id": "his-4-migracoes:c030",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "✊ Mesmo sob a escravidão, os africanos e seus descendentes resistiram de várias formas, como:",
+"o": [
+"Formando quilombos e mantendo sua cultura",
+"Aceitando tudo calados",
+"Esquecendo suas tradições",
+"Não reagindo"
+],
+"x": "A resistência marcou a história afro-brasileira.",
+"s": true
+},
+{
+"id": "his-4-migracoes:c031",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🎶 Os africanos e afro-brasileiros contribuíram para a cultura brasileira com:",
+"o": [
+"Músicas, danças, palavras e saberes",
+"Nada",
+"Só trabalho braçal",
+"Apenas roupas"
+],
+"x": "A cultura brasileira tem forte herança africana.",
+"s": true
+},
+{
+"id": "his-4-migracoes:c032",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🇮🇹 Os imigrantes italianos chegaram em grande número ao Brasil entre:",
+"o": [
+"O fim do século 19 e o início do século 20",
+"O século 16",
+"O ano 2000",
+"O século 10"
+],
+"x": "Eles foram para São Paulo e para o Sul.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c033",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🇩🇪 Os imigrantes alemães começaram a chegar ao Brasil em 1824, fundando a colônia de:",
+"o": [
+"São Leopoldo, no Rio Grande do Sul",
+"Manaus",
+"Salvador",
+"Recife"
+],
+"x": "Depois se espalharam por Santa Catarina e Paraná.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c034",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🇯🇵 O navio Kasato Maru trouxe os primeiros imigrantes japoneses ao Brasil, em:",
+"o": [
+"1908",
+"1500",
+"1822",
+"1988"
+],
+"x": "Eles chegaram ao porto de Santos.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c035",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🇱🇧 Sírios e libaneses que chegaram ao Brasil ficaram muito conhecidos por trabalhar no:",
+"o": [
+"Comércio",
+"Garimpo de diamantes",
+"Pesca de baleia",
+"Exército"
+],
+"x": "Muitos começaram como mascates, vendendo de porta em porta.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c036",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🎒 O mascate era um comerciante que:",
+"o": [
+"Vendia mercadorias de porta em porta ou de cidade em cidade",
+"Pescava no rio",
+"Plantava café",
+"Construía navios"
+],
+"x": "Muitos imigrantes árabes foram mascates.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c037",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🇵🇱 Imigrantes poloneses e ucranianos se instalaram principalmente no:",
+"o": [
+"Paraná",
+"Ceará",
+"Amazonas",
+"Sergipe"
+],
+"x": "Há igrejas e festas dessas comunidades até hoje.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c038",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🇪🇸 Os espanhóis também vieram em grande número para trabalhar principalmente nas:",
+"o": [
+"Fazendas de café de São Paulo",
+"Minas de ouro do Japão",
+"Fábricas da Lua",
+"Florestas do Canadá"
+],
+"x": "A Espanha foi uma das grandes origens de imigrantes.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c039",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🇵🇹 Mesmo depois da independência, o Brasil continuou recebendo muitos imigrantes de:",
+"o": [
+"Portugal",
+"Austrália",
+"Islândia",
+"Groenlândia"
+],
+"x": "Portugueses chegaram em grande número no século 20.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c040",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🇰🇷 Nas últimas décadas, imigrantes coreanos e chineses se destacaram em São Paulo no comércio de:",
+"o": [
+"Roupas e produtos importados",
+"Gado",
+"Café",
+"Borracha"
+],
+"x": "O bairro do Bom Retiro tem muitas lojas de imigrantes coreanos.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c041",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🇭🇹 Depois do terremoto de 2010, muitos haitianos migraram para o:",
+"o": [
+"Brasil",
+"Japão",
+"Canadá apenas",
+"Polo Sul"
+],
+"x": "Muitos trabalham na indústria e na construção.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c042",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🇻🇪 Nos últimos anos, muitos venezuelanos chegaram ao Brasil fugindo de uma grave:",
+"o": [
+"Crise econômica e social",
+"Nevasca",
+"Seca do mar",
+"Festa nacional"
+],
+"x": "Eles entram principalmente por Roraima.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c043",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🇧🇴 A Feira Kantuta, em São Paulo, com danças, músicas e comidas andinas, reúne principalmente imigrantes da:",
+"o": [
+"Bolívia",
+"Alemanha",
+"Japão",
+"Itália"
+],
+"x": "A comunidade boliviana é uma das maiores de São Paulo.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c044",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🧩 A sociedade brasileira foi formada por:",
+"o": [
+"Indígenas, africanos, europeus, asiáticos e outros povos",
+"Um só povo",
+"Apenas portugueses",
+"Apenas imigrantes recentes"
+],
+"x": "A diversidade é marca do Brasil.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c045",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🗣️ Palavras como tchau, que veio do italiano, e garagem, que veio do francês, mostram que:",
+"o": [
+"O português do Brasil recebeu influências de vários idiomas",
+"O português nunca mudou",
+"Só existe uma língua",
+"Nenhuma palavra veio de fora"
+],
+"x": "A língua também é marcada pelas migrações.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c046",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🍝 A pizza de São Paulo, o sushi da Liberdade e a esfiha do centro mostram que os imigrantes:",
+"o": [
+"Mudaram os hábitos alimentares da cidade",
+"Não deixaram marcas",
+"Proibiram outras comidas",
+"Foram embora sem trocar nada"
+],
+"x": "A cultura dos imigrantes se misturou à brasileira.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c047",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🏘️ Bairros como a Liberdade, o Bixiga e o Brás, em São Paulo, guardam marcas de imigrantes:",
+"o": [
+"Japoneses, italianos e de outros povos",
+"Só portugueses",
+"Só indígenas",
+"Ninguém"
+],
+"x": "Cada bairro conta uma parte da história da imigração.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c048",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🎄 A arquitetura em estilo enxaimel, com madeira aparente nas paredes, é comum em cidades fundadas por imigrantes:",
+"o": [
+"Alemães",
+"Japoneses",
+"Árabes",
+"Coreanos"
+],
+"x": "Pomerode, em Santa Catarina, tem muitas casas assim.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c049",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🏛️ Pomerode, em Santa Catarina, é conhecida como a cidade mais:",
+"o": [
+"Alemã do Brasil",
+"Japonesa do Brasil",
+"Indígena do Sul",
+"Africana do Norte"
+],
+"x": "Muitos moradores ainda falam pomerano ou alemão.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c050",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🪁 Na cidade de Bastos, em São Paulo, é forte a presença de descendentes de:",
+"o": [
+"Japoneses",
+"Alemães",
+"Ucranianos",
+"Libaneses"
+],
+"x": "A cidade é conhecida pela produção de ovos.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c051",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🧑‍🌾 Os imigrantes japoneses contribuíram muito para a agricultura brasileira, especialmente no cultivo de:",
+"o": [
+"Frutas, verduras e chá",
+"Cana em engenhos coloniais",
+"Pau-brasil",
+"Borracha"
+],
+"x": "Eles introduziram novas técnicas e variedades.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c052",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🍷 Os imigrantes italianos levaram para a Serra Gaúcha o cultivo de:",
+"o": [
+"Uva e a produção de vinho",
+"Café",
+"Cacau",
+"Soja"
+],
+"x": "Bento Gonçalves e Caxias do Sul são cidades da região.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c053",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🧺 Uma família descendente de imigrantes que mantém receitas, músicas e festas dos antepassados está preservando:",
+"o": [
+"A memória e a cultura da família",
+"Apenas objetos sem valor",
+"Nada",
+"Um costume proibido"
+],
+"x": "As tradições passam de geração em geração.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c054",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🗺️ Por que existem cidades brasileiras com nomes como Nova Veneza, Nova Trento e Nova Friburgo?",
+"o": [
+"Foram fundadas ou povoadas por imigrantes que lembraram sua terra natal",
+"São cidades da Europa",
+"Foram sorteadas",
+"Não têm motivo"
+],
+"x": "Nova Friburgo recebeu suíços e alemães.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c055",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🌎 Na formação do Brasil, houve migrações voluntárias e forçadas. Um exemplo de migração forçada foi:",
+"o": [
+"A vinda de africanos escravizados",
+"A vinda de turistas",
+"A mudança de estudantes",
+"A viagem de férias"
+],
+"x": "Os africanos não escolheram vir ao Brasil.",
+"s": true
+},
+{
+"id": "his-4-migracoes:c056",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🧑‍🤝‍🧑 Por que é importante conhecer a história de todos os povos que formaram o Brasil?",
+"o": [
+"Para valorizar a diversidade e entender quem somos",
+"Para escolher um povo melhor",
+"Para esquecer o passado",
+"Não é importante"
+],
+"x": "Todos contribuíram para a sociedade brasileira.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c057",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "📜 Os imigrantes do século 19 viajavam por semanas em navios lotados. Isso mostra que a viagem era:",
+"o": [
+"Longa e difícil",
+"Rápida e confortável",
+"De avião",
+"De poucas horas"
+],
+"x": "Muitos chegavam cansados e com poucos recursos.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c058",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🏫 Muitas colônias de imigrantes criaram suas próprias escolas para:",
+"o": [
+"Ensinar as crianças e manter a língua de origem",
+"Fechar a cidade",
+"Proibir o português",
+"Não ensinar nada"
+],
+"x": "Depois, o ensino em português se tornou obrigatório.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c059",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🎎 O Brasil tem a maior população de origem japonesa fora do Japão. Isso é resultado de:",
+"o": [
+"Mais de cem anos de imigração",
+"Uma viagem de férias",
+"Um acaso de um ano",
+"Nenhuma migração"
+],
+"x": "A imigração começou em 1908.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c060",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🧭 Ventura fez a árvore da família e descobriu avós de três estados diferentes e um bisavô espanhol. Isso mostra:",
+"o": [
+"Como as migrações formam as famílias brasileiras",
+"Que a família é de um só lugar",
+"Que ninguém migrou",
+"Que a árvore está errada"
+],
+"x": "Muitas famílias têm origens diversas.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c061",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🏙️ Na sua cidade há restaurantes, festas e lojas de pessoas que vieram de outros lugares? Isso mostra:",
+"o": [
+"Mudanças trazidas pela migração",
+"Que ninguém chegou",
+"Que a cidade não muda",
+"Que é proibido migrar"
+],
+"x": "Migrantes transformam os lugares onde vivem.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c062",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🎶 O forró tocado em festas de São Paulo é um exemplo de mudança cultural trazida por:",
+"o": [
+"Migrantes nordestinos",
+"Imigrantes japoneses",
+"Turistas europeus",
+"Ninguém"
+],
+"x": "A música acompanha quem migra.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c063",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🗣️ Ouvir sotaques diferentes na escola é sinal de que:",
+"o": [
+"Há colegas vindos de outros lugares",
+"Alguém fala errado",
+"A escola é estrangeira",
+"Ninguém migrou"
+],
+"x": "A diversidade de sotaques mostra a migração.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c064",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🤝 Uma escola que recebe alunos de outros países pode:",
+"o": [
+"Aprender com as culturas deles e ajudá-los a se adaptar",
+"Ignorá-los",
+"Proibir que falem sua língua",
+"Separar a turma"
+],
+"x": "O acolhimento enriquece a todos.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c065",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🌐 Na escola de Ventura há um colega haitiano que fala crioulo e francês. Uma atitude acolhedora é:",
+"o": [
+"Aprender algumas palavras da língua dele",
+"Rir do jeito que ele fala",
+"Não conversar com ele",
+"Exigir que esqueça sua língua"
+],
+"x": "Trocar saberes aproxima as pessoas.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c066",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🍲 Um restaurante venezuelano abriu no bairro. Isso é uma mudança:",
+"o": [
+"Cultural e econômica",
+"Climática",
+"Geológica",
+"Sem importância"
+],
+"x": "Novos sabores e empregos surgem com os migrantes.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c067",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "📰 Notícias que culpam migrantes por todos os problemas da cidade são:",
+"o": [
+"Injustas e podem gerar preconceito",
+"Sempre verdadeiras",
+"Uma forma de acolher",
+"Boas para a convivência"
+],
+"x": "O preconceito contra migrantes se chama xenofobia.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c068",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🚫 Tratar mal alguém por ser de outro país ou região é:",
+"o": [
+"Xenofobia",
+"Hospitalidade",
+"Acolhimento",
+"Solidariedade"
+],
+"x": "A xenofobia é uma forma de preconceito.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c069",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🧑‍⚖️ No Brasil, a Lei de Migração, de 2017, garante aos migrantes:",
+"o": [
+"Direitos como acesso à saúde, educação e trabalho",
+"Nenhum direito",
+"Só turismo",
+"Proibição de estudar"
+],
+"x": "O migrante tem direitos garantidos por lei.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c070",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🧑‍🏫 Uma forma de perceber a migração no bairro é:",
+"o": [
+"Entrevistar vizinhos sobre onde nasceram",
+"Contar carros",
+"Medir a chuva",
+"Olhar o céu"
+],
+"x": "As histórias dos moradores revelam as migrações.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c071",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🏪 Muitas pequenas lojas do bairro foram abertas por migrantes. Isso mostra que eles:",
+"o": [
+"Também geram empregos e movimentam a economia",
+"Só tiram empregos",
+"Não trabalham",
+"Prejudicam o comércio"
+],
+"x": "Migrantes empreendem e trabalham.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c072",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🎉 A festa junina na cidade grande, com comidas típicas do interior, mostra:",
+"o": [
+"Costumes do campo levados por migrantes à cidade",
+"Uma festa nascida no shopping",
+"Algo que nunca mudou",
+"Uma festa estrangeira recente"
+],
+"x": "Migrantes do interior levaram suas tradições.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c073",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🚌 A rodoviária da cidade grande fica cheia em feriados porque:",
+"o": [
+"Muitos migrantes visitam suas cidades de origem",
+"Ninguém viaja",
+"Os ônibus ficam parados",
+"É proibido viajar"
+],
+"x": "Os laços com o lugar de origem continuam.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c074",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "📱 Hoje, migrantes conseguem falar todo dia com a família distante graças:",
+"o": [
+"À internet e ao celular",
+"Ao telégrafo",
+"Aos pombos-correio",
+"Às cartas de navio"
+],
+"x": "Antes, as notícias levavam semanas.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c075",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🏡 Quando uma família muda de cidade, as crianças precisam se adaptar a:",
+"o": [
+"Nova escola, novos amigos e novos costumes",
+"Nada de novo",
+"Outro planeta",
+"Outra idade"
+],
+"x": "Migrar traz desafios e descobertas.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c076",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🌎 Por que a cidade de São Paulo é considerada uma das mais diversas do mundo?",
+"o": [
+"Recebeu migrantes e imigrantes de muitos lugares",
+"Ninguém nunca chegou lá",
+"Fica no centro do Brasil",
+"Tem só uma cultura"
+],
+"x": "Pessoas de mais de cem nacionalidades vivem lá.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c077",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🧺 Uma feira cultural com barracas de vários países no bairro mostra que:",
+"o": [
+"A cidade foi transformada pela migração internacional",
+"Todos nasceram no mesmo lugar",
+"A cidade é isolada",
+"Ninguém migrou"
+],
+"x": "A diversidade fica visível nas festas.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c078",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🗓️ O Dia Internacional do Migrante, criado pela ONU, é comemorado em:",
+"o": [
+"18 de dezembro",
+"1º de abril",
+"31 de outubro",
+"29 de fevereiro"
+],
+"x": "A data lembra os direitos de quem migra.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c079",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🧭 Ventura notou que, na feira, há uma barraca de acarajé, outra de pastel e outra de tapioca. Isso mostra:",
+"o": [
+"Heranças culturais de diferentes povos e regiões",
+"Que a feira é igual em todo lugar",
+"Que só existe uma cultura",
+"Nada"
+],
+"x": "Cada comida tem uma origem.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c080",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🏫 Na escola de Ventura, uma professora veio do Pará e trouxe histórias da Amazônia. Isso enriquece a escola porque:",
+"o": [
+"Os alunos conhecem outras culturas do Brasil",
+"É proibido falar da Amazônia",
+"Ninguém se interessa",
+"Atrapalha a aula"
+],
+"x": "A migração interna espalha saberes.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c081",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🗣️ Um migrante que fala português com sotaque deve ser tratado:",
+"o": [
+"Com respeito, como qualquer pessoa",
+"Com piadas",
+"Com desprezo",
+"Com exclusão"
+],
+"x": "Todos merecem respeito, de onde quer que venham.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c082",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🏢 Um bairro que recebeu muitos migrantes nos últimos anos pode precisar de mais:",
+"o": [
+"Escolas, postos de saúde e transporte",
+"Desertos",
+"Vulcões",
+"Geleiras"
+],
+"x": "O poder público deve planejar para a população que cresce.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c083",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "📍 Mapear as origens das famílias da turma em um mapa do Brasil e do mundo ajuda a:",
+"o": [
+"Ver como a migração está presente na nossa vida",
+"Esconder as origens",
+"Brigar",
+"Escolher a melhor família"
+],
+"x": "Todas as origens têm valor.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c084",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧭 Ventura leu que a família de uma colega migrou por causa da seca. Esse é um motivo:",
+"o": [
+"Ambiental",
+"Esportivo",
+"Turístico",
+"Escolar"
+],
+"x": "A falta de chuva afeta o trabalho no campo.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c085",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🚚 Trabalhadores que vão colher laranja em outro estado e voltam depois da safra fazem uma migração:",
+"o": [
+"Temporária",
+"Definitiva",
+"Internacional",
+"Imaginária"
+],
+"x": "Eles migram por um período e retornam.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c086",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧳 Antigamente, a viagem de migrantes do Nordeste para o Sudeste, por estradas ruins, levava:",
+"o": [
+"Dias ou semanas",
+"Minutos",
+"Uma hora",
+"Segundos"
+],
+"x": "Hoje, de avião, leva poucas horas.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c087",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "💌 Os migrantes do passado mandavam notícias para a família principalmente por:",
+"o": [
+"Cartas",
+"Vídeo-chamadas",
+"E-mails",
+"Redes sociais"
+],
+"x": "As cartas demoravam a chegar.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c088",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧭 Um bairro chamado Vila dos Mineiros provavelmente recebeu muitos moradores vindos de:",
+"o": [
+"Minas Gerais",
+"Japão",
+"Itália",
+"Venezuela"
+],
+"x": "Os nomes de lugares guardam pistas das migrações.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c089",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🧑‍🍳 O churrasco gaúcho se espalhou por todo o Brasil levado por:",
+"o": [
+"Migrantes do Sul",
+"Imigrantes japoneses",
+"Turistas americanos",
+"Ninguém"
+],
+"x": "Hoje há churrascarias em quase todas as cidades.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c090",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🌎 Os imigrantes que vieram ao Brasil trouxeram também suas línguas. Por isso, em algumas cidades do Sul, ainda se fala:",
+"o": [
+"Talian, alemão ou pomerano",
+"Japonês antigo do Egito",
+"Grego antigo",
+"Nenhuma outra língua"
+],
+"x": "O talian é uma língua de origem italiana falada na Serra Gaúcha.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c091",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🧑‍🤝‍🧑 O povo brasileiro é resultado de muitas misturas. Por isso dizemos que o Brasil tem uma cultura:",
+"o": [
+"Diversa",
+"Única e igual em todo lugar",
+"Sem tradições",
+"Copiada de um só país"
+],
+"x": "A diversidade é a riqueza do Brasil.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c092",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🏭 Nos anos 1950, a indústria de carros no ABC Paulista atraiu trabalhadores de:",
+"o": [
+"Várias regiões do Brasil",
+"Nenhum lugar",
+"Só da Europa",
+"Só da Ásia"
+],
+"x": "Santo André, São Bernardo e São Caetano cresceram muito.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c093",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "⛏️ No século 18, a descoberta de ouro em Minas Gerais provocou a chegada de:",
+"o": [
+"Milhares de pessoas de Portugal e de outras partes da colônia",
+"Ninguém",
+"Só turistas",
+"Só imigrantes japoneses"
+],
+"x": "Foi uma das maiores migrações do período colonial.",
+"s": true
+},
+{
+"id": "his-4-migracoes:c094",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧭 Os bandeirantes saíam de São Paulo em expedições pelo interior para:",
+"o": [
+"Buscar ouro e capturar indígenas",
+"Plantar soja",
+"Fundar universidades",
+"Construir metrôs"
+],
+"x": "Essas expedições ampliaram o território, mas trouxeram violência aos povos indígenas.",
+"s": true
+},
+{
+"id": "his-4-migracoes:c095",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🌾 A construção de grandes rodovias, como a Belém-Brasília, facilitou a migração para:",
+"o": [
+"O Norte e o Centro-Oeste",
+"A Europa",
+"O Japão",
+"O litoral do Sul apenas"
+],
+"x": "Novas estradas abriram caminhos para migrantes.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c096",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🏝️ Por que muitas pessoas de cidades pequenas migram para as capitais?",
+"o": [
+"Em busca de estudo, trabalho e serviços",
+"Porque as capitais são menores",
+"Para fugir do mar",
+"Por obrigação legal"
+],
+"x": "As capitais concentram oportunidades.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c097",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "💼 Quando uma empresa abre uma fábrica numa cidade do interior, muitas pessoas:",
+"o": [
+"Migram para lá em busca de emprego",
+"Vão embora",
+"Param de trabalhar",
+"Não mudam nada"
+],
+"x": "Empregos atraem migrantes.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c098",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧭 Uma família que se mudou de Recife para Curitiba levou na bagagem:",
+"o": [
+"Receitas, músicas e costumes de Pernambuco",
+"Nada além das roupas",
+"Só móveis",
+"Apenas documentos"
+],
+"x": "A cultura viaja com as pessoas.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c099",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🌎 Hoje, as migrações internacionais no mundo acontecem principalmente por causa de:",
+"o": [
+"Trabalho, estudo, conflitos e mudanças no clima",
+"Férias apenas",
+"Esportes",
+"Festas"
+],
+"x": "Os motivos variam conforme o lugar e a época.",
+"s": true
+},
+{
+"id": "his-4-migracoes:c100",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🌡️ Pessoas que deixam suas casas por causa de secas, enchentes ou subida do mar são chamadas de:",
+"o": [
+"Migrantes ambientais ou climáticos",
+"Turistas",
+"Astronautas",
+"Mascates"
+],
+"x": "Esse tipo de migração tem aumentado no mundo.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c101",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧳 Antes de migrar, muitas famílias juntavam informações com parentes que já tinham ido. Isso se chama:",
+"o": [
+"Rede de migração",
+"Rede de pesca",
+"Internet",
+"Teia de aranha"
+],
+"x": "Parentes e amigos ajudam quem chega.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c102",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🇮🇹 Muitos imigrantes italianos em São Paulo foram trabalhar nas fábricas e ajudaram a criar:",
+"o": [
+"Os primeiros sindicatos e associações de trabalhadores",
+"Os primeiros faraós",
+"Os quilombos",
+"As caravelas"
+],
+"x": "Eles trouxeram experiências de organização operária.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c103",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🎶 A tarantela, dança tradicional, chegou ao Brasil com imigrantes:",
+"o": [
+"Italianos",
+"Japoneses",
+"Árabes",
+"Coreanos"
+],
+"x": "Ela é dançada em festas de comunidades italianas.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c104",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🍵 A cidade de Registro, em São Paulo, ficou conhecida pelo cultivo de chá trazido por imigrantes:",
+"o": [
+"Japoneses",
+"Alemães",
+"Ucranianos",
+"Libaneses"
+],
+"x": "O chá preto de Registro ganhou fama.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c105",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🏛️ Muitos imigrantes alemães no Sul fundaram clubes de canto, de tiro e de ginástica. Isso mostra que eles:",
+"o": [
+"Mantiveram suas tradições na nova terra",
+"Abandonaram tudo",
+"Não tinham cultura",
+"Proibiram festas"
+],
+"x": "As associações preservavam a cultura de origem.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c106",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🥟 O pastel de feira tem uma história ligada a imigrantes:",
+"o": [
+"Chineses e japoneses",
+"Alemães",
+"Italianos",
+"Russos"
+],
+"x": "Ele se tornou um símbolo das feiras brasileiras.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c107",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🛍️ A Rua 25 de Março, em São Paulo, um grande centro de comércio popular, foi muito marcada por imigrantes:",
+"o": [
+"Sírios e libaneses",
+"Japoneses",
+"Holandeses",
+"Poloneses"
+],
+"x": "Depois, outros imigrantes também chegaram à região.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c108",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🧑‍🌾 Os imigrantes holandeses fundaram em São Paulo a cidade de Holambra, famosa pela produção de:",
+"o": [
+"Flores",
+"Café",
+"Borracha",
+"Sal"
+],
+"x": "Lá acontece uma grande festa de flores.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c109",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🌍 Em 2024, o Brasil tinha imigrantes vindos de:",
+"o": [
+"Mais de cem países",
+"Só um país",
+"Nenhum país",
+"Só da Europa"
+],
+"x": "A imigração continua formando o Brasil.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c110",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🧭 Ventura notou que, na escola, há sobrenomes como Silva, Rossi, Tanaka e Haddad. Isso mostra:",
+"o": [
+"A variedade de origens das famílias brasileiras",
+"Que todos são parentes",
+"Que só há uma origem",
+"Nada"
+],
+"x": "Os sobrenomes guardam pistas da história das famílias.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c111",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "📝 Muitos sobrenomes portugueses, como Oliveira, Pereira e Pinheiro, vêm de nomes de:",
+"o": [
+"Árvores e plantas",
+"Animais marinhos",
+"Planetas",
+"Cidades da Ásia"
+],
+"x": "Os sobrenomes têm origens curiosas.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c112",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🏪 No bairro de Ventura, uma família síria abriu uma loja de doces. Os vizinhos passaram a conhecer:",
+"o": [
+"Novos sabores e costumes",
+"Nada novo",
+"Uma lei nova",
+"Um idioma proibido"
+],
+"x": "A migração traz trocas culturais.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c113",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🗣️ Palavras como deletar, mouse e shopping entraram no português por causa:",
+"o": [
+"Do contato com o inglês e a tecnologia",
+"Dos tupis",
+"Dos egípcios",
+"Dos maias"
+],
+"x": "A língua muda com o contato entre culturas.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c114",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🏫 Uma escola com alunos de vários países pode organizar:",
+"o": [
+"Uma feira para cada um mostrar sua cultura",
+"Uma proibição de outras línguas",
+"Turmas separadas",
+"Nada"
+],
+"x": "Conhecer o outro diminui o preconceito.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c115",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🧑‍🤝‍🧑 Um migrante que chega a uma nova cidade costuma precisar de:",
+"o": [
+"Moradia, trabalho, escola para os filhos e acolhimento",
+"Nada",
+"Só um passaporte",
+"Só de festas"
+],
+"x": "O acolhimento é responsabilidade de todos.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c116",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "📜 Para trabalhar com carteira assinada no Brasil, um imigrante precisa de:",
+"o": [
+"Documentos regularizados",
+"Nenhum documento",
+"Ser famoso",
+"Ter nascido no Brasil"
+],
+"x": "A Lei de Migração facilita a regularização.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c117",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🧭 Ventura entrevistou uma vizinha que veio de Angola. Ela contou que no Brasil sentiu falta:",
+"o": [
+"Da família e da comida de sua terra",
+"De nada",
+"Do frio",
+"Da neve"
+],
+"x": "Migrar também traz saudade.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c118",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🌍 Por que a chegada de migrantes pode ser boa para uma cidade?",
+"o": [
+"Traz trabalho, cultura, ideias novas e diversidade",
+"Sempre traz problemas",
+"Diminui a cultura",
+"Não muda nada"
+],
+"x": "A migração pode enriquecer os lugares.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c119",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🏙️ Um bairro com muitos migrantes nordestinos pode ter feiras com:",
+"o": [
+"Comidas, músicas e artesanato do Nordeste",
+"Só produtos japoneses",
+"Neve",
+"Nada"
+],
+"x": "O Centro de Tradições Nordestinas, em São Paulo, é um exemplo.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c120",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🎉 Festas como a de Nossa Senhora Achiropita, em São Paulo, mostram a presença de imigrantes:",
+"o": [
+"Italianos no bairro do Bixiga",
+"Japoneses na Liberdade",
+"Alemães em Blumenau",
+"Bolivianos no Pari"
+],
+"x": "A festa acontece há mais de 90 anos.",
+"s": true
+},
+{
+"id": "his-4-migracoes:c121",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🧑‍🏫 Para entender as mudanças trazidas pela migração na sua cidade, uma boa pergunta é:",
+"o": [
+"De onde vieram as famílias que moram aqui?",
+"Qual é a cor do céu?",
+"Quantos carros passam por dia?",
+"Que horas são?"
+],
+"x": "As origens das famílias revelam a história do lugar.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c122",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🏝️ No século 18, açorianos, vindos de ilhas portuguesas, se fixaram principalmente no litoral de:",
+"o": [
+"Santa Catarina e Rio Grande do Sul",
+"Amazonas",
+"Mato Grosso",
+"Goiás"
+],
+"x": "Florianópolis tem forte herança açoriana.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c123",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🎣 A renda de bilro, artesanato tradicional de Florianópolis, é uma herança dos imigrantes:",
+"o": [
+"Açorianos",
+"Japoneses",
+"Holandeses",
+"Coreanos"
+],
+"x": "As rendeiras mantêm essa tradição.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c124",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🍞 A broa, o bacalhau e o fado são heranças culturais trazidas por imigrantes:",
+"o": [
+"Portugueses",
+"Japoneses",
+"Alemães",
+"Árabes"
+],
+"x": "Os portugueses continuaram chegando no século 20.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c125",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🧭 Ventura notou que muitos colegas têm avós de outros estados. Para mostrar isso, ela pode fazer:",
+"o": [
+"Um gráfico com as origens das famílias da turma",
+"Uma lista de compras",
+"Um desenho de nuvem",
+"Nada"
+],
+"x": "Os gráficos ajudam a ver a migração na turma.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c126",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🧭 Ventura descobriu que a avó materna é descendente de indígenas, o avô de africanos e o bisavô veio da Itália. Isso mostra que:",
+"o": [
+"Muitas famílias brasileiras reúnem várias origens",
+"Isso é raro no Brasil",
+"A família é de um só povo",
+"Ninguém migrou"
+],
+"x": "A mistura de origens forma o povo brasileiro.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c127",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧳 Por que algumas pessoas migram mais de uma vez na vida?",
+"o": [
+"Mudam conforme surgem novas oportunidades ou necessidades",
+"É obrigatório",
+"Por sorteio",
+"Nunca acontece"
+],
+"x": "As migrações fazem parte da trajetória das pessoas.",
+"s": false
+}
+]
+}

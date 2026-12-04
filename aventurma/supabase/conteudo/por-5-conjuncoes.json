@@ -1,0 +1,776 @@
+{
+"topico": "por-5-conjuncoes",
+"autor": "claude",
+"itens": [
+{
+"id": "por-5-conjuncoes:c001",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🌧️ \"Queria ir ao parque, ___ começou a chover.\" Qual palavra mostra a ideia de oposição?",
+"o": [
+"mas",
+"e",
+"porque",
+"então"
+],
+"x": "\"Mas\" liga ideias que se opõem.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c002",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🍪 \"Ventura levou lanche ___ sabia que a trilha era longa.\" Qual palavra indica a causa?",
+"o": [
+"porque",
+"mas",
+"ou",
+"porém"
+],
+"x": "\"Porque\" explica o motivo.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c003",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🧭 \"Estudei bastante, ___ tirei boa nota.\" Qual palavra indica a consequência?",
+"o": [
+"por isso",
+"mas",
+"ou",
+"embora"
+],
+"x": "\"Por isso\" mostra o resultado.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c004",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🎲 \"Você prefere jogar dama ___ dominó?\" Qual palavra indica escolha?",
+"o": [
+"ou",
+"mas",
+"porque",
+"então"
+],
+"x": "\"Ou\" apresenta alternativas.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c005",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🐶 \"Dei banho no cachorro ___ sequei o pelo dele.\" Qual palavra soma as ações?",
+"o": [
+"e",
+"mas",
+"ou",
+"porém"
+],
+"x": "\"E\" junta ações e ideias.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c006",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "☀️ \"___ fizer sol, vamos à praia.\" Qual palavra indica condição?",
+"o": [
+"Se",
+"Mas",
+"Porque",
+"Ou"
+],
+"x": "\"Se\" apresenta uma condição.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c007",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🛏️ \"___ cheguei em casa, fui direto tomar banho.\" Qual palavra indica tempo?",
+"o": [
+"Quando",
+"Porque",
+"Ou",
+"Mas"
+],
+"x": "\"Quando\" marca o momento em que algo acontece.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c008",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🎻 \"O violino é pequeno, ___ seu som enche o teatro.\" Qual palavra também indica oposição?",
+"o": [
+"porém",
+"porque",
+"quando",
+"e então"
+],
+"x": "\"Porém\" tem sentido parecido com \"mas\".",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c009",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🚲 Em \"Caí da bicicleta, mas não me machuquei\", a palavra \"mas\" indica:",
+"o": [
+"Oposição",
+"Causa",
+"Tempo",
+"Escolha"
+],
+"x": "Ideia contrária ao que se esperaria.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c010",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🌱 Em \"A planta murchou porque ficou sem água\", a palavra \"porque\" indica:",
+"o": [
+"Causa",
+"Oposição",
+"Escolha",
+"Tempo"
+],
+"x": "Explica o motivo de a planta murchar.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c011",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "📺 Em \"Terminei a lição, então fui assistir TV\", \"então\" indica:",
+"o": [
+"Conclusão ou sequência",
+"Oposição",
+"Dúvida",
+"Escolha"
+],
+"x": "\"Então\" mostra o que veio como consequência.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c012",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🎒 Qual frase usa uma palavra que liga ideias de oposição?",
+"o": [
+"Estava cansado, mas continuou andando.",
+"Estava cansado e foi dormir.",
+"Estava cansado porque correu.",
+"Estava cansado ou com sono?"
+],
+"x": "\"Mas\" contrapõe cansaço e continuar andando.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c013",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🍉 Qual frase usa uma palavra que indica escolha?",
+"o": [
+"Quer suco de manga ou de caju?",
+"Quero suco de manga e de caju.",
+"Quero suco porque estou com sede.",
+"Quero suco, mas não tem copo."
+],
+"x": "\"Ou\" oferece opções.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c014",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🐢 \"A tartaruga venceu a corrida ___ era muito lenta.\" Qual palavra completa com sentido de oposição?",
+"o": [
+"embora",
+"porque",
+"e",
+"então"
+],
+"x": "\"Embora\" apresenta uma ideia contrária, que não impediu o resultado.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c015",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🧥 \"Leve o casaco, ___ está frio lá fora.\" Qual palavra explica o motivo do conselho?",
+"o": [
+"pois",
+"ou",
+"mas",
+"embora"
+],
+"x": "\"Pois\" introduz uma explicação.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c016",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🏀 Junte as frases com a palavra certa: \"Treinei muito. Não ganhei o jogo.\"",
+"o": [
+"Treinei muito, mas não ganhei o jogo.",
+"Treinei muito, porque não ganhei o jogo.",
+"Treinei muito, ou não ganhei o jogo.",
+"Treinei muito, então não ganhei o jogo."
+],
+"x": "As ideias se opõem: \"mas\".",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c017",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🌙 Junte as frases: \"Estava escuro. Acendemos a lanterna.\"",
+"o": [
+"Estava escuro, por isso acendemos a lanterna.",
+"Estava escuro, mas acendemos a lanterna.",
+"Estava escuro ou acendemos a lanterna.",
+"Estava escuro, embora acendemos a lanterna."
+],
+"x": "A segunda ação é consequência da primeira.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c018",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🐛 Junte as frases: \"A lagarta roeu muitas folhas. A lagarta cresceu.\"",
+"o": [
+"A lagarta roeu muitas folhas e cresceu.",
+"A lagarta roeu muitas folhas, mas cresceu.",
+"A lagarta roeu muitas folhas ou cresceu.",
+"A lagarta roeu muitas folhas, embora cresceu."
+],
+"x": "\"E\" soma as duas informações.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c019",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🎁 Qual palavra liga as frases sem mudar o sentido de soma: \"Ganhei um livro ___ um jogo\"?",
+"o": [
+"e",
+"mas",
+"ou",
+"porque"
+],
+"x": "\"E\" adiciona mais um presente.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c020",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🧩 Em qual frase \"quando\" indica tempo?",
+"o": [
+"Quando o sinal tocou, todos saíram.",
+"Quero saber quanto custa.",
+"Quanto mais leio, mais aprendo.",
+"Quantos lápis você tem?"
+],
+"x": "\"Quando o sinal tocou\" diz em que momento.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c021",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🐦 \"O passarinho fugiu ___ a gaiola estava aberta.\" Complete com a palavra de causa:",
+"o": [
+"porque",
+"mas",
+"ou",
+"embora"
+],
+"x": "A gaiola aberta é o motivo da fuga.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c022",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🍳 \"Primeiro quebre os ovos, ___ bata bem.\" Qual palavra mostra sequência?",
+"o": [
+"depois",
+"mas",
+"ou",
+"porque"
+],
+"x": "\"Depois\" indica a próxima etapa.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c023",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🎨 Qual palavra pode substituir \"mas\" sem mudar o sentido em \"Tentei, mas não consegui\"?",
+"o": [
+"porém",
+"porque",
+"ou",
+"e também"
+],
+"x": "\"Porém\" também indica oposição.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c024",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🏖️ Qual palavra pode substituir \"porque\" em \"Fiquei em casa porque estava gripado\"?",
+"o": [
+"pois",
+"mas",
+"ou",
+"embora"
+],
+"x": "\"Pois\" também explica a causa.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c025",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🌈 \"___ chover e fizer sol, pode aparecer um arco-íris.\" Qual palavra completa com sentido de condição?",
+"o": [
+"Se",
+"Mas",
+"Ou",
+"Porém"
+],
+"x": "\"Se\" indica a condição para o arco-íris.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c026",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🦁 \"O leão rugiu ___ os visitantes se assustaram.\" Qual palavra liga as duas ações em sequência?",
+"o": [
+"e",
+"ou",
+"mas",
+"embora"
+],
+"x": "O susto veio depois do rugido, somando as ações.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c027",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "📚 Em \"Li o livro todo, portanto sei o final\", a palavra \"portanto\" indica:",
+"o": [
+"Conclusão",
+"Oposição",
+"Tempo",
+"Escolha"
+],
+"x": "\"Portanto\" apresenta uma conclusão.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c028",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🚦 \"Atravesse a rua ___ o sinal ficar verde para o pedestre.\" Qual palavra indica tempo?",
+"o": [
+"quando",
+"mas",
+"ou",
+"porém"
+],
+"x": "Atravessar no momento em que o sinal ficar verde.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c029",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🍦 \"Queria sorvete, ___ a sorveteria estava fechada.\" Qual palavra NÃO serve para completar?",
+"o": [
+"porque",
+"mas",
+"porém",
+"só que"
+],
+"x": "A ideia é de oposição, e \"porque\" indica causa.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c030",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🎤 \"Ela cantou ___ dançou na festa.\" Qual palavra combina?",
+"o": [
+"e",
+"mas",
+"porque",
+"embora"
+],
+"x": "As duas ações se somam.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c031",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🧪 \"O experimento deu certo ___ seguimos as instruções.\" Qual palavra indica a causa?",
+"o": [
+"porque",
+"ou",
+"mas",
+"embora"
+],
+"x": "Seguir as instruções foi o motivo do sucesso.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c032",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🐟 \"O peixe não fala, ___ se comunica de outros jeitos.\" Qual palavra completa?",
+"o": [
+"mas",
+"porque",
+"então",
+"ou"
+],
+"x": "Oposição entre não falar e se comunicar.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c033",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🧳 Qual frase indica uma condição?",
+"o": [
+"Se o voo atrasar, avisaremos a vovó.",
+"O voo atrasou e avisamos a vovó.",
+"O voo atrasou, mas avisamos a vovó.",
+"O voo atrasou porque choveu."
+],
+"x": "\"Se\" introduz a condição.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c034",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🌻 Qual é a palavra de ligação em \"O girassol cresceu porque recebeu sol\"?",
+"o": [
+"porque",
+"girassol",
+"cresceu",
+"recebeu"
+],
+"x": "\"Porque\" liga as duas partes, indicando causa.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c035",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🐾 \"Ventura procurou pegadas, ___ não encontrou nenhuma.\" Qual palavra completa?",
+"o": [
+"mas",
+"porque",
+"então",
+"e por isso"
+],
+"x": "Ela procurou, porém o resultado foi contrário.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c036",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🚀 \"O foguete subiu tão rápido ___ logo sumiu no céu.\" Qual palavra completa a consequência?",
+"o": [
+"que",
+"mas",
+"ou",
+"porém"
+],
+"x": "\"Tão... que\" mostra intensidade e consequência.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c037",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🎈 \"Encha o balão devagar ___ ele não estoure.\" Qual expressão indica finalidade?",
+"o": [
+"para que",
+"porque",
+"mas",
+"ou"
+],
+"x": "\"Para que\" mostra o objetivo.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c038",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🏫 Em \"Saí cedo para não perder o ônibus\", a palavra \"para\" indica:",
+"o": [
+"Finalidade",
+"Causa",
+"Oposição",
+"Escolha"
+],
+"x": "Sair cedo tem o objetivo de pegar o ônibus.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c039",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🥁 Qual frase usa \"ou\" com sentido de escolha?",
+"o": [
+"Vamos de ônibus ou de metrô?",
+"Vamos de ônibus e de metrô.",
+"Vamos de ônibus porque é perto.",
+"Vamos de ônibus, mas está cheio."
+],
+"x": "\"Ou\" apresenta duas opções.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c040",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🌳 Na frase \"Embora estivesse cansada, Ventura subiu a montanha\", a palavra \"embora\" mostra:",
+"o": [
+"Algo que poderia impedir, mas não impediu",
+"Uma causa",
+"Uma escolha",
+"Um momento exato"
+],
+"x": "\"Embora\" introduz uma ideia contrária que não impede a ação.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c041",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🐝 Qual palavra liga ideias contrárias?",
+"o": [
+"contudo",
+"e",
+"também",
+"depois"
+],
+"x": "\"Contudo\" tem sentido de \"mas\".",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c042",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🍞 Qual palavra liga ideias somando?",
+"o": [
+"e",
+"mas",
+"porém",
+"contudo"
+],
+"x": "\"E\" adiciona informação.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c043",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🧯 \"Não brinque com fogo, ___ é perigoso.\" Qual palavra explica o motivo?",
+"o": [
+"pois",
+"mas",
+"ou",
+"embora"
+],
+"x": "\"Pois\" introduz a explicação.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c044",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🎮 Reescreva sem repetir \"e\": \"Acordei e escovei os dentes e tomei café.\" Qual fica melhor?",
+"o": [
+"Acordei, escovei os dentes e tomei café.",
+"Acordei, mas escovei os dentes e tomei café.",
+"Acordei ou escovei os dentes ou tomei café.",
+"Acordei porque escovei os dentes e tomei café."
+],
+"x": "A vírgula substitui o primeiro \"e\" sem mudar o sentido.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c045",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🗺️ \"Seguimos o mapa ___ chegamos ao tesouro.\" Qual palavra mostra o resultado?",
+"o": [
+"e assim",
+"mas",
+"ou",
+"embora"
+],
+"x": "Seguir o mapa levou ao tesouro.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c046",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🦋 Em \"Quando a lagarta sai do casulo, ela já é borboleta\", \"quando\" indica:",
+"o": [
+"Tempo",
+"Oposição",
+"Escolha",
+"Causa"
+],
+"x": "Mostra o momento da transformação.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c047",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🎯 Qual frase tem o sentido de \"apesar disso\"?",
+"o": [
+"Errou o alvo, mas tentou de novo.",
+"Errou o alvo porque ventou.",
+"Errou o alvo e foi embora.",
+"Errou o alvo ou acertou?"
+],
+"x": "\"Mas\" mostra que, apesar do erro, ela tentou de novo.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c048",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🌊 Qual palavra completa: \"Não nade no mar ___ houver bandeira vermelha\"?",
+"o": [
+"se",
+"mas",
+"e",
+"porém"
+],
+"x": "\"Se\" indica a condição de perigo.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c049",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🐣 Qual destas palavras NÃO é usada para indicar causa?",
+"o": [
+"ou",
+"porque",
+"pois",
+"já que"
+],
+"x": "\"Ou\" indica escolha.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c050",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🍊 Qual destas palavras NÃO indica oposição?",
+"o": [
+"porque",
+"mas",
+"porém",
+"contudo"
+],
+"x": "\"Porque\" indica causa.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c051",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "📯 \"Já que você chegou cedo, pode ajudar a arrumar.\" A expressão \"já que\" indica:",
+"o": [
+"Causa",
+"Oposição",
+"Escolha",
+"Finalidade"
+],
+"x": "\"Já que\" tem o sentido de \"porque\".",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c052",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🏔️ \"A montanha era alta, ___ a vista lá de cima compensava a subida.\" Qual palavra completa?",
+"o": [
+"mas",
+"porque",
+"ou",
+"se"
+],
+"x": "Oposição: cansativo, mas vale a pena.",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c053",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🪁 Junte: \"Ventava muito. A pipa subiu alto.\"",
+"o": [
+"Ventava muito, então a pipa subiu alto.",
+"Ventava muito, mas a pipa subiu alto.",
+"Ventava muito ou a pipa subiu alto.",
+"Ventava muito, embora a pipa subiu alto."
+],
+"x": "O vento forte causou a subida: \"então\".",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c054",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "🧶 Junte: \"Vovó tricotou um cachecol. Vovó não terminou a touca.\"",
+"o": [
+"Vovó tricotou um cachecol, mas não terminou a touca.",
+"Vovó tricotou um cachecol, porque não terminou a touca.",
+"Vovó tricotou um cachecol, então não terminou a touca.",
+"Vovó tricotou um cachecol ou não terminou a touca."
+],
+"x": "Uma coisa feita, outra não: oposição com \"mas\".",
+"s": false
+},
+{
+"id": "por-5-conjuncoes:c055",
+"topico": "por-5-conjuncoes",
+"hab": "EF05LP07",
+"e": "💡 Palavras como \"mas\", \"porque\", \"e\" e \"ou\" servem para:",
+"o": [
+"Ligar palavras e frases, dando sentido à ligação",
+"Dar nome a objetos",
+"Indicar ações",
+"Mostrar a quantidade de algo"
+],
+"x": "São conjunções: ligam partes do texto.",
+"s": false
+}
+]
+}

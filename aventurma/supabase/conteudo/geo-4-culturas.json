@@ -1,0 +1,1476 @@
+{
+"topico": "geo-4-culturas",
+"autor": "claude",
+"itens": [
+{
+"id": "geo-4-culturas:c001",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🗣️ Palavras como pipoca, mingau, capim e jabuticaba vieram de línguas:",
+"o": [
+"Indígenas, do tupi",
+"Japonesas",
+"Alemãs",
+"Inglesas"
+],
+"x": "O tupi deixou muitas palavras no português do Brasil.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c002",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🦜 Os nomes Paraná, Pará, Itaquera e Ipanema têm origem:",
+"o": [
+"Tupi",
+"Italiana",
+"Árabe",
+"Russa"
+],
+"x": "Muitos lugares do Brasil têm nomes indígenas.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c003",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🛏️ Dormir em rede é um costume que o Brasil herdou dos povos:",
+"o": [
+"Indígenas",
+"Japoneses",
+"Alemães",
+"Árabes"
+],
+"x": "A rede era usada pelos indígenas muito antes de 1500.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c004",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🥁 Palavras como caçula, cochilar e moleque vieram de línguas:",
+"o": [
+"Africanas",
+"Indígenas do Sul",
+"Japonesas",
+"Francesas"
+],
+"x": "Línguas africanas como o quimbundo enriqueceram o português.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c005",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🎶 O samba nasceu da mistura de ritmos com forte influência:",
+"o": [
+"Africana",
+"Japonesa",
+"Alemã",
+"Indígena do Norte apenas"
+],
+"x": "Ele surgiu nas comunidades afro-brasileiras do Rio de Janeiro e da Bahia.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c006",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🤸 A capoeira mistura luta, dança e música. Ela foi criada no Brasil por:",
+"o": [
+"Africanos e afro-brasileiros",
+"Portugueses",
+"Japoneses",
+"Holandeses"
+],
+"x": "Hoje a roda de capoeira é patrimônio cultural da humanidade.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c007",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🪕 O berimbau, instrumento usado na roda de capoeira, tem origem:",
+"o": [
+"Africana",
+"Alemã",
+"Japonesa",
+"Árabe"
+],
+"x": "O berimbau veio de instrumentos de arco africanos.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c008",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "⛪ A língua oficial do Brasil é o português porque o país foi colonizado por:",
+"o": [
+"Portugal",
+"Espanha",
+"França",
+"Holanda"
+],
+"x": "Os portugueses chegaram em 1500.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c009",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🏠 Os azulejos coloridos nas fachadas de casas antigas de São Luís são herança:",
+"o": [
+"Portuguesa",
+"Japonesa",
+"Indígena",
+"Alemã"
+],
+"x": "Portugal tem longa tradição de azulejos.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c010",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🎎 O bairro da Liberdade, em São Paulo, é famoso pela cultura:",
+"o": [
+"Japonesa",
+"Alemã",
+"Italiana",
+"Árabe"
+],
+"x": "O bairro tem lanternas, lojas e festas japonesas.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c011",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🍺 A Oktoberfest de Blumenau, em Santa Catarina, celebra a cultura de imigrantes:",
+"o": [
+"Alemães",
+"Japoneses",
+"Africanos",
+"Árabes"
+],
+"x": "Blumenau foi fundada por imigrantes alemães.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c012",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🍇 A tradição de produzir uva e vinho na Serra Gaúcha veio de imigrantes:",
+"o": [
+"Italianos",
+"Japoneses",
+"Holandeses",
+"Árabes"
+],
+"x": "Os italianos chegaram à Serra Gaúcha a partir de 1875.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c013",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🥙 Esfiha e quibe ficaram populares no Brasil com a chegada de imigrantes:",
+"o": [
+"Sírios e libaneses",
+"Japoneses",
+"Alemães",
+"Espanhóis"
+],
+"x": "Eles chegaram principalmente no fim do século 19 e início do 20.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c014",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🎋 O Brasil tem a maior comunidade de descendentes de japoneses fora do:",
+"o": [
+"Japão",
+"Brasil",
+"Peru",
+"México"
+],
+"x": "A imigração japonesa começou em 1908.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c015",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🎭 O bumba meu boi, festa com dança e um boi enfeitado, é muito forte no estado do:",
+"o": [
+"Maranhão",
+"Rio Grande do Sul",
+"Santa Catarina",
+"Paraná"
+],
+"x": "A festa mistura influências indígenas, africanas e europeias.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c016",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🐂 O Festival de Parintins, com os bois Garantido e Caprichoso, acontece no estado do:",
+"o": [
+"Amazonas",
+"Bahia",
+"Paraná",
+"Goiás"
+],
+"x": "É um dos maiores festivais folclóricos do país.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c017",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🎉 As festas juninas, com quadrilha e fogueira, foram trazidas pelos:",
+"o": [
+"Portugueses",
+"Japoneses",
+"Alemães",
+"Árabes"
+],
+"x": "No Brasil elas ganharam o jeito caipira e nordestino.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c018",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🪇 O frevo, dança com sombrinhas coloridas, é símbolo do carnaval de:",
+"o": [
+"Recife e Olinda",
+"Porto Alegre",
+"Curitiba",
+"Manaus"
+],
+"x": "O frevo é patrimônio cultural de Pernambuco.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c019",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🧉 O chimarrão, bebida quente tomada na cuia, é tradição:",
+"o": [
+"Gaúcha, herdada dos povos indígenas guaranis",
+"Japonesa",
+"Baiana",
+"Amazonense"
+],
+"x": "Os guaranis já tomavam a erva-mate.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c020",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🎸 O forró, com sanfona, zabumba e triângulo, é tradicional do:",
+"o": [
+"Nordeste",
+"Sul",
+"Norte",
+"Centro-Oeste"
+],
+"x": "Luiz Gonzaga ajudou a espalhar o forró pelo país.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c021",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🪘 A congada é uma festa com música e dança de origem:",
+"o": [
+"Africana",
+"Japonesa",
+"Alemã",
+"Holandesa"
+],
+"x": "Ela é forte em Minas Gerais, Goiás e São Paulo.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c022",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🎨 A cerâmica marajoara, com desenhos geométricos, foi criada por povos indígenas da ilha de:",
+"o": [
+"Marajó",
+"Florianópolis",
+"Itaparica",
+"Ilhabela"
+],
+"x": "Marajó fica no Pará, na foz do rio Amazonas.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c023",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🪶 Os grafismos indígenas, desenhos feitos na pele e em objetos, servem para:",
+"o": [
+"Mostrar identidade e tradições do povo",
+"Só enfeitar sem sentido",
+"Indicar preços",
+"Marcar estradas"
+],
+"x": "Cada povo tem seus próprios desenhos e significados.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c024",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🧑‍🤝‍🧑 Por que a cultura brasileira é tão variada?",
+"o": [
+"Ela foi formada por povos indígenas, africanos, europeus, asiáticos e outros",
+"Porque veio de um só povo",
+"Porque foi inventada em um dia",
+"Porque não tem tradições"
+],
+"x": "A mistura de povos criou uma cultura rica.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c025",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "👵 Para descobrir de onde veio a família, uma boa ideia é:",
+"o": [
+"Conversar com os avós e ver fotos e documentos antigos",
+"Adivinhar",
+"Perguntar a um desconhecido na rua",
+"Ver só desenho animado"
+],
+"x": "A história da família guarda pistas da nossa origem.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c026",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🗺️ O sotaque diferente de cada região do Brasil mostra:",
+"o": [
+"A diversidade cultural do país",
+"Que alguém fala errado",
+"Que só uma região fala certo",
+"Que o português é outra língua"
+],
+"x": "Todos os sotaques são formas legítimas de falar português.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c027",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🎤 Rir do jeito de falar de um colega de outro estado é:",
+"o": [
+"Desrespeito, todo sotaque merece respeito",
+"Uma brincadeira sem problema",
+"Correto",
+"Obrigatório"
+],
+"x": "Valorizar as diferenças é respeitar as pessoas.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c028",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🌮 Brasil, Argentina, México e Peru fazem parte da:",
+"o": [
+"América Latina",
+"Europa",
+"Ásia",
+"Oceania"
+],
+"x": "Os países latino-americanos têm línguas de origem latina.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c029",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🇵🇾 O Paraguai e o Brasil têm muitas trocas culturais na fronteira. Uma língua indígena oficial no Paraguai é o:",
+"o": [
+"Guarani",
+"Tupi-antigo",
+"Quéchua",
+"Japonês"
+],
+"x": "No Paraguai, o guarani é falado por grande parte da população.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c030",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🪅 Bolivianos que moram em São Paulo mantêm festas com danças e roupas coloridas. Isso mostra:",
+"o": [
+"A contribuição de imigrantes latino-americanos",
+"Que não há imigrantes",
+"Que a cultura não muda",
+"Que é proibido festejar"
+],
+"x": "Imigrantes recentes também formam a cultura brasileira.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c031",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🏛️ Na Geografia, o que quer dizer a palavra cultura?",
+"o": [
+"O jeito de viver de um povo, com costumes, festas, língua e saberes",
+"Só os prédios de uma cidade",
+"Só a escola",
+"Apenas a comida"
+],
+"x": "A cultura inclui tudo o que um povo cria e transmite.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c032",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "📜 Patrimônio cultural imaterial são tradições como:",
+"o": [
+"Danças, festas, saberes e modos de fazer",
+"Prédios e pontes",
+"Montanhas e rios",
+"Carros e ônibus"
+],
+"x": "O frevo e a roda de capoeira são exemplos.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c033",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🏰 O centro histórico de Ouro Preto, com igrejas e casarões, é um patrimônio:",
+"o": [
+"Material",
+"Imaterial",
+"Natural",
+"Digital"
+],
+"x": "Patrimônio material são bens que podemos tocar.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c034",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🎪 A cultura caipira do interior de São Paulo e Minas tem como símbolo a:",
+"o": [
+"Viola caipira",
+"Gaita escocesa",
+"Bateria eletrônica",
+"Harpa"
+],
+"x": "A viola acompanha as modas caipiras.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c035",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🏹 O arco e flecha, a canoa e a mandioca cultivada são saberes que os povos indígenas:",
+"o": [
+"Desenvolveram muito antes da chegada dos portugueses",
+"Aprenderam com os japoneses",
+"Copiaram dos alemães",
+"Não conheciam"
+],
+"x": "Os povos indígenas têm conhecimentos milenares.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c036",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "📚 Contar histórias para os mais novos é uma forma de:",
+"o": [
+"Passar a cultura de geração em geração",
+"Esquecer o passado",
+"Apagar tradições",
+"Fazer prova"
+],
+"x": "A tradição oral guarda a memória dos povos.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c037",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🎃 O folclore brasileiro tem personagens como o Saci e a Iara. Eles vêm de lendas:",
+"o": [
+"Indígenas, africanas e europeias misturadas",
+"Só japonesas",
+"Só alemãs",
+"De filmes recentes"
+],
+"x": "As lendas misturam várias culturas.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c038",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🌺 No Dia dos Povos Indígenas, 19 de abril, lembramos:",
+"o": [
+"A importância e os direitos dos povos indígenas",
+"O descobrimento da Lua",
+"A chegada da neve",
+"O fim das escolas"
+],
+"x": "A data valoriza as culturas indígenas.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c039",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "✊ O Dia da Consciência Negra, 20 de novembro, lembra:",
+"o": [
+"Zumbi dos Palmares e a luta dos afro-brasileiros",
+"A chegada dos japoneses",
+"O Carnaval",
+"O inverno"
+],
+"x": "A data valoriza a cultura e a história afro-brasileira.",
+"s": true
+},
+{
+"id": "geo-4-culturas:c040",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🍲 Pratos como tacacá e maniçoba, típicos do Pará, têm forte herança:",
+"o": [
+"Indígena",
+"Alemã",
+"Japonesa",
+"Italiana"
+],
+"x": "Eles usam mandioca e ingredientes da floresta.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c041",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🥘 A culinária baiana, com dendê e leite de coco, tem forte influência:",
+"o": [
+"Africana",
+"Alemã",
+"Japonesa",
+"Holandesa"
+],
+"x": "O azeite de dendê veio com os africanos.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c042",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🍝 A macarronada de domingo virou tradição em muitas famílias por influência:",
+"o": [
+"Italiana",
+"Japonesa",
+"Árabe",
+"Indígena"
+],
+"x": "Os imigrantes italianos espalharam as massas pelo Brasil.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c043",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🍣 O sushi ficou popular no Brasil por causa da imigração:",
+"o": [
+"Japonesa",
+"Italiana",
+"Alemã",
+"Portuguesa"
+],
+"x": "Hoje o sushi é vendido em todo o país.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c044",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🍪 O pão de mel e a cuca são doces populares no Sul por influência:",
+"o": [
+"Alemã",
+"Japonesa",
+"Africana",
+"Árabe"
+],
+"x": "A cuca é muito comum em cidades de colonização alemã.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c045",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🧳 O que uma pessoa faz quando ela migra?",
+"o": [
+"Muda de lugar para morar, dentro ou fora do país",
+"Viaja só nas férias",
+"Fica sempre no mesmo lugar",
+"Muda de roupa"
+],
+"x": "Quem migra muda de residência.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c046",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "✈️ Quem chega de outro país para morar no Brasil é um:",
+"o": [
+"Imigrante",
+"Emigrante",
+"Turista",
+"Nativo"
+],
+"x": "Imigrante é quem entra num país para viver.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c047",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🛫 Um brasileiro que sai do Brasil para morar em outro país é, para o Brasil, um:",
+"o": [
+"Emigrante",
+"Imigrante",
+"Turista",
+"Visitante"
+],
+"x": "Emigrante é quem sai do seu país.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c048",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🚌 Uma família que se muda do Ceará para São Paulo faz uma migração:",
+"o": [
+"Interna",
+"Internacional",
+"Turística",
+"Imaginária"
+],
+"x": "Migração interna acontece dentro do mesmo país.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c049",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🌍 Uma família que se muda do Haiti para o Brasil faz uma migração:",
+"o": [
+"Internacional",
+"Interna",
+"De bairro",
+"De férias"
+],
+"x": "Ela atravessa fronteiras entre países.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c050",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🔎 Por que muitas pessoas migram?",
+"o": [
+"Em busca de trabalho, estudo ou vida melhor",
+"Porque é proibido ficar",
+"Para mudar de nome",
+"Para aprender a nadar"
+],
+"x": "As razões costumam ser econômicas e familiares.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c051",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🏗️ Muitos nordestinos foram para São Paulo e Brasília em busca de trabalho. Eles ajudaram a:",
+"o": [
+"Construir essas cidades",
+"Fechar as cidades",
+"Esvaziar o Sudeste",
+"Proibir migrações"
+],
+"x": "Os migrantes foram fundamentais para o crescimento urbano.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c052",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🏛️ Brasília foi construída nos anos 1950 com o trabalho de muitos migrantes chamados:",
+"o": [
+"Candangos",
+"Bandeirantes",
+"Tropeiros",
+"Caiçaras"
+],
+"x": "Os candangos vieram de várias regiões, principalmente do Nordeste.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c053",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🚢 Os imigrantes italianos que chegaram no fim do século 19 foram trabalhar, principalmente:",
+"o": [
+"Nas fazendas de café e nas colônias do Sul",
+"Em navios piratas",
+"Em minas de ouro do Japão",
+"Na Antártida"
+],
+"x": "Muitos foram para São Paulo e para a Serra Gaúcha.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c054",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🌾 Os imigrantes japoneses do navio Kasato Maru, em 1908, foram trabalhar em:",
+"o": [
+"Fazendas de café em São Paulo",
+"Fábricas de carro",
+"Escritórios",
+"Portos da Bahia"
+],
+"x": "Depois, muitos se tornaram agricultores donos de terra.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c055",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🌲 Imigrantes alemães e italianos se instalaram em pequenas propriedades principalmente no:",
+"o": [
+"Sul do Brasil",
+"Norte",
+"Nordeste",
+"Centro-Oeste"
+],
+"x": "Eles formaram colônias no Rio Grande do Sul, Santa Catarina e Paraná.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c056",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🪵 Os imigrantes ucranianos e poloneses se fixaram muito no estado do:",
+"o": [
+"Paraná",
+"Amazonas",
+"Ceará",
+"Bahia"
+],
+"x": "Curitiba tem memoriais dessas comunidades.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c057",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🔄 Gaúchos que migraram para o Mato Grosso e Rondônia levaram junto:",
+"o": [
+"Seus costumes, como o chimarrão e o churrasco",
+"Nada da sua cultura",
+"Só roupas de frio",
+"Apenas o sotaque nortista"
+],
+"x": "Migrantes espalham sua cultura pelos novos lugares.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c058",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🌧️ No passado, muitas famílias saíram do sertão nordestino por causa das longas secas. Esse é um motivo:",
+"o": [
+"Ambiental",
+"Turístico",
+"Esportivo",
+"Escolar"
+],
+"x": "Secas prolongadas dificultavam o trabalho no campo.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c059",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🏙️ A saída de muitas pessoas do campo para a cidade se chama:",
+"o": [
+"Êxodo rural",
+"Turismo",
+"Imigração internacional",
+"Urbanismo"
+],
+"x": "O êxodo rural fez as cidades crescerem muito.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c060",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "↩️ Quando o migrante volta para o lugar de onde saiu, chamamos isso de migração de:",
+"o": [
+"Retorno",
+"Ida",
+"Férias",
+"Passeio"
+],
+"x": "Muitos nordestinos voltaram para seus estados.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c061",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🌎 Nos últimos anos, muitos venezuelanos chegaram ao Brasil pelo estado de:",
+"o": [
+"Roraima",
+"Rio Grande do Sul",
+"Bahia",
+"Espírito Santo"
+],
+"x": "Roraima faz fronteira com a Venezuela.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c062",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🤝 Como podemos acolher um colega que veio de outro país?",
+"o": [
+"Ajudando com a língua e convidando para brincar",
+"Ignorando",
+"Rindo do sotaque",
+"Excluindo dos grupos"
+],
+"x": "Acolher bem é valorizar a diversidade.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c063",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "📖 Uma criança que acabou de chegar de outro país pode estudar na escola pública brasileira?",
+"o": [
+"Sim, toda criança tem direito à educação",
+"Não, nunca",
+"Só se falar português perfeito",
+"Só depois de adulta"
+],
+"x": "A lei garante a matrícula de crianças imigrantes.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c064",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🗺️ No mapa da sala, cada aluno marcou onde nasceram seus avós. A turma descobriu que:",
+"o": [
+"As famílias vieram de muitos lugares",
+"Todos nasceram na mesma rua",
+"Ninguém migrou",
+"Os avós não existem"
+],
+"x": "A migração faz parte da história de muitas famílias.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c065",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🐎 Os tropeiros levavam mercadorias em lombo de mulas pelo interior. Eles ajudaram a:",
+"o": [
+"Ligar regiões e fundar povoados",
+"Criar o avião",
+"Fechar caminhos",
+"Esvaziar cidades"
+],
+"x": "Muitas cidades nasceram em pontos de parada dos tropeiros.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c066",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🌳 Na época da borracha, muitos nordestinos foram para a Amazônia trabalhar como:",
+"o": [
+"Seringueiros",
+"Pescadores de baleia",
+"Mineiros de carvão",
+"Pilotos"
+],
+"x": "A extração do látex atraiu milhares de migrantes.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c067",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🏘️ Migrantes que chegam a uma cidade nova costumam se reunir em:",
+"o": [
+"Associações, festas e bairros com conterrâneos",
+"Lugar nenhum",
+"Só no aeroporto",
+"Só no navio"
+],
+"x": "Assim mantêm vivas suas tradições.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c068",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🎶 O forró ficou popular em São Paulo e no Rio por causa dos:",
+"o": [
+"Migrantes nordestinos",
+"Imigrantes japoneses",
+"Imigrantes alemães",
+"Turistas europeus"
+],
+"x": "Os migrantes levaram sua música.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c069",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🗓️ Imigrantes que chegavam de navio a Santos eram recebidos na Hospedaria dos Imigrantes, hoje um museu na cidade de:",
+"o": [
+"São Paulo",
+"Manaus",
+"Recife",
+"Porto Velho"
+],
+"x": "O Museu da Imigração fica no bairro da Mooca.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c070",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🔭 Migrantes trazem para o novo lugar:",
+"o": [
+"Trabalho, saberes e cultura",
+"Só problemas",
+"Nada",
+"Apenas malas vazias"
+],
+"x": "A migração enriquece a sociedade.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c071",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🏫 A professora de Lia nasceu no Paraná e mora no Piauí. Ela é uma migrante:",
+"o": [
+"Interna",
+"Internacional",
+"Turista",
+"Estrangeira"
+],
+"x": "Ela mudou de estado dentro do Brasil.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c072",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🇧🇷 O Brasil recebeu imigrantes de quais continentes?",
+"o": [
+"De vários, como Europa, Ásia, África e América",
+"Só da Europa",
+"Só da Ásia",
+"De nenhum"
+],
+"x": "A diversidade de origens formou o país.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c073",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "📦 Quando a família muda de cidade por causa do trabalho dos pais, isso é uma migração por motivo:",
+"o": [
+"Econômico ou de trabalho",
+"Turístico",
+"Esportivo",
+"De passeio"
+],
+"x": "A busca por emprego é um dos principais motivos.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c074",
+"topico": "geo-4-culturas",
+"hab": "EF04GE02",
+"e": "🧭 Por que a cidade de São Paulo tem gente de tantas origens diferentes?",
+"o": [
+"Recebeu muitos migrantes e imigrantes ao longo da história",
+"Ninguém nunca chegou lá",
+"Todos nasceram lá há mil anos",
+"É proibido sair de lá"
+],
+"x": "São Paulo cresceu com a chegada de povos de muitos lugares.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c075",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🌳 Terra indígena é:",
+"o": [
+"Um território reconhecido por lei onde vivem povos indígenas",
+"Um parque de diversões",
+"Uma fazenda particular",
+"Uma cidade grande"
+],
+"x": "A Constituição garante esse direito aos povos indígenas.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c076",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "📏 Demarcar uma terra indígena significa:",
+"o": [
+"Marcar oficialmente os limites desse território",
+"Vender a terra",
+"Asfaltar a floresta",
+"Mudar o nome do povo"
+],
+"x": "A demarcação protege o território e quem vive nele.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c077",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "⚖️ Quem garante o direito dos povos indígenas às terras que ocupam tradicionalmente?",
+"o": [
+"A Constituição Federal de 1988",
+"Um jogo de tabuleiro",
+"Uma regra de condomínio",
+"Ninguém"
+],
+"x": "O artigo 231 reconhece esses direitos.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c078",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🌎 Por que a demarcação das terras indígenas é importante?",
+"o": [
+"Protege a cultura, o modo de vida e a natureza",
+"Para fazer estradas no meio",
+"Para tirar os indígenas",
+"Para vender madeira"
+],
+"x": "Os povos dependem do território para viver.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c079",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🌿 Terras indígenas costumam ter a floresta mais preservada porque os povos:",
+"o": [
+"Usam a natureza com cuidado",
+"Não usam a natureza",
+"Derrubam tudo",
+"Moram só na cidade"
+],
+"x": "Os saberes tradicionais ajudam a conservar.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c080",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🏞️ O Parque Indígena do Xingu, criado em 1961, fica no estado do:",
+"o": [
+"Mato Grosso",
+"Paraná",
+"Bahia",
+"Ceará"
+],
+"x": "Ali vivem vários povos indígenas diferentes.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c081",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🗺️ A Terra Indígena Yanomami fica em quais estados?",
+"o": [
+"Roraima e Amazonas",
+"Bahia e Sergipe",
+"Paraná e São Paulo",
+"Goiás e Tocantins"
+],
+"x": "É uma das maiores terras indígenas do Brasil.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c082",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🗣️ No Brasil existem cerca de quantas línguas indígenas faladas hoje?",
+"o": [
+"Mais de 150",
+"Só 1",
+"Apenas 5",
+"Nenhuma"
+],
+"x": "O IBGE registrou centenas de línguas e povos.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c083",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "👥 Os povos indígenas do Brasil são:",
+"o": [
+"Muitos povos diferentes, cada um com língua e costumes próprios",
+"Um povo só, todos iguais",
+"Povos que não existem mais",
+"Só moradores da floresta"
+],
+"x": "Há mais de 300 povos indígenas no Brasil.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c084",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🏙️ Um indígena que mora na cidade e usa celular continua sendo indígena?",
+"o": [
+"Sim, a identidade não depende de onde mora",
+"Não",
+"Só se morar na aldeia",
+"Só se não estudar"
+],
+"x": "A identidade indígena é mantida em qualquer lugar.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c085",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🏘️ Comunidade quilombola é:",
+"o": [
+"Um território de descendentes de quilombos que preserva sua cultura",
+"Uma vila de imigrantes japoneses",
+"Um bairro de turistas",
+"Uma fábrica"
+],
+"x": "A Constituição garante a esses grupos o direito às suas terras.",
+"s": true
+},
+{
+"id": "geo-4-culturas:c086",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "⚖️ Quem tem direito ao título da terra que ocupam, segundo a Constituição de 1988?",
+"o": [
+"Comunidades remanescentes de quilombos",
+"Turistas",
+"Empresas estrangeiras",
+"Ninguém"
+],
+"x": "O artigo 68 das disposições transitórias garante esse direito.",
+"s": true
+},
+{
+"id": "geo-4-culturas:c087",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🌾 Muitas comunidades quilombolas vivem da:",
+"o": [
+"Agricultura familiar, artesanato e pesca",
+"Mineração de ouro industrial",
+"Exploração de petróleo",
+"Fábricas de carro"
+],
+"x": "Elas mantêm modos de vida tradicionais.",
+"s": true
+},
+{
+"id": "geo-4-culturas:c088",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🥁 Danças como o jongo e o tambor de crioula são tradições preservadas por comunidades:",
+"o": [
+"Quilombolas e afro-brasileiras",
+"Japonesas",
+"Alemãs",
+"Polonesas"
+],
+"x": "Essas danças são patrimônio cultural brasileiro.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c089",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🏛️ O Quilombo dos Palmares ficava na Serra da Barriga, hoje no estado de:",
+"o": [
+"Alagoas",
+"Bahia",
+"Sergipe",
+"Minas Gerais"
+],
+"x": "Palmares foi o maior quilombo do Brasil colonial.",
+"s": true
+},
+{
+"id": "geo-4-culturas:c090",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🛶 Caiçaras são comunidades tradicionais que vivem:",
+"o": [
+"No litoral, da pesca artesanal e da roça",
+"No alto das montanhas geladas",
+"Nos desertos",
+"Em navios gigantes"
+],
+"x": "Os caiçaras vivem no litoral de SP, RJ e PR.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c091",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🌊 Ribeirinhos são comunidades que vivem:",
+"o": [
+"Na beira dos rios, sobretudo na Amazônia",
+"No meio do deserto",
+"Em arranha-céus",
+"Em geleiras"
+],
+"x": "O rio é estrada e fonte de alimento para eles.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c092",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🌴 As quebradeiras de coco babaçu são mulheres que vivem principalmente no:",
+"o": [
+"Maranhão, Piauí, Tocantins e Pará",
+"Rio Grande do Sul",
+"Santa Catarina",
+"Espírito Santo"
+],
+"x": "Elas coletam e quebram o coco para tirar o óleo.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c093",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🐄 As comunidades de fundo de pasto, que criam animais em terras de uso coletivo, ficam na:",
+"o": [
+"Caatinga da Bahia",
+"Mata de Araucárias",
+"Floresta Amazônica",
+"Pampa"
+],
+"x": "O uso comum da terra é uma tradição do sertão.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c094",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🗺️ Os territórios de povos e comunidades tradicionais são importantes para o Brasil porque:",
+"o": [
+"Guardam culturas, saberes e natureza",
+"Atrapalham as cidades",
+"Não têm valor",
+"São todos iguais"
+],
+"x": "Cada território tem uma história única.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c095",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🧑‍⚖️ Qual órgão federal cuida das políticas para os povos indígenas?",
+"o": [
+"Funai",
+"Detran",
+"Banco Central",
+"Correios"
+],
+"x": "A Funai é a Fundação Nacional dos Povos Indígenas.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c096",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🌱 Por que invadir uma terra indígena é errado?",
+"o": [
+"É crime e prejudica o povo que vive ali",
+"É permitido",
+"É um passeio",
+"Ajuda a floresta"
+],
+"x": "A terra indígena é protegida por lei.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c097",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🏹 Os indígenas já viviam no território que hoje é o Brasil:",
+"o": [
+"Muito antes da chegada dos portugueses",
+"Só depois de 1900",
+"Só depois de 1500",
+"A partir de 2000"
+],
+"x": "Eles são os povos originários.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c098",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "📚 Escolas indígenas podem ensinar na língua do próprio povo?",
+"o": [
+"Sim, a lei garante educação indígena diferenciada",
+"Não, é proibido",
+"Só em inglês",
+"Só aos domingos"
+],
+"x": "Isso ajuda a preservar as línguas indígenas.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c099",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🎨 Comprar artesanato de uma aldeia ou de um quilombo diretamente dos artesãos ajuda:",
+"o": [
+"A renda e a valorização dessas comunidades",
+"A acabar com a cultura",
+"A poluir",
+"A fechar escolas"
+],
+"x": "O artesanato é fonte de renda e de cultura.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c100",
+"topico": "geo-4-culturas",
+"hab": "EF04GE06",
+"e": "🌎 Por que respeitar culturas diferentes da nossa?",
+"o": [
+"Todas as culturas têm valor e merecem respeito",
+"Só a nossa importa",
+"As outras são erradas",
+"Porque é obrigatório rir delas"
+],
+"x": "O respeito à diversidade é base da convivência.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c101",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🧭 Ventura encontrou na feira: tapioca, esfiha, sushi e cuca. Quantas culturas diferentes aparecem?",
+"o": [
+"4: indígena, árabe, japonesa e alemã",
+"1: só brasileira",
+"2: só europeias",
+"3: só asiáticas"
+],
+"x": "Cada prato tem a marca de um povo que formou o Brasil.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c102",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🏡 Na casa de Davi, a avó faz polenta e o avô toca acordeão. Que herança aparece nessa família?",
+"o": [
+"Italiana",
+"Japonesa",
+"Árabe",
+"Indígena"
+],
+"x": "Polenta e acordeão são tradições de imigrantes italianos.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c103",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🎌 Na casa de Yumi, a família celebra o Tanabata, festa das estrelas com papéis pendurados. É uma tradição:",
+"o": [
+"Japonesa",
+"Alemã",
+"Africana",
+"Italiana"
+],
+"x": "O Tanabata é celebrado em São Paulo e outras cidades.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c104",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🎒 Para fazer uma pesquisa sobre as culturas do seu bairro, o que é útil?",
+"o": [
+"Visitar feiras, festas e conversar com moradores antigos",
+"Ficar só no quarto",
+"Copiar de outro colega",
+"Inventar"
+],
+"x": "Pesquisar no lugar onde vivemos revela a diversidade.",
+"s": false
+},
+{
+"id": "geo-4-culturas:c105",
+"topico": "geo-4-culturas",
+"hab": "EF04GE01",
+"e": "🌟 Uma festa do bairro que junta comida nordestina, música gaúcha e dança japonesa mostra:",
+"o": [
+"A diversidade cultural do Brasil",
+"Que a cultura é igual em todo lugar",
+"Que só existe uma cultura",
+"Uma confusão sem sentido"
+],
+"x": "O Brasil é formado por muitas culturas.",
+"s": false
+}
+]
+}

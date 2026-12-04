@@ -1,0 +1,2078 @@
+{
+"topico": "his-4-marcos",
+"autor": "claude",
+"itens": [
+{
+"id": "his-4-marcos:c001",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🕰️ A História estuda principalmente:",
+"o": [
+"As ações das pessoas ao longo do tempo",
+"Só os dinossauros",
+"Só as estrelas",
+"Apenas o futuro"
+],
+"x": "A História investiga como as pessoas viveram e mudaram o mundo.",
+"s": false
+},
+{
+"id": "his-4-marcos:c002",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🔎 O historiador descobre o passado usando:",
+"o": [
+"Fontes históricas, como documentos, objetos e relatos",
+"Só a imaginação",
+"Bola de cristal",
+"Sorteios"
+],
+"x": "As fontes são pistas deixadas pelas pessoas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c003",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "📜 Uma certidão de nascimento antiga é uma fonte histórica:",
+"o": [
+"Escrita",
+"Oral",
+"Material sem texto",
+"Imaginária"
+],
+"x": "Documentos escritos registram informações do passado.",
+"s": false
+},
+{
+"id": "his-4-marcos:c004",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "👵 O relato da vovó contando como era a escola dela é uma fonte:",
+"o": [
+"Oral",
+"Escrita",
+"Material",
+"Digital apenas"
+],
+"x": "Fontes orais são memórias contadas pelas pessoas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c005",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🏺 Um vaso de barro encontrado numa escavação é uma fonte:",
+"o": [
+"Material",
+"Oral",
+"Escrita",
+"Sonora"
+],
+"x": "Objetos são fontes materiais.",
+"s": false
+},
+{
+"id": "his-4-marcos:c006",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "📷 Uma fotografia de 1920 mostrando uma rua é uma fonte:",
+"o": [
+"Visual ou iconográfica",
+"Oral",
+"Sonora",
+"Imaginária"
+],
+"x": "Imagens também contam a história.",
+"s": false
+},
+{
+"id": "his-4-marcos:c007",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🧑‍🔬 O profissional que escava o solo para encontrar objetos de povos antigos é o:",
+"o": [
+"Arqueólogo",
+"Astronauta",
+"Jornalista",
+"Engenheiro de som"
+],
+"x": "A arqueologia estuda vestígios materiais.",
+"s": false
+},
+{
+"id": "his-4-marcos:c008",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🔄 Mudança e permanência. A carroça foi trocada pelo carro. Isso é uma:",
+"o": [
+"Mudança",
+"Permanência",
+"Repetição",
+"Tradição imutável"
+],
+"x": "Algo que se transformou ao longo do tempo.",
+"s": false
+},
+{
+"id": "his-4-marcos:c009",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🍚 O arroz com feijão continua no prato dos brasileiros há muito tempo. Isso é uma:",
+"o": [
+"Permanência",
+"Mudança",
+"Invenção nova",
+"Revolução"
+],
+"x": "Permanência é o que continua parecido com o passar do tempo.",
+"s": false
+},
+{
+"id": "his-4-marcos:c010",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🏫 A escola existia no tempo dos seus avós e existe hoje, mas com computadores. Isso mostra:",
+"o": [
+"Mudanças e permanências juntas",
+"Só mudanças",
+"Só permanências",
+"Nada a ver com História"
+],
+"x": "Algumas coisas mudam e outras continuam.",
+"s": false
+},
+{
+"id": "his-4-marcos:c011",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🧒 As brincadeiras de pião e amarelinha passam de geração em geração. Elas são exemplos de:",
+"o": [
+"Permanência cultural",
+"Invenção recente",
+"Tecnologia digital",
+"Mudança rápida"
+],
+"x": "Muitas brincadeiras antigas continuam vivas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c012",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "👣 Uma feirante, um pedreiro e uma professora também participam da História?",
+"o": [
+"Sim, todas as pessoas fazem parte da História",
+"Não, só os reis",
+"Só se forem famosos",
+"Só se aparecerem nos livros"
+],
+"x": "Pessoas comuns também fazem parte da História.",
+"s": false
+},
+{
+"id": "his-4-marcos:c013",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🗓️ Contar os acontecimentos na ordem em que aconteceram é organizar uma:",
+"o": [
+"Linha do tempo",
+"Lista de compras",
+"Receita",
+"Tabela de jogos"
+],
+"x": "A linha do tempo mostra antes e depois.",
+"s": false
+},
+{
+"id": "his-4-marcos:c014",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🧭 Numa linha do tempo, o acontecimento mais antigo aparece:",
+"o": [
+"No início da linha",
+"No final",
+"No meio sempre",
+"Fora da linha"
+],
+"x": "A linha começa pelo passado mais distante.",
+"s": false
+},
+{
+"id": "his-4-marcos:c015",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "📖 Por que estudar o passado ajuda a entender o presente?",
+"o": [
+"Muitas coisas de hoje começaram no passado",
+"O passado não tem relação",
+"Só para decorar datas",
+"Para esquecer tudo"
+],
+"x": "O presente é resultado de mudanças ao longo do tempo.",
+"s": false
+},
+{
+"id": "his-4-marcos:c016",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🗿 Pinturas feitas nas paredes de cavernas e rochas há milhares de anos são chamadas de:",
+"o": [
+"Pinturas rupestres",
+"Grafites modernos",
+"Fotografias",
+"Mapas digitais"
+],
+"x": "Elas mostram caçadas, animais e rituais.",
+"s": false
+},
+{
+"id": "his-4-marcos:c017",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🏞️ O Parque Nacional Serra da Capivara, com milhares de pinturas rupestres, fica no estado do:",
+"o": [
+"Piauí",
+"Paraná",
+"Amazonas",
+"Rio Grande do Sul"
+],
+"x": "É patrimônio mundial reconhecido pela Unesco.",
+"s": false
+},
+{
+"id": "his-4-marcos:c018",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🐚 Grandes montes de conchas deixados por povos antigos do litoral brasileiro se chamam:",
+"o": [
+"Sambaquis",
+"Pirâmides",
+"Castelos",
+"Tepuis"
+],
+"x": "Os sambaquis guardam vestígios de quem viveu ali.",
+"s": false
+},
+{
+"id": "his-4-marcos:c019",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🦴 Luzia é o nome dado a um fóssil humano muito antigo encontrado em Minas Gerais. Ele ajuda a entender:",
+"o": [
+"Quem eram os primeiros habitantes da América",
+"Como se faz um celular",
+"Os reis de Portugal",
+"A chegada dos imigrantes"
+],
+"x": "É um dos fósseis humanos mais antigos das Américas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c020",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🚶 Povos nômades eram aqueles que:",
+"o": [
+"Mudavam de lugar em busca de alimento",
+"Moravam sempre na mesma casa",
+"Viviam em prédios",
+"Trabalhavam em fábricas"
+],
+"x": "O nomadismo foi o modo de vida dos primeiros humanos.",
+"s": false
+},
+{
+"id": "his-4-marcos:c021",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🦌 Os primeiros grupos humanos conseguiam alimento principalmente por meio da:",
+"o": [
+"Caça, pesca e coleta",
+"Compra no mercado",
+"Indústria",
+"Entrega por aplicativo"
+],
+"x": "Eles dependiam do que a natureza oferecia.",
+"s": false
+},
+{
+"id": "his-4-marcos:c022",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🍓 Para os primeiros grupos humanos, a coleta era a atividade de:",
+"o": [
+"Juntar frutos, raízes e sementes da natureza",
+"Plantar em fileiras",
+"Fabricar alimentos",
+"Comprar na feira"
+],
+"x": "A coleta foi uma das primeiras atividades humanas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c023",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "❄️ Por que os nômades mudavam de lugar quando chegava o frio ou a seca?",
+"o": [
+"Os animais e os frutos ficavam escassos",
+"Gostavam de viajar a passeio",
+"Eram obrigados por lei",
+"Queriam conhecer cidades"
+],
+"x": "Eles seguiam os recursos da natureza.",
+"s": false
+},
+{
+"id": "his-4-marcos:c024",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🔥 Uma grande descoberta dos humanos antigos foi controlar o fogo. Ele servia para:",
+"o": [
+"Aquecer, iluminar, cozinhar e proteger",
+"Fazer gelo",
+"Mandar mensagens pelo celular",
+"Mover carros"
+],
+"x": "O fogo mudou a vida dos grupos humanos.",
+"s": false
+},
+{
+"id": "his-4-marcos:c025",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🪨 Os primeiros instrumentos humanos, como machados e pontas de lança, eram feitos de:",
+"o": [
+"Pedra",
+"Plástico",
+"Aço inoxidável",
+"Alumínio"
+],
+"x": "Por isso aquele período é chamado de Idade da Pedra.",
+"s": false
+},
+{
+"id": "his-4-marcos:c026",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🌾 A descoberta da agricultura permitiu que os grupos humanos:",
+"o": [
+"Se fixassem num lugar",
+"Vivessem sempre viajando",
+"Parassem de trabalhar",
+"Esquecessem o fogo"
+],
+"x": "Plantando, era possível ficar perto das lavouras.",
+"s": false
+},
+{
+"id": "his-4-marcos:c027",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🐑 Domesticar animais, como cabras e ovelhas, deu origem ao:",
+"o": [
+"Pastoreio",
+"Extrativismo de ouro",
+"Comércio eletrônico",
+"Turismo"
+],
+"x": "O pastoreio garantia leite, carne, lã e couro.",
+"s": false
+},
+{
+"id": "his-4-marcos:c028",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🏘️ Quando os grupos passaram a viver num lugar fixo, eles se tornaram:",
+"o": [
+"Sedentários",
+"Nômades",
+"Navegantes",
+"Astronautas"
+],
+"x": "Sedentário é quem mora fixo num lugar.",
+"s": false
+},
+{
+"id": "his-4-marcos:c029",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🛖 As primeiras moradias fixas foram construídas com:",
+"o": [
+"Barro, madeira, pedra e palha",
+"Concreto e vidro",
+"Plástico e aço",
+"Tijolos industriais"
+],
+"x": "Os materiais vinham da natureza próxima.",
+"s": false
+},
+{
+"id": "his-4-marcos:c030",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🏺 Com a agricultura, foi preciso guardar os grãos colhidos. Para isso, os povos criaram:",
+"o": [
+"Potes de cerâmica",
+"Geladeiras",
+"Garrafas plásticas",
+"Caixas de papelão"
+],
+"x": "A cerâmica guardava alimentos e água.",
+"s": false
+},
+{
+"id": "his-4-marcos:c031",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧵 A tecelagem permitiu fazer:",
+"o": [
+"Roupas e tecidos com fibras e lã",
+"Ferramentas de pedra",
+"Fogo",
+"Rodas de metal"
+],
+"x": "Com o pastoreio e o algodão, surgiram os tecidos.",
+"s": false
+},
+{
+"id": "his-4-marcos:c032",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🛞 A invenção da roda ajudou a:",
+"o": [
+"Transportar cargas mais facilmente",
+"Plantar mais rápido sem esforço",
+"Acender o fogo",
+"Escrever cartas"
+],
+"x": "Carroças e carros de boi usam rodas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c033",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "📝 A escrita surgiu há cerca de 5 mil anos, na Mesopotâmia, para:",
+"o": [
+"Registrar colheitas, trocas e leis",
+"Mandar mensagens de celular",
+"Desenhar mapas digitais",
+"Imprimir jornais"
+],
+"x": "A escrita cuneiforme era feita em placas de argila.",
+"s": false
+},
+{
+"id": "his-4-marcos:c034",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧱 Com mais alimento, as aldeias cresceram e se transformaram em:",
+"o": [
+"Cidades",
+"Florestas",
+"Desertos",
+"Acampamentos nômades"
+],
+"x": "As primeiras cidades surgiram perto de rios férteis.",
+"s": false
+},
+{
+"id": "his-4-marcos:c035",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🔨 Com a descoberta dos metais, os humanos passaram a fazer ferramentas de:",
+"o": [
+"Cobre, bronze e ferro",
+"Plástico",
+"Vidro temperado",
+"Borracha"
+],
+"x": "Os metais tornaram as ferramentas mais resistentes.",
+"s": false
+},
+{
+"id": "his-4-marcos:c036",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🏭 A Revolução Industrial começou no século 18, na:",
+"o": [
+"Inglaterra",
+"China",
+"Brasil",
+"Austrália"
+],
+"x": "As máquinas a vapor mudaram a forma de produzir.",
+"s": false
+},
+{
+"id": "his-4-marcos:c037",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧶 Antes da indústria, as roupas eram feitas:",
+"o": [
+"À mão, por artesãos em pequenas oficinas",
+"Por robôs",
+"Em grandes fábricas",
+"Por impressoras 3D"
+],
+"x": "O artesão fazia o produto do começo ao fim.",
+"s": false
+},
+{
+"id": "his-4-marcos:c038",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "⚙️ Com a indústria, os produtos passaram a ser feitos:",
+"o": [
+"Em grande quantidade, com máquinas",
+"Um por um à mão sempre",
+"Só em casa",
+"Sem trabalhadores"
+],
+"x": "A produção em série barateou muitos produtos.",
+"s": false
+},
+{
+"id": "his-4-marcos:c039",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🚂 A máquina a vapor foi usada para mover:",
+"o": [
+"Trens, navios e máquinas das fábricas",
+"Celulares",
+"Computadores",
+"Satélites"
+],
+"x": "O vapor era produzido queimando carvão.",
+"s": false
+},
+{
+"id": "his-4-marcos:c040",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🏙️ Com as fábricas, muitas pessoas deixaram o campo e foram morar:",
+"o": [
+"Nas cidades",
+"Nas florestas",
+"Em cavernas",
+"Em navios"
+],
+"x": "As cidades industriais cresceram muito.",
+"s": false
+},
+{
+"id": "his-4-marcos:c041",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "⏰ Nas primeiras fábricas, os trabalhadores enfrentavam:",
+"o": [
+"Jornadas muito longas e pouca segurança",
+"Férias o ano todo",
+"Trabalho de uma hora",
+"Salários altíssimos"
+],
+"x": "Com o tempo, as lutas trabalhistas conquistaram direitos.",
+"s": false
+},
+{
+"id": "his-4-marcos:c042",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "💡 A invenção da lâmpada elétrica, no século 19, permitiu:",
+"o": [
+"Iluminar casas e ruas à noite com mais facilidade",
+"Acabar com a noite",
+"Desligar o Sol",
+"Acender fogueiras"
+],
+"x": "A eletricidade mudou o dia a dia.",
+"s": false
+},
+{
+"id": "his-4-marcos:c043",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "💻 Nos últimos anos, uma grande mudança no modo de viver veio com:",
+"o": [
+"Os computadores e a internet",
+"A descoberta do fogo",
+"A invenção da roda",
+"A domesticação do cachorro"
+],
+"x": "Vivemos na era da informação.",
+"s": false
+},
+{
+"id": "his-4-marcos:c044",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧭 Qual é a ordem certa desses grandes marcos?",
+"o": [
+"Nomadismo, agricultura, indústria, internet",
+"Indústria, nomadismo, internet",
+"Internet, agricultura, nomadismo",
+"Agricultura, internet, nomadismo"
+],
+"x": "Do mais antigo ao mais recente.",
+"s": false
+},
+{
+"id": "his-4-marcos:c045",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧩 O que veio primeiro: o controle do fogo ou a escrita?",
+"o": [
+"O controle do fogo",
+"A escrita",
+"Os dois no mesmo dia",
+"Nenhum dos dois"
+],
+"x": "O fogo foi controlado muito antes da escrita.",
+"s": false
+},
+{
+"id": "his-4-marcos:c046",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "📅 O que é mais recente: a agricultura ou a máquina a vapor?",
+"o": [
+"A máquina a vapor",
+"A agricultura",
+"As duas são da mesma época",
+"Nenhuma existiu"
+],
+"x": "A agricultura tem cerca de 10 mil anos; a máquina a vapor, cerca de 300.",
+"s": false
+},
+{
+"id": "his-4-marcos:c047",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🐕 O primeiro animal domesticado pelos humanos foi, provavelmente, o:",
+"o": [
+"Cachorro",
+"Cavalo",
+"Gato",
+"Galinha"
+],
+"x": "Os cães acompanhavam os grupos humanos e ajudavam na caça.",
+"s": false
+},
+{
+"id": "his-4-marcos:c048",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🌽 O milho foi domesticado há milhares de anos por povos que viviam no atual:",
+"o": [
+"México",
+"Japão",
+"Egito",
+"Portugal"
+],
+"x": "Os povos da América desenvolveram o cultivo do milho.",
+"s": false
+},
+{
+"id": "his-4-marcos:c049",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🥔 A batata foi cultivada primeiro por povos dos Andes, na região do atual:",
+"o": [
+"Peru",
+"Canadá",
+"Itália",
+"China"
+],
+"x": "Os povos andinos cultivavam muitas variedades de batata.",
+"s": false
+},
+{
+"id": "his-4-marcos:c050",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🌾 Os povos indígenas do Brasil já cultivavam antes de 1500 plantas como:",
+"o": [
+"Mandioca, milho e amendoim",
+"Trigo e uva",
+"Café e soja",
+"Laranja e cana"
+],
+"x": "Eles desenvolveram técnicas de cultivo próprias.",
+"s": false
+},
+{
+"id": "his-4-marcos:c051",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧑‍🌾 A coivara é uma técnica indígena de roça que consiste em:",
+"o": [
+"Limpar uma pequena área, plantar e depois deixar a mata voltar",
+"Asfaltar o terreno",
+"Usar tratores gigantes",
+"Plantar só no deserto"
+],
+"x": "O descanso da terra permite que a floresta se recupere.",
+"s": false
+},
+{
+"id": "his-4-marcos:c052",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🌳 Os povos nômades conheciam muito bem a natureza porque:",
+"o": [
+"Dependiam dela para conseguir alimento e abrigo",
+"Liam muitos livros",
+"Usavam aplicativos",
+"Moravam em cidades"
+],
+"x": "A observação da natureza era questão de sobrevivência.",
+"s": false
+},
+{
+"id": "his-4-marcos:c053",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🐾 Para caçar, os grupos nômades precisavam saber:",
+"o": [
+"Os hábitos e os caminhos dos animais",
+"A tabuada do 9",
+"As regras do futebol",
+"O nome dos planetas"
+],
+"x": "Conhecer os animais tornava a caça possível.",
+"s": false
+},
+{
+"id": "his-4-marcos:c054",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🌙 Os povos antigos observavam a Lua e as estrelas para:",
+"o": [
+"Saber a época de plantar, colher e se deslocar",
+"Navegar na internet",
+"Ligar a luz",
+"Pegar ônibus"
+],
+"x": "O céu funcionava como um calendário.",
+"s": false
+},
+{
+"id": "his-4-marcos:c055",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🛶 Os grupos que viviam perto de rios e mares aproveitavam a água para:",
+"o": [
+"Pescar, beber e se deslocar",
+"Fazer neve",
+"Gerar internet",
+"Fabricar plástico"
+],
+"x": "A água sempre foi essencial para a vida.",
+"s": false
+},
+{
+"id": "his-4-marcos:c056",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🏕️ Por que as primeiras comunidades fixas se formaram perto de rios?",
+"o": [
+"Havia água e terras férteis para plantar",
+"Os rios eram enfeites",
+"Era proibido morar longe",
+"Lá não chovia"
+],
+"x": "Egito, Mesopotâmia e Índia tiveram rios importantes.",
+"s": false
+},
+{
+"id": "his-4-marcos:c057",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🌊 As cheias do rio Nilo deixavam nas margens um lodo escuro, que era:",
+"o": [
+"Boa para a agricultura",
+"Venenosa",
+"Inútil",
+"Salgada"
+],
+"x": "O solo fértil permitia boas colheitas no Egito.",
+"s": false
+},
+{
+"id": "his-4-marcos:c058",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🤝 Nas primeiras aldeias, as tarefas eram divididas entre as pessoas. Isso ajudava a:",
+"o": [
+"Organizar o trabalho e a vida em grupo",
+"Brigar mais",
+"Trabalhar menos que nada",
+"Viver sozinho"
+],
+"x": "A divisão do trabalho fortaleceu as comunidades.",
+"s": false
+},
+{
+"id": "his-4-marcos:c059",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🏺 Com sobras de alimento, as aldeias começaram a trocar produtos. Essa troca se chama:",
+"o": [
+"Escambo",
+"Pix",
+"Cartão",
+"Boleto"
+],
+"x": "No escambo, troca-se um produto por outro sem dinheiro.",
+"s": false
+},
+{
+"id": "his-4-marcos:c060",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🐐 Um pastor trocou 2 cabras por um pote de cerâmica. Isso é um exemplo de:",
+"o": [
+"Escambo",
+"Compra com dinheiro",
+"Empréstimo bancário",
+"Imposto"
+],
+"x": "A troca direta era comum antes da moeda.",
+"s": false
+},
+{
+"id": "his-4-marcos:c061",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🪙 Por que as moedas foram criadas?",
+"o": [
+"Para facilitar as trocas",
+"Para enfeitar colares",
+"Para jogar fora",
+"Para acender fogo"
+],
+"x": "Com a moeda, não era preciso achar quem quisesse o seu produto.",
+"s": false
+},
+{
+"id": "his-4-marcos:c062",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🛖 Uma vantagem da vida sedentária foi:",
+"o": [
+"Guardar alimento e construir moradias melhores",
+"Ter que andar sempre",
+"Viver sem abrigo",
+"Depender só da caça"
+],
+"x": "Fixar-se permitiu acumular e planejar.",
+"s": false
+},
+{
+"id": "his-4-marcos:c063",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🌧️ Uma dificuldade das primeiras comunidades agrícolas era:",
+"o": [
+"Depender da chuva e do clima para colher",
+"Ter internet lenta",
+"Trânsito",
+"Falta de celular"
+],
+"x": "Secas e enchentes podiam destruir as plantações.",
+"s": false
+},
+{
+"id": "his-4-marcos:c064",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🚰 Para levar água até as plantações, os povos antigos construíram:",
+"o": [
+"Canais de irrigação",
+"Hidrelétricas",
+"Encanamento de plástico",
+"Bombas elétricas"
+],
+"x": "A irrigação aumentou as colheitas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c065",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🧭 Por que muitos povos indígenas brasileiros mudavam a aldeia de lugar de tempos em tempos?",
+"o": [
+"Para deixar a terra e a mata se recuperarem",
+"Para fugir de vizinhos sempre",
+"Porque não gostavam das casas",
+"Sem motivo"
+],
+"x": "O rodízio de áreas respeitava o ciclo da natureza.",
+"s": false
+},
+{
+"id": "his-4-marcos:c066",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🦜 Muitos povos indígenas veem a natureza como:",
+"o": [
+"Parte da vida e da cultura do povo",
+"Algo para destruir",
+"Algo sem valor",
+"Um estoque infinito"
+],
+"x": "A relação com a terra é central nas culturas indígenas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c067",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🪶 Ainda hoje, alguns povos indígenas que vivem isolados na Amazônia praticam:",
+"o": [
+"Caça, pesca e coleta",
+"Indústria pesada",
+"Comércio pela internet",
+"Agricultura com tratores"
+],
+"x": "O Brasil tem registros de povos indígenas isolados.",
+"s": false
+},
+{
+"id": "his-4-marcos:c068",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🐪 Ainda hoje, alguns pastores de desertos da África e da Ásia mudam de lugar com seus rebanhos em busca de:",
+"o": [
+"Água e pasto",
+"Shoppings",
+"Neve",
+"Fábricas"
+],
+"x": "Esse modo de vida tradicional segue os recursos da natureza.",
+"s": false
+},
+{
+"id": "his-4-marcos:c069",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🏕️ Um circo que viaja de cidade em cidade tem um modo de vida parecido com o dos:",
+"o": [
+"Nômades",
+"Sedentários",
+"Agricultores fixos",
+"Operários de fábrica"
+],
+"x": "O circo muda de lugar constantemente.",
+"s": false
+},
+{
+"id": "his-4-marcos:c070",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🪓 Para plantar, muitos povos precisaram derrubar parte da mata. Isso mostra que a agricultura:",
+"o": [
+"Transformou a natureza",
+"Não mudou nada",
+"Criou florestas",
+"Fez o mar crescer"
+],
+"x": "Toda ocupação do campo modifica o ambiente.",
+"s": false
+},
+{
+"id": "his-4-marcos:c071",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🌲 A Mata Atlântica perdeu grande parte de sua área desde a colonização por causa de:",
+"o": [
+"Plantações, fazendas e cidades",
+"Terremotos",
+"Vulcões",
+"Neve"
+],
+"x": "A ocupação do litoral começou em 1500.",
+"s": false
+},
+{
+"id": "his-4-marcos:c072",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🌳 O pau-brasil, primeira riqueza explorada pelos portugueses, era usado para:",
+"o": [
+"Tingir tecidos de vermelho",
+"Fazer plástico",
+"Construir aviões",
+"Gerar energia"
+],
+"x": "A madeira tinha uma tinta avermelhada valiosa.",
+"s": false
+},
+{
+"id": "his-4-marcos:c073",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🍬 Os engenhos de açúcar do período colonial se espalharam principalmente pelo litoral do:",
+"o": [
+"Nordeste",
+"Sul",
+"Centro-Oeste",
+"Norte"
+],
+"x": "Pernambuco e Bahia tinham muitos engenhos.",
+"s": false
+},
+{
+"id": "his-4-marcos:c074",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "☕ No século 19, as plantações de café se espalharam pelo vale do rio Paraíba, entre:",
+"o": [
+"Rio de Janeiro e São Paulo",
+"Amazonas e Pará",
+"Bahia e Sergipe",
+"Paraná e Santa Catarina"
+],
+"x": "Grandes áreas de mata foram derrubadas para o café.",
+"s": false
+},
+{
+"id": "his-4-marcos:c075",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🏜️ Plantar a mesma coisa por muitos anos sem cuidar do solo pode deixá-lo:",
+"o": [
+"Fraco e desgastado",
+"Mais forte sempre",
+"Mais fértil sem esforço",
+"Igual para sempre"
+],
+"x": "O esgotamento do solo diminui a produção.",
+"s": false
+},
+{
+"id": "his-4-marcos:c076",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🐄 O gado foi levado para o sertão no período colonial. Isso ajudou a:",
+"o": [
+"Ocupar o interior do Brasil",
+"Esvaziar o interior",
+"Acabar com o sertão",
+"Criar praias"
+],
+"x": "As fazendas de gado avançaram pelo São Francisco.",
+"s": false
+},
+{
+"id": "his-4-marcos:c077",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🌾 A rotação de culturas, trocando o que se planta a cada época, ajuda a:",
+"o": [
+"Manter o solo fértil",
+"Esgotar a terra",
+"Atrair pragas sempre",
+"Secar os rios"
+],
+"x": "Plantas diferentes usam e devolvem nutrientes diferentes.",
+"s": false
+},
+{
+"id": "his-4-marcos:c078",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🌿 Plantar sem destruir a floresta, misturando árvores e lavouras, é chamado de:",
+"o": [
+"Agrofloresta",
+"Monocultura",
+"Desmatamento",
+"Queimada"
+],
+"x": "A agrofloresta une produção e conservação.",
+"s": false
+},
+{
+"id": "his-4-marcos:c079",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🔥 Usar fogo para limpar áreas de plantio, sem controle, pode causar:",
+"o": [
+"Incêndios florestais e perda do solo",
+"Mais chuvas",
+"Rios mais limpos",
+"Ar mais puro"
+],
+"x": "O fogo descontrolado destrói a vegetação.",
+"s": false
+},
+{
+"id": "his-4-marcos:c080",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "💧 Represar um rio para irrigar plantações pode trazer:",
+"o": [
+"Mais colheitas, mas também mudanças no rio",
+"Só vantagens sem nenhum impacto",
+"Só problemas sem benefício",
+"Neve"
+],
+"x": "Toda intervenção tem resultados bons e ruins.",
+"s": false
+},
+{
+"id": "his-4-marcos:c081",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🚜 A modernização do campo trouxe máquinas e adubos. Um resultado positivo foi:",
+"o": [
+"Aumentar a produção de alimentos",
+"Acabar com a agricultura",
+"Diminuir as colheitas",
+"Fechar as fazendas"
+],
+"x": "A produção agrícola brasileira cresceu muito.",
+"s": false
+},
+{
+"id": "his-4-marcos:c082",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "⚠️ Um resultado negativo do uso exagerado de agrotóxicos é:",
+"o": [
+"Contaminar a água e o solo",
+"Deixar os rios mais limpos",
+"Proteger as abelhas",
+"Fazer chover"
+],
+"x": "Os produtos químicos podem chegar aos rios.",
+"s": false
+},
+{
+"id": "his-4-marcos:c083",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🐝 Por que o desaparecimento das abelhas preocupa os agricultores?",
+"o": [
+"Elas ajudam na polinização de muitas plantações",
+"Elas atrapalham a colheita",
+"Elas não têm função",
+"Elas fazem chover"
+],
+"x": "Sem polinização, muitas frutas não se formam.",
+"s": false
+},
+{
+"id": "his-4-marcos:c084",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🛤️ A chegada das ferrovias ao interior no século 19 levou a:",
+"o": [
+"Novas fazendas e cidades ao longo dos trilhos",
+"Fim das cidades",
+"Volta do nomadismo",
+"Fim do comércio"
+],
+"x": "O trem facilitou levar a produção até os portos.",
+"s": false
+},
+{
+"id": "his-4-marcos:c085",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🧑‍🌾 Os quilombos também ocupavam terras e plantavam roças de:",
+"o": [
+"Milho, mandioca e feijão",
+"Soja transgênica",
+"Uva para exportação",
+"Café industrial"
+],
+"x": "Os quilombolas produziam seu próprio alimento.",
+"s": true
+},
+{
+"id": "his-4-marcos:c086",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🏞️ Hoje, muitas leis buscam equilibrar a produção no campo com a:",
+"o": [
+"Proteção do meio ambiente",
+"Destruição das matas",
+"Proibição de plantar",
+"Mudança do clima para pior"
+],
+"x": "O Código Florestal define áreas a proteger.",
+"s": false
+},
+{
+"id": "his-4-marcos:c087",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🌱 Recuperar uma área desmatada plantando espécies nativas é um exemplo de intervenção:",
+"o": [
+"Positiva na natureza",
+"Negativa",
+"Proibida",
+"Inútil"
+],
+"x": "Reflorestar ajuda a devolver a vida ao lugar.",
+"s": false
+},
+{
+"id": "his-4-marcos:c088",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🐟 Construir tanques para criar peixes em vez de pescar demais nos rios é uma forma de:",
+"o": [
+"Produzir com menos pressão sobre a natureza",
+"Acabar com os peixes",
+"Poluir o mar",
+"Secar o rio"
+],
+"x": "A piscicultura pode reduzir a pesca excessiva.",
+"s": false
+},
+{
+"id": "his-4-marcos:c089",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🗺️ Comparando um mapa do bairro de 1980 e um de hoje, Ventura viu mais ruas e casas. Isso mostra:",
+"o": [
+"Que as pessoas transformaram o espaço ao longo do tempo",
+"Que o mapa antigo está errado",
+"Que nada mudou",
+"Que as ruas nasceram sozinhas"
+],
+"x": "A ação humana muda os lugares com o tempo.",
+"s": false
+},
+{
+"id": "his-4-marcos:c090",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🧳 Para montar a história da família, Ventura pode juntar:",
+"o": [
+"Fotos, documentos e entrevistas com parentes",
+"Só desenhos inventados",
+"Figurinhas",
+"Recortes de outras famílias"
+],
+"x": "Diferentes fontes contam uma história mais completa.",
+"s": false
+},
+{
+"id": "his-4-marcos:c091",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "📻 O rádio antigo da casa do vovô hoje está num museu. Ele virou:",
+"o": [
+"Uma fonte histórica",
+"Lixo",
+"Um brinquedo novo",
+"Um celular"
+],
+"x": "Objetos guardam a memória de uma época.",
+"s": false
+},
+{
+"id": "his-4-marcos:c092",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🏛️ Um museu é um lugar que:",
+"o": [
+"Guarda e mostra objetos e documentos do passado",
+"Vende roupas novas",
+"Fabrica carros",
+"Faz previsão do tempo"
+],
+"x": "Os museus preservam a memória.",
+"s": false
+},
+{
+"id": "his-4-marcos:c093",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🧓 Por que conversar com pessoas mais velhas ajuda a conhecer a História?",
+"o": [
+"Elas viveram mudanças que não estão nos livros",
+"Porque sabem o futuro",
+"Porque nunca mudaram",
+"Não ajuda"
+],
+"x": "As memórias são fontes importantes.",
+"s": false
+},
+{
+"id": "his-4-marcos:c094",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🪙 Moedas antigas encontradas numa escavação podem mostrar:",
+"o": [
+"Como as pessoas faziam trocas naquela época",
+"O clima de amanhã",
+"A senha do banco",
+"Nada"
+],
+"x": "Objetos revelam costumes do passado.",
+"s": false
+},
+{
+"id": "his-4-marcos:c095",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "📰 Um jornal de 1950 guardado na biblioteca é uma fonte histórica porque:",
+"o": [
+"Registra notícias e costumes daquela época",
+"Tem papel colorido",
+"Foi impresso hoje",
+"Não tem informação"
+],
+"x": "Jornais antigos mostram o que acontecia no passado.",
+"s": false
+},
+{
+"id": "his-4-marcos:c096",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧭 Ventura organizou cartas na ordem: fogo, agricultura, escrita, indústria. Ela fez uma linha do tempo do:",
+"o": [
+"Mais antigo ao mais recente",
+"Mais recente ao mais antigo",
+"Mais barato ao mais caro",
+"Menor ao maior"
+],
+"x": "A ordem cronológica vai do passado ao presente.",
+"s": false
+},
+{
+"id": "his-4-marcos:c097",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🏹 O arco e flecha foi importante para os grupos caçadores porque permitia:",
+"o": [
+"Caçar de longe com mais segurança",
+"Plantar sementes",
+"Fazer fogo",
+"Escrever"
+],
+"x": "O arco aumentou o alcance da caça.",
+"s": false
+},
+{
+"id": "his-4-marcos:c098",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧂 Antes da geladeira, os povos conservavam carne e peixe usando:",
+"o": [
+"Sal e fumaça",
+"Gelo de freezer",
+"Embalagem a vácuo",
+"Conservantes industriais"
+],
+"x": "Salgar e defumar eram técnicas antigas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c099",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧺 A cestaria, arte de trançar fibras, é praticada há milhares de anos por povos:",
+"o": [
+"Indígenas e de muitas partes do mundo",
+"Só europeus modernos",
+"Só por robôs",
+"Por ninguém"
+],
+"x": "Cestos serviam para carregar e guardar coisas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c100",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🗿 A Idade da Pedra é chamada assim porque:",
+"o": [
+"As ferramentas eram feitas de pedra",
+"As pessoas eram de pedra",
+"Só havia pedras no mundo",
+"Não havia árvores"
+],
+"x": "Pedras lascadas e polidas eram as principais ferramentas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c101",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🛠️ A pedra polida, mais lisa e afiada, veio depois da pedra lascada. Isso mostra:",
+"o": [
+"O aperfeiçoamento das técnicas humanas",
+"Que as pessoas esqueceram como lascar",
+"Que pedras mudam sozinhas",
+"Nada"
+],
+"x": "As técnicas evoluem com o tempo.",
+"s": false
+},
+{
+"id": "his-4-marcos:c102",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🏗️ Uma diferença entre a vida nômade e a vida nas cidades antigas é que nas cidades:",
+"o": [
+"Havia construções fixas e trabalhos diferentes",
+"Todos caçavam",
+"Ninguém morava",
+"Não havia regras"
+],
+"x": "Nas cidades surgiram artesãos, comerciantes e governantes.",
+"s": false
+},
+{
+"id": "his-4-marcos:c103",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "👑 Com o crescimento das cidades antigas, surgiram:",
+"o": [
+"Governantes, leis e templos",
+"Celulares",
+"Shoppings",
+"Aeroportos"
+],
+"x": "A vida em grandes grupos exigiu organização.",
+"s": false
+},
+{
+"id": "his-4-marcos:c104",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🚗 A linha de montagem de carros, criada no início do século 20, permitiu:",
+"o": [
+"Fabricar carros mais rápido e mais baratos",
+"Fazer carros só à mão",
+"Acabar com os carros",
+"Fazer carros voadores"
+],
+"x": "Cada trabalhador fazia uma etapa da montagem.",
+"s": false
+},
+{
+"id": "his-4-marcos:c105",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "📱 Os celulares mudaram o jeito de:",
+"o": [
+"Conversar, estudar e se informar",
+"Plantar mandioca à mão",
+"Domesticar animais",
+"Controlar o fogo"
+],
+"x": "A tecnologia digital transformou o dia a dia.",
+"s": false
+},
+{
+"id": "his-4-marcos:c106",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🌍 A agricultura começou mais ou menos ao mesmo tempo em vários lugares do mundo. Isso mostra que:",
+"o": [
+"Povos diferentes criaram soluções parecidas",
+"Um só povo inventou tudo",
+"Ninguém plantava",
+"A agricultura caiu do céu"
+],
+"x": "Oriente Médio, China e América desenvolveram cultivos.",
+"s": false
+},
+{
+"id": "his-4-marcos:c107",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🎨 As pinturas rupestres mostram muitos animais e caçadas. Isso indica que:",
+"o": [
+"A caça era importante para aqueles povos",
+"Eles tinham zoológicos",
+"Eles não conheciam animais",
+"Eram só enfeites sem sentido"
+],
+"x": "As pinturas registram o modo de vida.",
+"s": false
+},
+{
+"id": "his-4-marcos:c108",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🧭 Antes dos mapas, os grupos nômades se orientavam por:",
+"o": [
+"Rios, montanhas, Sol e estrelas",
+"GPS",
+"Placas de trânsito",
+"Aplicativos"
+],
+"x": "Elementos da natureza serviam de referência.",
+"s": false
+},
+{
+"id": "his-4-marcos:c109",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🪵 Por que os povos antigos guardavam sementes de uma colheita para a outra?",
+"o": [
+"Para plantar de novo na próxima época",
+"Para jogar fora",
+"Para enfeitar",
+"Para dar aos animais todas"
+],
+"x": "Guardar sementes garantia a próxima colheita.",
+"s": false
+},
+{
+"id": "his-4-marcos:c110",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🐺 O cachorro domesticado ajudava os grupos humanos a:",
+"o": [
+"Caçar e vigiar o acampamento",
+"Plantar milho",
+"Escrever",
+"Fabricar ferramentas"
+],
+"x": "A parceria com o cão é muito antiga.",
+"s": false
+},
+{
+"id": "his-4-marcos:c111",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🫘 Com a agricultura, a alimentação dos grupos humanos passou a depender mais de:",
+"o": [
+"Plantas cultivadas, como grãos",
+"Somente da caça",
+"Somente de peixes",
+"Comida industrializada"
+],
+"x": "Os grãos podiam ser guardados por muito tempo.",
+"s": false
+},
+{
+"id": "his-4-marcos:c112",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🌊 Aterrar mangues para construir casas no litoral é uma intervenção que:",
+"o": [
+"Destrói um ambiente importante para peixes e caranguejos",
+"Cria novos mangues",
+"Não muda nada",
+"Aumenta os peixes"
+],
+"x": "Os manguezais são berçários da vida marinha.",
+"s": false
+},
+{
+"id": "his-4-marcos:c113",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🐂 A criação de gado em grandes pastos no Brasil, ao longo dos séculos, levou a:",
+"o": [
+"Muito desmatamento de áreas nativas",
+"Aumento das florestas",
+"Mais rios",
+"Menos fazendas"
+],
+"x": "Pastagens ocupam grandes áreas do país.",
+"s": false
+},
+{
+"id": "his-4-marcos:c114",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🌿 Os povos indígenas manejavam a floresta plantando árvores frutíferas perto das aldeias. Isso mostra:",
+"o": [
+"Uma relação de cuidado com a natureza",
+"Destruição total",
+"Abandono",
+"Nenhum conhecimento"
+],
+"x": "Parte da Amazônia foi enriquecida por esse manejo.",
+"s": false
+},
+{
+"id": "his-4-marcos:c115",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🏚️ Algumas cidades do ciclo do ouro ficaram com morros esburacados por causa da:",
+"o": [
+"Mineração",
+"Agricultura de arroz",
+"Pesca",
+"Turismo"
+],
+"x": "A extração do ouro mudou muito a paisagem.",
+"s": false
+},
+{
+"id": "his-4-marcos:c116",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🧑‍🤝‍🧑 Hoje, os agricultores familiares que preservam nascentes e matas ajudam:",
+"o": [
+"A garantir água para o campo e para a cidade",
+"A secar os rios",
+"A poluir",
+"A diminuir as chuvas para sempre"
+],
+"x": "Cuidar da natureza beneficia todos.",
+"s": false
+},
+{
+"id": "his-4-marcos:c117",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🌎 Avaliar uma intervenção na natureza significa pensar em:",
+"o": [
+"Seus benefícios e seus prejuízos",
+"Só no lucro",
+"Só no tamanho",
+"Só na cor"
+],
+"x": "Toda mudança traz consequências.",
+"s": false
+},
+{
+"id": "his-4-marcos:c118",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧭 Antes da agricultura, como os grupos humanos sabiam onde encontrar frutos e animais?",
+"o": [
+"Observando a natureza e lembrando os lugares e épocas",
+"Usando mapas digitais",
+"Comprando no mercado",
+"Por sorte apenas"
+],
+"x": "A memória e a observação eram essenciais.",
+"s": false
+},
+{
+"id": "his-4-marcos:c119",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🪡 As primeiras agulhas, feitas de ossos de animais, serviam para:",
+"o": [
+"Costurar peles e fazer roupas",
+"Escrever livros",
+"Pescar baleias",
+"Fazer fogo"
+],
+"x": "Roupas protegiam do frio.",
+"s": false
+},
+{
+"id": "his-4-marcos:c120",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🍯 Uma pintura rupestre na Espanha mostra uma pessoa coletando:",
+"o": [
+"Mel de abelhas",
+"Leite de vaca",
+"Ovos de galinha",
+"Sal"
+],
+"x": "A coleta de mel é muito antiga.",
+"s": false
+},
+{
+"id": "his-4-marcos:c121",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🌾 As primeiras plantas cultivadas no Oriente Médio foram:",
+"o": [
+"Trigo e cevada",
+"Café e cacau",
+"Soja e milho",
+"Laranja e banana"
+],
+"x": "Essa região é chamada de Crescente Fértil.",
+"s": false
+},
+{
+"id": "his-4-marcos:c122",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🍚 Na China antiga, uma das primeiras plantas domesticadas foi o:",
+"o": [
+"Arroz",
+"Café",
+"Cacau",
+"Mandioca"
+],
+"x": "O arroz é cultivado em áreas alagadas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c123",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🐎 A domesticação do cavalo mudou a vida dos povos porque:",
+"o": [
+"Permitiu viajar mais rápido e carregar mais peso",
+"Fez as pessoas voarem",
+"Acabou com a caça",
+"Criou a internet"
+],
+"x": "Os cavalos foram domesticados há cerca de 5 mil anos.",
+"s": false
+},
+{
+"id": "his-4-marcos:c124",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🏭 Durante a Revolução Industrial, as cidades inglesas ficaram cobertas de fumaça porque as fábricas queimavam:",
+"o": [
+"Carvão",
+"Lenha de pinheiro",
+"Energia solar",
+"Vento"
+],
+"x": "O carvão movia as máquinas a vapor.",
+"s": false
+},
+{
+"id": "his-4-marcos:c125",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧵 Uma das primeiras indústrias da Revolução Industrial foi a de:",
+"o": [
+"Tecidos",
+"Celulares",
+"Aviões",
+"Computadores"
+],
+"x": "As máquinas de fiar aceleraram a produção.",
+"s": false
+},
+{
+"id": "his-4-marcos:c126",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🇧🇷 No Brasil, a industrialização cresceu muito a partir:",
+"o": [
+"Da década de 1930",
+"Do ano 1500",
+"Do século 10",
+"Do ano 2020"
+],
+"x": "Fábricas se espalharam principalmente pelo Sudeste.",
+"s": false
+},
+{
+"id": "his-4-marcos:c127",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧭 A passagem da caça e coleta para a agricultura é chamada por alguns historiadores de:",
+"o": [
+"Revolução Neolítica",
+"Revolução Industrial",
+"Revolução Digital",
+"Revolução Francesa"
+],
+"x": "Ela mudou completamente a vida humana.",
+"s": false
+},
+{
+"id": "his-4-marcos:c128",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🛖 Por que as aldeias fixas precisavam de cercas e muros?",
+"o": [
+"Para proteger os animais e as plantações",
+"Para enfeitar",
+"Para impedir o Sol",
+"Para guardar a chuva"
+],
+"x": "Com bens guardados, era preciso protegê-los.",
+"s": false
+},
+{
+"id": "his-4-marcos:c129",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🧑‍🤝‍🧑 Com a vida em aldeias, as pessoas passaram a ter tarefas diferentes, como:",
+"o": [
+"Agricultor, ceramista e pastor",
+"Programador e piloto",
+"Astronauta e youtuber",
+"Motorista de ônibus"
+],
+"x": "A especialização do trabalho começou nas primeiras comunidades.",
+"s": false
+},
+{
+"id": "his-4-marcos:c130",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🌲 Os povos nômades usavam os recursos de um lugar e depois mudavam. Isso permitia que:",
+"o": [
+"A natureza se recuperasse",
+"O lugar ficasse destruído para sempre",
+"Tudo virasse deserto",
+"Nada acontecesse"
+],
+"x": "O deslocamento dava tempo para a natureza se renovar.",
+"s": false
+},
+{
+"id": "his-4-marcos:c131",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🐚 Os povos dos sambaquis viviam perto do mar e se alimentavam principalmente de:",
+"o": [
+"Peixes e moluscos",
+"Trigo e cevada",
+"Arroz",
+"Batatas andinas"
+],
+"x": "As conchas acumuladas formaram os sambaquis.",
+"s": false
+},
+{
+"id": "his-4-marcos:c132",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🌾 O plantio direto, que deixa a palha da colheita sobre o solo, ajuda a:",
+"o": [
+"Proteger o solo e guardar umidade",
+"Destruir a terra",
+"Atrair erosão",
+"Secar o campo"
+],
+"x": "É uma técnica moderna de conservação.",
+"s": false
+},
+{
+"id": "his-4-marcos:c133",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🛰️ Hoje, satélites ajudam a fiscalizar o desmatamento porque:",
+"o": [
+"Mostram imagens da floresta vista de cima",
+"Plantam árvores",
+"Fazem chover",
+"Prendem pessoas"
+],
+"x": "O Inpe monitora a Amazônia por satélite.",
+"s": false
+},
+{
+"id": "his-4-marcos:c134",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🧭 Ventura comparou uma roça indígena e uma grande plantação mecanizada. Uma diferença é que a roça indígena:",
+"o": [
+"É menor e deixa a mata voltar depois",
+"É sempre maior",
+"Usa aviões",
+"Nunca muda de lugar"
+],
+"x": "Cada forma de ocupação tem impactos diferentes.",
+"s": false
+},
+{
+"id": "his-4-marcos:c135",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🌳 As cidades que cresceram sobre áreas de mata transformaram a natureza ao:",
+"o": [
+"Substituir a vegetação por construções",
+"Aumentar as florestas",
+"Criar novos rios",
+"Não mudar nada"
+],
+"x": "A urbanização também é uma intervenção na natureza.",
+"s": false
+},
+{
+"id": "his-4-marcos:c136",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "💧 Por que muitas fazendas antigas ficavam perto de rios?",
+"o": [
+"Para ter água para as plantações, os animais e o transporte",
+"Para enfeitar",
+"Porque era proibido longe",
+"Para pescar baleias"
+],
+"x": "A água sempre orientou a ocupação do campo.",
+"s": false
+},
+{
+"id": "his-4-marcos:c137",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🗓️ Na linha do tempo da família de Ventura, o nascimento do avô vem antes do nascimento da mãe porque:",
+"o": [
+"O avô nasceu primeiro",
+"A mãe é mais velha",
+"É sorteado",
+"Não há motivo"
+],
+"x": "A ordem cronológica segue as datas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c138",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🔍 Duas fontes contam o mesmo fato de jeitos diferentes. O historiador deve:",
+"o": [
+"Comparar as fontes e analisar cada ponto de vista",
+"Escolher uma ao acaso",
+"Ignorar as duas",
+"Inventar outra versão"
+],
+"x": "Comparar fontes ajuda a entender melhor o passado.",
+"s": false
+},
+{
+"id": "his-4-marcos:c139",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🏚️ Ruínas de uma antiga fazenda são uma fonte histórica:",
+"o": [
+"Material",
+"Oral",
+"Digital",
+"Imaginária"
+],
+"x": "Construções antigas mostram como as pessoas viviam.",
+"s": false
+},
+{
+"id": "his-4-marcos:c140",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧭 Ventura viu numa exposição uma ponta de flecha de pedra e um celular. O que esses objetos mostram?",
+"o": [
+"Como as técnicas humanas mudaram ao longo do tempo",
+"Que não houve mudanças",
+"Que são da mesma época",
+"Que são brinquedos"
+],
+"x": "Objetos revelam diferentes épocas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c141",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧊 As geladeiras elétricas, populares no século 20, mudaram a forma de:",
+"o": [
+"Conservar os alimentos em casa",
+"Plantar",
+"Caçar",
+"Escrever"
+],
+"x": "Antes, conservava-se com sal, fumaça ou gelo.",
+"s": false
+},
+{
+"id": "his-4-marcos:c142",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "⚡ A eletricidade nas fábricas, no fim do século 19, substituiu em parte a energia do:",
+"o": [
+"Vapor",
+"Vento solar",
+"Petróleo de avião",
+"Celular"
+],
+"x": "É chamada de Segunda Revolução Industrial.",
+"s": false
+},
+{
+"id": "his-4-marcos:c143",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🐟 Grupos que viviam de pesca às vezes se fixavam antes mesmo da agricultura porque:",
+"o": [
+"Havia alimento o ano todo no mesmo lugar",
+"Não sabiam andar",
+"Era proibido viajar",
+"O mar mandava"
+],
+"x": "Rios e mares fartos permitiam ficar.",
+"s": false
+},
+{
+"id": "his-4-marcos:c144",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🏜️ Um dos efeitos do desmatamento é a redução das chuvas em algumas regiões, porque:",
+"o": [
+"As árvores ajudam a levar umidade para o ar",
+"As árvores secam as nuvens",
+"O desmatamento traz neve",
+"Não há relação"
+],
+"x": "A floresta participa do ciclo da água.",
+"s": false
+},
+{
+"id": "his-4-marcos:c145",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🧑‍🌾 Hoje, muitos produtores combinam tecnologia e conservação para produzir alimentos sem:",
+"o": [
+"Destruir as matas e os rios",
+"Usar terra",
+"Plantar",
+"Colher"
+],
+"x": "Produzir e conservar podem andar juntos.",
+"s": false
+},
+{
+"id": "his-4-marcos:c146",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🧭 Ventura achou na gaveta da avó um boletim escolar de 1960. Esse documento é uma fonte:",
+"o": [
+"Escrita",
+"Oral",
+"Sonora",
+"Imaginária"
+],
+"x": "Ele mostra como era a escola naquela época.",
+"s": false
+},
+{
+"id": "his-4-marcos:c147",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🎙️ Uma gravação de áudio com a voz do bisavô contando histórias é uma fonte:",
+"o": [
+"Oral",
+"Escrita",
+"Material de pedra",
+"Imaginária"
+],
+"x": "A gravação preserva a memória falada.",
+"s": false
+},
+{
+"id": "his-4-marcos:c148",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🛞 A carroça, o trem e o carro mostram mudanças nos transportes. A roda é uma:",
+"o": [
+"Permanência presente nos três",
+"Mudança recente",
+"Invenção do século 21",
+"Coisa que sumiu"
+],
+"x": "Algumas invenções antigas continuam essenciais.",
+"s": false
+}
+]
+}

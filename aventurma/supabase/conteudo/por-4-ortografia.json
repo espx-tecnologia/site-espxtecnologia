@@ -1,0 +1,846 @@
+{
+"topico": "por-4-ortografia",
+"autor": "claude",
+"itens": [
+{
+"id": "por-4-ortografia:c001",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🍞 Complete o bilhete da padaria: \"Hoje tem ___ quentinho.\"",
+"o": [
+"pão",
+"pãu",
+"pam",
+"paum"
+],
+"x": "Pão termina com o som nasal escrito ão.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c002",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🐸 Na lagoa, o sapo pulou para cima da ___. Qual palavra completa certo?",
+"o": [
+"pedra",
+"pedrra",
+"peddra",
+"pedla"
+],
+"x": "Entre consoante e vogal, usamos um R só.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c003",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🚗 \"O ___ do papai é azul.\" Qual palavra completa a frase?",
+"o": [
+"carro",
+"caro",
+"carrro",
+"cahro"
+],
+"x": "Entre duas vogais, o som forte do R se escreve com RR.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c004",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "💰 \"Esse brinquedo custa muito, é bem ___.\" Qual palavra completa?",
+"o": [
+"caro",
+"carro",
+"carru",
+"kalo"
+],
+"x": "Com um R só, entre vogais, o som é fraco: caro.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c005",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🐭 No celeiro, o gato correu atrás do ___. Qual palavra completa certo?",
+"o": [
+"rato",
+"rrato",
+"hato",
+"ratto"
+],
+"x": "No começo da palavra, o R já tem som forte, sem dobrar.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c006",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🌹 Ventura ganhou uma ___ vermelha do jardim. Qual palavra completa?",
+"o": [
+"rosa",
+"rrosa",
+"roza",
+"hosa"
+],
+"x": "Rosa começa com R forte e tem S com som de Z entre vogais.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c007",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🏠 \"A ___ da vovó tem um quintal enorme.\" Qual palavra completa?",
+"o": [
+"casa",
+"caza",
+"cassa",
+"kasa"
+],
+"x": "Entre vogais, o S tem som de Z.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c008",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🦢 No lago do parque nadava um ___ branco. Qual palavra completa certo?",
+"o": [
+"cisne",
+"sisne",
+"ciçne",
+"cisni"
+],
+"x": "Cisne começa com C antes de I, com som de S.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c009",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🍬 Depois do almoço, a sobremesa foi um ___ de leite. Qual palavra completa?",
+"o": [
+"doce",
+"dosse",
+"doçe",
+"dosi"
+],
+"x": "Antes de E, o C já tem som de S, sem cedilha.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c010",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧶 A vovó fez um ___ de lã para o inverno. Qual palavra completa?",
+"o": [
+"cachecol",
+"caxecol",
+"cachicol",
+"cachecou"
+],
+"x": "Cachecol se escreve com CH e termina em L.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c011",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🏃 \"Os meninos ___ no pátio.\" (verbo correr, passado) Qual forma está certa?",
+"o": [
+"correram",
+"coreram",
+"corerram",
+"korreram"
+],
+"x": "Correr tem RR, que se mantém nas outras formas do verbo.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c012",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧸 \"Ganhei um ___ de pelúcia.\" Qual palavra completa?",
+"o": [
+"urso",
+"urço",
+"urrso",
+"ursso"
+],
+"x": "Depois de consoante, o S tem som de S e se escreve com um S só.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c013",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🦒 No zoológico, a turma viu uma ___ de pescoço comprido. Qual palavra completa?",
+"o": [
+"girafa",
+"jirafa",
+"girrafa",
+"guirafa"
+],
+"x": "Girafa se escreve com G antes de I.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c014",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧃 \"Bebi um copo de ___ de laranja.\" Qual palavra completa?",
+"o": [
+"suco",
+"çuco",
+"ssuco",
+"zuco"
+],
+"x": "No começo da palavra, o som de S se escreve com S.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c015",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧊 \"A água virou ___ no congelador.\" Qual palavra completa?",
+"o": [
+"gelo",
+"jelo",
+"guelo",
+"gello"
+],
+"x": "Gelo se escreve com G antes de E.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c016",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧥 \"Coloque a ___ porque está frio.\" Qual palavra completa certo?",
+"o": [
+"jaqueta",
+"gaqueta",
+"jaquete",
+"jaketa"
+],
+"x": "Antes de A, o som de J só pode ser escrito com J.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c017",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🐊 No rio havia um ___ tomando sol. Qual palavra completa?",
+"o": [
+"jacaré",
+"gacaré",
+"jacaret",
+"jaccaré"
+],
+"x": "Antes de A, o som de J se escreve com J.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c018",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧓 \"O ___ contou histórias da infância dele.\" Qual palavra completa certo?",
+"o": [
+"homem",
+"omem",
+"homen",
+"ommem"
+],
+"x": "Homem começa com H mudo e termina em M.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c019",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "⏰ \"Que ___ são?\" perguntou Ventura. Qual palavra completa?",
+"o": [
+"horas",
+"oras",
+"horras",
+"hóras"
+],
+"x": "Hora começa com H mudo.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c020",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🏥 \"O médico trabalha no ___.\" Qual palavra completa?",
+"o": [
+"hospital",
+"ospital",
+"hospitau",
+"hospitall"
+],
+"x": "Hospital começa com H mudo e termina em L.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c021",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🥚 \"Comprei uma dúzia de ___.\" Qual palavra completa certo?",
+"o": [
+"ovos",
+"hovos",
+"óvos",
+"ovus"
+],
+"x": "Ovo não começa com H.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c022",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧑‍🏫 \"Hoje a professora passou a lição na ___.\" Qual palavra completa?",
+"o": [
+"lousa",
+"louza",
+"lousza",
+"lôsa"
+],
+"x": "Lousa se escreve com S entre vogais.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c023",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🪥 Antes de dormir, escovamos os ___. Qual palavra completa certo?",
+"o": [
+"dentes",
+"dentis",
+"dentez",
+"dentess"
+],
+"x": "O plural de dente é dentes.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c024",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧺 No piquenique, levamos frutas numa ___. Qual palavra completa?",
+"o": [
+"cesta",
+"sesta",
+"çesta",
+"cessta"
+],
+"x": "Cesta, de carregar coisas, começa com C.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c025",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🐝 A abelha faz ___ na colmeia. Qual palavra completa certo?",
+"o": [
+"mel",
+"méu",
+"mell",
+"mew"
+],
+"x": "Mel termina com L, mesmo soando como U.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c026",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "☀️ O ___ nasceu bem cedo hoje. Qual palavra completa?",
+"o": [
+"Sol",
+"Sól",
+"Soll",
+"Sow"
+],
+"x": "Sol termina com L.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c027",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧑‍🎓 \"Meu ___ favorito é o azul.\" Qual palavra completa?",
+"o": [
+"anel",
+"aneu",
+"anell",
+"anéu"
+],
+"x": "Anel termina com L.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c028",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🪁 Nas férias, soltamos ___ no campo. Qual palavra completa certo?",
+"o": [
+"pipa",
+"pipá",
+"ppipa",
+"bipa"
+],
+"x": "Pipa se escreve com P no começo e no meio.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c029",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🍋 \"Faça uma limonada com o ___.\" Qual palavra completa certo?",
+"o": [
+"limão",
+"limãu",
+"limam",
+"limaum"
+],
+"x": "Limão termina em ão.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c030",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🐟 \"Os ___ nadam no aquário.\" Qual palavra completa?",
+"o": [
+"peixes",
+"peiches",
+"peixis",
+"peixxes"
+],
+"x": "Peixe se escreve com X depois de EI.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c031",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "📦 \"Guardei os brinquedos numa ___.\" Qual palavra completa certo?",
+"o": [
+"caixa",
+"caicha",
+"caxa",
+"caixxa"
+],
+"x": "Depois de ditongo AI, o som de X se escreve com X.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c032",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧹 \"Use a ___ para varrer o chão.\" Qual palavra completa?",
+"o": [
+"vassoura",
+"vasoura",
+"vaçoura",
+"vazzoura"
+],
+"x": "Entre vogais, o som de S forte se escreve com SS.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c033",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧑‍🍳 \"A ___ da sopa está pronta.\" Qual palavra completa?",
+"o": [
+"panela",
+"panella",
+"panéla",
+"panelha"
+],
+"x": "Panela tem um L só.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c034",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🪶 O pássaro perdeu uma ___ azul. Qual palavra completa certo?",
+"o": [
+"pena",
+"pemna",
+"penna",
+"pêna"
+],
+"x": "Pena tem um N só.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c035",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🐎 \"O ___ correu pelo pasto.\" Qual palavra completa certo?",
+"o": [
+"cavalo",
+"cavalu",
+"cavallo",
+"kavalo"
+],
+"x": "Cavalo termina com O, mesmo que alguns falem U.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c036",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "👟 \"Amarre o cadarço do ___.\" Qual palavra completa?",
+"o": [
+"sapato",
+"çapato",
+"sappato",
+"sapatu"
+],
+"x": "No começo, o som de S se escreve com S.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c037",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🍫 \"Dividi a barra de ___ com meu irmão.\" Qual palavra completa?",
+"o": [
+"chocolate",
+"xocolate",
+"chocolati",
+"chocollate"
+],
+"x": "Chocolate se escreve com CH.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c038",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧑‍🤝‍🧑 \"Meu ___ mora na rua de cima.\" Qual palavra completa certo?",
+"o": [
+"vizinho",
+"visinho",
+"vizino",
+"viziño"
+],
+"x": "Vizinho se escreve com Z e NH.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c039",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🥕 Na horta, colhemos uma ___ laranja. Qual palavra completa certo?",
+"o": [
+"cenoura",
+"senoura",
+"cenora",
+"çenoura"
+],
+"x": "Cenoura começa com C antes de E.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c040",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧑‍🔧 \"O ___ consertou a torneira.\" Qual palavra completa?",
+"o": [
+"encanador",
+"emcanador",
+"encanadô",
+"enkanador"
+],
+"x": "Antes de C, usamos N, como em encanador.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c041",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧭 Antes de P e B usamos M. Qual palavra segue essa regra?",
+"o": [
+"campo",
+"canpo",
+"kampo",
+"cammpo"
+],
+"x": "Antes de P, a letra é M: campo.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c042",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🎵 \"A banda tocou o ___ bem alto.\" Qual palavra completa certo?",
+"o": [
+"tambor",
+"tanbor",
+"tambô",
+"tambur"
+],
+"x": "Antes de B, usamos M.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c043",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🌀 \"O vento forte balançou as ___.\" Qual palavra completa?",
+"o": [
+"árvores",
+"árvoris",
+"arvóres",
+"árvorres"
+],
+"x": "Árvore tem um R entre vogais e acento no A.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c044",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧑‍⚕️ \"Fui ao ___ porque estava com dor de dente.\" Qual palavra completa certo?",
+"o": [
+"dentista",
+"dentissta",
+"dentita",
+"dentistta"
+],
+"x": "Dentista vem de dente.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c045",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧁 \"A ___ de aniversário tinha morangos.\" Qual palavra completa?",
+"o": [
+"torta",
+"tórta",
+"torrta",
+"tortta"
+],
+"x": "Torta tem R depois de vogal e antes de consoante.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c046",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🔥 \"A ___ da fogueira esquentou a noite.\" Qual palavra completa certo?",
+"o": [
+"chama",
+"xama",
+"chamma",
+"chãma"
+],
+"x": "Chama, de fogo, se escreve com CH.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c047",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🪣 \"Encha o ___ de água.\" Qual palavra completa certo?",
+"o": [
+"balde",
+"baude",
+"baldi",
+"balld"
+],
+"x": "Balde tem L antes de D.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c048",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🐍 \"A ___ se escondeu na grama.\" Qual palavra completa?",
+"o": [
+"cobra",
+"kobra",
+"cobrra",
+"cobla"
+],
+"x": "Cobra tem BR.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c049",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧠 \"Use a ___ para resolver o problema.\" Qual palavra completa?",
+"o": [
+"cabeça",
+"cabessa",
+"cabesa",
+"cabesça"
+],
+"x": "Antes de A, o som de S forte entre vogais pode ser escrito com Ç: cabeça.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c050",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧑‍🌾 \"O ___ plantou milho.\" Qual palavra completa certo?",
+"o": [
+"agricultor",
+"agriculto",
+"agricultô",
+"agriqultor"
+],
+"x": "Agricultor termina com R.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c051",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🏆 \"Nosso time ganhou a ___.\" Qual palavra completa?",
+"o": [
+"taça",
+"tassa",
+"tácha",
+"tasa"
+],
+"x": "Taça se escreve com Ç antes de A.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c052",
+"topico": "por-4-ortografia",
+"hab": "EF04LP01",
+"e": "🧑‍🏫 Na palavra \"açúcar\", o Ç aparece antes da letra:",
+"o": [
+"U",
+"E",
+"I",
+"nenhuma"
+],
+"x": "O Ç só aparece antes de A, O e U.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c053",
+"topico": "por-4-ortografia",
+"hab": "EF35LP13",
+"e": "📝 Ventura escreveu \"ezemplo\". Qual é a forma certa?",
+"o": [
+"exemplo",
+"ezemplo",
+"esemplo",
+"exenplo"
+],
+"x": "Exemplo se escreve com X com som de Z.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c054",
+"topico": "por-4-ortografia",
+"hab": "EF35LP13",
+"e": "🗓️ \"Hoje é ___ de aula?\" Qual palavra completa certo?",
+"o": [
+"dia",
+"día",
+"diá",
+"dya"
+],
+"x": "Dia não tem acento.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c055",
+"topico": "por-4-ortografia",
+"hab": "EF35LP13",
+"e": "🧑‍🤝‍🧑 \"Vamos brincar ___ juntos?\" Qual palavra completa certo?",
+"o": [
+"todos",
+"todus",
+"tódos",
+"toddos"
+],
+"x": "Todos termina com OS.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c056",
+"topico": "por-4-ortografia",
+"hab": "EF35LP13",
+"e": "🧺 \"Eu ___ ao mercado ontem.\" Qual palavra completa?",
+"o": [
+"fui",
+"fuí",
+"fuii",
+"fuy"
+],
+"x": "Fui, do verbo ir, não leva acento.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c057",
+"topico": "por-4-ortografia",
+"hab": "EF35LP13",
+"e": "🧒 \"A ___ brincou no balanço.\" Qual palavra completa certo?",
+"o": [
+"criança",
+"criansa",
+"criânça",
+"criãnsa"
+],
+"x": "Criança se escreve com Ç antes de A.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c058",
+"topico": "por-4-ortografia",
+"hab": "EF35LP13",
+"e": "🧠 \"Eu ___ a resposta!\" Qual palavra completa?",
+"o": [
+"sei",
+"sey",
+"sêi",
+"çei"
+],
+"x": "Sei, do verbo saber, se escreve com S.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c059",
+"topico": "por-4-ortografia",
+"hab": "EF35LP13",
+"e": "🏫 \"Amanhã ___ prova de Matemática.\" Qual palavra completa certo?",
+"o": [
+"tem",
+"teim",
+"tein",
+"tên"
+],
+"x": "Tem termina com M.",
+"s": false
+},
+{
+"id": "por-4-ortografia:c060",
+"topico": "por-4-ortografia",
+"hab": "EF35LP13",
+"e": "💬 \"Ela ___ que vai chover.\" Qual palavra completa?",
+"o": [
+"disse",
+"dise",
+"dice",
+"disi"
+],
+"x": "Disse, do verbo dizer, se escreve com SS.",
+"s": false
+}
+]
+}

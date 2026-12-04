@@ -1,0 +1,762 @@
+{
+"topico": "por-4-sufixos",
+"autor": "claude",
+"itens": [
+{
+"id": "por-4-sufixos:c001",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🦸 Quem enfrenta o medo com coragem é:",
+"o": [
+"corajoso",
+"corajozo",
+"corajoço",
+"coragioso"
+],
+"x": "Coragem + -oso dá corajoso; o sufixo -oso se escreve com S.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c002",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🧸 Quem trata os outros com carinho é:",
+"o": [
+"carinhoso",
+"carinhozo",
+"carinhoço",
+"carinhosso"
+],
+"x": "Carinho + -oso.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c003",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🔍 Quem tem curiosidade e quer saber tudo é:",
+"o": [
+"curioso",
+"curiozo",
+"curiosso",
+"curiouso"
+],
+"x": "O sufixo -oso indica cheio de.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c004",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "⚠️ Uma rua com muitos perigos é uma rua:",
+"o": [
+"perigosa",
+"perigoza",
+"perigossa",
+"perigoça"
+],
+"x": "No feminino, o sufixo vira -osa, também com S.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c005",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🌧️ Um dia com muita chuva é um dia:",
+"o": [
+"chuvoso",
+"chuvozo",
+"chuvosso",
+"chuvuso"
+],
+"x": "Chuva + -oso.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c006",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🏔️ Uma região cheia de montanhas é:",
+"o": [
+"montanhosa",
+"montanhoza",
+"montanhossa",
+"montanhoça"
+],
+"x": "Montanha + -osa.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c007",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🌺 Uma flor com um perfume forte e agradável é uma flor:",
+"o": [
+"cheirosa",
+"cheiroza",
+"cheirossa",
+"xeirosa"
+],
+"x": "Cheiro + -osa.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c008",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🍲 Uma comida com muito sabor é:",
+"o": [
+"saborosa",
+"saboroza",
+"saborossa",
+"saboroça"
+],
+"x": "Sabor + -osa.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c009",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "😴 Quem tem preguiça de levantar é:",
+"o": [
+"preguiçoso",
+"preguissoso",
+"preguiçozo",
+"preguiçosso"
+],
+"x": "Preguiça + -oso; mantém o Ç.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c010",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "📚 Quem gosta muito de estudar é:",
+"o": [
+"estudioso",
+"estudiozo",
+"estudiosso",
+"estudiuso"
+],
+"x": "Estudo + -ioso.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c011",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "⭐ Uma cantora que todo mundo conhece é:",
+"o": [
+"famosa",
+"famoza",
+"famossa",
+"famoça"
+],
+"x": "Fama + -osa.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c012",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🎁 Quem gosta de dividir o que tem com os outros é:",
+"o": [
+"generoso",
+"generozo",
+"generosso",
+"jeneroso"
+],
+"x": "O sufixo -oso se escreve com S.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c013",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "💎 Um tesouro de muito valor é:",
+"o": [
+"valioso",
+"valiozo",
+"valiosso",
+"valhoso"
+],
+"x": "Valia + -oso.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c014",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🌟 Um lugar cheio de luz é:",
+"o": [
+"luminoso",
+"luminozo",
+"luminosso",
+"lumiloso"
+],
+"x": "Lume + -oso: luminoso.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c015",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🐂 Quem não muda de ideia de jeito nenhum é:",
+"o": [
+"teimoso",
+"teimozo",
+"teimosso",
+"temoso"
+],
+"x": "Teima + -oso.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c016",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🌸 O pavão abriu a cauda e todos admiraram a sua:",
+"o": [
+"beleza",
+"belesa",
+"beleça",
+"belessa"
+],
+"x": "Belo + -eza: o sufixo -eza se escreve com Z.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c017",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "😢 Quem está triste sente:",
+"o": [
+"tristeza",
+"tristesa",
+"tristeça",
+"tristessa"
+],
+"x": "Triste + -eza.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c018",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🧽 Deixar a sala limpa é fazer a:",
+"o": [
+"limpeza",
+"limpesa",
+"limpeça",
+"limpessa"
+],
+"x": "Limpo + -eza.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c019",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🎯 Quando você está certo de algo, você tem:",
+"o": [
+"certeza",
+"certesa",
+"certeça",
+"sertesa"
+],
+"x": "Certo + -eza.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c020",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🪶 Uma pena é leve. Ela tem:",
+"o": [
+"leveza",
+"levesa",
+"leveça",
+"levessa"
+],
+"x": "Leve + -eza.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c021",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "💡 Uma explicação clara tem:",
+"o": [
+"clareza",
+"claresa",
+"clareça",
+"claressa"
+],
+"x": "Claro + -eza.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c022",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🤝 Tratar os outros com gentileza é ser:",
+"o": [
+"gentil",
+"jentil",
+"gentiu",
+"gentill"
+],
+"x": "Gentil + -eza dá gentileza.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c023",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🌊 O mar enorme mostra a sua:",
+"o": [
+"grandeza",
+"grandesa",
+"grandeça",
+"grandessa"
+],
+"x": "Grande + -eza.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c024",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🦊 A raposa da fábula é esperta. Ela tem:",
+"o": [
+"esperteza",
+"espertesa",
+"esperteça",
+"espertessa"
+],
+"x": "Esperto + -eza.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c025",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🌹 Segurar uma flor com cuidado é tratá-la com:",
+"o": [
+"delicadeza",
+"delicadesa",
+"delicadeça",
+"delicadessa"
+],
+"x": "Delicado + -eza.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c026",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🧊 Quem responde sem emoção nenhuma age com:",
+"o": [
+"frieza",
+"friesa",
+"frieça",
+"friessa"
+],
+"x": "Frio + -eza.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c027",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🧳 \"Fizemos uma ___ incrível para o Nordeste.\" Qual palavra completa?",
+"o": [
+"viagem",
+"viajem",
+"viagen",
+"viajen"
+],
+"x": "O substantivo viagem se escreve com G.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c028",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🚗 \"O carro está na ___ de casa.\" Qual palavra completa?",
+"o": [
+"garagem",
+"garajem",
+"garagen",
+"garage"
+],
+"x": "Garagem termina em -agem.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c029",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🎒 \"Levei pouca ___ na viagem.\" Qual palavra completa?",
+"o": [
+"bagagem",
+"bagajem",
+"bagagen",
+"bagaje"
+],
+"x": "Bagagem termina em -agem.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c030",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🏞️ \"Que ___ bonita vimos da janela do trem!\" Qual palavra completa?",
+"o": [
+"paisagem",
+"paisajem",
+"paizagem",
+"paisagen"
+],
+"x": "Paisagem termina em -agem.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c031",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🦚 As penas coloridas do pavão formam uma linda:",
+"o": [
+"plumagem",
+"plumajem",
+"plumagen",
+"plumage"
+],
+"x": "Pluma + -agem.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c032",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🌿 As folhas de uma planta formam a sua:",
+"o": [
+"folhagem",
+"folhajem",
+"folhagen",
+"folhage"
+],
+"x": "Folha + -agem.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c033",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "💬 \"Mandei uma ___ para a vovó.\" Qual palavra completa?",
+"o": [
+"mensagem",
+"mensajem",
+"mensagen",
+"menssagem"
+],
+"x": "Mensagem termina em -agem.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c034",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "♻️ Separar o lixo ajuda na ___. Qual palavra completa?",
+"o": [
+"reciclagem",
+"reciclajem",
+"reciclagen",
+"ressiclagem"
+],
+"x": "Reciclar + -agem.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c035",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🎫 \"Comprei a ___ de ônibus.\" Qual palavra completa?",
+"o": [
+"passagem",
+"passajem",
+"pasagem",
+"passagen"
+],
+"x": "Passar + -agem.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c036",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "📦 \"A ___ do presente era brilhante.\" Qual palavra completa?",
+"o": [
+"embalagem",
+"embalajem",
+"enbalagem",
+"embalagen"
+],
+"x": "Embalar + -agem.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c037",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🎖️ \"A escola fez uma ___ aos professores.\" Qual palavra completa?",
+"o": [
+"homenagem",
+"homenajem",
+"omenagem",
+"homenagen"
+],
+"x": "Homenagem termina em -agem.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c038",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🧑‍🔧 \"Fizemos a ___ do quebra-cabeça juntos.\" Qual palavra completa?",
+"o": [
+"montagem",
+"montajem",
+"montagen",
+"mountagem"
+],
+"x": "Montar + -agem.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c039",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "✈️ \"O avião fez uma ___ suave.\" Qual palavra completa?",
+"o": [
+"aterrissagem",
+"aterrisajem",
+"aterissagem",
+"aterrissagen"
+],
+"x": "Aterrissar + -agem.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c040",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🦁 \"O bombeiro mostrou muita ___ no resgate.\" Qual palavra completa?",
+"o": [
+"coragem",
+"corajem",
+"coragen",
+"coraje"
+],
+"x": "Coragem termina em -agem, com G.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c041",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "✨ \"Ventura conseguiu ___ o sonho de conhecer o mar.\" Qual palavra completa?",
+"o": [
+"realizar",
+"realisar",
+"realiçar",
+"realizzar"
+],
+"x": "Real + -izar: realizar.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c042",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🗂️ Arrumar e colocar tudo em ordem é:",
+"o": [
+"organizar",
+"organisar",
+"organiçar",
+"organisár"
+],
+"x": "Órgão/organizado: organizar com Z.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c043",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🏁 Chegar ao fim de uma tarefa é:",
+"o": [
+"finalizar",
+"finalisar",
+"finaliçar",
+"finalizzar"
+],
+"x": "Final + -izar.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c044",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "💎 Dar valor a algo é:",
+"o": [
+"valorizar",
+"valorisar",
+"valoriçar",
+"valorizzar"
+],
+"x": "Valor + -izar.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c045",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🖥️ Deixar uma coisa mais moderna é:",
+"o": [
+"modernizar",
+"modernisar",
+"moderniçar",
+"modernizzar"
+],
+"x": "Moderno + -izar.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c046",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🔎 \"Vou ___ o assunto na biblioteca.\" Qual palavra completa? Atenção: vem de pesquisa!",
+"o": [
+"pesquisar",
+"pesquizar",
+"pesquiçar",
+"pesquissar"
+],
+"x": "Quando a palavra de origem tem S, como pesquisa, o verbo mantém o S.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c047",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "📢 \"Vou ___ a turma sobre o passeio.\" Qual palavra completa? Ela vem de aviso.",
+"o": [
+"avisar",
+"avizar",
+"aviçar",
+"avissar"
+],
+"x": "Aviso tem S, então avisar também.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c048",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🧪 \"Vamos ___ a amostra no laboratório.\" A palavra vem de análise. Qual é?",
+"o": [
+"analisar",
+"analizar",
+"analiçar",
+"analissar"
+],
+"x": "Análise tem S, então analisar também.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c049",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🎭 \"Na peça, tive que ___ uma fala.\" Qual palavra completa? A origem é improviso.",
+"o": [
+"improvisar",
+"improvizar",
+"improviçar",
+"improvissar"
+],
+"x": "Improviso tem S, então improvisar.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c050",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🧠 Regra do -isar e -izar: quando a palavra de origem NÃO tem S no fim do radical, como real, usamos:",
+"o": [
+"-izar",
+"-isar",
+"-içar",
+"-issar"
+],
+"x": "Real vira realizar.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c051",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🧭 Ventura escreveu \"corajozo\". Como fica certo?",
+"o": [
+"corajoso",
+"corajosso",
+"corajoço",
+"coragioso"
+],
+"x": "O sufixo -oso se escreve com S.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c052",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "📝 Ventura escreveu \"tristesa\". Como fica certo?",
+"o": [
+"tristeza",
+"tristessa",
+"tristeça",
+"tristesza"
+],
+"x": "O sufixo -eza, que forma substantivos de adjetivos, se escreve com Z.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c053",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "✏️ Ventura escreveu \"viajem\" num cartaz sobre o passeio da escola. Como fica o substantivo certo?",
+"o": [
+"viagem",
+"viajen",
+"viagen",
+"viaje"
+],
+"x": "O substantivo é viagem, com G.",
+"s": false
+},
+{
+"id": "por-4-sufixos:c054",
+"topico": "por-4-sufixos",
+"hab": "EF04LP08",
+"e": "🧩 Qual destas palavras tem o sufixo -eza?",
+"o": [
+"firmeza",
+"firmesa",
+"firmeça",
+"firmessa"
+],
+"x": "Firme + -eza.",
+"s": false
+}
+]
+}

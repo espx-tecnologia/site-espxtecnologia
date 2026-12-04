@@ -1,0 +1,776 @@
+{
+"topico": "por-5-sentidos",
+"autor": "claude",
+"itens": [
+{
+"id": "por-5-sentidos:c001",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🏦 \"Papai foi ao banco pagar uma conta e voltou com o recibo.\" Nessa frase, \"banco\" é:",
+"o": [
+"Uma instituição que guarda e movimenta dinheiro",
+"Um assento de praça",
+"Um grupo de peixes",
+"Um monte de areia no rio"
+],
+"x": "O contexto (pagar uma conta) indica a instituição financeira.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c002",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🪑 \"Ventura sentou no banco da praça para ver os pombos.\" Aqui, \"banco\" é:",
+"o": [
+"Um assento",
+"Uma agência de dinheiro",
+"Um monte de areia no rio",
+"Uma pilha de livros"
+],
+"x": "Sentar e praça mostram que é um assento.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c003",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "👕 \"A manga da camiseta rasgou no recreio.\" Nessa frase, \"manga\" é:",
+"o": [
+"A parte da roupa que cobre o braço",
+"Uma fruta amarela",
+"Um tipo de árvore",
+"Um desenho japonês"
+],
+"x": "Camiseta indica a parte da roupa.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c004",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🥭 \"Vovó trouxe uma manga madura do quintal e fez suco.\" Aqui, \"manga\" é:",
+"o": [
+"Uma fruta",
+"Parte de uma camisa",
+"Um tecido",
+"Uma ferramenta"
+],
+"x": "Madura, quintal e suco indicam a fruta.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c005",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🕯️ \"Faltou luz e acendemos uma vela na cozinha.\" Nessa frase, \"vela\" é:",
+"o": [
+"Um objeto de cera que ilumina",
+"O tecido que empurra o barco",
+"Uma peça do motor",
+"Quem vigia alguém"
+],
+"x": "Faltou luz e acender indicam a vela de cera.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c006",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "⛵ \"O vento encheu a vela e o barco seguiu pelo lago.\" Aqui, \"vela\" é:",
+"o": [
+"O tecido que pega o vento no barco",
+"Um objeto de cera",
+"Uma lanterna",
+"Um tipo de remo"
+],
+"x": "Vento e barco indicam a vela de navegação.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c007",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🪶 \"O passarinho deixou cair uma pena azul no quintal.\" Nessa frase, \"pena\" é:",
+"o": [
+"Uma parte que cobre o corpo das aves",
+"Um sentimento de tristeza",
+"Uma caneta antiga de metal",
+"Um castigo"
+],
+"x": "Passarinho indica a pena de ave.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c008",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "😢 \"Que pena que o passeio foi cancelado!\" Aqui, \"pena\" expressa:",
+"o": [
+"Tristeza, lamento",
+"Uma parte de pássaro",
+"Uma ferramenta de escrita",
+"Alegria"
+],
+"x": "\"Que pena\" mostra lamento.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c009",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🍃 \"Ventura escreveu o recado numa folha de caderno.\" Nessa frase, \"folha\" é:",
+"o": [
+"Um pedaço de papel",
+"Parte verde de uma planta",
+"Uma lâmina de faca",
+"Um jornal inteiro"
+],
+"x": "Caderno indica a folha de papel.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c010",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🌿 \"No outono, a folha seca caiu da árvore.\" Aqui, \"folha\" é:",
+"o": [
+"Parte da planta",
+"Papel de caderno",
+"Página de livro",
+"Um tipo de tecido"
+],
+"x": "Árvore e outono indicam a folha vegetal.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c011",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🔑 \"Ventura perdeu a chave do cadeado da bicicleta.\" Nessa frase, \"chave\" é:",
+"o": [
+"Um objeto que abre fechaduras",
+"A resposta de um enigma",
+"Um sinal de pontuação",
+"Um golpe de luta"
+],
+"x": "Cadeado indica o objeto de abrir.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c012",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🧩 \"A chave para resolver o enigma estava no desenho do mapa.\" Aqui, \"chave\" significa:",
+"o": [
+"A pista principal, a solução",
+"Um objeto de metal",
+"Uma ferramenta de mecânico",
+"Um cadeado"
+],
+"x": "Em sentido figurado, chave é o que resolve algo.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c013",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🌳 \"As raízes da mangueira são enormes.\" Nessa frase, \"raízes\" são:",
+"o": [
+"Partes da planta que ficam no solo",
+"As origens de uma família",
+"Os números de uma conta",
+"Os fios de um cabelo"
+],
+"x": "Mangueira (árvore) indica raízes da planta.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c014",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "👨‍👩‍👧 \"Vovô contou histórias sobre as raízes da nossa família no interior.\" Aqui, \"raízes\" significa:",
+"o": [
+"As origens da família",
+"Partes de uma planta",
+"Pedaços de madeira",
+"Fios de uma cerca"
+],
+"x": "Em sentido figurado, raízes são origens.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c015",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🔋 \"O controle remoto parou porque a pilha acabou.\" Nessa frase, \"pilha\" é:",
+"o": [
+"Uma bateria pequena",
+"Um monte de coisas empilhadas",
+"Uma pessoa animada",
+"Uma piscina"
+],
+"x": "Controle remoto usa pilha como fonte de energia.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c016",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "📚 \"Havia uma pilha de livros em cima da mesa.\" Aqui, \"pilha\" é:",
+"o": [
+"Um monte de coisas umas sobre as outras",
+"Uma bateria",
+"Uma estante",
+"Uma lanterna"
+],
+"x": "Livros um em cima do outro formam uma pilha.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c017",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🎵 \"Tirei nota dez na prova de Matemática.\" Nessa frase, \"nota\" é:",
+"o": [
+"A pontuação de uma avaliação",
+"Um som musical",
+"Um papel de dinheiro",
+"Um bilhete curto"
+],
+"x": "Prova indica a nota de avaliação.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c018",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🎼 \"O dó é a primeira nota da escala musical.\" Aqui, \"nota\" é:",
+"o": [
+"Um som musical",
+"Uma pontuação de prova",
+"Um dinheiro em papel",
+"Um aviso escrito"
+],
+"x": "Escala musical indica a nota de música.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c019",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🌟 \"Ventura viu uma estrela cadente no céu do sertão.\" Nessa frase, \"estrela\" é:",
+"o": [
+"Um astro que brilha no céu",
+"Uma pessoa famosa",
+"Um desenho de cinco pontas na prova",
+"Um peixe do mar"
+],
+"x": "Céu indica o astro.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c020",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🎭 \"A atriz foi a estrela da peça da escola.\" Aqui, \"estrela\" significa:",
+"o": [
+"A pessoa de destaque",
+"Um astro do céu",
+"Um enfeite de árvore",
+"Um animal marinho"
+],
+"x": "Em sentido figurado, a estrela é quem se destaca.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c021",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🐒 \"O macaco pulou de galho em galho no zoológico.\" Nessa frase, \"macaco\" é:",
+"o": [
+"Um animal",
+"Uma ferramenta de levantar carro",
+"Uma roupa inteira",
+"Um brinquedo de pular"
+],
+"x": "Zoológico e galho indicam o animal.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c022",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🚗 \"O pneu furou e o motorista usou o macaco para levantar o carro.\" Aqui, \"macaco\" é:",
+"o": [
+"Uma ferramenta",
+"Um animal",
+"Um tipo de roupa",
+"Um brinquedo"
+],
+"x": "Levantar o carro indica a ferramenta.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c023",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🎒 \"Ventura colou a figurinha com cola branca.\" Nessa frase, \"cola\" é:",
+"o": [
+"Uma substância que gruda",
+"Uma resposta copiada na prova",
+"Um refrigerante",
+"Uma fila"
+],
+"x": "Colar figurinha indica a cola de grudar.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c024",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🧭 \"O ponto de ônibus fica na esquina.\" Nessa frase, \"ponto\" é:",
+"o": [
+"O lugar onde o ônibus para",
+"Um sinal de pontuação",
+"Um pontinho no papel",
+"Um ponto de costura"
+],
+"x": "Ônibus indica o local de parada.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c025",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "✍️ \"Não se esqueça do ponto no final da frase.\" Aqui, \"ponto\" é:",
+"o": [
+"Um sinal de pontuação",
+"Uma parada de ônibus",
+"Um ponto do jogo",
+"Um ponto de costura"
+],
+"x": "Final da frase indica o sinal de pontuação.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c026",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🏆 \"Nosso time fez mais um ponto no jogo de vôlei.\" Aqui, \"ponto\" é:",
+"o": [
+"Uma unidade de placar",
+"Um sinal gráfico",
+"Um lugar de parada",
+"Um furo na roupa"
+],
+"x": "Jogo indica a pontuação do placar.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c027",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🖱️ \"Ventura clicou no mouse para abrir o jogo no computador.\" Nessa frase, \"mouse\" é:",
+"o": [
+"Um aparelho que move a seta na tela",
+"Um rato de verdade",
+"Um teclado",
+"Um alto-falante"
+],
+"x": "Computador e clicar indicam o aparelho.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c028",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🌎 \"Brasília é a capital do Brasil.\" Nessa frase, \"capital\" é:",
+"o": [
+"A cidade onde fica a sede do governo",
+"Uma letra maiúscula",
+"Um dinheiro guardado",
+"Uma rua principal"
+],
+"x": "Capital de um país é a cidade-sede do governo.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c029",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🧥 \"O casaco tem um botão solto.\" Nessa frase, \"botão\" é:",
+"o": [
+"Uma peça que fecha a roupa",
+"Uma flor que ainda não abriu",
+"Uma tecla do controle",
+"Um pedaço de pão"
+],
+"x": "Casaco indica o botão de roupa.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c030",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🌹 \"O botão da rosa vai abrir amanhã.\" Aqui, \"botão\" é:",
+"o": [
+"A flor que ainda não abriu",
+"Uma peça de roupa",
+"Uma tecla de aparelho",
+"Um interruptor"
+],
+"x": "Rosa indica o botão de flor.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c031",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "📺 \"Aperte o botão vermelho para ligar a TV.\" Aqui, \"botão\" é:",
+"o": [
+"Uma tecla de aparelho",
+"Uma flor fechada",
+"Uma peça de casaco",
+"Um enfeite"
+],
+"x": "Ligar a TV indica a tecla.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c032",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🏊 \"Ventura mergulhou na piscina do clube.\" E em \"Ventura mergulhou nos livros a semana toda\", \"mergulhou\" significa:",
+"o": [
+"Dedicou-se muito à leitura",
+"Pulou na água com os livros",
+"Afundou os livros",
+"Molhou os livros"
+],
+"x": "O sentido figurado indica concentração.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c033",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "❄️ \"A água da cachoeira estava gelada.\" E em \"Fiquei gelado de medo com o trovão\", \"gelado\" significa:",
+"o": [
+"Paralisado pelo susto",
+"Coberto de gelo",
+"Com febre",
+"Com muito calor"
+],
+"x": "Sentido figurado: travado pelo medo.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c034",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🔥 \"Ventura estava com o coração quentinho depois do abraço da avó.\" \"Coração quentinho\" significa:",
+"o": [
+"Sentindo carinho e alegria",
+"Com febre",
+"Com o peito queimado",
+"Com raiva"
+],
+"x": "Expressão figurada de afeto.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c035",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🦉 Leia: \"A coruja é noturna: dorme de dia e caça à noite.\" Pelo texto, \"noturna\" significa:",
+"o": [
+"Que é ativa à noite",
+"Que dorme à noite",
+"Que tem penas escuras",
+"Que mora em árvores"
+],
+"x": "O próprio texto explica a palavra.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c036",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🏜️ \"O sertão é árido: chove pouco e a terra fica seca boa parte do ano.\" \"Árido\" significa:",
+"o": [
+"Seco, com pouca água",
+"Muito frio",
+"Cheio de árvores",
+"Úmido"
+],
+"x": "A explicação depois dos dois-pontos define a palavra.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c037",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🐜 \"A formiga é incansável: trabalha o dia inteiro sem parar.\" \"Incansável\" quer dizer:",
+"o": [
+"Que não se cansa",
+"Que vive cansada",
+"Que é muito pequena",
+"Que vive escondida"
+],
+"x": "In- (não) + cansável.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c038",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🌊 \"O barco ficou à deriva, sem rumo, levado pela correnteza.\" \"À deriva\" significa:",
+"o": [
+"Sem direção, levado pela água",
+"Parado no porto",
+"Afundando rápido",
+"Indo a toda velocidade"
+],
+"x": "\"Sem rumo\" explica a expressão.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c039",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🧪 \"A mistura ficou turva, e não dava para ver o fundo do copo.\" \"Turva\" significa:",
+"o": [
+"Escura, pouco transparente",
+"Muito limpa",
+"Bem gelada",
+"Cheia de bolhas"
+],
+"x": "Não ver o fundo indica falta de transparência.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c040",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🎈 \"A criança ficou eufórica ao ver o parque: pulava e gritava de alegria.\" \"Eufórica\" significa:",
+"o": [
+"Muito animada",
+"Muito triste",
+"Com sono",
+"Com medo"
+],
+"x": "Pular e gritar de alegria indicam euforia.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c041",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🐢 \"O jabuti é longevo: pode viver mais de cem anos.\" \"Longevo\" significa:",
+"o": [
+"Que vive muito tempo",
+"Que anda devagar",
+"Que é muito comprido",
+"Que mora longe"
+],
+"x": "A explicação mostra a ideia de vida longa.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c042",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🌋 \"O vulcão estava inativo havia séculos, sem soltar lava nem fumaça.\" \"Inativo\" significa:",
+"o": [
+"Parado, sem atividade",
+"Muito perigoso",
+"Recém-criado",
+"Em erupção"
+],
+"x": "Sem lava nem fumaça indica que não está ativo.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c043",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "📖 \"O enredo do livro era intrigante: a cada página surgia um novo mistério.\" \"Intrigante\" significa:",
+"o": [
+"Que desperta curiosidade",
+"Que dá sono",
+"Que é curto",
+"Que é engraçado"
+],
+"x": "Novo mistério a cada página prende a curiosidade.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c044",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🧗 \"A subida era íngreme, e Ventura precisou usar as mãos para escalar.\" \"Íngreme\" significa:",
+"o": [
+"Muito inclinada",
+"Plana",
+"Escorregadia por chuva",
+"Curta"
+],
+"x": "Precisar das mãos indica uma subida muito inclinada.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c045",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🦎 \"O camaleão é capaz de se camuflar: muda de cor e some na paisagem.\" \"Camuflar\" significa:",
+"o": [
+"Disfarçar-se no ambiente",
+"Fugir correndo",
+"Trocar de pele",
+"Fazer barulho"
+],
+"x": "Mudar de cor para sumir é se disfarçar.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c046",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🍯 \"O mel é viscoso: escorre devagar da colher.\" \"Viscoso\" significa:",
+"o": [
+"Grosso, que escorre lentamente",
+"Muito líquido",
+"Muito doce",
+"Gelado"
+],
+"x": "Escorrer devagar indica viscosidade.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c047",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🌅 \"Acordamos na alvorada, quando o céu começava a clarear.\" \"Alvorada\" é:",
+"o": [
+"O começo da manhã",
+"O meio da tarde",
+"A meia-noite",
+"O pôr do sol"
+],
+"x": "O céu clareando indica o amanhecer.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c048",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🧹 \"O quarto estava impecável: tudo arrumado e limpinho.\" \"Impecável\" significa:",
+"o": [
+"Perfeito, sem defeito",
+"Bagunçado",
+"Pequeno",
+"Escuro"
+],
+"x": "A explicação depois dos dois-pontos ajuda a entender.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c049",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🐻 \"O urso hiberna no inverno: dorme por meses dentro da toca.\" \"Hibernar\" significa:",
+"o": [
+"Passar o inverno em sono profundo",
+"Mudar de toca",
+"Caçar no frio",
+"Perder o pelo"
+],
+"x": "O texto explica que o urso dorme por meses.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c050",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🎻 \"O som do violino era melodioso e agradável de ouvir.\" \"Melodioso\" significa:",
+"o": [
+"Suave e bonito de ouvir",
+"Barulhento",
+"Desafinado",
+"Muito baixo"
+],
+"x": "\"Agradável de ouvir\" confirma o sentido.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c051",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🛤️ \"A estrada era sinuosa, cheia de curvas pela serra.\" \"Sinuosa\" significa:",
+"o": [
+"Com muitas curvas",
+"Toda reta",
+"Asfaltada",
+"Muito larga"
+],
+"x": "A própria frase diz: cheia de curvas.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c052",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "💎 \"A pedra era rara: quase ninguém tinha visto uma igual.\" \"Rara\" significa:",
+"o": [
+"Difícil de encontrar",
+"Muito comum",
+"Muito barata",
+"Muito pesada"
+],
+"x": "Quase ninguém ter visto indica raridade.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c053",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🌧️ \"A garoa era tão fina que mal molhava o cabelo.\" \"Garoa\" é:",
+"o": [
+"Chuva fraquinha e fina",
+"Tempestade forte",
+"Granizo",
+"Neblina de fumaça"
+],
+"x": "Mal molhava indica chuva fraca.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c054",
+"topico": "por-5-sentidos",
+"hab": "EF35LP05",
+"e": "🐕 \"O cachorro estava ofegante depois de correr: respirava rápido, com a língua de fora.\" \"Ofegante\" significa:",
+"o": [
+"Respirando rápido e com esforço",
+"Dormindo",
+"Latindo alto",
+"Com fome"
+],
+"x": "A explicação descreve a respiração acelerada.",
+"s": false
+},
+{
+"id": "por-5-sentidos:c055",
+"topico": "por-5-sentidos",
+"hab": "EF05LP02",
+"e": "🥬 \"Na horta da escola, a turma colheu três pés de alface.\" Nessa frase, \"pés\" são:",
+"o": [
+"As plantas inteiras de alface",
+"Partes do corpo",
+"Medidas de comprimento",
+"Os pés de uma mesa"
+],
+"x": "Na horta, \"pé\" de alface é cada planta.",
+"s": false
+}
+]
+}

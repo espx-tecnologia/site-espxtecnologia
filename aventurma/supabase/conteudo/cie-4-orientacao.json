@@ -1,0 +1,1364 @@
+{
+"topico": "cie-4-orientacao",
+"autor": "claude",
+"itens": [
+{
+"id": "cie-4-orientacao:c001",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌄 De manhã cedo, o Sol aparece no horizonte do lado:",
+"o": [
+"Leste",
+"Oeste",
+"Norte",
+"Sul"
+],
+"x": "O Sol nasce para o lado leste.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c002",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌆 No fim da tarde, o Sol se põe no lado:",
+"o": [
+"Oeste",
+"Leste",
+"Norte",
+"Sul"
+],
+"x": "O Sol se põe para o lado oeste.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c003",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🪵 De manhã, a sombra de uma vara fincada no chão aponta para o:",
+"o": [
+"Oeste",
+"Leste",
+"Norte, sempre",
+"Céu"
+],
+"x": "Com o Sol a leste, a sombra fica do lado oposto: oeste.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c004",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌇 No fim da tarde, a sombra da vara aponta para o:",
+"o": [
+"Leste",
+"Oeste",
+"Sul, sempre",
+"Chão de baixo"
+],
+"x": "Com o Sol a oeste, a sombra vai para o lado oposto: leste.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c005",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "📏 Ao longo do dia, o tamanho da sombra da vara:",
+"o": [
+"Diminui até perto do meio-dia e depois aumenta",
+"Fica sempre igual",
+"Só aumenta",
+"Só diminui"
+],
+"x": "A sombra é mais curta quando o Sol está mais alto, perto do meio-dia.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c006",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🧭 Você abriu os braços: o direito aponta para onde o Sol nasce. Para onde aponta o braço esquerdo?",
+"o": [
+"Oeste",
+"Leste",
+"Norte",
+"Sul"
+],
+"x": "Braço direito a leste, braço esquerdo a oeste.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c007",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🙆 Com o braço direito para o leste e o esquerdo para o oeste, você fica de frente para o:",
+"o": [
+"Norte",
+"Sul",
+"Leste",
+"Oeste"
+],
+"x": "Nessa posição, a frente é o norte e as costas, o sul.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c008",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🙆 Com o braço direito para o leste e o esquerdo para o oeste, suas costas ficam voltadas para o:",
+"o": [
+"Sul",
+"Norte",
+"Leste",
+"Oeste"
+],
+"x": "A frente é o norte; as costas, o sul.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c009",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌞 O instrumento chamado gnômon é:",
+"o": [
+"Uma vara usada para observar a sombra do Sol",
+"Um tipo de bússola",
+"Um planeta",
+"Uma estrela"
+],
+"x": "Observando a sombra do gnômon, dá para achar os pontos cardeais.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c010",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🕰️ O relógio de sol marca as horas usando:",
+"o": [
+"A sombra de uma haste",
+"Pilhas",
+"Um ímã",
+"A luz da Lua"
+],
+"x": "Conforme o Sol muda de posição, a sombra da haste aponta para horas diferentes.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c011",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌤️ Ao meio-dia, numa cidade do Sul do Brasil, a sombra da vara fica mais curta e aponta mais ou menos para o:",
+"o": [
+"Sul",
+"Leste",
+"Oeste",
+"Norte"
+],
+"x": "No Sul do Brasil, o Sol do meio-dia fica para o norte, e a sombra aponta para o sul.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c012",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🏕️ Na experiência do gnômon, Bia marcou a ponta da sombra de hora em hora. A sombra mais curta do dia aponta para:",
+"o": [
+"Uma linha norte-sul",
+"Uma linha leste-oeste, sempre",
+"Lugar nenhum",
+"A Lua"
+],
+"x": "A sombra mais curta ajuda a traçar a direção norte-sul.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c013",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "☀️ Quais são os quatro pontos cardeais?",
+"o": [
+"Norte, sul, leste e oeste",
+"Direita, esquerda, frente e trás",
+"Cima, baixo, perto e longe",
+"Nordeste, sudeste, noroeste e sudoeste"
+],
+"x": "Esses são os pontos cardeais; os outros do meio são colaterais.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c014",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌅 Por que o Sol parece nascer sempre do mesmo lado?",
+"o": [
+"Porque a Terra gira sempre no mesmo sentido",
+"Porque o Sol anda ao redor da Terra",
+"Porque o vento empurra o Sol",
+"Porque a Lua puxa o Sol"
+],
+"x": "A rotação da Terra faz o Sol parecer surgir a leste.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c015",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌍 A palavra \"oriente\" quer dizer o lado onde o Sol:",
+"o": [
+"Nasce, o leste",
+"Se põe, o oeste",
+"Fica ao meio-dia",
+"Nunca aparece"
+],
+"x": "Oriente é o lado do nascente; ocidente é o lado do poente.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c016",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌇 \"Poente\" é o lado onde o Sol:",
+"o": [
+"Se põe",
+"Nasce",
+"Fica parado",
+"Some ao meio-dia"
+],
+"x": "Poente é o oeste, onde o Sol se põe.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c017",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🏃 Para fugir do sol forte do fim da tarde, Leo quer sentar na sombra do muro. O sol está a oeste. De que lado do muro fica a sombra?",
+"o": [
+"Do lado leste",
+"Do lado oeste",
+"Em cima do muro",
+"Não tem sombra"
+],
+"x": "A sombra fica do lado oposto ao Sol.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c018",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌳 Uma árvore no meio do pátio da escola faz sombra para o lado oeste. Que hora do dia deve ser?",
+"o": [
+"Manhã",
+"Fim da tarde",
+"Meia-noite",
+"Exatamente meio-dia"
+],
+"x": "De manhã o Sol está a leste e a sombra aponta para oeste.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c019",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌗 Com o gnômon, você só consegue achar os pontos cardeais:",
+"o": [
+"Em dia de sol, com sombra",
+"À noite",
+"Em dia nublado",
+"Debaixo da água"
+],
+"x": "Sem sol, não há sombra para observar.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c020",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🧑‍🔬 Para fazer um gnômon na escola, os materiais mais simples são:",
+"o": [
+"Uma vara reta e um chão plano ensolarado",
+"Um ímã e um prego",
+"Uma lanterna e um espelho",
+"Um balde de água"
+],
+"x": "Basta uma vara reta em pé e sol para observar a sombra.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c021",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "📐 A vara do gnômon deve ficar:",
+"o": [
+"Bem em pé, reta",
+"Deitada no chão",
+"Torta",
+"Enterrada inteira"
+],
+"x": "Em pé e reta, a sombra mostra corretamente a posição do Sol.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c022",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌞 Às 9 da manhã a sombra é comprida; ao meio-dia é curta. Por quê?",
+"o": [
+"Ao meio-dia o Sol está mais alto no céu",
+"O Sol fica maior ao meio-dia",
+"A vara cresce",
+"A sombra cansa"
+],
+"x": "Quanto mais alto o Sol, mais curta a sombra.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c023",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌙 À noite, sem Sol, um jeito antigo de se orientar no hemisfério sul era usar:",
+"o": [
+"O Cruzeiro do Sul",
+"O Sol da tarde",
+"A sombra da vara",
+"O arco-íris"
+],
+"x": "O Cruzeiro do Sul ajuda a achar a direção sul.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c024",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🗺️ Nordeste é a direção entre:",
+"o": [
+"Norte e leste",
+"Norte e oeste",
+"Sul e leste",
+"Sul e oeste"
+],
+"x": "Nordeste fica no meio do caminho entre o norte e o leste.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c025",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🗺️ Sudoeste é a direção entre:",
+"o": [
+"Sul e oeste",
+"Sul e leste",
+"Norte e oeste",
+"Norte e leste"
+],
+"x": "Sudoeste fica entre o sul e o oeste.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c026",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🏡 A janela do quarto da Malu recebe o sol da manhã. Para que lado ela está virada?",
+"o": [
+"Leste",
+"Oeste",
+"Para o chão",
+"Para dentro"
+],
+"x": "O sol da manhã vem do leste.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c027",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌻 Girassóis jovens acompanham o Sol durante o dia. De manhã eles estão virados para o:",
+"o": [
+"Leste",
+"Oeste",
+"Sul",
+"Chão"
+],
+"x": "Pela manhã, o Sol está a leste.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c028",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🏖️ Na praia, no fim da tarde, as sombras das pessoas ficam:",
+"o": [
+"Bem compridas",
+"Bem curtinhas",
+"Sumidas",
+"Do lado do Sol"
+],
+"x": "Com o Sol baixo, as sombras ficam longas.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c029",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🧭 A agulha da bússola é:",
+"o": [
+"Um ímã que aponta para o norte",
+"Um pedaço de vidro",
+"Um relógio",
+"Uma lupa"
+],
+"x": "A agulha imantada se alinha com o campo magnético da Terra.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c030",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🧲 Por que não se deve usar a bússola perto de um ímã forte?",
+"o": [
+"O ímã atrai a agulha e a direção fica errada",
+"O ímã quebra o vidro",
+"O ímã apaga os números",
+"O ímã esquenta a bússola"
+],
+"x": "O ímã perto desvia a agulha da bússola.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c031",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🧭 Comparando a sombra do gnômon com a bússola, os pontos cardeais achados devem ser:",
+"o": [
+"Quase os mesmos",
+"Totalmente opostos",
+"Sem relação",
+"Sempre trocados"
+],
+"x": "Os dois métodos apontam praticamente para as mesmas direções.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c032",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🌥️ Num dia nublado, qual instrumento ajuda mais a achar o norte?",
+"o": [
+"A bússola",
+"O gnômon",
+"O relógio de sol",
+"A sombra da árvore"
+],
+"x": "A bússola funciona com ou sem sol.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c033",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🧭 Na bússola, a letra L (ou E) indica o:",
+"o": [
+"Leste",
+"Lago",
+"Longe",
+"Lado esquerdo"
+],
+"x": "L de leste; em inglês, E de east.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c034",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🔤 Algumas bússolas vêm com letras em inglês. A letra W, de west, mostra o:",
+"o": [
+"Oeste",
+"Leste",
+"Norte",
+"Sul"
+],
+"x": "West quer dizer oeste; em português, a letra é O.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c035",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🧪 Na feira de ciências, Pedro esfregou uma agulha num ímã e a colocou numa rolha boiando na água. A agulha:",
+"o": [
+"Girou e apontou para o norte-sul",
+"Afundou",
+"Ficou parada sem direção",
+"Derreteu"
+],
+"x": "A agulha imantada funciona como bússola caseira.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c036",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🚢 Navegadores antigos usavam a bússola para:",
+"o": [
+"Saber a direção em alto-mar",
+"Medir a temperatura",
+"Pescar",
+"Ver estrelas de perto"
+],
+"x": "No mar, sem pontos de referência, a bússola mostra o rumo.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c037",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "📱 Hoje, celulares também mostram direções. Mas, numa trilha sem bateria, um bom plano é levar:",
+"o": [
+"Uma bússola",
+"Um copo",
+"Um travesseiro",
+"Uma lanterna sem pilha"
+],
+"x": "A bússola não precisa de bateria.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c038",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🧭 Com a bússola na mão, a agulha aponta para o norte. Para achar o leste, você olha:",
+"o": [
+"Para a direita do norte",
+"Para a esquerda do norte",
+"Para trás",
+"Para cima"
+],
+"x": "De frente para o norte, o leste fica à direita.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c039",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🧭 De frente para o norte, o oeste fica:",
+"o": [
+"À esquerda",
+"À direita",
+"Atrás",
+"Na frente"
+],
+"x": "Norte à frente, leste à direita, oeste à esquerda, sul atrás.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c040",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🧭 Se a agulha aponta para o norte, a outra ponta aponta para o:",
+"o": [
+"Sul",
+"Leste",
+"Oeste",
+"Norte também"
+],
+"x": "As pontas da agulha indicam norte e sul.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c041",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🧲 A bússola funciona porque a Terra se comporta como:",
+"o": [
+"Um ímã gigante",
+"Uma lâmpada",
+"Um relógio",
+"Uma panela"
+],
+"x": "O planeta tem um campo magnético que orienta a agulha.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c042",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🗺️ Rosa dos ventos é o desenho que mostra:",
+"o": [
+"Os pontos cardeais e colaterais",
+"As cores do mapa",
+"As flores de um jardim",
+"Os ventos de hoje"
+],
+"x": "Ela aparece em mapas e bússolas para indicar direções.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c043",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🧭 Gnômon e bússola têm o mesmo objetivo:",
+"o": [
+"Descobrir os pontos cardeais",
+"Medir a temperatura",
+"Contar as horas da noite",
+"Ver estrelas"
+],
+"x": "Os dois ajudam a orientar-se no espaço.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c044",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🌞 Uma vantagem do gnômon em relação à bússola é:",
+"o": [
+"Pode ser feito só com uma vara e o Sol",
+"Funciona à noite",
+"Funciona em dia nublado",
+"Funciona dentro de casa sem luz"
+],
+"x": "O gnômon é simples, mas depende do Sol.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c045",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🌧️ Num dia de chuva, por que a bússola leva vantagem sobre o gnômon?",
+"o": [
+"Funciona mesmo sem sol",
+"Precisa de sol forte",
+"Só funciona ao meio-dia",
+"Mostra as horas"
+],
+"x": "A bússola usa o magnetismo da Terra, não a luz.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c046",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🏕️ No acampamento, a turma marcou o leste pelo nascer do Sol e conferiu com a bússola. A diferença foi pequena. Isso mostra que:",
+"o": [
+"Os dois métodos combinam",
+"A bússola está quebrada",
+"O Sol nasce em qualquer lugar",
+"O acampamento girou"
+],
+"x": "Gnômon, Sol e bússola dão direções muito parecidas.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c047",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🔩 A agulha da bússola é feita de um material atraído por ímã, como:",
+"o": [
+"Ferro ou aço",
+"Madeira",
+"Plástico",
+"Vidro"
+],
+"x": "Só materiais magnéticos funcionam como agulha.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c048",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌍 Quanto tempo a Terra leva para dar uma volta completa em torno de si mesma?",
+"o": [
+"Cerca de 24 horas",
+"Cerca de 1 ano",
+"Cerca de 1 mês",
+"Cerca de 1 semana"
+],
+"x": "Esse giro, chamado rotação, forma o dia e a noite.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c049",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "☀️ Quanto tempo a Terra leva para dar uma volta completa ao redor do Sol?",
+"o": [
+"Cerca de 365 dias",
+"Cerca de 24 horas",
+"Cerca de 30 dias",
+"Cerca de 7 dias"
+],
+"x": "Esse movimento, a translação, marca o ano.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c050",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌙 O ciclo das fases da Lua dura cerca de:",
+"o": [
+"29 dias e meio",
+"7 dias",
+"365 dias",
+"24 horas"
+],
+"x": "De uma lua nova até a próxima passam cerca de 29 dias e meio.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c051",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "📅 O \"mês\" foi criado por muitos povos observando:",
+"o": [
+"As fases da Lua",
+"As marés do rio só",
+"O canto dos pássaros",
+"As cores do céu"
+],
+"x": "O ciclo lunar inspirou a ideia de mês.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c052",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "📆 O ano tem 365 dias, mas a cada 4 anos tem um dia a mais. Esse ano se chama:",
+"o": [
+"Bissexto",
+"Lunar",
+"Duplo",
+"Curto"
+],
+"x": "O dia extra (29 de fevereiro) ajusta o calendário à volta da Terra ao redor do Sol.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c053",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🗓️ Por que existe o ano bissexto?",
+"o": [
+"Porque a volta da Terra ao redor do Sol dura um pouco mais de 365 dias",
+"Porque fevereiro é curto",
+"Porque a Lua pediu",
+"Porque o Sol atrasa"
+],
+"x": "Sobra cerca de um quarto de dia por ano; a cada 4 anos, junta-se um dia.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c054",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌕 Lua cheia hoje. Mais ou menos quando será a próxima lua cheia?",
+"o": [
+"Daqui a cerca de 1 mês",
+"Amanhã",
+"Daqui a 1 semana",
+"Daqui a 1 ano"
+],
+"x": "O ciclo das fases dura cerca de 29 dias e meio.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c055",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌑 Na lua nova, a Lua:",
+"o": [
+"Quase não aparece no céu à noite",
+"Aparece toda iluminada",
+"Fica vermelha sempre",
+"Some para sempre"
+],
+"x": "Na lua nova, a face iluminada não está voltada para nós.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c056",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌓 Depois da lua nova vem o:",
+"o": [
+"Quarto crescente",
+"Quarto minguante",
+"Eclipse",
+"Lua azul"
+],
+"x": "A ordem é nova, crescente, cheia, minguante.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c057",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌕 Depois do quarto crescente vem a:",
+"o": [
+"Lua cheia",
+"Lua nova",
+"Quarto minguante",
+"Lua dupla"
+],
+"x": "Crescente vai aumentando até a Lua ficar cheia.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c058",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌗 Depois da lua cheia vem o:",
+"o": [
+"Quarto minguante",
+"Quarto crescente",
+"Lua nova direto",
+"Lua quadrada"
+],
+"x": "A parte iluminada vai diminuindo: é o minguante.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c059",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌾 Povos indígenas usavam o céu como calendário para:",
+"o": [
+"Saber a época de plantar, colher e fazer festas",
+"Contar dinheiro",
+"Construir prédios",
+"Ver televisão"
+],
+"x": "A observação do céu organizava o trabalho e a vida.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c060",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌌 Os Tupi-Guarani observavam a constelação da Ema para saber:",
+"o": [
+"A chegada de uma estação do ano",
+"A hora do almoço",
+"O dia do aniversário",
+"O preço das coisas"
+],
+"x": "O aparecimento da Ema no céu marcava mudanças de estação.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c061",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🏺 Os egípcios antigos perceberam que a cheia do rio Nilo acontecia sempre na mesma época do ano. Isso ajudou a criar:",
+"o": [
+"Um calendário para a agricultura",
+"Um mapa do mar",
+"Uma bússola",
+"Um relógio de pulso"
+],
+"x": "Observar ciclos da natureza ajudou a organizar o calendário.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c062",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌙 Calendário lunar é aquele baseado:",
+"o": [
+"Nas fases da Lua",
+"Na posição das montanhas",
+"Nos dias de chuva",
+"Nas estações de trem"
+],
+"x": "Alguns povos contam os meses pelas fases da Lua.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c063",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "☀️ Calendário solar é aquele baseado:",
+"o": [
+"Na volta da Terra ao redor do Sol",
+"Nas fases da Lua só",
+"Nos dias da semana",
+"Nas marés"
+],
+"x": "O calendário que usamos no Brasil é solar.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c064",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🎆 O calendário usado no Brasil, com 12 meses e 365 dias, é chamado de:",
+"o": [
+"Calendário gregoriano",
+"Calendário lunar",
+"Calendário escolar",
+"Calendário de bolso"
+],
+"x": "Ele é solar e usado em grande parte do mundo.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c065",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌍 O dia e a noite acontecem porque:",
+"o": [
+"A Terra gira em torno de si mesma",
+"O Sol apaga à noite",
+"A Lua tampa o Sol todos os dias",
+"As nuvens escondem o Sol"
+],
+"x": "Com a rotação, cada lado da Terra fica um tempo virado para o Sol.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c066",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌏 Quando é dia no Brasil, do outro lado do planeta, no Japão, é:",
+"o": [
+"Noite",
+"Dia também",
+"Meio-dia sempre",
+"Sempre amanhecer"
+],
+"x": "Lados opostos da Terra estão em períodos diferentes do dia.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c067",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🎂 Se a Bia faz aniversário todo 10 de julho, quantas voltas a Terra dá ao redor do Sol entre um aniversário e outro?",
+"o": [
+"Uma",
+"Duas",
+"Doze",
+"Trezentas e sessenta e cinco"
+],
+"x": "Um ano é uma volta completa da Terra ao redor do Sol.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c068",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "📏 Quantas fases principais da Lua existem?",
+"o": [
+"4",
+"2",
+"8",
+"12"
+],
+"x": "Nova, crescente, cheia e minguante.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c069",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌊 As marés do mar têm relação com:",
+"o": [
+"A atração da Lua",
+"O vento da tarde",
+"A cor da água",
+"Os peixes"
+],
+"x": "A Lua puxa a água do mar e forma as marés.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c070",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌙 A Lua dá uma volta ao redor da Terra em cerca de:",
+"o": [
+"27 a 29 dias",
+"1 dia",
+"1 ano",
+"1 hora"
+],
+"x": "Essa volta está ligada ao ciclo de fases, por volta de um mês.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c071",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "📅 Um ano tem quantos meses no nosso calendário?",
+"o": [
+"12",
+"10",
+"13",
+"52"
+],
+"x": "O calendário gregoriano divide o ano em 12 meses.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c072",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🗓️ Um ano tem cerca de quantas semanas?",
+"o": [
+"52",
+"12",
+"30",
+"100"
+],
+"x": "365 dias divididos em semanas de 7 dias dão cerca de 52 semanas.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c073",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🕛 Um dia tem quantas horas?",
+"o": [
+"24",
+"12",
+"60",
+"7"
+],
+"x": "A rotação da Terra dura cerca de 24 horas.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c074",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌙 Por que a Lua parece mudar de forma durante o mês?",
+"o": [
+"Vemos partes diferentes da sua face iluminada pelo Sol",
+"A Lua encolhe",
+"As nuvens recortam a Lua",
+"A Lua acende e apaga"
+],
+"x": "A Lua não muda de forma; muda a parte iluminada que vemos.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c075",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌕 A Lua brilha porque:",
+"o": [
+"Reflete a luz do Sol",
+"Tem luz própria",
+"Tem lâmpadas",
+"Pega fogo"
+],
+"x": "A Lua é iluminada pelo Sol.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c076",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌾 Na roça, agricultores observam as estações para plantar. As estações acontecem por causa:",
+"o": [
+"Da inclinação da Terra enquanto ela gira ao redor do Sol",
+"Da Lua cheia",
+"Do vento",
+"Das montanhas"
+],
+"x": "A inclinação da Terra faz a luz do Sol chegar diferente ao longo do ano.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c077",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🍂 Quantas estações do ano existem?",
+"o": [
+"4",
+"2",
+"6",
+"12"
+],
+"x": "Primavera, verão, outono e inverno.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c078",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "☀️ No Brasil, o verão começa por volta de:",
+"o": [
+"Dezembro",
+"Junho",
+"Abril",
+"Setembro, sempre no dia 1"
+],
+"x": "No hemisfério sul, o verão começa perto de 21 de dezembro.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c079",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "❄️ No Brasil, o inverno começa por volta de:",
+"o": [
+"Junho",
+"Dezembro",
+"Março",
+"Outubro"
+],
+"x": "No hemisfério sul, o inverno começa perto de 21 de junho.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c080",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌱 A primavera no Brasil começa por volta de:",
+"o": [
+"Setembro",
+"Março",
+"Junho",
+"Dezembro"
+],
+"x": "No hemisfério sul, a primavera começa perto de 22 de setembro.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c081",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🍁 O outono no Brasil começa por volta de:",
+"o": [
+"Março",
+"Setembro",
+"Junho",
+"Dezembro"
+],
+"x": "No hemisfério sul, o outono começa perto de 20 de março.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c082",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🏛️ O nome do mês \"julho\" vem de um governante romano chamado:",
+"o": [
+"Júlio César",
+"Pedro Álvares Cabral",
+"Dom Pedro",
+"Tiradentes"
+],
+"x": "Os romanos deram nome a vários meses que usamos até hoje.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c083",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌙 Muitas festas tradicionais, como as de algumas culturas asiáticas, mudam de data todo ano porque seguem:",
+"o": [
+"Um calendário lunar",
+"O calendário escolar",
+"O relógio de pulso",
+"A previsão do tempo"
+],
+"x": "O ciclo da Lua não coincide exatamente com nosso calendário solar.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c084",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🧮 Se uma semana tem 7 dias, quantos dias têm 4 semanas?",
+"o": [
+"28",
+"30",
+"24",
+"21"
+],
+"x": "4 × 7 = 28, quase um ciclo da Lua.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c085",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌍 Rotação é o movimento da Terra:",
+"o": [
+"Em torno de si mesma",
+"Ao redor do Sol",
+"Ao redor da Lua",
+"Para cima e para baixo"
+],
+"x": "A rotação forma o dia e a noite.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c086",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "☀️ Translação é o movimento da Terra:",
+"o": [
+"Ao redor do Sol",
+"Em torno de si mesma",
+"Ao redor da Lua",
+"Parada no espaço"
+],
+"x": "A translação dura cerca de um ano.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c087",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌄 Por que o Sol aparece em horários diferentes em cidades distantes do Brasil?",
+"o": [
+"Por causa da rotação da Terra, que ilumina primeiro o leste",
+"Porque o Sol é maior no Norte",
+"Porque cada cidade tem um Sol",
+"Porque as montanhas seguram o Sol"
+],
+"x": "Cidades mais a leste veem o Sol nascer antes.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c088",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌌 Antigos navegadores e agricultores usavam as estrelas para:",
+"o": [
+"Se orientar e marcar o tempo",
+"Brincar de esconde-esconde",
+"Medir a chuva",
+"Esquentar a noite"
+],
+"x": "As estrelas mudam de posição de forma regular ao longo do ano.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c089",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🏫 No pátio, ao meio-dia, a sombra do mastro da bandeira está bem curta. Às 4 da tarde ela estará:",
+"o": [
+"Mais comprida",
+"Mais curta",
+"Igual",
+"Sumida"
+],
+"x": "No fim da tarde o Sol está mais baixo e a sombra cresce.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c090",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🌞 Duda quer saber onde fica o norte sem bússola, num dia de sol no meio da manhã. Uma boa ideia é:",
+"o": [
+"Observar a sombra de uma vara por algumas horas",
+"Olhar para a Lua",
+"Molhar o dedo e levantar",
+"Esperar a noite"
+],
+"x": "A sombra do gnômon ajuda a achar os pontos cardeais.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c091",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "⛵ Por que é importante conhecer os pontos cardeais?",
+"o": [
+"Para se orientar e descrever caminhos",
+"Para saber a temperatura",
+"Para medir o peso",
+"Para contar estrelas"
+],
+"x": "Eles ajudam a localizar lugares e seguir rotas.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c092",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🏔️ Para quem está na trilha, o Sol nascendo à direita indica que a pessoa caminha para o:",
+"o": [
+"Norte",
+"Sul",
+"Leste",
+"Oeste"
+],
+"x": "Se o leste está à direita, a frente é o norte.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c093",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI09",
+"e": "🏔️ Para quem está na trilha, o Sol se pondo à frente indica que a pessoa caminha para o:",
+"o": [
+"Oeste",
+"Leste",
+"Norte",
+"Sul"
+],
+"x": "O Sol se põe a oeste: andar na direção do pôr do sol é ir para o oeste.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c094",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "🧭 Ao lado de uma panela de ferro, a bússola de Gabi apontou errado. Por quê?",
+"o": [
+"O ferro desviou a agulha",
+"A panela estava quente",
+"A agulha ficou com fome",
+"O norte mudou de lugar"
+],
+"x": "Materiais de ferro perto da bússola atrapalham a leitura.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c095",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI10",
+"e": "📍 Em um mapa com rosa dos ventos, o norte costuma ficar:",
+"o": [
+"Na parte de cima",
+"Na parte de baixo",
+"No centro",
+"Do lado direito"
+],
+"x": "Por convenção, o norte fica no alto dos mapas.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c096",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌓 Gabi viu a Lua com a metade iluminada no começo da noite, e a parte clara aumentou nos dias seguintes. Essa fase era:",
+"o": [
+"Quarto crescente",
+"Quarto minguante",
+"Lua nova",
+"Lua cheia"
+],
+"x": "Se a parte iluminada aumenta, a Lua está crescendo.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:c097",
+"topico": "cie-4-orientacao",
+"hab": "EF04CI11",
+"e": "🌚 Na lua nova, a Lua está:",
+"o": [
+"Entre a Terra e o Sol",
+"Atrás da Terra, do lado oposto ao Sol",
+"Dentro do Sol",
+"Longe do sistema solar"
+],
+"x": "Na lua nova, o lado iluminado fica voltado para o Sol, não para nós.",
+"s": false
+}
+]
+}

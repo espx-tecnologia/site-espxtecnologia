@@ -1,0 +1,1672 @@
+{
+"topico": "cie-5-consumo",
+"autor": "claude",
+"itens": [
+{
+"id": "cie-5-consumo:c001",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🚿 Qual atitude economiza mais água no banho?",
+"o": [
+"Fechar o chuveiro enquanto se ensaboa",
+"Tomar banho bem demorado",
+"Deixar o chuveiro ligado esperando",
+"Tomar dois banhos seguidos"
+],
+"x": "Fechar o registro ao se ensaboar evita desperdício.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c002",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🪥 Escovando os dentes com a torneira aberta, a água gasta é muito maior. O certo é:",
+"o": [
+"Molhar a escova, fechar a torneira e abrir só para enxaguar",
+"Deixar aberta o tempo todo",
+"Usar a mangueira",
+"Encher um balde grande"
+],
+"x": "Fechar a torneira pode economizar vários litros por escovação.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c003",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🚗 Para lavar o carro gastando menos água, o melhor é usar:",
+"o": [
+"Balde e pano",
+"Mangueira aberta por uma hora",
+"Chuveiro",
+"Água potável da piscina"
+],
+"x": "Balde controla a quantidade de água.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c004",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🧹 Para limpar a calçada sem desperdício, é melhor:",
+"o": [
+"Varrer com vassoura",
+"Lavar com mangueira aberta",
+"Jogar baldes de água limpa sem parar",
+"Esperar a enchente"
+],
+"x": "A vassoura limpa sem gastar água.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c005",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "💧 Uma torneira pingando o dia todo:",
+"o": [
+"Desperdiça muitos litros de água",
+"Não gasta nada",
+"Economiza água",
+"Limpa o cano"
+],
+"x": "Gota a gota, o desperdício é grande; consertar é economizar.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c006",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🌧️ Guardar água da chuva em cisterna serve para:",
+"o": [
+"Regar plantas e lavar o quintal",
+"Beber sem tratar",
+"Encher a piscina com sabão",
+"Desperdiçar"
+],
+"x": "A água da chuva pode ser reutilizada em usos que não exigem água potável.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c007",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🧺 Reaproveitar a água da máquina de lavar roupa serve para:",
+"o": [
+"Lavar o quintal ou a calçada",
+"Beber",
+"Cozinhar",
+"Tomar banho"
+],
+"x": "Água com sabão pode ser reaproveitada em limpezas.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c008",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🍽️ Lavar a louça com a torneira fechada enquanto ensaboa ajuda a:",
+"o": [
+"Gastar menos água",
+"Gastar mais detergente",
+"Sujar mais a louça",
+"Esquentar a água"
+],
+"x": "Abrir só para enxaguar evita desperdício.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c009",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🏭 Além de beber, onde mais as pessoas usam muita água?",
+"o": [
+"Na agricultura, na indústria e na produção de energia",
+"Só no banho",
+"Só na cozinha",
+"Em lugar nenhum"
+],
+"x": "Plantar, fabricar e gerar energia gastam muita água.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c010",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🌾 Qual atividade usa a maior parte da água doce no Brasil?",
+"o": [
+"A irrigação das plantações",
+"Os banhos",
+"As piscinas",
+"Os bebedouros das escolas"
+],
+"x": "A agricultura irrigada é a maior consumidora de água.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c011",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "👕 Produzir uma camiseta de algodão gasta muita água porque:",
+"o": [
+"O algodão precisa de água para crescer e a fábrica usa água para tingir",
+"A camiseta é feita de água",
+"A loja lava todas antes",
+"O algodão nasce no rio"
+],
+"x": "Vários produtos têm \"água escondida\" na produção.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c012",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "📄 O papel é feito principalmente de:",
+"o": [
+"Madeira de árvores",
+"Petróleo",
+"Areia",
+"Ferro"
+],
+"x": "A celulose do papel vem da madeira.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c013",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🥤 O plástico comum é feito principalmente a partir do:",
+"o": [
+"Petróleo",
+"Algodão",
+"Leite",
+"Areia da praia"
+],
+"x": "O petróleo é um recurso que não se renova rápido.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c014",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🍾 O vidro é fabricado principalmente com:",
+"o": [
+"Areia",
+"Madeira",
+"Petróleo",
+"Algodão"
+],
+"x": "Areia derretida em fornos muito quentes vira vidro.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c015",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🥫 As latinhas de bebida são feitas principalmente de:",
+"o": [
+"Alumínio",
+"Papel",
+"Vidro",
+"Madeira"
+],
+"x": "O alumínio vem de um minério chamado bauxita.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c016",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "⛏️ O alumínio é retirado de um minério chamado:",
+"o": [
+"Bauxita",
+"Granito",
+"Areia",
+"Argila branca"
+],
+"x": "A bauxita é extraída de minas.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c017",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🌲 Usar menos papel ajuda a:",
+"o": [
+"Cortar menos árvores e gastar menos água e energia",
+"Aumentar o lixo",
+"Gastar mais madeira",
+"Sujar os rios"
+],
+"x": "Fabricar papel usa madeira, água e energia.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c018",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "📝 Uma ótima forma de usar menos papel na escola é:",
+"o": [
+"Usar os dois lados da folha",
+"Arrancar folhas para rascunho",
+"Usar uma folha por palavra",
+"Jogar o caderno fora no meio do ano"
+],
+"x": "Aproveitar as folhas reduz o consumo de papel.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c019",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "💡 Qual atitude economiza energia elétrica?",
+"o": [
+"Desligar a luz ao sair do cômodo",
+"Deixar a TV ligada sem ninguém",
+"Abrir a geladeira toda hora",
+"Deixar o carregador na tomada sem uso"
+],
+"x": "Apagar a luz evita gasto à toa.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c020",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🧊 Abrir e fechar a geladeira muitas vezes:",
+"o": [
+"Gasta mais energia",
+"Economiza energia",
+"Não muda nada",
+"Esfria a cozinha de propósito"
+],
+"x": "O ar quente entra e o motor trabalha mais.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c021",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "☀️ Aproveitar a luz do Sol durante o dia, com janelas abertas, ajuda a:",
+"o": [
+"Gastar menos energia com lâmpadas",
+"Gastar mais energia",
+"Esquentar a geladeira",
+"Apagar o Sol"
+],
+"x": "Luz natural é de graça.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c022",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🔋 Pilhas recarregáveis ajudam o ambiente porque:",
+"o": [
+"Podem ser usadas muitas vezes, gerando menos lixo",
+"Duram só um dia",
+"São feitas de papel",
+"Não precisam de energia nunca"
+],
+"x": "Menos pilhas descartadas, menos resíduos tóxicos.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c023",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🚲 Ir de bicicleta ou a pé, quando é seguro, ajuda a:",
+"o": [
+"Poluir menos o ar",
+"Gastar mais combustível",
+"Aumentar a fumaça",
+"Aumentar o trânsito"
+],
+"x": "Menos carros na rua, menos poluição.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c024",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🧃 Recurso natural renovável é aquele que:",
+"o": [
+"Pode se renovar na natureza em pouco tempo, se for bem cuidado",
+"Acaba para sempre depois de usado",
+"Só existe nas fábricas",
+"É feito de plástico"
+],
+"x": "Água, árvores plantadas e o Sol são exemplos.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c025",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "⛽ Petróleo é um recurso não renovável porque:",
+"o": [
+"Leva milhões de anos para se formar",
+"Cresce em árvores",
+"Cai com a chuva",
+"Nasce todo dia"
+],
+"x": "O que usamos hoje não se repõe no nosso tempo de vida.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c026",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🌳 A madeira pode ser renovável se:",
+"o": [
+"As árvores forem replantadas e as florestas cuidadas",
+"Cortarmos tudo de uma vez",
+"Ninguém plantar mais",
+"Queimarmos as florestas"
+],
+"x": "O manejo responsável permite usar e repor.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c027",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🚰 Água potável deve ser usada com cuidado porque:",
+"o": [
+"Precisa ser tratada e não é infinita em todo lugar",
+"Existe em quantidade infinita em todo lugar",
+"Não precisa de tratamento",
+"Faz mal economizar"
+],
+"x": "Tratar e distribuir água tem custo e limites.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c028",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🧪 Na escola, a turma mediu: uma torneira aberta encheu um balde de 10 litros em 1 minuto. Em 5 minutos de torneira aberta, quantos litros saem?",
+"o": [
+"50 litros",
+"10 litros",
+"15 litros",
+"5 litros"
+],
+"x": "10 litros por minuto × 5 minutos = 50 litros.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c029",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🧺 Juntar roupa para lavar tudo de uma vez na máquina cheia ajuda a:",
+"o": [
+"Economizar água e energia",
+"Gastar mais água",
+"Estragar a máquina",
+"Sujar mais a roupa"
+],
+"x": "Lavar poucas peças várias vezes gasta mais.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c030",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🍲 Cozinhar com a panela tampada ajuda a:",
+"o": [
+"Gastar menos gás e energia",
+"Gastar mais gás",
+"Esfriar a comida",
+"Queimar o alimento"
+],
+"x": "A tampa segura o calor e a comida cozinha mais rápido.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c031",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🏠 Uma casa com aquecedor solar de água usa:",
+"o": [
+"A energia do Sol para esquentar a água do banho",
+"Gás do petróleo",
+"Carvão",
+"Eletricidade o tempo todo"
+],
+"x": "Placas no telhado captam o calor do Sol.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c032",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🧴 Comprar produtos com refil ajuda porque:",
+"o": [
+"Reaproveita a embalagem e gera menos lixo",
+"Gera mais lixo",
+"Gasta mais plástico",
+"Não muda nada"
+],
+"x": "O refil usa menos material de embalagem.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c033",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🛍️ Por que levar sacola reutilizável para as compras?",
+"o": [
+"Para usar menos sacolas plásticas descartáveis",
+"Para gastar mais plástico",
+"Para pagar mais caro",
+"Para carregar menos"
+],
+"x": "Sacolas reutilizáveis evitam lixo plástico.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c034",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🍃 Uma folha de papel usada só de um lado pode virar:",
+"o": [
+"Bloco de rascunho",
+"Lixo na hora",
+"Comida de peixe",
+"Combustível de carro"
+],
+"x": "Reutilizar é dar mais uso antes de descartar.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c035",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🔌 Aparelhos em modo de espera, com a luzinha acesa:",
+"o": [
+"Continuam gastando um pouco de energia",
+"Não gastam nada",
+"Produzem energia",
+"Carregam a casa"
+],
+"x": "Tirar da tomada evita esse gasto.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c036",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🌬️ Secar a roupa no varal em vez de na secadora elétrica:",
+"o": [
+"Economiza energia",
+"Gasta mais energia",
+"Molha a roupa",
+"Estraga o tecido sempre"
+],
+"x": "O sol e o vento secam de graça.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c037",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "💦 Para regar o jardim gastando menos água, o melhor é:",
+"o": [
+"Usar regador e regar no começo da manhã",
+"Usar mangueira ao meio-dia",
+"Regar a calçada também",
+"Deixar a mangueira aberta a noite toda"
+],
+"x": "Menos evaporação e água só onde precisa.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c038",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🏫 Na escola, uma boa ideia para economizar água é:",
+"o": [
+"Instalar torneiras que fecham sozinhas",
+"Deixar as torneiras abertas no recreio",
+"Lavar o pátio todo dia com mangueira",
+"Encher baldes sem uso"
+],
+"x": "Torneiras automáticas evitam esquecimentos.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c039",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🍎 Planejar o lanche e servir só o que vai consumir evita:",
+"o": [
+"Desperdício de alimentos",
+"Fome no planeta inteiro de uma vez",
+"Gastar menos",
+"Lixo reciclável"
+],
+"x": "Alimento jogado fora desperdiça também a água e a energia usadas para produzi-lo.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c040",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🥕 Talos e cascas de legumes podem ser usados em:",
+"o": [
+"Receitas como sopas e bolinhos",
+"Tinta de parede",
+"Combustível de avião",
+"Nada"
+],
+"x": "Aproveitar partes do alimento reduz o desperdício.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c041",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🏗️ Areia, pedra e ferro usados em construções vêm:",
+"o": [
+"Da natureza, por mineração",
+"Das nuvens",
+"Dos rios de plástico",
+"Das plantas"
+],
+"x": "Construir usa muitos recursos naturais.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c042",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🌞 Placas solares no telhado transformam:",
+"o": [
+"Luz do Sol em energia elétrica",
+"Chuva em gás",
+"Vento em água",
+"Calor da Terra em plástico"
+],
+"x": "É uma fonte renovável e limpa.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c043",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "📦 Comprar algo de que realmente se precisa, e não por impulso, é:",
+"o": [
+"Consumo consciente",
+"Desperdício",
+"Reciclagem de vidro",
+"Compostagem"
+],
+"x": "Pensar antes de comprar evita gastar recursos à toa.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c044",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🧸 Brinquedos em bom estado que ninguém usa mais podem:",
+"o": [
+"Ser doados ou trocados",
+"Ir para o lixo comum",
+"Ser queimados",
+"Ser enterrados"
+],
+"x": "Doar e trocar dá nova vida aos objetos.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c045",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "💧 Por que vazamentos em canos devem ser consertados logo?",
+"o": [
+"Desperdiçam água tratada sem ninguém usar",
+"Ajudam a regar",
+"Limpam a casa",
+"Economizam água"
+],
+"x": "Um vazamento escondido pode gastar muita água.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c046",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🧑‍🔧 Uma descarga que fica escorrendo água sem parar deve:",
+"o": [
+"Ser consertada",
+"Ficar assim",
+"Ser usada mais vezes",
+"Ser tampada com papel"
+],
+"x": "O vazamento na descarga desperdiça muita água.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c047",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🌍 Por que o uso sustentável dos recursos é importante?",
+"o": [
+"Para que as próximas gerações também tenham água, alimento e materiais",
+"Para gastar mais hoje",
+"Para acabar com os recursos logo",
+"Porque os recursos são infinitos"
+],
+"x": "Sustentável é usar sem esgotar.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c048",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🍶 Garrafas de vidro retornáveis voltam para a fábrica para:",
+"o": [
+"Serem lavadas e usadas de novo",
+"Serem jogadas no mar",
+"Virarem areia na hora",
+"Serem enterradas"
+],
+"x": "Reutilizar evita fabricar novas garrafas.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c049",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🧽 Usar pano de prato lavável em vez de papel-toalha descartável ajuda a:",
+"o": [
+"Gerar menos lixo",
+"Gerar mais lixo",
+"Gastar mais árvores",
+"Sujar a cozinha"
+],
+"x": "Materiais laváveis duram muito.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c050",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "♻️ Os 3 Rs, em ordem de importância, são:",
+"o": [
+"Reduzir, reutilizar e reciclar",
+"Reciclar, rasgar e reduzir",
+"Reutilizar, recolher e rir",
+"Reduzir, remar e rolar"
+],
+"x": "Primeiro diminuir o consumo, depois reutilizar e, por fim, reciclar.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c051",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🔵 Na coleta seletiva, o papel vai na lixeira:",
+"o": [
+"Azul",
+"Vermelha",
+"Verde",
+"Amarela"
+],
+"x": "Azul: papel. Vermelho: plástico. Verde: vidro. Amarelo: metal.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c052",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🔴 Na coleta seletiva, o plástico vai na lixeira:",
+"o": [
+"Vermelha",
+"Azul",
+"Verde",
+"Amarela"
+],
+"x": "Vermelho é para plástico.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c053",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🟢 Na coleta seletiva, o vidro vai na lixeira:",
+"o": [
+"Verde",
+"Azul",
+"Vermelha",
+"Amarela"
+],
+"x": "Verde é para vidro.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c054",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🟡 Na coleta seletiva, o metal vai na lixeira:",
+"o": [
+"Amarela",
+"Azul",
+"Vermelha",
+"Verde"
+],
+"x": "Amarelo é para metal.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c055",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🟤 Restos de comida e cascas, na coleta seletiva, vão na lixeira:",
+"o": [
+"Marrom, de orgânicos",
+"Azul",
+"Amarela",
+"Verde"
+],
+"x": "Marrom é para resíduos orgânicos.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c056",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🥛 A caixinha de leite longa vida é feita de papel, plástico e alumínio. Ela:",
+"o": [
+"Pode ser reciclada em usinas especiais",
+"Não pode ser reciclada nunca",
+"Vai no lixo orgânico",
+"Vira adubo na horta"
+],
+"x": "As camadas são separadas e reaproveitadas.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c057",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🧃 Antes de colocar embalagens na lixeira de recicláveis, é bom:",
+"o": [
+"Tirar os restos de comida e bebida",
+"Encher de água",
+"Rasgar em pedacinhos minúsculos sempre",
+"Misturar com restos de comida"
+],
+"x": "Embalagens limpas são mais fáceis de reciclar.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c058",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🔋 Pilhas e baterias usadas devem ir para:",
+"o": [
+"Pontos de coleta especiais",
+"O lixo comum",
+"O rio",
+"A composteira"
+],
+"x": "Elas têm substâncias que contaminam solo e água.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c059",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "💡 Lâmpadas fluorescentes quebradas ou queimadas devem ir para:",
+"o": [
+"Pontos de coleta especiais",
+"A lixeira de vidro comum",
+"O vaso de plantas",
+"O lixo orgânico"
+],
+"x": "Elas têm substâncias perigosas e precisam de descarte especial.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c060",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "📱 Celulares e computadores velhos são chamados de lixo eletrônico. Eles devem ir para:",
+"o": [
+"Pontos de coleta de eletrônicos",
+"O lixo comum",
+"A lixeira de papel",
+"O rio"
+],
+"x": "Têm metais que podem ser reaproveitados e outros que poluem.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c061",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🛢️ Óleo de cozinha usado nunca deve ir para a pia porque:",
+"o": [
+"Entope canos e polui muito a água",
+"Limpa os canos",
+"Alimenta os peixes",
+"Evapora rápido"
+],
+"x": "O óleo deve ser guardado em garrafa e levado a pontos de coleta.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c062",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🧼 O óleo de cozinha usado pode ser reciclado e virar:",
+"o": [
+"Sabão",
+"Água potável",
+"Suco",
+"Papel"
+],
+"x": "Com o processo certo, o óleo vira sabão ou biocombustível.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c063",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🍌 Cascas de frutas e restos de verduras podem virar adubo pela:",
+"o": [
+"Compostagem",
+"Queima",
+"Reciclagem de vidro",
+"Incineração"
+],
+"x": "Na composteira, viram adubo para plantas.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c064",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🧴 Um pote de sorvete vazio pode ser reutilizado como:",
+"o": [
+"Pote para guardar objetos",
+"Lixo na hora",
+"Alimento",
+"Combustível"
+],
+"x": "Reutilizar dá outra função ao objeto.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c065",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🥫 Reciclar latas de alumínio economiza:",
+"o": [
+"Energia e minério",
+"Mais água do mar",
+"Petróleo para sempre",
+"Nada"
+],
+"x": "Reciclar alumínio gasta muito menos energia do que tirar da bauxita.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c066",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "📰 Papel reciclado é feito de:",
+"o": [
+"Papel usado",
+"Plástico derretido",
+"Vidro moído",
+"Restos de comida"
+],
+"x": "O papel usado vira massa e forma papel novo.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c067",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🍾 O vidro pode ser reciclado:",
+"o": [
+"Muitas vezes, sem perder qualidade",
+"Só uma vez",
+"Nunca",
+"Só se for colorido"
+],
+"x": "O vidro derretido vira vidro novo.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c068",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🏫 Uma proposta coletiva para a escola produzir menos lixo é:",
+"o": [
+"Cada aluno ter garrafinha e evitar copos descartáveis",
+"Usar mais copos descartáveis",
+"Jogar o lixo no pátio",
+"Imprimir tudo duas vezes"
+],
+"x": "Pequenas mudanças de todos diminuem muito o lixo.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c069",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🎨 Rolos de papelão e caixas de ovo podem virar:",
+"o": [
+"Material de artes e brinquedos",
+"Lixo misturado",
+"Comida",
+"Pilhas"
+],
+"x": "Reutilizar em artes é criativo e reduz o lixo.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c070",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🗑️ Por que não se deve misturar recicláveis com restos de comida?",
+"o": [
+"A sujeira atrapalha a reciclagem",
+"Para o lixo ficar mais pesado",
+"Porque os recicláveis viram adubo",
+"Porque não faz diferença"
+],
+"x": "Material sujo de comida é mais difícil de reciclar.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c071",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "👷 Catadores e cooperativas de reciclagem:",
+"o": [
+"Separam e encaminham materiais para reciclar, ajudando o ambiente",
+"Jogam o lixo no rio",
+"Queimam os materiais",
+"Não têm importância"
+],
+"x": "Eles fazem um trabalho importante para a reciclagem.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c072",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🌊 Plástico jogado na rua pode chegar ao mar e:",
+"o": [
+"Prejudicar animais marinhos",
+"Virar alimento saudável",
+"Sumir na hora",
+"Limpar a água"
+],
+"x": "Muitos animais confundem plástico com alimento.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c073",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🐢 Por que tartarugas marinhas engolem sacolas plásticas?",
+"o": [
+"Confundem com águas-vivas, que servem de alimento para elas",
+"Porque gostam de plástico",
+"Porque o plástico é doce",
+"Para brincar"
+],
+"x": "Sacola na água parece água-viva.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c074",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🥤 Canudos de plástico descartáveis podem ser trocados por:",
+"o": [
+"Canudos reutilizáveis ou nenhum canudo",
+"Mais canudos de plástico",
+"Canudos de isopor",
+"Sacolas"
+],
+"x": "Evitar descartáveis reduz o lixo.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c075",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🎒 Antes de comprar material escolar novo, uma atitude consciente é:",
+"o": [
+"Ver o que sobrou do ano anterior e ainda pode ser usado",
+"Comprar tudo novo sempre",
+"Jogar fora o que sobrou",
+"Comprar o dobro"
+],
+"x": "Reaproveitar materiais é consumo consciente.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c076",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "📚 Livros didáticos em bom estado, no fim do ano, podem:",
+"o": [
+"Ser doados para outros estudantes",
+"Ser jogados no lixo",
+"Ser queimados",
+"Ser rasgados"
+],
+"x": "Doar livros reaproveita o material.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c077",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🏭 Aterro sanitário é:",
+"o": [
+"Um local preparado para receber lixo, com proteção do solo e da água",
+"Um lixão a céu aberto",
+"Um rio",
+"Uma composteira caseira"
+],
+"x": "No aterro, o solo é impermeabilizado e o chorume é tratado.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c078",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "⚠️ Lixão a céu aberto é um problema porque:",
+"o": [
+"Polui o solo, a água e o ar e atrai animais que transmitem doenças",
+"Deixa a cidade limpa",
+"Produz água potável",
+"Não tem problema"
+],
+"x": "O chorume e a fumaça contaminam o ambiente.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c079",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "💧 O que é o chorume que sai do lixo?",
+"o": [
+"O líquido escuro que escorre do lixo em decomposição",
+"Água limpa",
+"Um tipo de suco",
+"O nome do caminhão do lixo"
+],
+"x": "O chorume pode contaminar o solo e a água.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c080",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🔄 Reutilizar é diferente de reciclar porque:",
+"o": [
+"Reutilizar usa o objeto de novo; reciclar transforma o material em outro produto",
+"São a mesma coisa",
+"Reciclar é usar de novo sem mudar",
+"Reutilizar é derreter"
+],
+"x": "Pote virando porta-lápis é reutilizar; garrafa virando fibra de tecido é reciclar.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c081",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "👚 Garrafas PET recicladas podem virar:",
+"o": [
+"Fios para tecidos e vassouras",
+"Água potável",
+"Vidro",
+"Papel"
+],
+"x": "O plástico PET pode ser transformado em fibras.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c082",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "➖ Reduzir, o primeiro R, significa:",
+"o": [
+"Consumir menos e evitar desperdício",
+"Jogar mais coisas fora",
+"Comprar mais",
+"Reciclar tudo"
+],
+"x": "Reduzir é o passo mais importante: menos lixo desde o começo.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c083",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🧪 Ideia de solução tecnológica para a escola: uma composteira feita com baldes. Ela serve para:",
+"o": [
+"Transformar restos do lanche em adubo para a horta",
+"Guardar pilhas",
+"Lavar a louça",
+"Esquentar o lanche"
+],
+"x": "A composteira reduz o lixo orgânico e produz adubo.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c084",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "💡 Um ecoponto é:",
+"o": [
+"Um local para entregar materiais como entulho, eletrônicos e óleo",
+"Uma loja de brinquedos",
+"Um ponto de ônibus",
+"Um parque de diversões"
+],
+"x": "O ecoponto recebe materiais que não vão no lixo comum.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c085",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🧃 Uma turma quer diminuir o lixo do lanche. Qual proposta é melhor?",
+"o": [
+"Levar o lanche em pote reutilizável",
+"Embalar cada biscoito separado",
+"Usar copos descartáveis",
+"Levar sacolas plásticas extras"
+],
+"x": "O pote reutilizável evita embalagens descartáveis.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c086",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "📦 Embalagens exageradas, com muitas camadas, geram:",
+"o": [
+"Mais lixo",
+"Menos lixo",
+"Adubo",
+"Água limpa"
+],
+"x": "Escolher produtos com menos embalagem ajuda a reduzir.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c087",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🔋 O que pode acontecer se pilhas forem jogadas no lixo comum?",
+"o": [
+"Substâncias tóxicas podem contaminar o solo e a água",
+"Elas viram adubo",
+"Elas recarregam sozinhas",
+"Nada"
+],
+"x": "Por isso existem pontos de coleta de pilhas.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c088",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🍂 Folhas secas do jardim podem:",
+"o": [
+"Ir para a composteira ou cobrir o solo da horta",
+"Ser queimadas no quintal",
+"Ir para o lixo de vidro",
+"Ir para o rio"
+],
+"x": "As folhas viram adubo e protegem o solo.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c089",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🎉 Para a festa da turma gerar menos lixo, uma boa ideia é:",
+"o": [
+"Usar pratos e copos laváveis",
+"Usar o dobro de descartáveis",
+"Soltar balões no céu",
+"Jogar confete de plástico na rua"
+],
+"x": "Itens laváveis evitam montanhas de lixo.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c090",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🧵 Roupas que ficaram pequenas podem:",
+"o": [
+"Ser doadas, trocadas ou virar retalhos",
+"Ir para o lixo comum",
+"Ser queimadas",
+"Ser enterradas"
+],
+"x": "Roupas têm muitas outras vidas.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c091",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🌱 Garrafas PET cortadas podem virar:",
+"o": [
+"Vasinhos para mudas",
+"Comida para pássaros",
+"Combustível",
+"Água potável"
+],
+"x": "Reutilizar a garrafa evita o lixo e ajuda a horta.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c092",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🚛 Por que a coleta seletiva é importante?",
+"o": [
+"Ajuda a separar materiais para reciclagem",
+"Mistura todo o lixo",
+"Aumenta o lixão",
+"Suja as ruas"
+],
+"x": "Separar facilita o reaproveitamento.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c093",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🏷️ O símbolo com três setas em triângulo nas embalagens indica que:",
+"o": [
+"O material pode ser reciclado",
+"O produto é doce",
+"A embalagem é de vidro sempre",
+"O produto vence amanhã"
+],
+"x": "É o símbolo da reciclagem.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c094",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🧪 Na feira de ciências, Joana fez papel reciclado: picou papel velho, deixou de molho, bateu com água e espalhou numa tela. O que ela fez?",
+"o": [
+"Reciclagem",
+"Compostagem",
+"Evaporação de sal",
+"Fermentação"
+],
+"x": "O papel usado virou papel novo.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c095",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "📏 Na pesagem do lixo da escola em uma semana, a turma achou 20 kg de lixo orgânico. Uma solução é:",
+"o": [
+"Fazer compostagem para virar adubo",
+"Queimar no pátio",
+"Jogar no rio",
+"Enterrar no parquinho"
+],
+"x": "A compostagem aproveita o lixo orgânico.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c096",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🖍️ Lápis de cor gastos e tocos de giz de cera podem:",
+"o": [
+"Ser derretidos e virar giz novo",
+"Ir para o rio",
+"Ser jogados na composteira",
+"Ser jogados na lixeira de vidro"
+],
+"x": "Derretendo e moldando, viram novos gizes.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c097",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🔌 Desligar aparelhos da tomada à noite é uma forma de:",
+"o": [
+"Reduzir o consumo de energia",
+"Reciclar eletricidade",
+"Gerar lixo",
+"Gastar mais"
+],
+"x": "Reduzir é o primeiro dos 3 Rs.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c098",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🏆 Na campanha da escola, todas as turmas juntas juntaram 300 kg de recicláveis. O que isso mostra?",
+"o": [
+"Que ações coletivas fazem grande diferença",
+"Que reciclar não adianta",
+"Que uma pessoa sozinha faz mais",
+"Que o lixo some sozinho"
+],
+"x": "Juntos, os resultados ficam muito maiores.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c099",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🧃 Uma tampinha de garrafa de plástico vai em qual lixeira?",
+"o": [
+"Vermelha, do plástico",
+"Azul",
+"Verde",
+"Marrom"
+],
+"x": "Tampinhas de plástico são recicláveis.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c100",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "📄 Papel engordurado, como guardanapo sujo, costuma:",
+"o": [
+"Não servir para reciclar papel",
+"Ser o melhor para reciclar",
+"Ir na lixeira de vidro",
+"Virar metal"
+],
+"x": "A gordura atrapalha a reciclagem do papel.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c101",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🔩 Um prego enferrujado e uma lata de conserva vão na lixeira:",
+"o": [
+"Amarela, de metal",
+"Azul",
+"Verde",
+"Vermelha"
+],
+"x": "Metais vão na lixeira amarela.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c102",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🍶 Um pote de vidro de geleia limpo vai na lixeira:",
+"o": [
+"Verde",
+"Azul",
+"Amarela",
+"Vermelha"
+],
+"x": "Vidro vai na lixeira verde.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c103",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "📰 Jornais e revistas velhos vão na lixeira:",
+"o": [
+"Azul",
+"Verde",
+"Amarela",
+"Marrom"
+],
+"x": "Papel vai na lixeira azul.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c104",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🌎 Qual destas atitudes NÃO combina com consumo consciente?",
+"o": [
+"Comprar coisas só porque estão na moda e logo jogar fora",
+"Consertar o que quebrou",
+"Doar o que não usa",
+"Planejar as compras"
+],
+"x": "Consumo consciente evita trocas desnecessárias.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c105",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🛠️ Consertar um objeto quebrado em vez de jogar fora é uma forma de:",
+"o": [
+"Reutilizar e reduzir o lixo",
+"Aumentar o lixo",
+"Reciclar o vidro",
+"Gastar mais"
+],
+"x": "Consertar prolonga a vida dos objetos.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c106",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "💡 Desafio de invenção: um sistema que leva a água da chuva do telhado para um tambor, com filtro de tela. Ele resolve qual problema?",
+"o": [
+"Desperdício de água em usos que não exigem água potável",
+"Falta de luz",
+"Excesso de lixo orgânico",
+"Pilhas velhas"
+],
+"x": "A água da chuva pode lavar quintal e regar plantas.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c107",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🧪 Na escola, a turma montou um \"minhocário\" com caixas empilhadas. Ele ajuda a:",
+"o": [
+"Transformar restos orgânicos em húmus",
+"Reciclar vidro",
+"Guardar pilhas",
+"Produzir plástico"
+],
+"x": "As minhocas aceleram a decomposição.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c108",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "♻️ Qual é o melhor destino para um caderno usado pela metade?",
+"o": [
+"Usar as folhas em branco como rascunho",
+"Jogar fora no lixo comum",
+"Queimar",
+"Rasgar e espalhar"
+],
+"x": "Aproveitar as folhas é reutilizar.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c109",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🚮 Em passeios no parque, o lixo que você produz deve:",
+"o": [
+"Ser levado até uma lixeira ou para casa",
+"Ficar na grama",
+"Ser enterrado",
+"Ser jogado no lago"
+],
+"x": "Lixo no lugar certo protege animais e plantas.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c110",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🥫 Por que amassar latas antes de levar para a reciclagem ajuda?",
+"o": [
+"Ocupam menos espaço no transporte",
+"Mudam de material",
+"Ficam mais pesadas",
+"Viram vidro"
+],
+"x": "Mais latas cabem em cada viagem.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c111",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🌱 Bioplástico é um plástico feito a partir de:",
+"o": [
+"Plantas, como milho ou cana",
+"Petróleo apenas",
+"Vidro",
+"Ferro"
+],
+"x": "É uma alternativa ao plástico de petróleo.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c112",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🏘️ Uma proposta coletiva para o bairro é organizar um dia de troca de brinquedos. Isso ajuda a:",
+"o": [
+"Reutilizar objetos e diminuir compras",
+"Aumentar o lixo",
+"Gastar mais",
+"Poluir o rio"
+],
+"x": "Trocar dá nova vida aos brinquedos.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c113",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "🧃 Por que é importante separar o lixo em casa, mesmo que o bairro não tenha coleta seletiva?",
+"o": [
+"Dá para levar recicláveis a ecopontos ou cooperativas",
+"Não adianta nada",
+"Para o lixo ficar mais pesado",
+"Para os recicláveis apodrecerem"
+],
+"x": "A separação facilita o reaproveitamento.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c114",
+"topico": "cie-5-consumo",
+"hab": "EF05CI05",
+"e": "💭 Antes de comprar algo novo, uma boa pergunta é:",
+"o": [
+"Eu realmente preciso disso?",
+"Qual é o mais caro?",
+"Como posso comprar dois?",
+"Onde jogo o velho fora hoje?"
+],
+"x": "Pensar antes evita desperdício de recursos.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c115",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🧮 Um banho de 15 minutos gasta cerca de 135 litros. Um banho de 5 minutos, no mesmo chuveiro, gasta cerca de:",
+"o": [
+"45 litros",
+"135 litros",
+"90 litros",
+"15 litros"
+],
+"x": "135 ÷ 3 = 45 litros: um terço do tempo, um terço da água.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c116",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🧪 A turma da Clara mediu que uma torneira pingando enche um copo de 200 mL em 1 hora. Em 5 horas, quanto ela desperdiça?",
+"o": [
+"1 litro",
+"200 mL",
+"500 mL",
+"2 litros"
+],
+"x": "200 mL × 5 = 1.000 mL = 1 litro.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c117",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🏡 Na casa de Davi, a família trocou as lâmpadas antigas por lâmpadas de LED. Isso ajuda porque o LED:",
+"o": [
+"Gasta menos energia para iluminar",
+"Gasta mais energia",
+"Esquenta mais a casa",
+"Precisa de pilha"
+],
+"x": "O LED ilumina bem consumindo menos.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c118",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "💧 Água de reúso é:",
+"o": [
+"Água já usada e tratada para usos que não são beber",
+"Água mineral de garrafa",
+"Água da chuva só para beber",
+"Água do mar pura"
+],
+"x": "Ela serve para lavar ruas, regar e usos industriais.",
+"s": false
+},
+{
+"id": "cie-5-consumo:c119",
+"topico": "cie-5-consumo",
+"hab": "EF05CI04",
+"e": "🌾 Por que a irrigação por gotejamento é mais sustentável que a de jatos fortes?",
+"o": [
+"Leva a água direto à raiz, com menos desperdício",
+"Gasta mais água",
+"Molha as folhas sem necessidade",
+"Precisa de chuva"
+],
+"x": "O gotejamento perde menos água por evaporação e escorrimento.",
+"s": false
+}
+]
+}

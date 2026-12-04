@@ -1,0 +1,1602 @@
+{
+"topico": "geo-5-ambiente",
+"autor": "claude",
+"itens": [
+{
+"id": "geo-5-ambiente:c001",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "💧 Um rio com água transparente, peixes e mata nas margens tem boa:",
+"o": [
+"Qualidade ambiental",
+"Poluição",
+"Erosão",
+"Contaminação"
+],
+"x": "Água limpa, vida e vegetação indicam um ambiente saudável.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c002",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🟤 Água escura, espuma e mau cheiro num rio são sinais de:",
+"o": [
+"Poluição",
+"Água potável",
+"Rio saudável",
+"Chuva limpa"
+],
+"x": "Esgoto e resíduos mudam a cor e o cheiro da água.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c003",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🚽 O esgoto das casas, quando não é tratado, vai parar:",
+"o": [
+"Nos rios e no mar",
+"Nas nuvens",
+"Dentro das montanhas",
+"No espaço"
+],
+"x": "Por isso as estações de tratamento são tão importantes.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c004",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🏭 Os resíduos líquidos que as fábricas despejam são chamados de:",
+"o": [
+"Efluentes industriais",
+"Nascentes",
+"Afluentes naturais",
+"Chuvas ácidas"
+],
+"x": "Eles precisam ser tratados antes de voltar ao rio.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c005",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🛢️ Quando um navio derrama petróleo no mar, forma-se uma mancha chamada de:",
+"o": [
+"Maré negra",
+"Maré cheia",
+"Maré baixa",
+"Onda gigante"
+],
+"x": "O óleo cobre a água e prejudica aves, peixes e praias.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c006",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🐦 Uma ave marinha coberta de óleo não consegue:",
+"o": [
+"Voar nem se aquecer direito",
+"Nadar mais rápido",
+"Ficar mais leve",
+"Mudar de cor sozinha"
+],
+"x": "O óleo gruda nas penas.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c007",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🧴 Pequenos pedaços de plástico que poluem os oceanos são chamados de:",
+"o": [
+"Microplásticos",
+"Microrganismos bons",
+"Corais",
+"Plânctons"
+],
+"x": "Eles vêm da quebra de garrafas, sacolas e embalagens.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c008",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🐢 Por que sacolas plásticas no mar são perigosas para as tartarugas?",
+"o": [
+"Elas confundem as sacolas com águas-vivas",
+"As sacolas são alimento",
+"As tartarugas usam como casa",
+"Não há perigo"
+],
+"x": "As tartarugas engolem o plástico por engano.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c009",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🏞️ Uma Estação de Tratamento de Esgoto serve para:",
+"o": [
+"Limpar o esgoto antes de devolver a água ao rio",
+"Fabricar esgoto",
+"Poluir o rio",
+"Guardar lixo seco"
+],
+"x": "O tratamento reduz a poluição.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c010",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🚰 Antes de chegar à torneira, a água do rio passa por uma estação que a deixa:",
+"o": [
+"Própria para beber",
+"Mais suja",
+"Salgada",
+"Fervendo"
+],
+"x": "A água passa por filtragem e desinfecção.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c011",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🌾 Agrotóxicos usados em excesso nas lavouras podem:",
+"o": [
+"Ser levados pela chuva até os rios",
+"Limpar a água",
+"Virar peixe",
+"Sumir sem deixar rastro"
+],
+"x": "Os resíduos contaminam a água.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c012",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🟢 Muito adubo e esgoto num lago fazem crescer algas demais. Isso deixa a água:",
+"o": [
+"Com menos oxigênio para os peixes",
+"Mais limpa",
+"Mais gelada",
+"Com mais peixes sempre"
+],
+"x": "O excesso de algas consome o oxigênio.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c013",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "⛏️ O garimpo ilegal pode poluir os rios com:",
+"o": [
+"Mercúrio",
+"Açúcar",
+"Sal de cozinha",
+"Mel"
+],
+"x": "O mercúrio é usado para separar o ouro e contamina peixes e pessoas.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c014",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🌊 O Rio Tietê, em São Paulo, é conhecido por ter trechos muito poluídos por:",
+"o": [
+"Esgoto urbano e industrial",
+"Neve",
+"Areia de praia",
+"Folhas secas"
+],
+"x": "Projetos de despoluição tentam recuperar o rio.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c015",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "♻️ Para proteger os oceanos, podemos:",
+"o": [
+"Diminuir o uso de plástico descartável",
+"Jogar lixo na praia",
+"Usar mais canudos plásticos",
+"Deixar a garrafa na areia"
+],
+"x": "Menos plástico, menos lixo no mar.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c016",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🏖️ A bandeira vermelha na praia, colocada após análise da água, indica que:",
+"o": [
+"A água está imprópria para banho",
+"A água está ótima",
+"Há salva-vidas",
+"É dia de festa"
+],
+"x": "Órgãos ambientais analisam a balneabilidade.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c017",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🔬 Para saber se a água de um rio está boa, os técnicos analisam:",
+"o": [
+"Oxigênio, cor, cheiro e presença de bactérias",
+"Só a cor do céu",
+"O nome do rio",
+"A idade dos peixes"
+],
+"x": "Vários indicadores medem a qualidade.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c018",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🐟 Os peixes estão sumindo de um rio que antes era cheio deles. Isso indica:",
+"o": [
+"Um problema grave na qualidade da água",
+"Água muito limpa",
+"Festa dos peixes",
+"Excesso de oxigênio"
+],
+"x": "Isso pode ser sinal de poluição.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c019",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🌱 A mata ciliar ajuda a qualidade da água porque:",
+"o": [
+"Filtra a terra e os poluentes antes de chegarem ao rio",
+"Joga folhas que sujam",
+"Seca o rio",
+"Atrai lixo"
+],
+"x": "As plantas da margem protegem o rio.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c020",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🏙️ O lixo das ruas, quando chove, pode chegar aos rios pelas:",
+"o": [
+"Galerias de água da chuva",
+"Janelas",
+"Antenas",
+"Árvores"
+],
+"x": "Por isso não se deve jogar lixo na rua.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c021",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🌍 O oceano produz boa parte do oxigênio do planeta graças a:",
+"o": [
+"Algas microscópicas",
+"Navios",
+"Petróleo",
+"Areia"
+],
+"x": "O fitoplâncton faz fotossíntese.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c022",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🛳️ A água que os navios carregam como lastro pode levar para outros mares:",
+"o": [
+"Espécies que não são do lugar",
+"Só água limpa",
+"Ouro",
+"Corais novos bons"
+],
+"x": "Espécies invasoras desequilibram o ambiente.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c023",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🌫️ O ar de boa qualidade é aquele:",
+"o": [
+"Com pouca fumaça e poucos poluentes",
+"Cheio de fumaça",
+"Cinza e pesado",
+"Com cheiro forte"
+],
+"x": "A qualidade do ar também é medida.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c024",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🌡️ A fumaça de fábricas e carros, junto com o calor, pode formar uma névoa poluída chamada:",
+"o": [
+"Smog",
+"Orvalho",
+"Neblina de mar",
+"Granizo"
+],
+"x": "Ela é comum em grandes cidades.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c025",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🪣 Lavar a calçada com mangueira por muito tempo é um exemplo de:",
+"o": [
+"Desperdício de água",
+"Economia",
+"Reciclagem",
+"Tratamento"
+],
+"x": "Uma vassoura e um balde resolvem gastando menos.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c026",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🗑️ Um terreno onde o lixo é jogado a céu aberto, sem nenhum cuidado, é um:",
+"o": [
+"Lixão",
+"Aterro sanitário",
+"Centro de reciclagem",
+"Parque"
+],
+"x": "Lixões contaminam o solo, a água e atraem animais.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c027",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🚛 No aterro sanitário, o lixo é:",
+"o": [
+"Colocado sobre uma manta e coberto com terra",
+"Queimado na rua",
+"Jogado no rio",
+"Deixado ao vento"
+],
+"x": "O aterro protege o solo e a água.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c028",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🟦 Na coleta seletiva, o papel vai no recipiente de cor:",
+"o": [
+"Azul",
+"Vermelha",
+"Verde",
+"Amarela"
+],
+"x": "Azul é para papel e papelão.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c029",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🟥 A garrafa PET de plástico deve ir para a lixeira de qual cor?",
+"o": [
+"Vermelha",
+"Azul",
+"Verde",
+"Amarela"
+],
+"x": "Vermelho é para plástico.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c030",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🟩 Ventura vai descartar um pote de vidro vazio. Qual lixeira da coleta seletiva ela procura?",
+"o": [
+"A verde",
+"A azul",
+"A vermelha",
+"A amarela"
+],
+"x": "Verde é para vidro.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c031",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🟨 Depois da festa, sobraram latinhas de alumínio. Para reciclar, elas vão na lixeira:",
+"o": [
+"Amarela",
+"Azul",
+"Vermelha",
+"Verde"
+],
+"x": "Amarelo é para metal, como alumínio e aço.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c032",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🟫 Cascas de frutas e restos de verduras podem virar adubo na:",
+"o": [
+"Compostagem",
+"Incineração",
+"Lixão",
+"Coleta de vidro"
+],
+"x": "A compostagem transforma resto orgânico em adubo.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c033",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "♻️ Os 3 Rs da sustentabilidade são:",
+"o": [
+"Reduzir, reutilizar e reciclar",
+"Rir, rodar e rolar o lixo",
+"Rasgar, raspar e remover",
+"Reunir, rimar e repetir"
+],
+"x": "Primeiro reduzimos, depois reutilizamos e por fim reciclamos.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c034",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🫙 Usar um pote de vidro vazio para guardar lápis é:",
+"o": [
+"Reutilizar",
+"Reciclar",
+"Reduzir",
+"Desperdiçar"
+],
+"x": "Reutilizar é dar um novo uso ao objeto.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c035",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🛍️ Levar uma sacola de pano ao mercado em vez de pegar sacolas plásticas é:",
+"o": [
+"Reduzir",
+"Reciclar",
+"Reutilizar o plástico",
+"Desperdiçar"
+],
+"x": "Reduzir é diminuir o lixo desde o início.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c036",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🧑‍🔧 Os catadores de materiais recicláveis ajudam a cidade porque:",
+"o": [
+"Separam e encaminham materiais para a reciclagem",
+"Espalham o lixo",
+"Queimam tudo",
+"Jogam no rio"
+],
+"x": "Eles têm papel importante na limpeza urbana.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c037",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🦟 Água parada em pneus e vasos pode virar criadouro de:",
+"o": [
+"Mosquitos",
+"Peixes",
+"Pássaros",
+"Abelhas"
+],
+"x": "É importante não deixar água acumulada.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c038",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🏭 Uma fábrica que solta muita fumaça perto da escola é um problema porque:",
+"o": [
+"Polui o ar que as crianças respiram",
+"Deixa o ar mais limpo",
+"Faz chover doce",
+"Não muda nada"
+],
+"x": "Indústrias precisam de filtros e controle.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c039",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🔊 Uma obra barulhenta ao lado da escola atrapalha porque causa:",
+"o": [
+"Poluição sonora",
+"Poluição da água",
+"Erosão",
+"Seca"
+],
+"x": "O barulho dificulta a concentração.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c040",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🎨 Pichar paredes de prédios históricos é:",
+"o": [
+"Um dano ao patrimônio da cidade",
+"Uma forma de conservar",
+"Obrigatório",
+"Uma ajuda ao museu"
+],
+"x": "Pichação em patrimônio é proibida por lei.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c041",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🏛️ Um prédio antigo abandonado e caindo é um problema porque:",
+"o": [
+"A cidade perde parte da sua história",
+"O prédio fica mais bonito",
+"Isso não importa",
+"Atrai mais turistas"
+],
+"x": "Preservar o patrimônio guarda a memória.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c042",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🏚️ Para proteger construções históricas, o poder público pode fazer o:",
+"o": [
+"Tombamento",
+"Desmatamento",
+"Loteamento",
+"Asfaltamento"
+],
+"x": "O bem tombado não pode ser destruído.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c043",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🌳 A turma notou que a praça perto da escola está sem árvores e muito quente. Uma boa proposta é:",
+"o": [
+"Pedir à prefeitura o plantio de árvores e ajudar a cuidar",
+"Cimentar a praça toda",
+"Pichar os bancos",
+"Jogar entulho"
+],
+"x": "Propor soluções é exercer a cidadania.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c044",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🗑️ Há lixo acumulado na esquina da escola. Uma solução possível é:",
+"o": [
+"Pedir lixeiras e coleta regular à prefeitura",
+"Esconder o lixo no mato",
+"Queimar o lixo",
+"Jogar mais lixo"
+],
+"x": "O município é responsável pela coleta.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c045",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🌊 O córrego do bairro está cheio de lixo. A turma pode:",
+"o": [
+"Fazer uma campanha e avisar o órgão ambiental",
+"Jogar mais lixo",
+"Ignorar",
+"Aterrar o córrego"
+],
+"x": "A participação da comunidade ajuda a resolver.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c046",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🔥 Queimar lixo no quintal é errado porque:",
+"o": [
+"Polui o ar e pode causar incêndios",
+"Limpa o ar",
+"Gera adubo bom",
+"É obrigatório"
+],
+"x": "A queima de lixo é proibida em muitos lugares.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c047",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🧱 Entulho de obra jogado em terreno baldio pode:",
+"o": [
+"Acumular água e atrair animais",
+"Virar floresta",
+"Limpar o terreno",
+"Sumir sozinho"
+],
+"x": "O entulho deve ir para locais próprios.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c048",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🔋 Pilhas e baterias usadas devem ser:",
+"o": [
+"Levadas a pontos de coleta especiais",
+"Jogadas no lixo comum",
+"Enterradas no quintal",
+"Jogadas no rio"
+],
+"x": "Elas têm metais que poluem o solo e a água.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c049",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🛢️ O óleo de cozinha usado não deve ir para a pia porque:",
+"o": [
+"Entope canos e polui a água",
+"Limpa os canos",
+"Vira água potável",
+"Ajuda os peixes"
+],
+"x": "O óleo pode ser reciclado em sabão.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c050",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🧼 O óleo de cozinha usado pode ser reciclado e virar:",
+"o": [
+"Sabão",
+"Leite",
+"Vidro",
+"Papel"
+],
+"x": "Muitos projetos recolhem óleo para fazer sabão.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c051",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "💡 Uma escola que instala placas solares e capta água da chuva está:",
+"o": [
+"Cuidando do ambiente e economizando",
+"Gastando mais",
+"Poluindo",
+"Desperdiçando"
+],
+"x": "São soluções sustentáveis.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c052",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🚗 Uma ação para diminuir a poluição do ar perto da escola é:",
+"o": [
+"Incentivar ir a pé, de bicicleta ou de ônibus",
+"Ir de carro sozinho todo dia",
+"Deixar o carro ligado parado",
+"Queimar folhas"
+],
+"x": "Menos carros, menos fumaça.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c053",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🐕 Recolher as fezes do cachorro na calçada é uma atitude de:",
+"o": [
+"Cuidado com o espaço público",
+"Desrespeito",
+"Desperdício",
+"Poluição"
+],
+"x": "Calçadas limpas são de todos.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c054",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🌍 Ventura fez uma lista de problemas ambientais do bairro. Qual NÃO é um problema?",
+"o": [
+"Uma horta comunitária bem cuidada",
+"Lixo na calçada",
+"Esgoto a céu aberto",
+"Fumaça de queimada"
+],
+"x": "A horta é uma solução, não um problema.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c055",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🧭 Para estudar os problemas ambientais do bairro, a turma pode:",
+"o": [
+"Observar, fotografar e entrevistar moradores",
+"Inventar dados",
+"Ficar só em sala",
+"Copiar de outro bairro"
+],
+"x": "Uma investigação começa pela observação.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c056",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "📝 Depois de identificar um problema no bairro, o passo seguinte é:",
+"o": [
+"Pensar em soluções e apresentar a quem pode ajudar",
+"Esquecer",
+"Reclamar só entre amigos",
+"Desistir"
+],
+"x": "Propor soluções faz parte da cidadania.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c057",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🌲 Uma área verde no bairro que está sendo derrubada para construção irregular deve ser:",
+"o": [
+"Denunciada ao órgão ambiental",
+"Ignorada",
+"Aplaudida",
+"Incendiada"
+],
+"x": "Construções irregulares prejudicam o ambiente.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c058",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🐀 Um lixão perto de casas atrai:",
+"o": [
+"Ratos, baratas e urubus",
+"Borboletas raras",
+"Golfinhos",
+"Turistas"
+],
+"x": "O lixo exposto atrai animais que transmitem problemas.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c059",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🏞️ Transformar um antigo lixão em parque depois de recuperado é um exemplo de:",
+"o": [
+"Recuperação ambiental",
+"Poluição",
+"Desmatamento",
+"Erosão"
+],
+"x": "Áreas degradadas podem ser recuperadas.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c060",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🎒 Usar os dois lados da folha do caderno é uma forma de:",
+"o": [
+"Reduzir o consumo de papel",
+"Desperdiçar",
+"Reciclar vidro",
+"Poluir o ar"
+],
+"x": "Menos papel, menos árvores cortadas.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c061",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🌧️ Uma cisterna em casa serve para:",
+"o": [
+"Guardar a água da chuva para usar depois",
+"Esquentar a água",
+"Guardar lixo",
+"Gerar energia nuclear"
+],
+"x": "A água da chuva pode lavar o quintal e regar plantas.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c062",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🏛️ Quem é responsável pela coleta de lixo e pela limpeza das ruas no município?",
+"o": [
+"A prefeitura",
+"O governo de outro país",
+"A escola",
+"Os turistas"
+],
+"x": "Serviços urbanos básicos são dever do município.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c063",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🌳 Qual órgão federal fiscaliza crimes ambientais, como desmatamento ilegal?",
+"o": [
+"Ibama",
+"Detran",
+"Correios",
+"Receita Federal"
+],
+"x": "O Ibama protege o meio ambiente em todo o país.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c064",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🐆 O ICMBio cuida principalmente das:",
+"o": [
+"Unidades de conservação federais, como parques nacionais",
+"Escolas",
+"Estradas",
+"Bancos"
+],
+"x": "O ICMBio administra parques e reservas.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c065",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🏛️ O instituto federal que protege o patrimônio histórico e artístico do Brasil é o:",
+"o": [
+"Iphan",
+"Ibama",
+"Inmet",
+"Detran"
+],
+"x": "O Iphan tomba e cuida de bens históricos.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c066",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🧑‍⚖️ Os vereadores podem criar leis municipais sobre:",
+"o": [
+"Meio ambiente, trânsito e uso do espaço da cidade",
+"A moeda do país",
+"As Forças Armadas",
+"Outros países"
+],
+"x": "A Câmara Municipal faz leis para o município.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c067",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "📞 Para reclamar de um buraco na rua, o morador pode:",
+"o": [
+"Ligar ou registrar pedido na prefeitura",
+"Ficar quieto",
+"Tapar com lixo",
+"Pedir ao vizinho de outro estado"
+],
+"x": "Prefeituras têm canais de atendimento.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c068",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🗣️ A ouvidoria de um órgão público serve para:",
+"o": [
+"Ouvir reclamações, sugestões e elogios da população",
+"Cobrar multas",
+"Fazer festas",
+"Vender produtos"
+],
+"x": "A ouvidoria é um canal de participação.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c069",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🧑‍🤝‍🧑 Moradores que se juntam para pedir melhorias para o bairro formam uma:",
+"o": [
+"Associação de moradores",
+"Empresa de ônibus",
+"Fábrica",
+"Câmara dos Deputados"
+],
+"x": "Juntos, os moradores têm mais força.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c070",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🌱 Um conselho municipal de meio ambiente reúne:",
+"o": [
+"Governo e sociedade para discutir decisões ambientais",
+"Só turistas",
+"Só crianças",
+"Só empresas de fora"
+],
+"x": "Conselhos são espaços de participação.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c071",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🗳️ Votar nas eleições é uma forma de:",
+"o": [
+"Escolher quem vai governar e cuidar da cidade",
+"Ganhar presentes",
+"Mudar o clima",
+"Viajar"
+],
+"x": "O voto é uma forma de participação.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c072",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🧒 Crianças também podem participar das decisões da cidade?",
+"o": [
+"Sim, em conselhos mirins, grêmios e projetos da escola",
+"Não, nunca",
+"Só depois dos 50 anos",
+"Só se forem famosas"
+],
+"x": "O ECA garante o direito de participação das crianças.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c073",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🏫 O grêmio estudantil permite que os alunos:",
+"o": [
+"Participem das decisões da escola",
+"Mandem nos professores",
+"Faltem às aulas",
+"Fechem a escola"
+],
+"x": "O grêmio representa os estudantes.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c074",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🚌 Quem cuida do transporte coletivo dentro da cidade é principalmente a:",
+"o": [
+"Prefeitura",
+"Organização das Nações Unidas",
+"Escola",
+"Família"
+],
+"x": "A mobilidade urbana é responsabilidade do município.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c075",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🏘️ O direito à cidade significa que todos devem ter acesso a:",
+"o": [
+"Moradia, transporte, lazer e serviços",
+"Só shoppings",
+"Só estradas",
+"Nada"
+],
+"x": "A cidade deve ser boa para todos.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c076",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🧑‍🚒 Em caso de enchente ou deslizamento, o órgão que ajuda a população é a:",
+"o": [
+"Defesa Civil",
+"Receita Federal",
+"Biblioteca",
+"Loja de móveis"
+],
+"x": "A Defesa Civil previne e responde a desastres.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c077",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "📲 Para receber alertas de chuva forte pelo celular, o morador pode cadastrar o CEP no serviço da:",
+"o": [
+"Defesa Civil",
+"Prefeitura de outro país",
+"Loja de brinquedos",
+"Escola de música"
+],
+"x": "O alerta chega por SMS gratuito.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c078",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "📜 Uma audiência pública é uma reunião em que:",
+"o": [
+"A população pode opinar sobre projetos do governo",
+"Só o prefeito fala",
+"É proibido falar",
+"Se vendem ingressos"
+],
+"x": "É um canal aberto de participação.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c079",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🌎 O Ministério do Meio Ambiente é um órgão do governo:",
+"o": [
+"Federal",
+"Municipal",
+"Escolar",
+"Estrangeiro"
+],
+"x": "Ele cuida das políticas ambientais do país.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c080",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "📝 Um abaixo-assinado é:",
+"o": [
+"Um documento com assinaturas de pessoas que pedem algo",
+"Uma receita",
+"Uma conta de luz",
+"Um mapa"
+],
+"x": "Ele mostra que muita gente apoia um pedido.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c081",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🧾 O Ministério Público pode agir quando:",
+"o": [
+"Direitos da população, como um ambiente saudável, são desrespeitados",
+"Alguém perde o lápis",
+"Chove no fim de semana",
+"O time perde"
+],
+"x": "Ele defende os interesses da sociedade.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c082",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🧭 A turma descobriu esgoto a céu aberto perto da escola. Quem ela pode procurar primeiro?",
+"o": [
+"A prefeitura ou a empresa de saneamento",
+"Uma loja de roupas",
+"Um time de futebol",
+"Ninguém"
+],
+"x": "O saneamento é serviço público.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c083",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🌊 Para denunciar um vazamento de óleo num rio, podemos acionar:",
+"o": [
+"O órgão ambiental do estado ou o Ibama",
+"A padaria",
+"A academia",
+"O cinema"
+],
+"x": "Órgãos ambientais fiscalizam a poluição.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c084",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🧑‍🏫 Quem decide como gastar o dinheiro público do município, ouvindo a Câmara?",
+"o": [
+"O prefeito",
+"O síndico",
+"O diretor do cinema",
+"O dono da loja"
+],
+"x": "O prefeito executa o orçamento aprovado pela Câmara.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c085",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🏗️ O Estatuto da Cidade é uma lei que trata de:",
+"o": [
+"Como as cidades devem crescer de forma justa e organizada",
+"Regras de futebol",
+"Receitas culinárias",
+"Horários de TV"
+],
+"x": "Ele exige plano diretor e participação popular.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c086",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🤝 Por que é importante a população participar das decisões da cidade?",
+"o": [
+"Quem mora no lugar conhece seus problemas",
+"Para atrasar tudo",
+"Porque o governo não existe",
+"Para não mudar nada"
+],
+"x": "A participação melhora as soluções.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c087",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "♿ Calçadas sem rampas desrespeitam o direito de ir e vir. Quem deve fiscalizar?",
+"o": [
+"A prefeitura",
+"O vizinho de outro estado",
+"O time de futebol",
+"O padeiro"
+],
+"x": "A acessibilidade é responsabilidade do poder público.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c088",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🏝️ Mergulhadores encontraram muito lixo plástico preso nos corais. Isso mostra que:",
+"o": [
+"O lixo das cidades chega até o fundo do mar",
+"Os corais fabricam plástico",
+"O mar está limpo",
+"Os peixes trouxeram"
+],
+"x": "O lixo mal descartado vai parar no oceano.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c089",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🧹 Mutirões de limpeza de praia ajudam porque:",
+"o": [
+"Retiram o lixo antes que ele vá para o mar",
+"Espalham o lixo",
+"Atraem poluição",
+"Não fazem diferença"
+],
+"x": "Cada pedaço retirado é menos lixo no oceano.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c090",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🧑‍🤝‍🧑 Ventura e a turma criaram um mapa com os problemas ambientais do bairro. Esse mapa serve para:",
+"o": [
+"Mostrar onde estão os problemas e ajudar a buscar soluções",
+"Enfeitar a sala",
+"Esconder os problemas",
+"Nada"
+],
+"x": "Mapear ajuda a planejar ações.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c091",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🧪 Um teste simples mostra que a água de um rio tem pouco oxigênio. Isso é ruim porque:",
+"o": [
+"Os peixes precisam de oxigênio na água",
+"Os peixes preferem sem oxigênio",
+"A água fica mais limpa",
+"Não importa"
+],
+"x": "Pouco oxigênio indica poluição.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c092",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🏞️ Comparando dois rios, um com mata nas margens e outro sem, qual tende a ter água mais limpa?",
+"o": [
+"O rio com mata nas margens",
+"O rio sem mata",
+"Os dois iguais sempre",
+"Nenhum dos dois"
+],
+"x": "A vegetação filtra a água da chuva.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c093",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🌊 Esgoto lançado no mar perto da praia pode deixar a água:",
+"o": [
+"Imprópria para banho",
+"Mais azul",
+"Mais salgada",
+"Mais quente sempre"
+],
+"x": "A análise da água diz se a praia é própria.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c094",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🧃 Uma garrafa plástica pode levar centenas de anos para:",
+"o": [
+"Se decompor na natureza",
+"Virar areia em um dia",
+"Sumir em uma semana",
+"Virar fruta"
+],
+"x": "O plástico demora muito para se degradar.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c095",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🍌 Uma casca de banana jogada na terra se decompõe em:",
+"o": [
+"Poucas semanas",
+"Mil anos",
+"Nunca",
+"Cem anos"
+],
+"x": "Restos orgânicos se decompõem rápido.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c096",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🛶 Pescadores percebem a poluição do rio quando:",
+"o": [
+"Os peixes diminuem e a água muda de cor",
+"Pescam mais",
+"A água fica mais clara",
+"O rio fica mais fundo"
+],
+"x": "Quem vive do rio sente os efeitos da poluição.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c097",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "💦 Por que a água potável é um recurso precioso?",
+"o": [
+"Só uma pequena parte da água do planeta é doce e fácil de usar",
+"A água nunca acaba em lugar nenhum",
+"Toda água é potável",
+"A água do mar serve para beber"
+],
+"x": "A maior parte da água da Terra é salgada.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c098",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE10",
+"e": "🌫️ Um índice de qualidade do ar ruim significa que:",
+"o": [
+"Há muitos poluentes no ar naquele dia",
+"O ar está ótimo",
+"Vai nevar",
+"O vento parou de existir"
+],
+"x": "Órgãos ambientais medem a qualidade do ar.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c099",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🧺 Doar roupas e brinquedos que não usamos mais é uma forma de:",
+"o": [
+"Reutilizar",
+"Reciclar plástico",
+"Desperdiçar",
+"Poluir"
+],
+"x": "Outra pessoa pode aproveitar o que não usamos.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c100",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "📦 Reaproveitar caixas de papelão para organizar materiais é:",
+"o": [
+"Reutilizar",
+"Reduzir o vidro",
+"Poluir",
+"Descartar"
+],
+"x": "Dar novo uso evita mais lixo.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c101",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🥫 Uma latinha reciclada pode voltar a ser:",
+"o": [
+"Uma nova latinha",
+"Uma garrafa de vidro",
+"Uma folha de papel",
+"Uma fruta"
+],
+"x": "O alumínio pode ser reciclado muitas vezes.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c102",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "💻 Computadores e celulares velhos são chamados de lixo:",
+"o": [
+"Eletrônico",
+"Orgânico",
+"Hospitalar",
+"De jardim"
+],
+"x": "O lixo eletrônico precisa de descarte especial.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c103",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🏭 Para diminuir a fumaça das fábricas, podem ser instalados:",
+"o": [
+"Filtros nas chaminés",
+"Mais chaminés",
+"Fogueiras",
+"Ventiladores para espalhar"
+],
+"x": "Filtros retêm parte dos poluentes.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c104",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🚿 Fechar a torneira enquanto escova os dentes ajuda a:",
+"o": [
+"Economizar água",
+"Gastar mais água",
+"Sujar a pia",
+"Aumentar a conta"
+],
+"x": "Pequenos hábitos economizam muitos litros.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c105",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🌳 Uma árvore plantada na calçada ajuda o bairro porque:",
+"o": [
+"Dá sombra, refresca e abriga pássaros",
+"Esquenta a rua",
+"Polui o ar",
+"Aumenta o barulho"
+],
+"x": "Arborização melhora a qualidade ambiental.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c106",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE11",
+"e": "🗑️ Por que separar o lixo em casa facilita a reciclagem?",
+"o": [
+"Os materiais chegam limpos e separados à cooperativa",
+"Porque o lixo fica mais pesado",
+"Para ocupar a casa",
+"Não facilita"
+],
+"x": "A separação na origem é o primeiro passo.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c107",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🌿 A Secretaria Municipal de Meio Ambiente cuida de:",
+"o": [
+"Praças, árvores e licenças ambientais do município",
+"Moeda do país",
+"Fronteiras com outros países",
+"Aviões"
+],
+"x": "Cada município tem órgãos ambientais próprios.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c108",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🧑‍⚖️ Quem aprova as leis estaduais, como regras ambientais do estado?",
+"o": [
+"A Assembleia Legislativa",
+"A Câmara Municipal",
+"O grêmio da escola",
+"O síndico"
+],
+"x": "Os deputados estaduais formam a Assembleia.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c109",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🏢 Quem aprova as leis válidas para todo o Brasil?",
+"o": [
+"O Congresso Nacional",
+"A Câmara Municipal",
+"A associação de moradores",
+"A prefeitura"
+],
+"x": "O Congresso reúne deputados federais e senadores.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c110",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "📣 Um conselho tutelar é responsável por:",
+"o": [
+"Proteger os direitos de crianças e adolescentes",
+"Cuidar do trânsito",
+"Recolher o lixo",
+"Fiscalizar fábricas"
+],
+"x": "Cada município deve ter pelo menos um conselho tutelar.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c111",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🛝 A praça do bairro está com os brinquedos quebrados. A quem pedir o conserto?",
+"o": [
+"À prefeitura",
+"À loja de brinquedos",
+"Ao banco",
+"Ao aeroporto"
+],
+"x": "As praças públicas são mantidas pelo município.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c112",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🚦 Para pedir um semáforo perto da escola, a comunidade pode procurar:",
+"o": [
+"O órgão de trânsito da prefeitura",
+"O Ibama",
+"O Iphan",
+"A Funai"
+],
+"x": "O trânsito da cidade é responsabilidade municipal.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c113",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🧭 A turma de Ventura escreveu uma carta à Câmara Municipal pedindo uma ciclovia. Isso é um exemplo de:",
+"o": [
+"Participação cidadã",
+"Desrespeito",
+"Brincadeira sem valor",
+"Proibição"
+],
+"x": "Crianças também podem fazer propostas.",
+"s": false
+},
+{
+"id": "geo-5-ambiente:c114",
+"topico": "geo-5-ambiente",
+"hab": "EF05GE12",
+"e": "🏛️ Os serviços públicos, como escolas e hospitais, são pagos principalmente com:",
+"o": [
+"Os impostos pagos pela população",
+"Dinheiro de jogos",
+"Doações de outros planetas",
+"Nada"
+],
+"x": "Os impostos financiam os serviços públicos.",
+"s": false
+}
+]
+}

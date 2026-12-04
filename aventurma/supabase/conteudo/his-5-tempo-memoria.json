@@ -1,0 +1,2400 @@
+{
+"topico": "his-5-tempo-memoria",
+"autor": "claude",
+"itens": [
+{
+"id": "his-5-tempo-memoria:c001",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "📅 O calendário que usamos no Brasil, com 12 meses e 365 dias, é o:",
+"o": [
+"Gregoriano",
+"Maia",
+"Chinês",
+"Egípcio antigo"
+],
+"x": "Ele foi criado em 1582 por ordem do papa Gregório XIII.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c002",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🗓️ No calendário gregoriano, a cada 4 anos o ano tem 366 dias. Esse ano se chama:",
+"o": [
+"Bissexto",
+"Triplo",
+"Lunar",
+"Duplo"
+],
+"x": "Fevereiro ganha o dia 29.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c003",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌙 O calendário lunar é baseado:",
+"o": [
+"Nas fases da Lua",
+"No relógio digital",
+"Nas estações de trem",
+"No horário da TV"
+],
+"x": "Um ciclo lunar dura cerca de 29 dias e meio.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c004",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "☀️ O calendário solar é baseado:",
+"o": [
+"No tempo que a Terra leva para dar uma volta ao redor do Sol",
+"Nas fases da Lua",
+"No vento",
+"Na maré"
+],
+"x": "Esse tempo é de cerca de 365 dias e 6 horas.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c005",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧧 O calendário chinês tradicional combina os movimentos:",
+"o": [
+"Da Lua e do Sol",
+"Só dos ventos",
+"Só das marés",
+"Dos carros"
+],
+"x": "Por isso o Ano-Novo Chinês muda de data.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c006",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🐉 No calendário chinês, cada ano é representado por:",
+"o": [
+"Um dos 12 animais do zodíaco chinês",
+"Um planeta",
+"Um número romano",
+"Uma cor de semáforo"
+],
+"x": "Rato, boi, tigre e dragão são alguns deles.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c007",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🕌 O calendário islâmico é:",
+"o": [
+"Lunar, com cerca de 354 dias",
+"Solar, com 400 dias",
+"Baseado no vento",
+"Igual ao gregoriano"
+],
+"x": "Por isso suas datas mudam em relação ao nosso calendário.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c008",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌽 Os maias usavam mais de um calendário, entre eles um de:",
+"o": [
+"365 dias, ligado ao Sol",
+"10 dias",
+"1000 dias",
+"52 dias apenas"
+],
+"x": "Eles eram ótimos observadores do céu.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c009",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌾 Os egípcios dividiam o ano em três estações ligadas ao rio Nilo:",
+"o": [
+"Cheia, plantio e colheita",
+"Inverno, neve e gelo",
+"Chuva, vento e trovão",
+"Dia, noite e tarde"
+],
+"x": "O calendário seguia o ritmo do rio.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c010",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "⭐ Os egípcios sabiam que a cheia do Nilo estava chegando quando viam no céu a estrela:",
+"o": [
+"Sírius",
+"Polar",
+"Vésper",
+"Cruzeiro"
+],
+"x": "O aparecimento de Sírius marcava o início do ano.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c011",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🪶 Muitos povos indígenas brasileiros marcam o tempo observando:",
+"o": [
+"O céu, as chuvas, as plantas e os animais",
+"Relógios digitais",
+"Calendários de papel",
+"Aplicativos"
+],
+"x": "A natureza indica a época de plantar, pescar e festejar.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c012",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌌 Para os tupis-guaranis, o aparecimento de certas constelações indicava:",
+"o": [
+"A época de plantar ou de mudança de estação",
+"O horário do ônibus",
+"O dia do aniversário",
+"A hora do almoço"
+],
+"x": "A astronomia indígena orientava a vida da aldeia.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c013",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🐟 Para muitos povos da Amazônia, a subida e a descida das águas dos rios marcam:",
+"o": [
+"As estações do ano",
+"Os dias da semana",
+"Os minutos",
+"Os séculos"
+],
+"x": "O tempo das cheias e das vazantes organiza a vida.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c014",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🍓 Alguns povos indígenas contam o tempo pela época em que amadurecem certos frutos, como o:",
+"o": [
+"Pequi ou o caju",
+"Morango importado",
+"Kiwi",
+"Maçã do supermercado"
+],
+"x": "A natureza funciona como calendário.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c015",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌍 Muitos povos africanos tradicionais organizavam o tempo pelos ciclos:",
+"o": [
+"Da agricultura, das chuvas e das festas da comunidade",
+"Das telas de celular",
+"Do horário de verão",
+"Dos trens"
+],
+"x": "O tempo era marcado pelos acontecimentos coletivos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c016",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧓 Em muitas sociedades africanas, a idade das pessoas era contada pelos:",
+"o": [
+"Acontecimentos importantes vividos pelo grupo",
+"Documentos digitais",
+"Números da identidade",
+"Relógios de pulso"
+],
+"x": "Os mais velhos lembravam fatos marcantes.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c017",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "⏳ A ampulheta mede o tempo usando:",
+"o": [
+"Areia que cai de um lado para o outro",
+"Pilhas",
+"Luz elétrica",
+"Internet"
+],
+"x": "Ela era usada em navios.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c018",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌞 O relógio de sol mostra as horas pela:",
+"o": [
+"Sombra de uma haste",
+"Água que pinga",
+"Areia",
+"Bateria"
+],
+"x": "A sombra muda de lugar ao longo do dia.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c019",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "💧 A clepsidra era um relógio antigo que media o tempo com:",
+"o": [
+"Água escorrendo",
+"Sombra",
+"Areia",
+"Engrenagens elétricas"
+],
+"x": "Era usada por egípcios e gregos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c020",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🕯️ Na Idade Média, algumas pessoas mediam o tempo com:",
+"o": [
+"Velas marcadas que derretiam aos poucos",
+"Celulares",
+"Relógios digitais",
+"Satélites"
+],
+"x": "Cada marca da vela representava um tempo.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c021",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🔔 Nas vilas antigas, os sinos das igrejas serviam também para:",
+"o": [
+"Avisar as horas e chamar a comunidade",
+"Tocar música pop",
+"Medir a chuva",
+"Enviar e-mails"
+],
+"x": "O sino organizava o dia da vila.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c022",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "⌚ Os relógios mecânicos com engrenagens surgiram na Europa por volta do século:",
+"o": [
+"13",
+"1",
+"20",
+"21"
+],
+"x": "Eles ficavam em torres das cidades.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c023",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🔢 Um século tem 100 anos e um milênio tem:",
+"o": [
+"1000 anos",
+"10 anos",
+"100 anos",
+"500 anos"
+],
+"x": "Milênio vem do latim mil.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c024",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧮 Uma década tem 10 anos. Quantas décadas cabem em um século?",
+"o": [
+"10",
+"5",
+"100",
+"1000"
+],
+"x": "10 décadas de 10 anos dão 100 anos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c025",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "📆 O ano de 1822, quando o Brasil ficou independente, é do século:",
+"o": [
+"19",
+"18",
+"20",
+"22"
+],
+"x": "Os anos de 1801 a 1900 formam o século 19.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c026",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🗓️ O ano de 1888, quando foi assinada a Lei Áurea, faz parte do século:",
+"o": [
+"19",
+"18",
+"20",
+"21"
+],
+"x": "Vai de 1801 a 1900.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c027",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🎉 O ano 2000 pertence ao século:",
+"o": [
+"20",
+"21",
+"19",
+"2"
+],
+"x": "O século 20 vai de 1901 até 2000.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c028",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🚀 O ano de 2026 é do século:",
+"o": [
+"21",
+"20",
+"22",
+"19"
+],
+"x": "O século 21 começou em 2001.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c029",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "⛵ O ano de 1500, quando a esquadra de Cabral chegou ao Brasil, é do século:",
+"o": [
+"15",
+"16",
+"14",
+"5"
+],
+"x": "O século 15 vai de 1401 a 1500.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c030",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🏛️ Brasília foi inaugurada em 1960. Esse ano é do século:",
+"o": [
+"20",
+"19",
+"21",
+"16"
+],
+"x": "O século 20 vai de 1901 a 2000.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c031",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧭 Salvador foi fundada em 1549. Esse ano é do século:",
+"o": [
+"16",
+"15",
+"17",
+"5"
+],
+"x": "O século 16 vai de 1501 a 1600.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c032",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🏛️ Os séculos costumam ser escritos com números romanos. O século XIX é o século:",
+"o": [
+"19",
+"11",
+"21",
+"9"
+],
+"x": "X vale 10 e IX vale 9.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c033",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🔠 Em números romanos, o século 21 é escrito:",
+"o": [
+"XXI",
+"XIX",
+"XII",
+"IXX"
+],
+"x": "XX vale 20 e I vale 1.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c034",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🔤 O século XV, em números comuns, é o século:",
+"o": [
+"15",
+"5",
+"14",
+"16"
+],
+"x": "X vale 10 e V vale 5.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c035",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧮 Quantos anos se passaram entre a chegada dos portugueses, em 1500, e a Independência, em 1822?",
+"o": [
+"322 anos",
+"222 anos",
+"300 anos",
+"422 anos"
+],
+"x": "1822 menos 1500 dá 322.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c036",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "➖ Quantos anos se passaram entre a Lei Áurea, em 1888, e a Constituição de 1988?",
+"o": [
+"100 anos",
+"10 anos",
+"88 anos",
+"1000 anos"
+],
+"x": "Exatamente um século.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c037",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🕰️ A Proclamação da República foi em 1889. Em 2026, quantos anos se passaram?",
+"o": [
+"137 anos",
+"37 anos",
+"127 anos",
+"237 anos"
+],
+"x": "2026 menos 1889 dá 137.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c038",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "📏 Na linha do tempo, os anos antes do nascimento de Cristo são indicados com a sigla:",
+"o": [
+"a.C.",
+"d.C.",
+"s.d.",
+"p.m."
+],
+"x": "a.C. quer dizer antes de Cristo.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c039",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "⏮️ O que é mais antigo: o ano 500 a.C. ou o ano 100 a.C.?",
+"o": [
+"500 a.C.",
+"100 a.C.",
+"Os dois são iguais",
+"Nenhum"
+],
+"x": "Antes de Cristo, quanto maior o número, mais antigo.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c040",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌐 O calendário judaico também combina Lua e Sol, e seu ano novo se chama:",
+"o": [
+"Rosh Hashaná",
+"Réveillon",
+"Diwali",
+"Ramadã"
+],
+"x": "Ele acontece geralmente em setembro ou outubro.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c041",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌅 O Ano-Novo dos povos andinos, o Willkakuti, é celebrado no dia mais curto do ano no hemisfério sul, em:",
+"o": [
+"Junho",
+"Janeiro",
+"Março",
+"Dezembro"
+],
+"x": "Ele marca o solstício de inverno.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c042",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🎆 O Réveillon, festa de 31 de dezembro, marca a passagem do ano no calendário:",
+"o": [
+"Gregoriano",
+"Chinês",
+"Maia",
+"Islâmico"
+],
+"x": "No Brasil, muitas pessoas vestem branco nessa noite.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c043",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "⏰ Por que as diferentes sociedades criaram formas de medir o tempo?",
+"o": [
+"Para organizar o trabalho, as festas e a vida em comum",
+"Por diversão sem utilidade",
+"Porque era proibido não ter",
+"Sem motivo"
+],
+"x": "Medir o tempo ajuda a planejar.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c044",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🗣️ A linguagem oral, escrita, visual e digital são formas de:",
+"o": [
+"Comunicação",
+"Medir distâncias",
+"Plantar",
+"Construir casas"
+],
+"x": "Os povos usam várias linguagens.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c045",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🪧 Uma placa com o desenho de um homem e uma mulher indica banheiros. Essa é uma linguagem:",
+"o": [
+"Visual",
+"Oral",
+"Sonora",
+"Tátil"
+],
+"x": "Imagens comunicam sem precisar de palavras.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c046",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🚦 As cores do semáforo são uma linguagem que todos entendem porque:",
+"o": [
+"Foram combinadas e são ensinadas a todos",
+"Mudam todo dia",
+"Cada um interpreta como quiser",
+"São secretas"
+],
+"x": "Sinais combinados organizam a vida coletiva.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c047",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🎶 O hino nacional usa a música para transmitir ideias de:",
+"o": [
+"Identidade e pertencimento ao país",
+"Previsão do tempo",
+"Receitas",
+"Regras de jogo"
+],
+"x": "Hinos e bandeiras são símbolos nacionais.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c048",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🇧🇷 A frase Ordem e Progresso, na bandeira do Brasil, foi colocada em:",
+"o": [
+"1889, com a República",
+"1500",
+"1822",
+"1988"
+],
+"x": "A bandeira atual foi adotada com a República.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c049",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "📜 Por muito tempo, só uma pequena parte da população sabia ler e escrever. Isso fazia da escrita:",
+"o": [
+"Um instrumento de poder",
+"Algo sem importância",
+"Um brinquedo",
+"Uma linguagem de todos"
+],
+"x": "Quem dominava a escrita tinha mais acesso a cargos e leis.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c050",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "📢 Os governos usam os meios de comunicação para divulgar suas ações. Isso mostra que a comunicação tem significado:",
+"o": [
+"Político",
+"Só esportivo",
+"Só culinário",
+"Nenhum"
+],
+"x": "A comunicação influencia opiniões.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c051",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "📰 A censura acontece quando:",
+"o": [
+"Um governo ou grupo proíbe a divulgação de informações",
+"Todos podem falar livremente",
+"Os jornais crescem",
+"As pessoas leem mais"
+],
+"x": "Durante a ditadura militar, houve censura no Brasil.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c052",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🗞️ Uma imprensa livre é importante numa democracia porque:",
+"o": [
+"Informa a população e fiscaliza os governos",
+"Só faz propaganda do governo",
+"Esconde problemas",
+"Proíbe opiniões"
+],
+"x": "A liberdade de imprensa está na Constituição.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c053",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "📱 As redes sociais mudaram a comunicação porque qualquer pessoa pode:",
+"o": [
+"Publicar e espalhar mensagens rapidamente",
+"Não falar com ninguém",
+"Só ler jornais de papel",
+"Mandar cartas de pombo"
+],
+"x": "Isso traz oportunidades e responsabilidades.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c054",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🧩 Os emojis são uma linguagem:",
+"o": [
+"Visual, que se espalhou pelo mundo digital",
+"Oral antiga",
+"Escrita em pedra",
+"Sonora apenas"
+],
+"x": "Eles transmitem emoções com imagens.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c055",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🤟 A Libras mostra que a linguagem pode ser feita com:",
+"o": [
+"Gestos e expressões",
+"Apenas sons",
+"Apenas cores",
+"Apenas cheiros"
+],
+"x": "Línguas de sinais são línguas completas.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c056",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🪶 A pintura corporal de muitos povos indígenas comunica:",
+"o": [
+"Identidade, momentos especiais e pertencimento ao grupo",
+"Só enfeite sem sentido",
+"Preços",
+"Horários de trem"
+],
+"x": "Os grafismos têm significados.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c057",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🥁 Na capoeira, o toque do berimbau comunica:",
+"o": [
+"O ritmo e o tipo de jogo na roda",
+"O placar do futebol",
+"O horário da aula",
+"Nada"
+],
+"x": "A música organiza a roda.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c058",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🎨 Os murais e grafites nas cidades podem comunicar:",
+"o": [
+"Ideias, críticas e a história da comunidade",
+"Nada",
+"Só propaganda",
+"Só números"
+],
+"x": "A arte urbana também é linguagem.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c059",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "📻 Durante a Era do Rádio, as propagandas de produtos ajudaram a criar:",
+"o": [
+"Novos hábitos de consumo",
+"Menos compras",
+"Nenhuma mudança",
+"Proibições"
+],
+"x": "A comunicação influencia comportamentos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c060",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🌐 Hoje, informações falsas podem influenciar eleições. Por isso é importante:",
+"o": [
+"Checar as fontes antes de compartilhar",
+"Compartilhar tudo",
+"Acreditar em qualquer áudio",
+"Nunca ler notícias"
+],
+"x": "A checagem protege a democracia.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c061",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "✍️ A carta de Pero Vaz de Caminha, de 1500, é importante porque:",
+"o": [
+"É o primeiro documento escrito sobre a terra que viria a ser o Brasil",
+"Foi escrita por indígenas",
+"Foi enviada por e-mail",
+"Não diz nada"
+],
+"x": "Ela descreve a chegada dos portugueses.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c062",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🗣️ A carta de Caminha mostra o ponto de vista dos portugueses. Para conhecer o olhar dos indígenas, é preciso ouvir:",
+"o": [
+"As narrativas dos próprios povos indígenas",
+"Só os portugueses",
+"Ninguém",
+"Apenas os reis"
+],
+"x": "Toda fonte tem um ponto de vista.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c063",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "📺 Por que a televisão teve grande significado cultural no Brasil?",
+"o": [
+"Levou novelas, notícias e futebol para milhões de lares",
+"Acabou com a música",
+"Proibiu o rádio",
+"Só passava filmes estrangeiros"
+],
+"x": "A TV criou referências comuns no país todo.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c064",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🗿 Um monumento é uma construção feita para:",
+"o": [
+"Lembrar uma pessoa ou um acontecimento",
+"Guardar carros",
+"Vender produtos",
+"Plantar árvores"
+],
+"x": "Monumentos são marcos de memória.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c065",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🪧 Os nomes de ruas, praças e escolas são escolhidos para:",
+"o": [
+"Homenagear pessoas e fatos considerados importantes",
+"Confundir as pessoas",
+"Sortear endereços",
+"Enfeitar mapas"
+],
+"x": "Eles mostram o que uma sociedade quer lembrar.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c066",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🤔 Por que é importante perguntar quem escolheu os nomes das ruas da cidade?",
+"o": [
+"Para entender quais grupos foram lembrados e quais foram esquecidos",
+"Para mudar todos os nomes amanhã",
+"Não é importante",
+"Para decorar"
+],
+"x": "A memória também é escolhida por alguém.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c067",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "👩 Se quase todas as ruas de uma cidade têm nomes de homens, isso mostra que:",
+"o": [
+"As mulheres foram pouco lembradas nos marcos de memória",
+"As mulheres não fizeram nada",
+"Ninguém mora lá",
+"É uma regra da lei"
+],
+"x": "A ausência também diz algo sobre a história.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c068",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🪶 Muitas cidades brasileiras têm poucas homenagens a líderes indígenas e negros. Isso indica que:",
+"o": [
+"Esses grupos foram menos valorizados na memória oficial",
+"Eles não fizeram parte da história",
+"Não existiram",
+"Foram muito homenageados"
+],
+"x": "Hoje há esforços para corrigir essa ausência.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c069",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🗽 A estátua de Zumbi dos Palmares no Rio de Janeiro e em outras cidades representa:",
+"o": [
+"O reconhecimento da resistência negra",
+"Um rei português",
+"Um imigrante japonês",
+"Um astronauta"
+],
+"x": "Novos monumentos ampliam a memória coletiva.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c070",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🏛️ Um feriado nacional é uma forma de:",
+"o": [
+"Lembrar um acontecimento importante para o país",
+"Fechar o país para sempre",
+"Esquecer o passado",
+"Comemorar o fim das escolas"
+],
+"x": "O 7 de Setembro lembra a Independência.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c071",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "📅 O 21 de abril é feriado nacional em homenagem a:",
+"o": [
+"Tiradentes",
+"Pedro Álvares Cabral",
+"Santos Dumont",
+"Dom Pedro II"
+],
+"x": "Tiradentes participou da Inconfidência Mineira.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c072",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🎓 O 15 de novembro lembra:",
+"o": [
+"A Proclamação da República",
+"A Independência",
+"O Descobrimento",
+"O Dia do Trabalhador"
+],
+"x": "A República foi proclamada em 1889.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c073",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "📚 Os livros de história antigos falavam mais de reis e governantes. Hoje se estuda também a história de:",
+"o": [
+"Trabalhadores, mulheres, indígenas e africanos",
+"Ninguém mais",
+"Só de reis",
+"Só de heróis militares"
+],
+"x": "A história passou a incluir mais grupos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c074",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🏛️ O Museu Afro Brasil, em São Paulo, e o Museu Nacional dos Povos Indígenas, no Rio, ajudam a:",
+"o": [
+"Valorizar a memória de grupos antes pouco lembrados",
+"Esconder a história",
+"Vender roupas",
+"Guardar só armas"
+],
+"x": "Museus também escolhem o que lembrar.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c075",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🔥 Em 2018, um incêndio destruiu grande parte do acervo do Museu Nacional, no Rio. Isso mostra a importância de:",
+"o": [
+"Cuidar e proteger o patrimônio",
+"Fechar todos os museus",
+"Não ter museus",
+"Esquecer o passado"
+],
+"x": "Muito da memória do país foi perdido.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c076",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "📖 O Dia Internacional da Mulher, 8 de março, lembra:",
+"o": [
+"A luta das mulheres por direitos",
+"Uma festa de colheita",
+"O fim do inverno",
+"O aniversário de uma cidade"
+],
+"x": "A data é um marco de memória das lutas femininas.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c077",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🪧 Algumas cidades decidiram trocar nomes de ruas que homenageavam pessoas ligadas a violações de direitos. Isso mostra que:",
+"o": [
+"A memória pode ser revista e discutida",
+"Os nomes nunca mudam",
+"Ninguém se importa",
+"É proibido mudar"
+],
+"x": "A sociedade decide o que quer homenagear.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c078",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🧭 Ventura descobriu que a escola dela tem o nome de uma professora negra que alfabetizou muita gente no bairro. Isso mostra:",
+"o": [
+"A valorização de uma pessoa da comunidade",
+"Que só reis dão nome a escolas",
+"Um erro",
+"Nada"
+],
+"x": "Marcos de memória podem homenagear pessoas comuns.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c079",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🗳️ Para dar nome a uma rua nova, a Câmara Municipal costuma:",
+"o": [
+"Votar um projeto de lei",
+"Sortear um nome",
+"Pedir a outro país",
+"Copiar de um livro"
+],
+"x": "A escolha é um ato político.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c080",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🧑‍🤝‍🧑 Por que diferentes grupos devem estar presentes nos marcos de memória?",
+"o": [
+"Porque todos fazem parte da história do lugar",
+"Porque é moda",
+"Para confundir",
+"Não devem"
+],
+"x": "A memória coletiva deve representar a sociedade.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c081",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🎗️ Placas que indicam onde viveu uma pessoa importante para a comunidade servem para:",
+"o": [
+"Preservar a memória do lugar",
+"Indicar o caminho do shopping",
+"Vender imóveis",
+"Nada"
+],
+"x": "São marcos de memória no espaço urbano.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c082",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "📜 O Dia dos Povos Indígenas, antes chamado Dia do Índio, mudou de nome em 2022 para:",
+"o": [
+"Valorizar a diversidade dos povos originários",
+"Esquecer os indígenas",
+"Mudar a data",
+"Criar um feriado comercial"
+],
+"x": "A mudança reconhece que são muitos povos diferentes.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c083",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏛️ Patrimônio material é aquilo que:",
+"o": [
+"Podemos tocar, como prédios, objetos e obras de arte",
+"Só se pode ouvir",
+"Só existe na memória",
+"Não existe"
+],
+"x": "Igrejas, museus e casarões são exemplos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c084",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🎶 O frevo, o samba de roda e os saberes das doceiras não são objetos. Que tipo de patrimônio eles formam?",
+"o": [
+"Imaterial, vivido e transmitido entre gerações",
+"Material, de concreto",
+"Natural, como montanhas",
+"Industrial, feito em fábricas"
+],
+"x": "Festas, danças e modos de fazer são patrimônio imaterial.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c085",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏛️ No Brasil, o órgão federal que protege o patrimônio histórico é o:",
+"o": [
+"Iphan",
+"Ibama",
+"Detran",
+"IBGE"
+],
+"x": "O Iphan foi criado em 1937.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c086",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🌍 A Unesco reconhece lugares de valor para toda a humanidade como:",
+"o": [
+"Patrimônio mundial",
+"Shopping mundial",
+"Fazenda internacional",
+"Estádio global"
+],
+"x": "O Brasil tem dezenas de bens reconhecidos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c087",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "⛪ O centro histórico de Ouro Preto, em Minas Gerais, é:",
+"o": [
+"Patrimônio mundial reconhecido pela Unesco",
+"Um shopping moderno",
+"Uma fábrica",
+"Um bairro novo"
+],
+"x": "Foi o primeiro bem brasileiro na lista, em 1980.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c088",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏝️ Fernando de Noronha e o Atol das Rocas são patrimônios mundiais:",
+"o": [
+"Naturais",
+"Imateriais",
+"Industriais",
+"Digitais"
+],
+"x": "A Unesco também reconhece paisagens naturais.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c089",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏛️ O Plano Piloto de Brasília é patrimônio mundial pela sua:",
+"o": [
+"Arquitetura e urbanismo modernos",
+"Antiguidade de mil anos",
+"Floresta",
+"Praia"
+],
+"x": "Ele foi projetado por Lúcio Costa e Oscar Niemeyer.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c090",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🎭 O Círio de Nazaré, em Belém, é um patrimônio:",
+"o": [
+"Imaterial",
+"Material",
+"Natural",
+"Industrial"
+],
+"x": "É uma grande celebração popular que reúne milhões de pessoas.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c091",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🍲 O ofício das baianas de acarajé é reconhecido como patrimônio:",
+"o": [
+"Imaterial",
+"Material",
+"Natural",
+"Mineral"
+],
+"x": "O modo de fazer e vender é uma tradição.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c092",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧀 O modo artesanal de fazer queijo em Minas Gerais é patrimônio:",
+"o": [
+"Imaterial",
+"Natural",
+"Material",
+"Arqueológico"
+],
+"x": "A Unesco reconheceu esse saber em 2024.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c093",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🎻 O samba de roda do Recôncavo Baiano é patrimônio imaterial:",
+"o": [
+"Da humanidade, reconhecido pela Unesco",
+"De nenhum lugar",
+"Só de um bairro",
+"Proibido"
+],
+"x": "Ele foi reconhecido em 2005.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c094",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏺 O que significa tombar um bem?",
+"o": [
+"Protegê-lo por lei para que não seja destruído",
+"Derrubá-lo",
+"Vendê-lo",
+"Pintá-lo de outra cor"
+],
+"x": "O tombamento preserva o patrimônio.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c095",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧱 Por que um prédio tombado não pode ser demolido?",
+"o": [
+"Porque tem valor histórico e cultural para a sociedade",
+"Porque atrapalha o trânsito",
+"Porque é novo",
+"Sem motivo"
+],
+"x": "Ele faz parte da memória coletiva.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c096",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🔁 Um patrimônio imaterial pode mudar ao longo do tempo?",
+"o": [
+"Sim, as tradições se transformam e continuam vivas",
+"Não, nunca muda",
+"Só se for proibido",
+"Só em outro país"
+],
+"x": "Festas e saberes se renovam a cada geração.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c097",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🎊 O Carnaval mudou muito desde o século 19, mas continua sendo uma festa popular. Isso mostra:",
+"o": [
+"Mudanças e permanências no patrimônio",
+"Que nada mudou",
+"Que acabou",
+"Que é proibido"
+],
+"x": "As tradições se adaptam com o tempo.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c098",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏚️ Um patrimônio material pode ser perdido por:",
+"o": [
+"Abandono, incêndio ou falta de cuidado",
+"Visitas cuidadosas",
+"Restauração",
+"Proteção"
+],
+"x": "Preservar exige cuidado constante.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c099",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧑‍🔧 Restaurar um prédio histórico significa:",
+"o": [
+"Recuperá-lo respeitando suas características originais",
+"Construir um prédio novo no lugar",
+"Pintar tudo de qualquer cor",
+"Derrubar as paredes"
+],
+"x": "A restauração preserva a história.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c100",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏛️ Inventariar o patrimônio da cidade é:",
+"o": [
+"Fazer uma lista dos bens materiais e imateriais importantes",
+"Destruir os prédios antigos",
+"Vender os museus",
+"Esconder as festas"
+],
+"x": "O inventário ajuda a proteger.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c101",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🎒 A turma de Ventura fez um inventário do patrimônio do bairro. O que pode entrar na lista?",
+"o": [
+"A igreja antiga, a festa junina e a receita da doceira",
+"Só o shopping",
+"Só os carros",
+"Nada"
+],
+"x": "Bens materiais e imateriais fazem parte da lista.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c102",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🌳 Uma árvore centenária na praça pode ser considerada patrimônio porque:",
+"o": [
+"Faz parte da história e da paisagem da comunidade",
+"Dá muito trabalho",
+"É velha demais",
+"Não tem valor"
+],
+"x": "O patrimônio também pode ser natural.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c103",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏞️ O Parque Nacional da Serra da Capivara, com pinturas rupestres, é patrimônio:",
+"o": [
+"Cultural da humanidade",
+"Industrial",
+"Comercial",
+"Esportivo"
+],
+"x": "Suas pinturas têm milhares de anos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c104",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "⛰️ O Cristo Redentor, no Rio de Janeiro, foi inaugurado em:",
+"o": [
+"1931",
+"1500",
+"1822",
+"2000"
+],
+"x": "Ele foi eleito uma das novas sete maravilhas do mundo em 2007.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c105",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏯 A Grande Muralha da China, as Pirâmides do Egito e Machu Picchu são exemplos de patrimônio:",
+"o": [
+"Material da humanidade",
+"Imaterial",
+"Digital",
+"Brinquedo"
+],
+"x": "São construções de enorme valor histórico.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c106",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🌍 Por que é importante preservar o patrimônio de outros povos também?",
+"o": [
+"Porque toda a humanidade aprende com ele",
+"Porque é obrigatório só para eles",
+"Não é importante",
+"Para copiar"
+],
+"x": "O patrimônio mundial pertence a todos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c107",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧑‍🍳 Uma receita de família passada da avó para a neta é um pequeno exemplo de patrimônio:",
+"o": [
+"Imaterial familiar",
+"Material",
+"Natural",
+"Arqueológico"
+],
+"x": "Saberes e modos de fazer são heranças culturais.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c108",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧸 Um brinquedo antigo guardado pela família, como uma boneca de pano, é um patrimônio:",
+"o": [
+"Material da memória familiar",
+"Imaterial",
+"Natural",
+"Digital"
+],
+"x": "Objetos guardam lembranças.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c109",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🪁 Brincadeiras como pipa, pião e amarelinha passam de geração em geração. Elas são patrimônio:",
+"o": [
+"Imaterial",
+"Material",
+"Natural",
+"Industrial"
+],
+"x": "As brincadeiras tradicionais são saberes compartilhados.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c110",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🎨 A arte kusiwa, pintura corporal do povo Wajãpi, do Amapá, é patrimônio imaterial:",
+"o": [
+"Da humanidade, reconhecido pela Unesco",
+"Proibido",
+"De uma empresa",
+"Sem importância"
+],
+"x": "Ela foi reconhecida em 2003.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c111",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧭 Comparando fotos do centro histórico antes e depois da restauração, Ventura percebeu que:",
+"o": [
+"O prédio foi recuperado mantendo seu estilo",
+"O prédio virou outro completamente",
+"Nada foi feito",
+"O prédio sumiu"
+],
+"x": "A restauração preserva as características antigas.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c112",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "📸 Turistas visitando um centro histórico ajudam a economia local, mas também exigem:",
+"o": [
+"Cuidado para não danificar o patrimônio",
+"Que tudo seja derrubado",
+"Que ninguém more lá",
+"Nada"
+],
+"x": "O turismo deve ser responsável.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c113",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧑‍🤝‍🧑 Quem deve cuidar do patrimônio de uma cidade?",
+"o": [
+"O poder público e toda a comunidade",
+"Só os turistas",
+"Ninguém",
+"Só os donos de loja"
+],
+"x": "A preservação é responsabilidade coletiva.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c114",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧭 Ventura nasceu em 2016. Em que século ela nasceu?",
+"o": [
+"21",
+"20",
+"22",
+"16"
+],
+"x": "O século 21 começou em 2001.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c115",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧓 A bisavó de Ventura nasceu em 1935. Em que século?",
+"o": [
+"20",
+"19",
+"21",
+"35"
+],
+"x": "O século 20 vai de 1901 a 2000.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c116",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "📆 Quantas décadas há entre 1990 e 2020?",
+"o": [
+"3",
+"30",
+"2",
+"4"
+],
+"x": "São 30 anos, ou 3 décadas.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c117",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🗓️ Um bebê que acabou de fazer 1 ano viveu cerca de quantos meses?",
+"o": [
+"12",
+"10",
+"24",
+"365"
+],
+"x": "Um ano tem 12 meses.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c118",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧮 Quantos anos tem meio século?",
+"o": [
+"50",
+"5",
+"100",
+"500"
+],
+"x": "Metade de 100 anos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c119",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "📆 Os meses de julho e agosto têm nomes em homenagem a dois governantes romanos:",
+"o": [
+"Júlio César e Augusto",
+"Nero e Calígula",
+"Zeus e Apolo",
+"Cabral e Caminha"
+],
+"x": "O calendário que usamos tem origem romana.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c120",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🔢 O nome do mês de setembro vem de sete porque, no calendário romano antigo, ele era o:",
+"o": [
+"Sétimo mês",
+"Nono mês",
+"Primeiro mês",
+"Último mês"
+],
+"x": "O ano romano começava em março.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c121",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌗 A semana de 7 dias tem relação com a observação:",
+"o": [
+"Das fases da Lua",
+"Das marés de rio",
+"Dos ventos",
+"Dos terremotos"
+],
+"x": "Cada fase dura cerca de uma semana.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c122",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧭 O horário de verão foi usado no Brasil para:",
+"o": [
+"Aproveitar melhor a luz do dia e economizar energia",
+"Mudar as estações",
+"Deixar o dia mais curto",
+"Atrasar o Sol"
+],
+"x": "Ele deixou de ser adotado em 2019.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c123",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌐 O Brasil tem mais de um fuso horário porque:",
+"o": [
+"É um país muito extenso de leste a oeste",
+"Tem muitas praias",
+"Tem muitos rios",
+"Tem muitas montanhas"
+],
+"x": "O Acre tem 2 horas a menos que Brasília.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c124",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🕛 Antes dos fusos horários, cada cidade marcava a hora pelo:",
+"o": [
+"Sol do lugar",
+"Celular",
+"Satélite",
+"Rádio"
+],
+"x": "Os trens tornaram necessária a padronização das horas.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c125",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧮 Quantos anos tem um milênio e meio?",
+"o": [
+"1500",
+"150",
+"15",
+"1050"
+],
+"x": "Um milênio tem 1000 anos e meio milênio, 500.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c126",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "📅 O ano 1 a.C. foi seguido diretamente pelo ano:",
+"o": [
+"1 d.C.",
+"0",
+"2 a.C.",
+"10 d.C."
+],
+"x": "No calendário gregoriano não existe ano zero.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c127",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🗓️ O século 1 vai do ano 1 ao ano:",
+"o": [
+"100",
+"99",
+"10",
+"1000"
+],
+"x": "Por isso o século 21 começou em 2001.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c128",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌾 No Brasil, as festas juninas acontecem na época da colheita de:",
+"o": [
+"Milho",
+"Uva",
+"Morango",
+"Trigo"
+],
+"x": "O calendário de festas acompanha o tempo da natureza.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c129",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧓 Para os griôs africanos, a história era contada pela memória e pela fala, não por:",
+"o": [
+"Datas escritas em calendários",
+"Músicas",
+"Histórias",
+"Lembranças"
+],
+"x": "A tradição oral organiza o tempo pelos acontecimentos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c130",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧭 Ventura comparou a agenda da escola e o calendário de uma aldeia que segue as chuvas. Isso mostra que:",
+"o": [
+"Sociedades diferentes marcam o tempo de jeitos diferentes",
+"Só existe um calendário certo",
+"A aldeia está errada",
+"A escola não tem calendário"
+],
+"x": "Cada forma tem sua lógica.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c131",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "📡 O primeiro satélite artificial, lançado em 1957, se chamava:",
+"o": [
+"Sputnik",
+"Apollo",
+"Hubble",
+"Columbia"
+],
+"x": "Ele marcou o início da era espacial.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c132",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🌕 Em 1969, a chegada de astronautas à Lua foi vista ao vivo pela TV por:",
+"o": [
+"Centenas de milhões de pessoas",
+"Ninguém",
+"Só os astronautas",
+"Uma cidade apenas"
+],
+"x": "A comunicação por satélite permitiu a transmissão.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c133",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🔤 A escrita alfabética facilitou a leitura porque usa:",
+"o": [
+"Poucas letras que representam sons",
+"Milhares de desenhos diferentes",
+"Só números",
+"Cores"
+],
+"x": "Com cerca de 26 letras escrevemos todas as palavras.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c134",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🧑‍💻 Hoje, quem não sabe usar tecnologias digitais pode ficar excluído de:",
+"o": [
+"Serviços, informações e oportunidades",
+"Respirar",
+"Dormir",
+"Andar"
+],
+"x": "A inclusão digital é um desafio social.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c135",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🗿 Os monumentos aos bandeirantes, em São Paulo, hoje são discutidos porque:",
+"o": [
+"Os bandeirantes também capturaram e escravizaram indígenas",
+"Eram feitos de chocolate",
+"São muito pequenos",
+"Ninguém sabe quem foram"
+],
+"x": "A memória é debatida pela sociedade.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c136",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "📜 Uma placa que conta a história de um lugar, como um antigo quilombo ou aldeia, ajuda a:",
+"o": [
+"Tornar visível a memória de grupos esquecidos",
+"Apagar a história",
+"Vender terrenos",
+"Nada"
+],
+"x": "Marcar lugares de memória é uma forma de reconhecimento.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c137",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🎖️ Quem decide quais acontecimentos viram feriado nacional?",
+"o": [
+"O Congresso Nacional, por meio de leis",
+"Cada escola",
+"Um sorteio",
+"Os turistas"
+],
+"x": "Os feriados são marcos de memória escolhidos pela sociedade.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c138",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🗓️ O 7 de Setembro lembra a:",
+"o": [
+"Independência do Brasil, em 1822",
+"Chegada de Cabral",
+"Lei Áurea",
+"Proclamação da República"
+],
+"x": "A data é feriado nacional.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c139",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🏛️ Muitos livros e monumentos lembram Dom Pedro I na Independência. Hoje se estuda também a participação de:",
+"o": [
+"Maria Quitéria, Joana Angélica e o povo da Bahia",
+"Ninguém mais",
+"Só portugueses",
+"Só reis europeus"
+],
+"x": "A independência na Bahia só terminou em 2 de julho de 1823.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c140",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🎖️ Maria Quitéria lutou nas batalhas da Independência na Bahia disfarçada de:",
+"o": [
+"Soldado",
+"Rainha",
+"Comerciante",
+"Padre"
+],
+"x": "Ela é considerada heroína da Independência.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c141",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🧑‍🏫 Por que o 2 de julho é feriado na Bahia?",
+"o": [
+"Lembra a expulsão das tropas portuguesas em 1823",
+"É o dia do Carnaval",
+"É o aniversário do Brasil",
+"Lembra a chegada de Cabral"
+],
+"x": "Cada lugar tem seus próprios marcos de memória.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c142",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🧑‍🤝‍🧑 Dandara, companheira de Zumbi, é hoje reconhecida como:",
+"o": [
+"Heroína da resistência no Quilombo dos Palmares",
+"Rainha de Portugal",
+"Imigrante japonesa",
+"Astronauta"
+],
+"x": "Seu nome foi incluído no Livro dos Heróis e Heroínas da Pátria.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c143",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "📖 O Livro dos Heróis e Heroínas da Pátria, guardado em Brasília, registra:",
+"o": [
+"Pessoas homenageadas pela sua importância para o país",
+"Receitas famosas",
+"Nomes de times",
+"Resultados de jogos"
+],
+"x": "Novos nomes são incluídos por lei.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c144",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧀 A feira livre tradicional, com seus pregões e barracas, pode ser considerada um patrimônio:",
+"o": [
+"Imaterial da cidade",
+"Natural",
+"Mineral",
+"Digital"
+],
+"x": "O jeito de vender e conviver é parte da cultura.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c145",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🎭 O teatro de bonecos de mamulengo, de Pernambuco, é um patrimônio:",
+"o": [
+"Imaterial",
+"Material",
+"Natural",
+"Industrial"
+],
+"x": "Os bonequeiros mantêm viva essa tradição.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c146",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏖️ O Rio de Janeiro foi reconhecido pela Unesco como patrimônio mundial pela sua:",
+"o": [
+"Paisagem cultural entre a montanha e o mar",
+"Neve",
+"Pirâmides",
+"Desertos"
+],
+"x": "O título foi dado em 2012.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c147",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🌳 A Mata Atlântica do Sudeste e a Costa do Descobrimento são patrimônios mundiais:",
+"o": [
+"Naturais",
+"Imateriais",
+"Industriais",
+"Arqueológicos"
+],
+"x": "A Unesco protege áreas de grande biodiversidade.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c148",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏛️ O Cais do Valongo, no Rio de Janeiro, é patrimônio mundial por ser:",
+"o": [
+"Um lugar de memória da chegada de africanos escravizados",
+"Um shopping",
+"Um estádio",
+"Uma praia de surfe"
+],
+"x": "Foi reconhecido pela Unesco em 2017.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c149",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🎪 O Bumba meu boi do Maranhão é patrimônio imaterial:",
+"o": [
+"Da humanidade, reconhecido pela Unesco",
+"De nenhum lugar",
+"Só de uma família",
+"Proibido"
+],
+"x": "Ele foi reconhecido em 2019.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c150",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🔁 Um patrimônio imaterial permanece vivo quando:",
+"o": [
+"As pessoas continuam praticando e ensinando",
+"Fica guardado numa gaveta",
+"É proibido",
+"Ninguém lembra"
+],
+"x": "Sem gente para praticar, a tradição se perde.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c151",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧱 O casario colonial de Olinda, em Pernambuco, faz parte de um conjunto reconhecido como:",
+"o": [
+"Patrimônio mundial",
+"Área industrial",
+"Rodovia",
+"Porto de cargas"
+],
+"x": "Olinda foi reconhecida pela Unesco em 1982.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c152",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧭 Ventura viu uma casa antiga com placa de tombamento sendo transformada em biblioteca. Isso mostra:",
+"o": [
+"Um novo uso que preserva o patrimônio",
+"A destruição do patrimônio",
+"Uma construção ilegal",
+"Nada"
+],
+"x": "Dar uso a prédios antigos ajuda a conservá-los.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c153",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧮 Ventura completa 10 anos em 2026. Em que ano ela completará meio século?",
+"o": [
+"2066",
+"2036",
+"2050",
+"2076"
+],
+"x": "2016 mais 50 anos dá 2066.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c154",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "📅 Quantos séculos completos se passaram de 1500 a 2000?",
+"o": [
+"5",
+"50",
+"3",
+"15"
+],
+"x": "2000 menos 1500 são 500 anos, ou 5 séculos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c155",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🗓️ Se uma escola foi fundada em 1926, em 2026 ela completa:",
+"o": [
+"Um século",
+"Uma década",
+"Um milênio",
+"Meio século"
+],
+"x": "2026 menos 1926 dá 100 anos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c156",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🔠 O ano de 1789, da Revolução Francesa, é do século:",
+"o": [
+"XVIII",
+"XVII",
+"XIX",
+"XVI"
+],
+"x": "O século 18 vai de 1701 a 1800.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c157",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌙 O Ramadã, mês de jejum dos muçulmanos, muda de data a cada ano no nosso calendário porque o calendário islâmico é:",
+"o": [
+"Lunar",
+"Solar",
+"Maia",
+"Igual ao nosso"
+],
+"x": "O ano lunar é cerca de 11 dias mais curto.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c158",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🖼️ Uma charge de jornal usa desenho e humor para:",
+"o": [
+"Criticar ou comentar fatos da política e da sociedade",
+"Ensinar receitas",
+"Mostrar a previsão do tempo",
+"Vender carros"
+],
+"x": "A charge é uma linguagem de opinião.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c159",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "📮 Os selos dos Correios trazem imagens de pessoas e fatos considerados importantes. Eles também são:",
+"o": [
+"Marcos de memória",
+"Moedas",
+"Brinquedos",
+"Mapas"
+],
+"x": "O Brasil lançou seu primeiro selo, o Olho-de-Boi, em 1843.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c160",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "💵 As notas de real trazem animais da fauna brasileira, como a onça e a garoupa. Antes, as notas traziam mais:",
+"o": [
+"Retratos de pessoas homenageadas",
+"Desenhos animados",
+"Times de futebol",
+"Nada"
+],
+"x": "O dinheiro também é um marco de memória.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c161",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🏛️ Para incluir mais grupos nos marcos de memória da cidade, a comunidade pode:",
+"o": [
+"Propor novos nomes de ruas, placas e monumentos",
+"Derrubar todos os museus",
+"Esquecer o passado",
+"Proibir homenagens"
+],
+"x": "A memória coletiva pode ser ampliada.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c162",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🛕 Patrimônio mundial em perigo é aquele que está ameaçado por:",
+"o": [
+"Destruição, abandono ou mudanças no ambiente",
+"Visitas cuidadosas",
+"Restauração",
+"Proteção"
+],
+"x": "A Unesco mantém uma lista desses bens.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c163",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🎨 A arte de fazer panelas de barro das paneleiras de Goiabeiras, em Vitória, é patrimônio:",
+"o": [
+"Imaterial do Brasil",
+"Natural",
+"Industrial",
+"Digital"
+],
+"x": "Foi o primeiro bem registrado como patrimônio imaterial pelo Iphan, em 2002.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c164",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧭 Ventura comparou uma festa junina de hoje com uma de 50 anos atrás. Continuaram a quadrilha e as fogueiras, mas mudaram as músicas. Isso mostra:",
+"o": [
+"Mudanças e permanências no patrimônio imaterial",
+"Que nada mudou",
+"Que a festa acabou",
+"Que é outra festa"
+],
+"x": "As tradições se renovam.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c165",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🔢 Quantos anos tem um quarto de século?",
+"o": [
+"25",
+"4",
+"40",
+"250"
+],
+"x": "Um século dividido por 4 dá 25 anos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c166",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧮 Quantas décadas há em meio século?",
+"o": [
+"5",
+"50",
+"2",
+"10"
+],
+"x": "50 anos são 5 décadas.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c167",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🗓️ Em 2026, quantos anos faz que a família real portuguesa chegou ao Brasil, em 1808?",
+"o": [
+"218 anos",
+"118 anos",
+"208 anos",
+"318 anos"
+],
+"x": "2026 menos 1808 dá 218.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c168",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "📷 As fotos de família guardadas num álbum são uma linguagem:",
+"o": [
+"Visual que preserva memórias",
+"Sonora",
+"Tátil",
+"Secreta"
+],
+"x": "As imagens contam histórias.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c169",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🎗️ Uma escola que muda de nome para homenagear uma líder indígena da região está:",
+"o": [
+"Ampliando a memória coletiva",
+"Apagando a história",
+"Errando",
+"Fazendo propaganda"
+],
+"x": "Novos nomes podem reconhecer grupos esquecidos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c170",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏺 Objetos encontrados em escavações arqueológicas pertencem:",
+"o": [
+"Ao patrimônio público e devem ir para museus ou instituições",
+"A quem achou para vender",
+"Ao turista",
+"A ninguém"
+],
+"x": "A lei protege os sítios arqueológicos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c171",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧭 Ventura achou um caco de cerâmica antigo num terreno. A atitude certa é:",
+"o": [
+"Avisar os responsáveis para que especialistas avaliem",
+"Levar para casa e esconder",
+"Quebrar",
+"Vender"
+],
+"x": "Pode ser parte de um sítio arqueológico.",
+"s": false
+}
+]
+}

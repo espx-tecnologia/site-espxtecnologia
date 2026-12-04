@@ -1,0 +1,818 @@
+{
+"topico": "por-5-acentuacao",
+"autor": "claude",
+"itens": [
+{
+"id": "por-5-acentuacao:c001",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🛋️ \"Deitei no ___ para ler.\" Qual palavra completa certo?",
+"o": [
+"sofá",
+"sofa",
+"sófa",
+"sofâ"
+],
+"x": "Sofá é oxítona terminada em -a e leva acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c002",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🐊 \"Um ___ apareceu na beira do rio.\" Qual palavra completa?",
+"o": [
+"jacaré",
+"jacare",
+"jácare",
+"jacarê"
+],
+"x": "Jacaré é oxítona terminada em -e aberto.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c003",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🍹 \"Tomei um suco de ___.\" Qual palavra completa certo?",
+"o": [
+"maracujá",
+"maracuja",
+"maracúja",
+"maracujâ"
+],
+"x": "Maracujá é oxítona terminada em -a.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c004",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🍡 \"Comprei um ___ de limão.\" Qual palavra completa?",
+"o": [
+"picolé",
+"picole",
+"pícole",
+"picolê"
+],
+"x": "Picolé é oxítona terminada em -e aberto.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c005",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "👴 \"Meu ___ conta histórias ótimas.\" Qual palavra completa, falando do avô?",
+"o": [
+"avô",
+"avó",
+"avo",
+"ávo"
+],
+"x": "Avô, com circunflexo, é o avô; avó, com agudo, é a avó.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c006",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "👵 \"Minha ___ faz bolo de fubá.\" Qual palavra completa, falando da avó?",
+"o": [
+"avó",
+"avô",
+"avo",
+"ávo"
+],
+"x": "O acento agudo indica o O aberto de avó.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c007",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "👶 \"O ___ dormiu no berço.\" Qual palavra completa certo?",
+"o": [
+"bebê",
+"bebe",
+"bébe",
+"bebé"
+],
+"x": "No Brasil, bebê leva circunflexo.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c008",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🤖 \"Montei um ___ de sucata.\" Qual palavra completa?",
+"o": [
+"robô",
+"robo",
+"róbo",
+"robó"
+],
+"x": "Robô é oxítona terminada em -o fechado.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c009",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🎉 \"___ pelo seu aniversário!\" Qual palavra completa certo?",
+"o": [
+"Parabéns",
+"Parabens",
+"Parábens",
+"Parabêns"
+],
+"x": "Oxítonas terminadas em -ens levam acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c010",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🙋 \"Eu ___ quero brincar!\" Qual palavra completa, com sentido de igualmente?",
+"o": [
+"também",
+"tambem",
+"tambêm",
+"támbem"
+],
+"x": "Oxítonas terminadas em -em levam acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c011",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🧑‍🤝‍🧑 \"___ vai à festa amanhã?\" Qual palavra completa certo?",
+"o": [
+"Você",
+"Voce",
+"Vocé",
+"Vóce"
+],
+"x": "Você é oxítona terminada em -e fechado.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c012",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🎲 \"Jogamos ___ depois do almoço.\" Qual palavra completa?",
+"o": [
+"dominó",
+"domino",
+"dómino",
+"dominô"
+],
+"x": "Dominó é oxítona terminada em -o aberto.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c013",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🥤 \"Bebi um copo de ___.\" Qual palavra completa certo?",
+"o": [
+"guaraná",
+"guarana",
+"guáraná",
+"guaranâ"
+],
+"x": "Guaraná é oxítona terminada em -a.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c014",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🥭 Por que \"caju\" não leva acento, mesmo sendo oxítona?",
+"o": [
+"Oxítonas terminadas em -u não levam acento",
+"Toda oxítona leva acento",
+"Caju é proparoxítona",
+"Porque é fruta"
+],
+"x": "Oxítonas só levam acento quando terminam em -a, -e, -o e -em/-ens.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c015",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🐢 Qual oxítona está certa SEM acento?",
+"o": [
+"jabuti",
+"jabutí",
+"jábuti",
+"jabûti"
+],
+"x": "Oxítonas terminadas em -i não levam acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c016",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🦔 O bichinho que cava buracos e se enrola como uma bola se chama:",
+"o": [
+"tatu",
+"tatú",
+"tátu",
+"tatû"
+],
+"x": "Oxítona terminada em -u não leva acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c017",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "💖 No cartão, Ventura escreveu: \"Com muito ___\". Qual palavra completa sem erro?",
+"o": [
+"amor",
+"amôr",
+"ámor",
+"amór"
+],
+"x": "Oxítonas terminadas em -r não levam acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c018",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "😊 \"Fiquei muito ___ com a visita.\" Qual palavra completa sem erro?",
+"o": [
+"feliz",
+"felíz",
+"féliz",
+"felîz"
+],
+"x": "Oxítonas terminadas em -z não levam acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c019",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🧪 \"Use o ___ para passar o óleo para a garrafa.\" Qual palavra completa sem erro?",
+"o": [
+"funil",
+"funíl",
+"fúnil",
+"funîl"
+],
+"x": "Oxítonas terminadas em -l não levam acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c020",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "💡 \"Troque a ___ queimada.\" Qual palavra completa certo?",
+"o": [
+"lâmpada",
+"lampada",
+"lampáda",
+"lãmpada"
+],
+"x": "Toda proparoxítona leva acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c021",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🐦 \"O ___ fez um ninho no telhado.\" Qual palavra completa?",
+"o": [
+"pássaro",
+"passaro",
+"passáro",
+"pâssaro"
+],
+"x": "Pássaro é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c022",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "⚙️ \"A ___ de lavar quebrou.\" Qual palavra completa certo?",
+"o": [
+"máquina",
+"maquina",
+"maquína",
+"mâquina"
+],
+"x": "Máquina é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c023",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🩺 \"Fui ao ___ para uma consulta.\" Qual palavra completa?",
+"o": [
+"médico",
+"medico",
+"medíco",
+"mêdico"
+],
+"x": "Médico é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c024",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🚌 \"Pegamos o ___ para a escola.\" Qual palavra completa certo?",
+"o": [
+"ônibus",
+"onibus",
+"onibús",
+"óníbus"
+],
+"x": "Ônibus é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c025",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🎶 \"Adoro ouvir ___ no rádio.\" Qual palavra completa?",
+"o": [
+"música",
+"musica",
+"musíca",
+"mûsica"
+],
+"x": "Música é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c026",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "📅 \"No ___ vamos à feira.\" Qual palavra completa certo?",
+"o": [
+"sábado",
+"sabado",
+"sabádo",
+"sâbado"
+],
+"x": "Sábado é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c027",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🍑 \"O ___ estava doce e suculento.\" Qual palavra completa?",
+"o": [
+"pêssego",
+"pessego",
+"pességo",
+"péssego"
+],
+"x": "Pêssego é proparoxítona com E fechado.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c028",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "➗ \"Hoje tem aula de ___.\" Qual palavra completa certo?",
+"o": [
+"Matemática",
+"Matematica",
+"Matemátíca",
+"Mâtematica"
+],
+"x": "Matemática é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c029",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🔢 \"Qual é o seu ___ da sorte?\" Qual palavra completa?",
+"o": [
+"número",
+"numero",
+"numéro",
+"nûmero"
+],
+"x": "Número é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c030",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🥇 \"Ele chegou em ___ lugar, mas não desistiu.\" Qual palavra completa certo?",
+"o": [
+"último",
+"ultimo",
+"ultímo",
+"ûltimo"
+],
+"x": "Último é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c031",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🐇 \"O coelho é muito ___.\" Qual palavra completa?",
+"o": [
+"rápido",
+"rapido",
+"rapído",
+"râpido"
+],
+"x": "Rápido é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c032",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🧴 \"Separe o ___ para a reciclagem.\" Qual palavra completa certo?",
+"o": [
+"plástico",
+"plastico",
+"plastíco",
+"plâstico"
+],
+"x": "Plástico é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c033",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "✂️ \"Divida a palavra em ___.\" Qual palavra completa?",
+"o": [
+"sílabas",
+"silabas",
+"silábas",
+"sîlabas"
+],
+"x": "Sílaba é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c034",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🔤 Palavras oxítonas têm a sílaba mais forte:",
+"o": [
+"Na última sílaba",
+"Na penúltima",
+"Na antepenúltima",
+"Em nenhuma"
+],
+"x": "Ex.: ca-fé, so-fá.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c035",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🔠 Em lâm-pa-da, pás-sa-ro e mú-si-ca, a força está sempre na terceira sílaba de trás para frente. Essas palavras são:",
+"o": [
+"Proparoxítonas",
+"Oxítonas",
+"Paroxítonas",
+"Monossílabos"
+],
+"x": "A sílaba tônica é a antepenúltima.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c036",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🥁 Fale \"jacaré\" batendo palma na sílaba forte. Ela é:",
+"o": [
+"Oxítona",
+"Paroxítona",
+"Proparoxítona",
+"Monossílabo"
+],
+"x": "Ja-ca-RÉ: a força está na última.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c037",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🎈 Repita \"janela\" devagar: ja-NE-la. Pela posição da sílaba forte, ela é:",
+"o": [
+"Paroxítona",
+"Oxítona",
+"Proparoxítona",
+"Monossílabo"
+],
+"x": "A força está na penúltima sílaba.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c038",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🏛️ Repita \"xícara\" devagar: XÍ-ca-ra. Pela posição da sílaba forte, ela é:",
+"o": [
+"Proparoxítona",
+"Oxítona",
+"Paroxítona",
+"Monossílabo"
+],
+"x": "A força está na antepenúltima sílaba.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c039",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🦶 \"Machuquei o ___ na corrida.\" Qual palavra completa certo?",
+"o": [
+"pé",
+"pe",
+"pê",
+"pée"
+],
+"x": "Monossílabos tônicos terminados em -e aberto levam acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c040",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🗓️ \"Faltam três dias para o fim do ___.\" Qual palavra completa?",
+"o": [
+"mês",
+"mes",
+"més",
+"mêz"
+],
+"x": "Monossílabo tônico terminado em -es leva acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c041",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🔢 \"Comprei ___ cadernos.\" Qual palavra completa, com o número 3?",
+"o": [
+"três",
+"tres",
+"trés",
+"trêz"
+],
+"x": "Três é monossílabo tônico terminado em -es.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c042",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🧹 \"Varri o ___ do chão.\" Qual palavra completa certo?",
+"o": [
+"pó",
+"po",
+"pô",
+"poo"
+],
+"x": "Monossílabo tônico terminado em -o aberto leva acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c043",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "⏱️ \"Volto ___!\" Qual palavra completa, com sentido de logo, agora?",
+"o": [
+"já",
+"ja",
+"jâ",
+"jáa"
+],
+"x": "Monossílabo tônico terminado em -a leva acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c044",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🧠 Ventura descobriu: lâmpada, sábado, médico e pássaro têm acento. O que essas palavras têm em comum?",
+"o": [
+"São proparoxítonas, e todas as proparoxítonas são acentuadas",
+"Terminam em -a",
+"São oxítonas",
+"Têm til"
+],
+"x": "Não há proparoxítona sem acento.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c045",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🕵️ Intruso! Qual destas palavras está escrita ERRADO?",
+"o": [
+"lampada",
+"sábado",
+"médico",
+"música"
+],
+"x": "O certo é lâmpada, pois é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c046",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🔍 Intruso! Qual palavra NÃO deveria ter acento?",
+"o": [
+"tatú",
+"sofá",
+"café",
+"avó"
+],
+"x": "Oxítona terminada em -u não leva acento: tatu.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c047",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🧩 Qual grupo tem só oxítonas acentuadas certo?",
+"o": [
+"sofá, café, robô",
+"caju, tatu, feliz",
+"lápis, fácil, açúcar",
+"música, sábado, médico"
+],
+"x": "São oxítonas terminadas em -a, -e e -o.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c048",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🧩 Qual grupo tem só proparoxítonas?",
+"o": [
+"pássaro, máquina, número",
+"café, sofá, você",
+"mesa, bola, casa",
+"lápis, fácil, táxi"
+],
+"x": "A sílaba forte de todas é a antepenúltima.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c049",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🧩 Qual grupo tem só oxítonas SEM acento?",
+"o": [
+"caju, amor, funil",
+"café, sofá, avó",
+"bola, mesa, livro",
+"lâmpada, música, sábado"
+],
+"x": "Terminam em -u, -r e -l.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c050",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🧭 Ventura escreveu \"cafe\". O que falta?",
+"o": [
+"O acento agudo no E",
+"Um S no fim",
+"O acento no A",
+"Nada"
+],
+"x": "Café é oxítona terminada em -e.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c051",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "✍️ Ventura escreveu \"passaro\". O que está faltando?",
+"o": [
+"O acento agudo no primeiro A",
+"O acento no último A",
+"Um R",
+"Nada"
+],
+"x": "Pássaro é proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c052",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🖊️ Ventura escreveu \"voce\". Como fica certo?",
+"o": [
+"você",
+"vocé",
+"vôce",
+"vocêe"
+],
+"x": "O E de você é fechado: circunflexo.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c053",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🧠 \"Sabiá\" leva acento porque é:",
+"o": [
+"Oxítona terminada em -a",
+"Proparoxítona",
+"Paroxítona terminada em -l",
+"Monossílabo"
+],
+"x": "Sa-bi-Á: força na última.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c054",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🎯 \"Armazém\" leva acento porque é:",
+"o": [
+"Oxítona terminada em -em",
+"Paroxítona terminada em -em",
+"Proparoxítona",
+"Monossílabo"
+],
+"x": "Paroxítonas em -em não levam acento, mas oxítonas sim.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c055",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🌳 Em \"árvore\", a sílaba tônica é:",
+"o": [
+"ár",
+"vo",
+"re",
+"nenhuma"
+],
+"x": "ÁR-vo-re: proparoxítona.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c056",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🧮 Quantas sílabas tem \"matemática\"?",
+"o": [
+"5",
+"4",
+"3",
+"6"
+],
+"x": "Ma-te-má-ti-ca.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c057",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🔤 Qual palavra é oxítona?",
+"o": [
+"chapéu",
+"cadeira",
+"lâmpada",
+"janela"
+],
+"x": "Cha-PÉU: força na última sílaba.",
+"s": false
+},
+{
+"id": "por-5-acentuacao:c058",
+"topico": "por-5-acentuacao",
+"hab": "EF05LP03",
+"e": "🔤 Qual palavra é proparoxítona?",
+"o": [
+"fósforo",
+"fogueira",
+"fogão",
+"fogo"
+],
+"x": "FÓS-fo-ro.",
+"s": false
+}
+]
+}
