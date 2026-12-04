@@ -1,0 +1,846 @@
+{
+"topico": "por-5-ortografia",
+"autor": "claude",
+"itens": [
+{
+"id": "por-5-ortografia:c001",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🏊 \"No verão, a ___ do clube fica cheia.\" Qual palavra completa certo?",
+"o": [
+"piscina",
+"pissina",
+"picina",
+"piçina"
+],
+"x": "Piscina se escreve com SC.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c002",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🌱 \"A semente vai ___ depois da chuva.\" Qual palavra completa?",
+"o": [
+"crescer",
+"creser",
+"crecer",
+"cresser"
+],
+"x": "Crescer se escreve com SC.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c003",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🪜 \"Cuidado ao ___ a escada!\" Qual palavra completa certo?",
+"o": [
+"descer",
+"deser",
+"decer",
+"desser"
+],
+"x": "Descer se escreve com SC.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c004",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🌅 \"Vamos acordar cedo para ver o Sol ___.\" Qual palavra completa?",
+"o": [
+"nascer",
+"naser",
+"nacer",
+"nasser"
+],
+"x": "Nascer se escreve com SC.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c005",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🧒 Quem tem entre 12 e 18 anos é um:",
+"o": [
+"adolescente",
+"adolecente",
+"adolessente",
+"adolesente"
+],
+"x": "Adolescente se escreve com SC.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c006",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🌿 \"Espero que a planta ___ bonita.\" (verbo crescer) Qual forma completa certo?",
+"o": [
+"cresça",
+"cresca",
+"cressa",
+"creça"
+],
+"x": "Antes de A, o SC vira SÇ: cresça.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c007",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🧺 \"Peça para ele ___ com cuidado.\" (verbo descer) Qual forma completa?",
+"o": [
+"desça",
+"desca",
+"dessa",
+"deça"
+],
+"x": "Desça mantém o S e usa Ç antes de A.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c008",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🏅 \"Sua apresentação foi ___!\" Qual palavra completa certo?",
+"o": [
+"excelente",
+"ecelente",
+"esselente",
+"exelente"
+],
+"x": "Excelente se escreve com XC.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c009",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "📏 \"Toda regra tem uma ___.\" Qual palavra completa certo?",
+"o": [
+"exceção",
+"excessão",
+"esceção",
+"execeção"
+],
+"x": "Exceção tem XC e Ç.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c010",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🍬 \"Doce em ___ estraga os dentes.\" Qual palavra completa?",
+"o": [
+"excesso",
+"exceço",
+"esceso",
+"ecesso"
+],
+"x": "Excesso tem XC e SS.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c011",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🏋️ \"Fazer ___ todos os dias é saudável.\" Qual palavra completa certo?",
+"o": [
+"exercício",
+"ezercício",
+"exersício",
+"esercício"
+],
+"x": "Exercício tem X com som de Z e C antes de Í.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c012",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "📝 \"Amanhã teremos ___ de Matemática.\" Qual palavra completa?",
+"o": [
+"exame",
+"ezame",
+"esame",
+"exzame"
+],
+"x": "Exame tem X com som de Z.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c013",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🚏 \"O ônibus para no ___ ponto.\" Qual palavra completa certo?",
+"o": [
+"próximo",
+"prócimo",
+"próssimo",
+"prósimo"
+],
+"x": "Próximo tem X com som de SS.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c014",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "📦 \"Ele ___ um presente para mim.\" (verbo trazer, passado) Qual forma completa certo?",
+"o": [
+"trouxe",
+"trouce",
+"trousse",
+"trouse"
+],
+"x": "Trouxe tem X com som de SS.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c015",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🔭 \"Com óculos, consigo ___ melhor.\" Qual palavra completa certo?",
+"o": [
+"enxergar",
+"encherguar",
+"enchergar",
+"inxergar"
+],
+"x": "Depois de EN, usa-se X: enxergar.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c016",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🐝 \"Um ___ de abelhas passou voando.\" Qual palavra completa certo?",
+"o": [
+"enxame",
+"enchame",
+"enxami",
+"inxame"
+],
+"x": "Depois de EN, usa-se X.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c017",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🌧️ \"A ___ levou folhas pela rua.\" Qual palavra completa?",
+"o": [
+"enxurrada",
+"enchurrada",
+"enxurada",
+"inxurrada"
+],
+"x": "Depois de EN, X; e RR entre vogais.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c018",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🌾 O agricultor usa a ___ para capinar. Qual palavra completa certo?",
+"o": [
+"enxada",
+"enchada",
+"inxada",
+"enxadda"
+],
+"x": "Depois de EN, usa-se X.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c019",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🫗 Atenção à exceção! \"Vou ___ o copo de água.\" (de cheio) Qual palavra completa certo?",
+"o": [
+"encher",
+"enxer",
+"inxer",
+"enxêr"
+],
+"x": "Encher vem de cheio, por isso mantém o CH.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c020",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "☕ \"Tomei chá numa ___ de porcelana.\" Qual palavra completa?",
+"o": [
+"xícara",
+"chícara",
+"xicára",
+"chicara"
+],
+"x": "Xícara se escreve com X.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c021",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🧹 \"No sábado fizemos uma ___ na casa.\" Qual palavra completa certo?",
+"o": [
+"faxina",
+"fachina",
+"faxinna",
+"fáxina"
+],
+"x": "Faxina se escreve com X.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c022",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🍇 \"Comi uma ___ roxa no lanche.\" Qual palavra completa?",
+"o": [
+"ameixa",
+"ameicha",
+"amexa",
+"ameixxa"
+],
+"x": "Depois de EI, usa-se X.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c023",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🥄 \"Use a colher para ___ o mingau.\" Qual palavra completa certo?",
+"o": [
+"mexer",
+"mecher",
+"mexxer",
+"mechêr"
+],
+"x": "Mexer se escreve com X.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c024",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🗑️ \"Jogue o papel no ___.\" Qual palavra completa?",
+"o": [
+"lixo",
+"licho",
+"lixxo",
+"lichu"
+],
+"x": "Lixo se escreve com X.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c025",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🧙 \"A ___ da história voava numa vassoura.\" Qual palavra completa certo?",
+"o": [
+"bruxa",
+"brucha",
+"bruxxa",
+"bruja"
+],
+"x": "Bruxa se escreve com X.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c026",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🔑 \"Perdi a ___ de casa.\" Qual palavra completa?",
+"o": [
+"chave",
+"xave",
+"chavi",
+"chavve"
+],
+"x": "Chave se escreve com CH.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c027",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🥒 \"Na sopa tinha ___ e cenoura.\" Qual palavra completa certo?",
+"o": [
+"chuchu",
+"xuxu",
+"chuxu",
+"xuchu"
+],
+"x": "Chuchu se escreve com CH duas vezes.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c028",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🦓 \"No zoológico vimos uma ___ listrada.\" Qual palavra completa?",
+"o": [
+"zebra",
+"sebra",
+"zébra",
+"zebrra"
+],
+"x": "Zebra começa com Z.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c029",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "📯 \"O carro tocou a ___.\" Qual palavra completa certo?",
+"o": [
+"buzina",
+"busina",
+"buzzina",
+"buçina"
+],
+"x": "Buzina se escreve com Z.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c030",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "👸 \"A ___ morava num castelo.\" Qual palavra completa certo?",
+"o": [
+"princesa",
+"princeza",
+"prinçesa",
+"princessa"
+],
+"x": "Títulos femininos como princesa e duquesa terminam em -esa, com S.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c031",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🇫🇷 Uma menina que nasceu na França é:",
+"o": [
+"francesa",
+"franceza",
+"françesa",
+"francessa"
+],
+"x": "Palavras que indicam origem terminam em -esa, com S.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c032",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🇵🇹 A língua falada no Brasil é o:",
+"o": [
+"português",
+"portuguez",
+"portugês",
+"portuguêz"
+],
+"x": "Palavras de origem terminam em -ês, com S.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c033",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🇬🇧 Quem nasceu na Inglaterra é:",
+"o": [
+"inglês",
+"ingrês",
+"inglez",
+"inglêz"
+],
+"x": "O sufixo -ês, de origem, se escreve com S.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c034",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🏃 Quem é rápido tem:",
+"o": [
+"rapidez",
+"rapidês",
+"rapides",
+"rapidêz"
+],
+"x": "Substantivos que vêm de adjetivos, como rápido, terminam em -ez, com Z.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c035",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🙈 Quem é tímido tem:",
+"o": [
+"timidez",
+"timidês",
+"timides",
+"timidêz"
+],
+"x": "Tímido + -ez dá timidez.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c036",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🥣 \"Coloquei o cereal numa ___.\" Qual palavra completa certo?",
+"o": [
+"tigela",
+"tijela",
+"tigella",
+"tígela"
+],
+"x": "Tigela se escreve com G.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c037",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🦷 \"Escove os dentes e também a ___.\" Qual palavra completa?",
+"o": [
+"gengiva",
+"jenjiva",
+"gengiba",
+"genjiva"
+],
+"x": "Gengiva tem G duas vezes.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c038",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🌻 \"O ___ vira sua flor para o Sol.\" Qual palavra completa certo?",
+"o": [
+"girassol",
+"jirassol",
+"girasol",
+"girrassol"
+],
+"x": "Gira + sol: girassol, com SS.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c039",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🍮 \"A sobremesa foi ___ de morango.\" Qual palavra completa?",
+"o": [
+"gelatina",
+"jelatina",
+"gelatinna",
+"guelatina"
+],
+"x": "Gelatina se escreve com G.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c040",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🍆 \"A vovó fez ___ recheada.\" Qual palavra completa certo?",
+"o": [
+"berinjela",
+"beringela",
+"berinjella",
+"berinjéla"
+],
+"x": "Berinjela se escreve com J.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c041",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🌽 Na festa junina, comemos ___ de milho. Qual palavra completa?",
+"o": [
+"canjica",
+"cangica",
+"canjicca",
+"kanjica"
+],
+"x": "Canjica se escreve com J.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c042",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🍒 \"A árvore que dá cereja é a ___.\" Qual palavra completa certo?",
+"o": [
+"cerejeira",
+"ceregeira",
+"cerejera",
+"serejeira"
+],
+"x": "Palavras derivadas de outras com J mantêm o J: cereja, cerejeira.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c043",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🧽 \"Limpe a ___ do chão.\" (de sujo) Qual palavra completa certo?",
+"o": [
+"sujeira",
+"sugeira",
+"sujera",
+"sujêira"
+],
+"x": "Sujo tem J, então sujeira também.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c044",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🍊 No pomar do sítio, o pé de laranja carregado de frutas é uma ___. Como se escreve?",
+"o": [
+"laranjeira",
+"larangeira",
+"laranjera",
+"laranjêira"
+],
+"x": "Laranja tem J, então laranjeira também.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c045",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "✈️ \"Espero que eles ___ em segurança.\" (verbo viajar) Qual forma completa certo?",
+"o": [
+"viajem",
+"viagem",
+"viagen",
+"viajen"
+],
+"x": "O verbo viajar mantém o J: que eles viajem.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c046",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🧳 \"A ___ de férias foi ótima.\" (substantivo) Qual palavra completa certo?",
+"o": [
+"viagem",
+"viajem",
+"viagen",
+"viajen"
+],
+"x": "O substantivo viagem é com G.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c047",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "⛽ \"O carro precisa de ___.\" Qual palavra completa?",
+"o": [
+"gasolina",
+"gazolina",
+"gasolinna",
+"gassolina"
+],
+"x": "Gasolina se escreve com S entre vogais.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c048",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🧑‍💼 \"Meu tio trabalha numa ___ de tecnologia.\" Qual palavra completa certo?",
+"o": [
+"empresa",
+"enpresa",
+"empreza",
+"empressa"
+],
+"x": "Antes de P, M; e S entre vogais.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c049",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "😀 \"Fiquei feliz, ___ cansado.\" Qual palavra completa, com sentido de porém?",
+"o": [
+"mas",
+"mais",
+"maz",
+"más"
+],
+"x": "Mas indica oposição; mais indica quantidade.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c050",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "➕ \"Quero ___ um pedaço de bolo.\" Qual palavra completa, com sentido de quantidade?",
+"o": [
+"mais",
+"mas",
+"maiz",
+"máis"
+],
+"x": "Mais é o contrário de menos.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c051",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "😞 \"O lobo da história era ___.\" Qual palavra completa, sendo o contrário de bom?",
+"o": [
+"mau",
+"mal",
+"maul",
+"máu"
+],
+"x": "Mau é o contrário de bom.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c052",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🤒 \"Ele dormiu ___ esta noite.\" Qual palavra completa, sendo o contrário de bem?",
+"o": [
+"mal",
+"mau",
+"mall",
+"máu"
+],
+"x": "Mal é o contrário de bem.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c053",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "⏳ \"___ muito tempo não vejo meu primo.\" Qual palavra completa?",
+"o": [
+"Há",
+"A",
+"À",
+"Á"
+],
+"x": "Há, do verbo haver, indica tempo passado.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c054",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "🤔 \"___ você chegou atrasado?\" Qual forma completa a pergunta?",
+"o": [
+"Por que",
+"Porque",
+"Porquê",
+"Por quê"
+],
+"x": "No começo da pergunta, usa-se por que, separado e sem acento.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c055",
+"topico": "por-5-ortografia",
+"hab": "EF05LP01",
+"e": "💬 \"Cheguei atrasado ___ o ônibus quebrou.\" Qual forma completa a resposta?",
+"o": [
+"porque",
+"por que",
+"por quê",
+"porquê"
+],
+"x": "Na resposta que explica o motivo, usa-se porque, junto.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c056",
+"topico": "por-5-ortografia",
+"hab": "EF35LP13",
+"e": "🧭 Ventura escreveu \"concerteza\". Como se escreve certo?",
+"o": [
+"com certeza",
+"concerteza",
+"comcerteza",
+"com serteza"
+],
+"x": "Com certeza são duas palavras.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c057",
+"topico": "por-5-ortografia",
+"hab": "EF35LP13",
+"e": "📝 Ventura escreveu \"derrepente\". Como se escreve certo?",
+"o": [
+"de repente",
+"derrepente",
+"de rrepente",
+"derepente"
+],
+"x": "De repente são duas palavras.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c058",
+"topico": "por-5-ortografia",
+"hab": "EF35LP13",
+"e": "✏️ Ventura escreveu \"agente vai brincar\". Qual é a forma certa?",
+"o": [
+"a gente vai brincar",
+"agente vai brincar",
+"ajente vai brincar",
+"a jente vai brincar"
+],
+"x": "Com sentido de nós, a gente é separado.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c059",
+"topico": "por-5-ortografia",
+"hab": "EF35LP13",
+"e": "🧾 Ventura escreveu \"encima da mesa\". Como fica certo?",
+"o": [
+"em cima da mesa",
+"encima da mesa",
+"emcima da mesa",
+"em sima da mesa"
+],
+"x": "Em cima são duas palavras.",
+"s": false
+},
+{
+"id": "por-5-ortografia:c060",
+"topico": "por-5-ortografia",
+"hab": "EF35LP13",
+"e": "🧩 \"Ela estava ___ de mim.\" (perto, ao lado) Qual forma completa certo?",
+"o": [
+"junto",
+"jumto",
+"gunto",
+"juntu"
+],
+"x": "Junto se escreve com J e N antes de T.",
+"s": false
+}
+]
+}
