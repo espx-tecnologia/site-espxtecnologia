@@ -18,7 +18,7 @@
     ['ancora', 'Exercita a habilidade oficial do assunto (código visível)'],
     ['resposta', 'Só uma alternativa certa, e ela está mesmo certa'],
     ['explicacao', 'A explicação ensina o porquê, em tom acolhedor'],
-    ['linguagem', 'Linguagem clara para 9 a 11 anos, sem pegadinha'],
+    ['linguagem', 'Linguagem clara para 9 a 11 anos: sem duplo sentido, sem "comer", sem pegadinha'],
     ['missao', 'Tem cara de missão ou história, não de prova'],
     ['seguro', 'Segura: sem dado pessoal, marca, medo, estereótipo ou consumo'],
     ['socio', 'Se toca em emoções, convivência ou família, é só cenário com personagem (ou não se aplica)']

@@ -34,7 +34,7 @@
       const n = x.pick(nomes), t = x.int(0, 2);
       if (t === 0) { const a = x.int(120, 2500), b = x.int(80, 1500); return { e: `A biblioteca da escola tinha ${N(a)} livros e ganhou ${N(b)}. Com quantos livros ficou?`, ...alt(a + b, [a + b + 100, a + b - 10, a - b > 0 ? a - b : a + b + 10]), x: `${N(a)} + ${N(b)} = ${N(a + b)}` } }
       if (t === 1) { const a = x.int(400, 3000), b = x.int(100, a - 50); return { e: `${n} juntou ${N(a)} pontos num jogo e gastou ${N(b)} numa fase bônus. Quantos pontos sobraram?`, ...alt(a - b, [a + b, a - b + 10, a - b - 100]), x: `${N(a)} − ${N(b)} = ${N(a - b)}` } }
-      const a = x.int(150, 900), b = x.int(150, 900); return { e: `Numa gincana, o time azul fez ${N(a)} pontos e o time verde fez ${N(b)}. Quantos pontos os dois times fizeram juntos?`, ...alt(a + b, [Math.abs(a - b), a + b + 10, a + b - 100]), x: `${N(a)} + ${N(b)} = ${N(a + b)}` };
+      const a = x.int(150, 900), b = x.int(150, 900); return { e: `No desafio da turma, a equipe azul fez ${N(a)} pontos e a equipe verde fez ${N(b)}. Quantos pontos as duas equipes fizeram juntas?`, ...alt(a + b, [Math.abs(a - b), a + b + 10, a + b - 100]), x: `${N(a)} + ${N(b)} = ${N(a + b)}` };
     },
     'mat-4-multiplicacao'(x) {
       const t = x.int(0, 2);
@@ -182,7 +182,7 @@
     },
     'mat-5-probabilidade'(x) {
       const t = x.int(0, 2);
-      if (t === 0) { const v = x.int(2, 5), a = x.int(2, 7); return { e: `Num saco há ${v} bolas vermelhas e ${a} azuis. Tirando uma sem olhar, qual a chance de ser vermelha?`, o: [`${v}/${v + a}`, `${v}/${a}`, `1/${v + a}`, `${a}/${v + a}`], c: 0, x: `São ${v + a} bolas, ${v} vermelhas: ${v} em ${v + a}.` } }
+      if (t === 0) { const v = x.int(2, 5), a = x.int(2, 7); return { e: `Numa caixa há ${v} bolas vermelhas e ${a} azuis. Tirando uma sem olhar, qual a chance de ser vermelha?`, o: [`${v}/${v + a}`, `${v}/${a}`, `1/${v + a}`, `${a}/${v + a}`], c: 0, x: `São ${v + a} bolas, ${v} vermelhas: ${v} em ${v + a}.` } }
       if (t === 1) { const ev = x.pick([['um número par', 3], ['um número maior que 4', 2], ['o número 6', 1], ['um número menor que 3', 2], ['um número ímpar', 3]]); return { e: `Jogando um dado comum (1 a 6), qual a chance de sair ${ev[0]}?`, o: [`${ev[1]}/6`, `1/${ev[1]}`, `${6 - ev[1]}/6`, `${ev[1]}/${6 - ev[1] || 1}`].filter((v, i, a) => a.indexOf(v) === i).concat(['6/6']).slice(0, 4), c: 0, x: `Há ${ev[1]} resultados favoráveis entre 6 possíveis.` } }
       const n = x.int(4, 8); return { e: `Uma roleta tem ${n} partes iguais, numeradas de 1 a ${n}. Qual a chance de parar no 1?`, o: [`1/${n}`, `${n}/1`, `1/${n - 1}`, `${n - 1}/${n}`], c: 0, x: `1 parte favorável entre ${n} iguais.` };
     },
@@ -220,7 +220,7 @@
     'mat-4-divisao'(x) {
       const n = x.pick(nomes), k = x.int(3, 8), q = x.int(4, 12), resto = x.int(1, k - 1), tot = k * q + resto;
       if (x.int(0, 1)) return { e: `📒 ${n} tem ${tot} figurinhas e cola ${k} em cada página do álbum. Quantas páginas ficam COMPLETAS?`, ...alt(q, [q + 1, resto, tot - k]), x: `${tot} ÷ ${k} = ${q} e sobra ${resto}. As ${resto} que sobram não completam outra página.` };
-      const p = x.int(2, 6) * k; return { e: `🍕 A pizza do time foi cortada em ${p} pedaços para ${k} crianças, e todo mundo come igual. Quantos pedaços cada uma come?`, ...alt(p / k, [p / k + 1, p - k, k, p / k + 2]), x: `${p} ÷ ${k} = ${p / k}` };
+      const p = x.int(2, 6) * k; return { e: `🍕 A pizza do time foi cortada em ${p} pedaços para ${k} crianças, e cada criança recebe a mesma quantidade. Quantos pedaços cada uma recebe?`, ...alt(p / k, [p / k + 1, p - k, k, p / k + 2]), x: `${p} ÷ ${k} = ${p / k}` };
     },
     'mat-4-multiplos'(x) {
       const m = x.int(3, 9);
@@ -236,7 +236,7 @@
     },
     'mat-4-fracoes'(x) {
       const n = x.pick(nomes), d = x.pick([2, 3, 4, 5, 6, 8, 10]);
-      return { e: `🍫 Uma barra de chocolate tem ${d} pedaços iguais. ${n} comeu 1 pedaço. Que fração da barra ${n} comeu?`, ...alt(fr(1, d), [fr(d, 1), fr(1, d + 1), fr(d - 1, d)]), x: `1 pedaço de ${d} iguais é 1/${d}.` };
+      return { e: `🍫 Uma barra de chocolate tem ${d} pedaços iguais. ${n} pegou 1 pedaço. Que fração da barra ${n} pegou?`, ...alt(fr(1, d), [fr(d, 1), fr(1, d + 1), fr(d - 1, d)]), x: `1 pedaço de ${d} iguais é 1/${d}.` };
     },
     'mat-4-dinheiro'(x) {
       const preco = x.int(3, 18) * 50 / 100 + x.int(0, 1) * .25, pago = preco < 5 ? 5 : preco < 10 ? 10 : 20, troco = Math.round((pago - preco) * 100) / 100;
@@ -250,7 +250,7 @@
     'mat-4-medidas'(x) {
       if (x.int(0, 1)) { const L = x.pick([1, 2, 3]), c = x.pick([200, 250, 500]); const n = L * 1000 / c; if (!Number.isInteger(n)) return null;
         return { e: `🥤 Uma garrafa tem ${L} litro${L > 1 ? 's' : ''} de suco. Quantos copos de ${c} mL dá para encher?`, ...alt(n, [n + 1, n * 2, L * 2]), x: `${L} L = ${L * 1000} mL; ${L * 1000} ÷ ${c} = ${n}.` } }
-      const k = x.pick([1, 2, 5]); return { e: `🤔 Pegadinha: o que pesa mais, ${k} kg de algodão ou ${k} kg de ferro?`, ...alt('Os dois pesam igual', ['O ferro', 'O algodão', 'Depende do dia']), x: `${k} kg é ${k} kg! O ferro ocupa menos espaço, mas o peso é o mesmo.` };
+      const k = x.pick([1, 2, 5]); return { e: `🤔 Desafio: o que pesa mais, ${k} kg de algodão ou ${k} kg de ferro?`, ...alt('Os dois pesam igual', ['O ferro', 'O algodão', 'Depende do dia']), x: `${k} kg é ${k} kg! O ferro ocupa menos espaço, mas o peso é o mesmo.` };
     },
     'mat-4-area-perimetro'(x) {
       const a = x.int(3, 12), b = x.int(2, 9); if (a === b) return null;
@@ -272,7 +272,7 @@
     },
     'mat-5-fracoes'(x) {
       const n = x.pick(nomes), d = x.pick([4, 6, 8, 10, 12]), k = x.pick([2, 3, 4].filter(v => d % v === 0 && v < d)); const p = d / k;
-      return { e: `🍕 A pizza foi cortada em ${d} pedaços iguais e ${n} comeu ${p}. Que fração MAIS SIMPLES mostra quanto ${n} comeu?`, ...alt(fr(1, k), [fr(p, k), fr(1, d), fr(k, d)]), x: `${p}/${d} = 1/${k}: frações equivalentes.` };
+      return { e: `🍕 A pizza foi cortada em ${d} pedaços iguais e ${n} pegou ${p}. Que fração MAIS SIMPLES mostra quanto ${n} pegou?`, ...alt(fr(1, k), [fr(p, k), fr(1, d), fr(k, d)]), x: `${p}/${d} = 1/${k}: frações equivalentes.` };
     },
     'mat-5-porcentagem'(x) {
       if (x.int(0, 1)) { const p = x.int(4, 30) * 10; return { e: `🏷️ Promoção relâmpago: tudo com 50% de desconto! Um jogo de ${R(p)} sai por quanto?`, ...alt(p / 2, [p - 50, p * .25, p - 5], R), x: `50% é a metade: ${R(p)} ÷ 2 = ${R(p / 2)}.` } }
