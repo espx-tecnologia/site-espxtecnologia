@@ -1,0 +1,1602 @@
+{
+"topico": "his-4-comunicacao",
+"autor": "claude",
+"itens": [
+{
+"id": "his-4-comunicacao:c001",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🗣️ Antes da escrita, os conhecimentos eram passados de geração em geração pela:",
+"o": [
+"Tradição oral",
+"Internet",
+"Televisão",
+"Imprensa"
+],
+"x": "Os mais velhos contavam histórias, canções e saberes.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c002",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "👴 Nas culturas africanas, os contadores de histórias que guardam a memória do povo são chamados de:",
+"o": [
+"Griôs",
+"Carteiros",
+"Repórteres",
+"Locutores"
+],
+"x": "Os griôs transmitem a história pela fala e pela música.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c003",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🪶 Muitos povos indígenas guardam sua história principalmente por meio de:",
+"o": [
+"Narrativas contadas pelos mais velhos",
+"Jornais impressos",
+"E-mails",
+"Revistas"
+],
+"x": "A oralidade é central nas culturas indígenas.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c004",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🥁 Alguns povos usavam tambores para mandar mensagens a longas distâncias. Isso funcionava porque:",
+"o": [
+"O som do tambor era ouvido longe",
+"O tambor voava",
+"O tambor escrevia",
+"O tambor tinha internet"
+],
+"x": "Ritmos diferentes tinham significados combinados.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c005",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "💨 Alguns povos usavam sinais de fumaça para:",
+"o": [
+"Avisar outros grupos à distância",
+"Cozinhar mais rápido",
+"Fazer chover",
+"Esquentar a água"
+],
+"x": "A fumaça era vista de longe.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c006",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🕊️ Na Antiguidade, mensagens também eram levadas por:",
+"o": [
+"Pombos-correio e mensageiros a pé ou a cavalo",
+"Satélites",
+"Celulares",
+"Rádios"
+],
+"x": "Os pombos sabem voltar para casa.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c007",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📜 Antes do papel, os egípcios escreviam em folhas feitas de uma planta chamada:",
+"o": [
+"Papiro",
+"Bambu",
+"Algodão",
+"Eucalipto"
+],
+"x": "A palavra papel vem de papiro.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c008",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧱 Os povos da Mesopotâmia escreviam em placas de:",
+"o": [
+"Argila",
+"Vidro",
+"Plástico",
+"Metal fino"
+],
+"x": "A escrita cuneiforme era feita com marcas em forma de cunha.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c009",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📄 O papel foi inventado na:",
+"o": [
+"China",
+"Itália",
+"Brasil",
+"Inglaterra"
+],
+"x": "Os chineses fabricavam papel há quase 2 mil anos.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c010",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "✍️ Antes da imprensa, os livros eram copiados:",
+"o": [
+"À mão, um por um",
+"Por impressoras a jato",
+"Por computadores",
+"Por fotocopiadoras"
+],
+"x": "Os copistas levavam meses para copiar um livro.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c011",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📚 Por que os livros eram raros e caros antes da imprensa?",
+"o": [
+"Cada cópia era feita à mão e demorava muito",
+"Ninguém sabia ler nada",
+"Não existia papel",
+"Eram proibidos"
+],
+"x": "A cópia manual era lenta.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c012",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🖨️ Johannes Gutenberg ficou famoso por criar, por volta de 1450, uma prensa com:",
+"o": [
+"Tipos móveis de metal",
+"Telas de LED",
+"Teclados de computador",
+"Câmeras"
+],
+"x": "Os tipos móveis permitiram imprimir muitas cópias.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c013",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📖 Com a imprensa de Gutenberg, os livros ficaram:",
+"o": [
+"Mais baratos e mais numerosos",
+"Mais raros",
+"Proibidos",
+"Todos iguais ao primeiro"
+],
+"x": "Mais pessoas tiveram acesso à leitura.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c014",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📰 O jornal impresso permitiu que as notícias chegassem:",
+"o": [
+"A muitas pessoas ao mesmo tempo",
+"A uma só pessoa",
+"A ninguém",
+"Só aos reis"
+],
+"x": "A imprensa espalhou informações.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c015",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🇧🇷 A imprensa só foi permitida no Brasil em 1808, com a chegada da:",
+"o": [
+"Família real portuguesa",
+"Internet",
+"Televisão",
+"Imigração japonesa"
+],
+"x": "Antes disso, Portugal proibia tipografias na colônia.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c016",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📮 O serviço dos Correios foi importante porque permitiu:",
+"o": [
+"Enviar cartas e encomendas para longe",
+"Falar ao vivo por vídeo",
+"Ver televisão",
+"Ouvir rádio"
+],
+"x": "As cartas levavam dias ou semanas.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c017",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "✉️ Para uma carta chegar ao destino, é preciso escrever no envelope o:",
+"o": [
+"Endereço e o CEP",
+"Número do celular",
+"Nome do cachorro",
+"Signo"
+],
+"x": "O endereço mostra onde a carta deve ser entregue.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c018",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📟 O telégrafo usava fios elétricos e o código Morse, que é formado por:",
+"o": [
+"Pontos e traços",
+"Desenhos coloridos",
+"Emojis",
+"Fotos"
+],
+"x": "Cada letra tinha uma combinação.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c019",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📞 O telefone permitiu algo novo:",
+"o": [
+"Conversar com a voz a longa distância",
+"Mandar cartas",
+"Ler jornais",
+"Ver filmes"
+],
+"x": "Antes, só dava para mandar mensagens escritas.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c020",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "☎️ Nos primeiros telefones, para fazer uma ligação era preciso:",
+"o": [
+"Falar com uma telefonista que conectava a chamada",
+"Digitar no celular",
+"Mandar mensagem de voz",
+"Usar o Wi-Fi"
+],
+"x": "As centrais eram manuais.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c021",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📻 O rádio transmite sons por meio de:",
+"o": [
+"Ondas que viajam pelo ar",
+"Fios de telégrafo",
+"Cartas",
+"Cabos de luz"
+],
+"x": "Por isso chega a lugares distantes.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c022",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🎙️ A primeira transmissão oficial de rádio no Brasil aconteceu em 1922, nas comemorações do:",
+"o": [
+"Centenário da Independência",
+"Descobrimento",
+"Fim da monarquia",
+"Carnaval"
+],
+"x": "O rádio foi apresentado ao público no Rio de Janeiro.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c023",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🎶 Nos anos 1940 e 1950, o rádio era muito popular no Brasil com:",
+"o": [
+"Programas de auditório, novelas e futebol",
+"Vídeos curtos",
+"Jogos online",
+"Podcasts"
+],
+"x": "Foi a chamada Era do Rádio.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c024",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧑‍🌾 O rádio foi muito importante para quem morava no campo porque:",
+"o": [
+"Levava notícias a lugares sem jornal",
+"Plantava as sementes",
+"Tirava leite",
+"Substituía o médico"
+],
+"x": "Bastava um aparelho e pilhas.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c025",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🔋 Uma vantagem do rádio a pilha é que ele:",
+"o": [
+"Funciona sem energia elétrica da tomada",
+"Precisa de internet",
+"Mostra imagens",
+"Só funciona na cidade"
+],
+"x": "Ainda é usado em áreas sem energia.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c026",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🎞️ O cinema surgiu no fim do século 19, na França, com os irmãos:",
+"o": [
+"Lumière",
+"Wright",
+"Grimm",
+"Marx"
+],
+"x": "Os primeiros filmes eram curtos e sem som.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c027",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🎬 Os primeiros filmes eram:",
+"o": [
+"Mudos e em preto e branco",
+"Em 3D e coloridos",
+"Com som surround",
+"Feitos no celular"
+],
+"x": "O som só chegou ao cinema no fim dos anos 1920.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c028",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🎹 Nos cinemas de filmes mudos, a música vinha de:",
+"o": [
+"Um pianista tocando ao vivo na sala",
+"O celular da plateia",
+"Caixas de som digitais",
+"Nenhum lugar"
+],
+"x": "O pianista acompanhava as cenas.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c029",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📺 A televisão chegou ao Brasil em 1950 com a TV:",
+"o": [
+"Tupi",
+"Digital",
+"Paga",
+"Por assinatura"
+],
+"x": "Ela foi fundada por Assis Chateaubriand.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c030",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🌈 No Brasil, a TV em cores começou a ser transmitida nos anos:",
+"o": [
+"1970",
+"1900",
+"1850",
+"2010"
+],
+"x": "Antes, todas as imagens eram em preto e branco.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c031",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🛰️ As transmissões de TV ao vivo de outros países ficaram possíveis com o uso de:",
+"o": [
+"Satélites",
+"Pombos-correio",
+"Cartas",
+"Telégrafos"
+],
+"x": "Os satélites retransmitem os sinais.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c032",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📼 Antes do streaming, para assistir a um filme em casa, muitas famílias alugavam:",
+"o": [
+"Fitas de vídeo e depois DVDs",
+"Celulares",
+"Rádios",
+"Jornais"
+],
+"x": "As locadoras eram comuns nos anos 1990.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c033",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "💻 A internet começou a ser usada pelo público no Brasil nos anos:",
+"o": [
+"1990",
+"1950",
+"1920",
+"1800"
+],
+"x": "No início, a conexão era pela linha telefônica.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c034",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📧 O e-mail é uma forma de enviar:",
+"o": [
+"Mensagens escritas pela internet",
+"Cartas de papel",
+"Sinais de fumaça",
+"Telegramas por fio"
+],
+"x": "O e-mail chega em segundos.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c035",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📱 O smartphone reuniu num só aparelho:",
+"o": [
+"Telefone, câmera, internet e muitos aplicativos",
+"Fogão e geladeira",
+"Carro e bicicleta",
+"Cama e mesa"
+],
+"x": "Ele mudou a comunicação do dia a dia.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c036",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧭 Coloque em ordem do mais antigo ao mais novo:",
+"o": [
+"Tradição oral, imprensa, rádio, internet",
+"Internet, rádio, imprensa",
+"Rádio, oral, internet",
+"Imprensa, internet, oral"
+],
+"x": "A comunicação foi se transformando ao longo do tempo.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c037",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "⏳ O que surgiu primeiro?",
+"o": [
+"O telégrafo",
+"A televisão",
+"A internet",
+"O celular"
+],
+"x": "O telégrafo elétrico é do século 19.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c038",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "⌛ Qual destes chegou ao Brasil depois do rádio?",
+"o": [
+"Televisão",
+"Imprensa",
+"Correio",
+"Telégrafo"
+],
+"x": "O rádio chegou em 1922 e a TV em 1950.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c039",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧑‍🤝‍🧑 Nem todas as famílias tinham telefone em casa nos anos 1980. Isso mostra que:",
+"o": [
+"O acesso à tecnologia era desigual",
+"Todos tinham igual",
+"O telefone não existia",
+"Era proibido"
+],
+"x": "Novas tecnologias demoram a chegar a todos.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c040",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🏞️ Ainda hoje, algumas comunidades rurais não têm internet. Isso significa que:",
+"o": [
+"Nem todos têm o mesmo acesso à informação",
+"Todos estão conectados",
+"A internet acabou",
+"O campo não precisa"
+],
+"x": "A exclusão digital é um desafio.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c041",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📚 Por que muitas pessoas não liam jornais e livros no Brasil do século 19?",
+"o": [
+"A maioria da população não tinha acesso à escola",
+"Os livros eram proibidos para todos",
+"Não havia papel no mundo",
+"Ninguém gostava"
+],
+"x": "O acesso à leitura era desigual.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c042",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📻 Por que o rádio alcançou mais gente que o jornal no Brasil antigo?",
+"o": [
+"Não era preciso saber ler para ouvir",
+"Era mais caro",
+"Só funcionava na capital",
+"Mostrava imagens"
+],
+"x": "O rádio chegou a quem não sabia ler.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c043",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🏫 Programas educativos de rádio e TV ajudaram a:",
+"o": [
+"Levar aulas para lugares distantes",
+"Fechar escolas",
+"Acabar com professores",
+"Proibir livros"
+],
+"x": "Muitos estudaram pelo rádio e pela TV.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c044",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "💬 Hoje, uma notícia falsa pode se espalhar muito rápido pelas redes porque:",
+"o": [
+"As pessoas compartilham sem conferir",
+"As redes são lentas",
+"Ninguém usa celular",
+"Notícias não circulam"
+],
+"x": "Conferir a fonte evita espalhar mentiras.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c045",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🔎 Uma boa atitude ao receber uma notícia surpreendente é:",
+"o": [
+"Procurar a mesma notícia em sites confiáveis",
+"Compartilhar com todos na hora",
+"Acreditar sem pensar",
+"Inventar mais detalhes"
+],
+"x": "Checar antes de compartilhar.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c046",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🔐 Na internet, por segurança, uma criança não deve:",
+"o": [
+"Conversar com estranhos nem contar onde mora",
+"Usar sites educativos com os pais",
+"Ver vídeos de ciência",
+"Ler histórias"
+],
+"x": "A segurança digital protege as crianças.",
+"s": true
+},
+{
+"id": "his-4-comunicacao:c047",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "👨‍👩‍👧 Se um desconhecido mandar mensagem pedindo fotos ou dados, a criança deve:",
+"o": [
+"Não responder e avisar um adulto de confiança",
+"Responder logo",
+"Mandar as fotos",
+"Esconder dos pais"
+],
+"x": "Pedir ajuda é a atitude certa.",
+"s": true
+},
+{
+"id": "his-4-comunicacao:c048",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "⏱️ Passar muitas horas seguidas no celular pode atrapalhar:",
+"o": [
+"O sono, os estudos e as brincadeiras",
+"Nada",
+"Só o celular",
+"A chuva"
+],
+"x": "É importante equilibrar o tempo de tela.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c049",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🌐 A internet mudou o trabalho porque permitiu:",
+"o": [
+"Trabalhar e estudar à distância",
+"Acabar com as cidades",
+"Parar de comunicar",
+"Proibir reuniões"
+],
+"x": "Reuniões por vídeo ficaram comuns.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c050",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🎥 Hoje qualquer pessoa pode gravar e publicar vídeos. Antes, para aparecer na TV, era preciso:",
+"o": [
+"Trabalhar numa emissora ou ser convidado",
+"Ter um celular",
+"Ter internet",
+"Baixar um aplicativo"
+],
+"x": "A internet tornou a produção de conteúdo mais acessível.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c051",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📸 A fotografia surgiu no século 19. Antes dela, para registrar a imagem de alguém, era preciso:",
+"o": [
+"Pintar um retrato",
+"Tirar uma selfie",
+"Gravar um vídeo",
+"Escanear"
+],
+"x": "Os retratos pintados levavam muito tempo.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c052",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🖼️ As primeiras fotografias exigiam que as pessoas ficassem:",
+"o": [
+"Paradas por bastante tempo",
+"Pulando",
+"Correndo",
+"Dançando"
+],
+"x": "A exposição longa deixava as fotos borradas se a pessoa se mexesse.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c053",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📹 Dom Pedro II era um grande fã de uma novidade do século 19, que ajudou a popularizar no Brasil:",
+"o": [
+"A fotografia",
+"A televisão",
+"O celular",
+"A internet"
+],
+"x": "Ele tinha uma enorme coleção de fotos.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c054",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "💌 Uma vantagem da carta escrita à mão é que ela:",
+"o": [
+"Pode ser guardada como lembrança e documento",
+"Chega em segundos",
+"Pode ser apagada sem querer",
+"Não precisa de endereço"
+],
+"x": "Cartas antigas são fontes históricas.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c055",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📲 Uma vantagem do aplicativo de mensagens é que:",
+"o": [
+"A mensagem chega na hora",
+"Precisa de selo",
+"Demora dias",
+"Só funciona no papel"
+],
+"x": "A comunicação ficou instantânea.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c056",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧓 Para alguns idosos, aprender a usar o celular é difícil. Uma forma de ajudar é:",
+"o": [
+"Ensinar com paciência",
+"Rir da dificuldade",
+"Fazer tudo por eles sem explicar",
+"Desistir"
+],
+"x": "A inclusão digital vale para todas as idades.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c057",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🦻 Legendas e intérprete de Libras na TV ajudam pessoas:",
+"o": [
+"Surdas",
+"Que enxergam pouco",
+"Que estão dormindo",
+"Que não têm TV"
+],
+"x": "A acessibilidade amplia a comunicação.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c058",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🤟 A comunidade surda brasileira se comunica usando a Libras, que é:",
+"o": [
+"A Língua Brasileira de Sinais, usada pela comunidade surda",
+"Uma língua estrangeira falada",
+"Um código secreto",
+"Um tipo de escrita antiga"
+],
+"x": "A Libras é reconhecida por lei desde 2002.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c059",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "⠿ O sistema de leitura com pontinhos em relevo, usado por pessoas cegas, é o:",
+"o": [
+"Braille",
+"Morse",
+"Libras",
+"Cuneiforme"
+],
+"x": "Ele foi criado por Louis Braille, no século 19.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c060",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📢 Nas cidades pequenas, antigamente, as notícias eram dadas também por um:",
+"o": [
+"Carro de som ou alto-falante na praça",
+"Satélite",
+"Aplicativo",
+"E-mail"
+],
+"x": "Ainda hoje alguns lugares usam carros de som.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c061",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🗞️ Um jornal mural na escola é uma forma de:",
+"o": [
+"Comunicar notícias para a comunidade escolar",
+"Esconder informações",
+"Mandar e-mail",
+"Ligar para alguém"
+],
+"x": "Os alunos também podem produzir notícias.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c062",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🎙️ Um podcast é:",
+"o": [
+"Um programa de áudio que se ouve pela internet",
+"Um jornal de papel",
+"Um telegrama",
+"Uma pintura"
+],
+"x": "Ele lembra os programas de rádio.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c063",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🌍 A internet permite conversar com alguém do outro lado do mundo:",
+"o": [
+"Em tempo real",
+"Só depois de um mês",
+"Nunca",
+"Só por carta"
+],
+"x": "As distâncias parecem menores.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c064",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📡 As antenas de celular espalhadas pelas cidades servem para:",
+"o": [
+"Transmitir os sinais de telefone e internet",
+"Medir a chuva",
+"Atrair raios de propósito",
+"Enfeitar prédios"
+],
+"x": "Sem as antenas, o celular não teria sinal.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c065",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "💡 O que os meios de comunicação mudaram na vida das pessoas?",
+"o": [
+"A rapidez e o alcance das informações",
+"Nada",
+"Só a cor das roupas",
+"O tamanho das casas"
+],
+"x": "Hoje sabemos de fatos do mundo inteiro na hora.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c066",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧩 O que permaneceu igual na comunicação humana ao longo do tempo?",
+"o": [
+"A vontade de contar histórias e trocar notícias",
+"O uso do telégrafo",
+"As cartas de pombos",
+"Os sinais de fumaça"
+],
+"x": "As formas mudam, mas a necessidade de comunicar continua.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c067",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧑‍💻 Quem não sabe usar computador e internet hoje pode ter dificuldade para:",
+"o": [
+"Acessar serviços e oportunidades de trabalho",
+"Respirar",
+"Andar",
+"Dormir"
+],
+"x": "A inclusão digital é importante para a cidadania.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c068",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📚 Bibliotecas públicas ajudam a diminuir a desigualdade porque:",
+"o": [
+"Oferecem livros e internet de graça",
+"Vendem livros caros",
+"Só aceitam ricos",
+"Ficam sempre fechadas"
+],
+"x": "O acesso à informação é um direito.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c069",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📖 O cordel é uma literatura popular do Nordeste, vendida em feiras, com histórias em:",
+"o": [
+"Versos rimados e capas de xilogravura",
+"Vídeos",
+"Mensagens de celular",
+"Sinais de fumaça"
+],
+"x": "O cordel é patrimônio cultural brasileiro.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c070",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🪵 A xilogravura, usada nas capas de cordel, é uma técnica de imprimir imagens a partir de:",
+"o": [
+"Madeira entalhada",
+"Tela de computador",
+"Fotografia",
+"Vidro"
+],
+"x": "O desenho é cavado na madeira e depois carimbado no papel.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c071",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🎤 Os repentistas criam versos na hora, acompanhados de viola. Isso é uma forma de comunicação:",
+"o": [
+"Oral e musical",
+"Escrita apenas",
+"Digital",
+"Por satélite"
+],
+"x": "O repente é tradição nordestina.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c072",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📮 O telegrama era usado para mensagens urgentes e curtas porque:",
+"o": [
+"Chegava mais rápido que a carta e se pagava por palavra",
+"Era gratuito e longo",
+"Chegava em meses",
+"Era desenhado"
+],
+"x": "Por isso as mensagens eram bem resumidas.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c073",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "☎️ O orelhão foi criado no Brasil, nos anos 1970, pela arquiteta:",
+"o": [
+"Chu Ming Silveira",
+"Santos Dumont",
+"Graham Bell",
+"Gutenberg"
+],
+"x": "O formato protegia do barulho e da chuva.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c074",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📞 Para usar o orelhão era preciso:",
+"o": [
+"Fichas ou cartões telefônicos",
+"Aplicativo",
+"Wi-Fi",
+"Senha de e-mail"
+],
+"x": "Os cartões viraram até objeto de coleção.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c075",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧾 Hoje muitas pessoas leem notícias no celular em vez de:",
+"o": [
+"Comprar o jornal impresso",
+"Respirar",
+"Falar",
+"Andar"
+],
+"x": "Os jornais também passaram a ter sites.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c076",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧒 Hoje, crianças podem aprender com vídeos educativos. Uma boa atitude é:",
+"o": [
+"Assistir com orientação de um adulto",
+"Ver qualquer coisa sem limites",
+"Ficar a noite toda",
+"Conversar com estranhos"
+],
+"x": "A internet pode ensinar muito com cuidado.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c077",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🗣️ Mesmo com tanta tecnologia, conversar pessoalmente continua importante porque:",
+"o": [
+"Fortalece a convivência e os laços",
+"É proibido usar celular",
+"A tecnologia acabou",
+"Ninguém mais fala"
+],
+"x": "A comunicação face a face continua essencial.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c078",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🎭 O teatro de rua e os circos também foram formas de comunicação porque:",
+"o": [
+"Levavam histórias e críticas para o público",
+"Mandavam cartas",
+"Transmitiam sinal de TV",
+"Eram jornais"
+],
+"x": "A arte também comunica ideias.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c079",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🪧 Cartazes e faixas numa manifestação servem para:",
+"o": [
+"Comunicar as ideias de um grupo",
+"Enfeitar o céu",
+"Cobrir o Sol",
+"Medir o vento"
+],
+"x": "São formas de expressar opiniões.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c080",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🗳️ Na época das eleições, o horário eleitoral no rádio e na TV serve para:",
+"o": [
+"Os candidatos apresentarem suas propostas",
+"Passar novelas",
+"Mostrar receitas",
+"Vender carros"
+],
+"x": "Os meios de comunicação ajudam o eleitor a se informar.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c081",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "⚽ A Copa do Mundo de 1970 foi a primeira transmitida ao vivo no Brasil para a TV com ajuda de:",
+"o": [
+"Satélites",
+"Pombos-correio",
+"Telégrafos",
+"Cartas"
+],
+"x": "Muitas pessoas viram os jogos ao vivo pela primeira vez.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c082",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📺 Quando a TV chegou, poucas famílias tinham aparelho. Por isso era comum:",
+"o": [
+"Vizinhos se reunirem na casa de quem tinha TV",
+"Ninguém assistir",
+"Ver TV no celular",
+"Cada um ter três TVs"
+],
+"x": "Os televizinhos assistiam juntos.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c083",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🏛️ Arquivos e museus guardam jornais, cartas e fotos antigas porque eles são:",
+"o": [
+"Fontes para estudar a história",
+"Lixo",
+"Enfeites",
+"Brinquedos"
+],
+"x": "A comunicação de cada época vira memória.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c084",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🔁 Hoje existem rádios na internet e TV no celular. Isso mostra que os meios antigos:",
+"o": [
+"Se adaptaram às novas tecnologias",
+"Desapareceram totalmente",
+"Ficaram proibidos",
+"Nunca mudaram"
+],
+"x": "Os meios de comunicação se transformam.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c085",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🌎 A palavra comunicação vem do latim e quer dizer:",
+"o": [
+"Tornar comum, compartilhar",
+"Esconder",
+"Brigar",
+"Dormir"
+],
+"x": "Comunicar é partilhar ideias e informações.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c086",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🔣 Os emojis que usamos nas mensagens lembram uma forma antiga de escrita que usava desenhos, como os:",
+"o": [
+"Hieróglifos egípcios",
+"Números romanos",
+"Letras do alfabeto latino",
+"Pontos do Braille"
+],
+"x": "Os hieróglifos usavam figuras para representar ideias e sons.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c087",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧭 Ventura achou na casa da avó uma máquina de escrever. Esse objeto era usado para:",
+"o": [
+"Escrever textos em papel usando teclas",
+"Fazer ligações",
+"Ver vídeos",
+"Tirar fotos"
+],
+"x": "Ela foi muito usada antes do computador.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c088",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🎒 Na turma de Ventura, um colega não tem internet em casa. Uma atitude justa da escola é:",
+"o": [
+"Oferecer tempo de computador na escola",
+"Dar tarefas só online",
+"Deixar o colega de fora",
+"Ignorar o problema"
+],
+"x": "A escola pode diminuir a desigualdade de acesso.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c089",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📻 O avô de Ventura ouvia futebol pelo rádio. Hoje Ventura assiste pelo celular. O que permaneceu?",
+"o": [
+"O interesse em acompanhar o futebol",
+"O rádio de válvulas",
+"A falta de imagem",
+"Nada"
+],
+"x": "O meio mudou, mas o costume continuou.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c090",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧑‍🏫 Na época dos seus bisavós, muitas notícias importantes chegavam primeiro pelo:",
+"o": [
+"Rádio",
+"Celular",
+"Internet",
+"Streaming"
+],
+"x": "O rádio era o meio mais rápido e popular.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c091",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🖥️ Os primeiros computadores, nos anos 1940, eram:",
+"o": [
+"Enormes, ocupando salas inteiras",
+"Do tamanho de um celular",
+"De bolso",
+"Feitos de madeira"
+],
+"x": "Com o tempo, os computadores ficaram menores e mais potentes.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c092",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🛰️ O GPS, que mostra a localização no celular, funciona com sinais de:",
+"o": [
+"Satélites",
+"Tambores",
+"Cartas",
+"Telégrafos"
+],
+"x": "Vários satélites calculam onde o aparelho está.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c093",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🔤 O alfabeto que usamos para escrever o português veio dos:",
+"o": [
+"Romanos, que falavam latim",
+"Chineses",
+"Egípcios",
+"Maias"
+],
+"x": "O alfabeto latino se espalhou pela Europa.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c094",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🏺 Os maias, na América, também criaram uma escrita com:",
+"o": [
+"Glifos, desenhos que representavam palavras e sons",
+"Letras do alfabeto latino",
+"Pontos e traços",
+"Emojis"
+],
+"x": "Eles escreviam em pedras, cerâmicas e livros.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c095",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧶 Os incas registravam números e informações usando cordões com nós chamados:",
+"o": [
+"Quipus",
+"Papiros",
+"Tabuletas",
+"Pergaminhos"
+],
+"x": "Cada nó e cor tinha um significado.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c096",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🐑 Na Idade Média, muitos livros eram escritos em pergaminho, feito de:",
+"o": [
+"Pele de animal tratada",
+"Papel de árvore",
+"Plástico",
+"Vidro"
+],
+"x": "O pergaminho era resistente, mas caro.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c097",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🪶 Antes da caneta esferográfica, as pessoas escreviam com:",
+"o": [
+"Penas de aves molhadas na tinta",
+"Teclados",
+"Lápis de cera",
+"Celulares"
+],
+"x": "O tinteiro ficava sempre sobre a mesa.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c098",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📘 A Bíblia de Gutenberg é famosa por ser um dos primeiros livros:",
+"o": [
+"Impressos com tipos móveis na Europa",
+"Escritos à mão no Brasil",
+"Digitais",
+"Gravados em vídeo"
+],
+"x": "Isso aconteceu por volta de 1455.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c099",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📰 O primeiro jornal impresso no Brasil, de 1808, chamava-se:",
+"o": [
+"Gazeta do Rio de Janeiro",
+"Diário Digital",
+"Folha da Internet",
+"Jornal da TV"
+],
+"x": "Ele era impresso pela Impressão Régia.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c100",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🗺️ Em 1844, o telégrafo enviou uma das primeiras mensagens a longa distância nos:",
+"o": [
+"Estados Unidos",
+"Brasil",
+"Japão",
+"Egito"
+],
+"x": "Samuel Morse ajudou a criar o sistema.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c101",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🌊 No século 19, cabos de telégrafo foram colocados no fundo do mar para ligar:",
+"o": [
+"Continentes",
+"Rios pequenos",
+"Casas vizinhas",
+"Fazendas"
+],
+"x": "Assim as notícias cruzavam o oceano em minutos.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c102",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧑‍🔬 O brasileiro Roberto Landell de Moura, padre e cientista, fez experiências pioneiras com:",
+"o": [
+"Transmissão de voz sem fio",
+"Aviões",
+"Vacinas",
+"Foguetes"
+],
+"x": "Ele fez testes em São Paulo no fim do século 19.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c103",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📻 O rádio de pilha portátil, chamado transistor, ficou popular porque:",
+"o": [
+"Era pequeno e podia ser levado a qualquer lugar",
+"Era enorme e pesado",
+"Só funcionava na tomada",
+"Mostrava imagens"
+],
+"x": "Ele levou o rádio para o campo e para a rua.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c104",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🎵 Os discos de vinil tocavam música num aparelho chamado:",
+"o": [
+"Toca-discos",
+"Telégrafo",
+"Mimeógrafo",
+"Fax"
+],
+"x": "Depois vieram as fitas cassete e os CDs.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c105",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "💿 Qual é a ordem certa das formas de ouvir música gravada?",
+"o": [
+"Disco de vinil, fita cassete, CD, streaming",
+"Streaming, CD, vinil",
+"CD, vinil, streaming",
+"Fita, streaming, vinil"
+],
+"x": "Cada tecnologia substituiu a anterior.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c106",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📠 O fax era um aparelho que enviava:",
+"o": [
+"Cópias de documentos pela linha telefônica",
+"Vídeos",
+"Músicas",
+"Mensagens de voz"
+],
+"x": "Foi muito usado em escritórios antes do e-mail.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c107",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🖨️ O mimeógrafo era usado nas escolas para:",
+"o": [
+"Fazer cópias de provas e atividades",
+"Tocar música",
+"Ligar para os pais",
+"Projetar filmes"
+],
+"x": "As cópias tinham tinta roxa e cheiro de álcool.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c108",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📟 O pager, ou bipe, era um aparelho que:",
+"o": [
+"Recebia mensagens curtas",
+"Fazia vídeos",
+"Tirava fotos",
+"Tocava filmes"
+],
+"x": "Foi usado nos anos 1990, antes do celular popular.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c109",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📶 Os primeiros celulares no Brasil, nos anos 1990, serviam basicamente para:",
+"o": [
+"Fazer ligações",
+"Ver vídeos",
+"Usar redes sociais",
+"Tirar fotos de alta qualidade"
+],
+"x": "Eram grandes e caros.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c110",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🌐 Uma enciclopédia era um conjunto de livros com informações sobre muitos assuntos. Hoje, muita gente pesquisa:",
+"o": [
+"Na internet",
+"Em sinais de fumaça",
+"No telegrama",
+"No fax"
+],
+"x": "Mesmo assim, é preciso escolher fontes confiáveis.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c111",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "👥 Os meios de comunicação de massa são aqueles que:",
+"o": [
+"Falam ao mesmo tempo com muitas pessoas",
+"Falam com uma pessoa só",
+"Não comunicam nada",
+"Ninguém usa"
+],
+"x": "Rádio, TV e jornal são exemplos.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c112",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "☎️ Antes do celular, quem estava na rua e precisava ligar procurava:",
+"o": [
+"Um telefone público",
+"Um satélite",
+"Um computador de bolso",
+"Um pombo-correio"
+],
+"x": "Os telefones públicos ficavam nas calçadas.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c113",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧓 A avó de Ventura conta que escrevia cartas para uma amiga de outra cidade. Elas eram chamadas de:",
+"o": [
+"Correspondentes",
+"Influenciadoras",
+"Seguidoras",
+"Youtubers"
+],
+"x": "Trocar cartas era uma forma de manter amizade.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c114",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🔎 Uma diferença entre o jornal impresso e o site de notícias é que o site:",
+"o": [
+"Pode ser atualizado a qualquer momento",
+"Só sai uma vez por mês",
+"Não tem textos",
+"É feito de papel"
+],
+"x": "A internet acelerou o ritmo das notícias.",
+"s": false
+}
+]
+}
