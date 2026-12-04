@@ -405,4 +405,13 @@ function safeIntakeItems(raw,files){let result=[];try{result=buildIntakeItems(ra
 }
 Object.assign(enUI,{'Envie o que tiver':'Send us what you have','Arquivos são preservados localmente quando houver espaço disponível. Se o armazenamento falhar, registraremos a referência e avisaremos que o original precisa ser reenviado por canal seguro. Não use documentos reais ou confidenciais.':'Files are stored locally when space permits. If storage fails, the reference is recorded and you will be told to resend the original through a secure channel. Do not use real or confidential documents.','Encaminhe a necessidade sem redigitar os itens. Os originais serão preservados localmente quando possível.':'Send your request without retyping the items. Originals are stored locally when possible.','Necessidade para interpretação técnica':'Request for technical interpretation','Preservado neste navegador':'Stored in this browser','Não armazenado':'Not stored'});
 
+
+/* RC1: isolate demo draft transitions and prevent copying commercial state into new RFQs. */
+let activeDraftOwner=portal||'guest';
+function syncDraftOwner(){let next=portal||'guest';if(next===activeDraftOwner)return false;let prior='petrotec.rc1.draft.'+activeDraftOwner+'.cart';if(cart.length)draftWrite(prior,{items:cart});else draftDelete(prior);activeDraftOwner=next;restoreCartDraft();return true}
+const sessionRender=render;render=function(){syncDraftOwner();sessionRender()};
+function repeatableItems(q){return commercialItems(q).filter(i=>!i.intakePending&&i.answers?.Quantidade!=='A confirmar').map(i=>({pid:i.pid||'',fid:i.fid||'',name:i.name,code:i.offer||i.code||'',qty:i.qty,unit:i.unit||'UN',answers:Object.fromEntries(Object.entries(i.answers||{}).filter(([k])=>!['Urgência','Prazo necessário','Linha original','Arquivo de origem','Conteúdo original','Interpretação','Origem da interpretação'].includes(k))),note:'',files:[],kind:'Cotação',state:'Recebido',price:0,lead:'',...(i.techSnapshot?{techSnapshot:structuredClone(i.techSnapshot)}:{})}))}
+repeatQuote=function(id){let q=find(S.quotes,id);if(!q||!portal||q.cid!==portal)return;let items=repeatableItems(q);if(!items.length){intakeForm();return}cart.push(...items);go('public');checkout()};
+const rcIdentify=identify;identify=function(fid,pid){if(!fid&&!pid){let urgent=urgentIntent;intakeForm();if(urgent){let f=document.querySelector('.dialog form [name="Prioridade"]');if(f)f.value='Urgente'}return}rcIdentify(fid,pid)};
+
 render();</script></body></html>
