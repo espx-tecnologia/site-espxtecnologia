@@ -185,4 +185,49 @@ const uxConfig=saveConfig;
 saveConfig=function(e){let d=Object.fromEntries(new FormData(e.target));S.config.uxTitle=d['Título da experiência inicial'];S.config.uxIntro=d['Introdução da experiência inicial'];uxConfig(e)};
 save();
 
+
+/* Correções de homologação: urgência por item e revisão de listas. */
+const testedClose=closeDialog;
+closeDialog=function(){urgentIntent=false;testedClose()};
+const testedIdentify=identify;
+identify=function(fid,pid){if(fid||pid)urgentIntent=false;testedIdentify(fid,pid)};
+const testedAddItem=addItemData;
+addItemData=function(d,fid,pid){testedAddItem(d,fid,pid);urgentIntent=false};
+let bulkRows=[];
+function readMaterialRows(raw){
+ raw=String(raw||'').replace(/^\uFEFF/,'').trim();
+ if(!raw)return [];
+ const first=raw.split(/\r?\n/)[0];
+ let counts={'\t':0,';':0,',':0}, quoted=false;
+ for(let i=0;i<first.length;i++){let c=first[i];if(c==='"'){if(quoted&&first[i+1]==='"'){i++;continue}quoted=!quoted}else if(!quoted&&c in counts)counts[c]++}
+ const sep=counts['\t']?'\t':counts[';']?';':counts[',']>=2?',':null;
+ const rows=[];let fields=[],cell='',original='',inQuotes=false;
+ function finish(){fields.push(cell.trim());if(fields.some(Boolean))rows.push({fields,original:original.trim()});fields=[];cell='';original=''}
+ for(let i=0;i<raw.length;i++){let c=raw[i];if(sep&&c==='"'){original+=c;if(inQuotes&&raw[i+1]==='"'){cell+='"';original+='"';i++}else inQuotes=!inQuotes;continue}
+ if(!inQuotes&&(c==='\r'||c==='\n')){finish();if(c==='\r'&&raw[i+1]==='\n')i++;continue}
+ original+=c;if(sep&&c===sep&&!inQuotes){fields.push(cell.trim());cell=''}else cell+=c}
+ if(inQuotes)throw Error('Há aspas sem fechamento. Revise a lista ou encaminhe o documento original.');
+ finish();
+ if(!rows.length)return [];
+ const aliases={code:['codigo','code','part number','part no','pn','referencia','material'],name:['descricao','description','produto','item','material description','descricao do material'],qty:['quantidade','qty','quantity','qtd'],unit:['unidade','unit','um','uom']};
+ const header=rows[0].fields.map(v=>norm(v).trim());
+ const mapping=Object.fromEntries(Object.entries(aliases).map(([k,a])=>[k,header.findIndex(v=>a.includes(v))]));
+ const hasHeader=mapping.name>=0&&(mapping.code>=0||mapping.qty>=0||mapping.unit>=0);
+ if(hasHeader)rows.shift();
+ return rows.map(({fields:f,original})=>{
+ let code='',name='',qty='',unit='UN';
+ if(hasHeader){code=f[mapping.code]||'';name=f[mapping.name]||'';qty=f[mapping.qty]||'';unit=f[mapping.unit]||'UN'}
+ else if(f.length===1){name=f[0]}
+ else if(f.length===2&&/^\d+(?:[.,]\d+)?$/.test(f[1])){name=f[0];qty=f[1]}
+ else {code=f[0];name=f[1];qty=f[2]||'';unit=f[3]||'UN'}
+ return {code,name:name||original,qty:qty?Number(qty.replace(',','.')):'',unit,original};
+ });
+}
+parseList=function(){let raw=document.getElementById('bulkText').value;try{bulkRows=readMaterialRows(raw)}catch(e){alert(e.message);return}document.getElementById('bulkReview').innerHTML='<form onsubmit="acceptList(event)"><h3 class="section">Revise os materiais ('+bulkRows.length+')</h3><p class="mut">A linha original será preservada. Complete quantidades quando souber.</p><div class="tablewrap"><table><thead><tr><th>Código</th><th>Descrição</th><th>Qtd.</th><th>UN</th></tr></thead><tbody>'+bulkRows.map((r,n)=>'<tr><td><input aria-label="Código '+(n+1)+'" name="Código '+n+'" value="'+esc(r.code)+'"></td><td><input aria-label="Descrição '+(n+1)+'" name="Descrição '+n+'" required value="'+esc(r.name)+'"><small>'+esc(r.original)+'</small></td><td><input aria-label="Quantidade '+(n+1)+'" name="Quantidade '+n+'" type="number" min="0.001" step="any" value="'+esc(Number.isFinite(r.qty)?r.qty:'')+'" placeholder="A confirmar"></td><td><input aria-label="Unidade '+(n+1)+'" name="Unidade '+n+'" value="'+esc(r.unit)+'"></td></tr>').join('')+'</tbody></table></div><p class="mut">Quantidades não informadas serão sinalizadas para confirmação (1 UN apenas como referência demonstrativa).</p><button '+(bulkRows.length?'':'disabled')+'>Adicionar '+bulkRows.length+' itens à solicitação</button></form>'};
+acceptList=function(e){let d=formData(e),rows=bulkRows.map((r,n)=>{let v=Number(d['Quantidade '+n]),known=Number.isFinite(v)&&v>0;return {code:d['Código '+n]||'',name:d['Descrição '+n]||'',qty:known?v:1,unit:d['Unidade '+n]||'UN',answers:{'Linha original':r.original,...(!known?{'Quantidade':'A confirmar'}:{}),...(buyerProfile?{'Perfil informado':buyerProfile}:{})},kind:'Cotação',note:!known?'Quantidade a confirmar antes da proposta.':'',files:[]}});if(rows.some(r=>!r.name.trim()))return alert('Revise as descrições.');cart.push(...rows);urgentIntent=false;checkout()};
+const testedBulk=bulk;
+bulk=function(internal=false){urgentIntent=false;testedBulk(internal)};
+const testedQty=uxQty;
+uxQty=function(n,v){testedQty(n,v);if(Number(v)>0&&cart[n]?.answers?.Quantidade==='A confirmar'){delete cart[n].answers.Quantidade;cart[n].note=''}};
+
 render();</script></body></html>
