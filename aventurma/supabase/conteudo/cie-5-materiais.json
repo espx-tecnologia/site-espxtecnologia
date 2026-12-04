@@ -1,0 +1,1350 @@
+{
+"topico": "cie-5-materiais",
+"autor": "claude",
+"itens": [
+{
+"id": "cie-5-materiais:c001",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🪵 Por que um pedaço de madeira boia na piscina?",
+"o": [
+"Porque é menos densa que a água",
+"Porque é mais pesada que a água",
+"Porque é feita de metal",
+"Porque atrai a água"
+],
+"x": "Materiais menos densos que a água boiam.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c002",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🪨 Uma pedrinha afunda no copo d'água porque:",
+"o": [
+"É mais densa que a água",
+"É menos densa que a água",
+"É de plástico",
+"É atraída pelo fundo do copo"
+],
+"x": "Materiais mais densos que a água afundam.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c003",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🚢 Um navio de aço enorme boia. Como isso é possível?",
+"o": [
+"O formato oco do navio deixa muito ar dentro, e o conjunto fica menos denso que a água",
+"O aço boia sempre",
+"A água empurra só os navios pequenos",
+"O navio não toca na água"
+],
+"x": "Com o casco cheio de ar, o navio como um todo é menos denso que a água.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c004",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🥚 Um ovo afunda na água doce, mas pode boiar em água com muito sal. Por quê?",
+"o": [
+"A água salgada é mais densa",
+"O sal deixa o ovo mais leve",
+"O ovo derrete",
+"O sal empurra o ovo para cima por magia"
+],
+"x": "Com muito sal, a água fica mais densa e consegue sustentar o ovo.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c005",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧊 O gelo boia na água porque:",
+"o": [
+"É menos denso que a água líquida",
+"É mais pesado que a água",
+"É feito de vidro",
+"Tem ar colorido dentro"
+],
+"x": "A água congelada ocupa mais espaço e fica menos densa.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c006",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🍯 Num copo, mel, água e óleo formam camadas. Qual fica no fundo?",
+"o": [
+"O mel",
+"O óleo",
+"A água",
+"Os três misturados"
+],
+"x": "O mel é o mais denso dos três e vai para o fundo.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c007",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🛢️ No mesmo copo, qual fica em cima: água ou óleo?",
+"o": [
+"O óleo",
+"A água",
+"Os dois no meio",
+"Nenhum"
+],
+"x": "O óleo é menos denso que a água e fica por cima.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c008",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🎈 O balão de festa cheio de gás hélio sobe porque:",
+"o": [
+"O hélio é menos denso que o ar",
+"O hélio é mais pesado que o ar",
+"O balão tem asas",
+"O vento empurra todos os balões"
+],
+"x": "Gases menos densos que o ar sobem.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c009",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🍳 O cabo da frigideira é de plástico ou madeira porque esses materiais:",
+"o": [
+"Conduzem mal o calor",
+"Conduzem muito bem o calor",
+"São atraídos por ímã",
+"Derretem com facilidade"
+],
+"x": "São isolantes térmicos e protegem a mão.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c010",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🥄 Uma colher de metal dentro do chocolate quente fica quente rápido. Isso mostra que o metal é:",
+"o": [
+"Bom condutor de calor",
+"Isolante térmico",
+"Transparente",
+"Elástico"
+],
+"x": "O calor passa facilmente pelo metal.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c011",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧤 Luvas de lã ajudam no frio porque a lã:",
+"o": [
+"Conduz mal o calor e segura o calor do corpo",
+"Esquenta sozinha como um aquecedor",
+"Atrai o sol",
+"É magnética"
+],
+"x": "A lã é isolante térmico: o calor do corpo escapa devagar.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c012",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧊 Caixas de isopor mantêm o gelo por mais tempo porque o isopor:",
+"o": [
+"É um isolante térmico",
+"É bom condutor de calor",
+"É feito de gelo",
+"É pesado"
+],
+"x": "O isopor dificulta a passagem do calor.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c013",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🔌 O fio elétrico é de cobre por dentro e de plástico por fora. O plástico serve para:",
+"o": [
+"Isolar e evitar choques",
+"Conduzir mais eletricidade",
+"Esquentar o fio",
+"Atrair ímãs"
+],
+"x": "O plástico não conduz eletricidade e protege quem toca no fio.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c014",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "⚡ Qual destes materiais é bom condutor de eletricidade?",
+"o": [
+"Cobre",
+"Borracha",
+"Madeira seca",
+"Plástico"
+],
+"x": "Metais como o cobre conduzem bem a eletricidade.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c015",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧲 Qual destes materiais é isolante elétrico?",
+"o": [
+"Borracha",
+"Cobre",
+"Alumínio",
+"Ferro"
+],
+"x": "A borracha não deixa a eletricidade passar com facilidade.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c016",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🔦 Na experiência do circuito, a lâmpada acendeu quando Caio ligou os fios com um clipe de metal. Com um palito de madeira, ela:",
+"o": [
+"Não acendeu",
+"Acendeu mais forte",
+"Explodiu",
+"Mudou de cor"
+],
+"x": "A madeira seca é isolante e não deixa a corrente passar.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c017",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧲 Qual destes objetos o ímã atrai?",
+"o": [
+"Prego de ferro",
+"Moeda de papel",
+"Borracha escolar",
+"Copo de vidro"
+],
+"x": "O ímã atrai materiais com ferro.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c018",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🥫 Uma lata de alumínio é atraída pelo ímã?",
+"o": [
+"Não, alumínio não é atraído por ímã",
+"Sim, como o ferro",
+"Só se estiver vazia",
+"Só se estiver gelada"
+],
+"x": "Nem todo metal é atraído: o alumínio não é.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c019",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "♻️ Nas usinas de reciclagem, ímãs gigantes separam do lixo:",
+"o": [
+"Objetos de ferro e aço",
+"Papel",
+"Vidro",
+"Restos de frutas"
+],
+"x": "O ímã atrai só os materiais com ferro.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c020",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧲 Dois ímãs com os mesmos polos virados um para o outro:",
+"o": [
+"Se empurram",
+"Se grudam",
+"Derretem",
+"Somem"
+],
+"x": "Polos iguais se repelem; polos diferentes se atraem.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c021",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧲 Dois ímãs com polos diferentes virados um para o outro:",
+"o": [
+"Se atraem e grudam",
+"Se empurram",
+"Ficam parados",
+"Viram plástico"
+],
+"x": "Norte e sul se atraem.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c022",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧂 Colocamos sal na água e mexemos. O sal desaparece de vista porque:",
+"o": [
+"Se dissolve, é solúvel em água",
+"Evapora na hora",
+"Afunda e some no chão",
+"Vira gelo"
+],
+"x": "O sal é solúvel: se mistura por inteiro na água.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c023",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🏖️ Areia na água, mesmo mexendo muito:",
+"o": [
+"Não se dissolve",
+"Dissolve rápido",
+"Vira sal",
+"Evapora"
+],
+"x": "A areia é insolúvel em água.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c024",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "☕ O açúcar se dissolve mais rápido no chá quente ou no chá gelado?",
+"o": [
+"No chá quente",
+"No chá gelado",
+"Igual nos dois",
+"Não se dissolve em nenhum"
+],
+"x": "Em geral, o calor ajuda o açúcar a se dissolver mais rápido.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c025",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🥄 Mexer o copo ajuda o açúcar a dissolver:",
+"o": [
+"Mais rápido",
+"Mais devagar",
+"Nunca",
+"Só no gelo"
+],
+"x": "Mexer espalha o açúcar pela água.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c026",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🍬 Uma bala inteira e uma bala triturada em pó, cada uma num copo de água. Qual se dissolve primeiro?",
+"o": [
+"A bala em pó",
+"A bala inteira",
+"As duas ao mesmo tempo",
+"Nenhuma"
+],
+"x": "Em pedacinhos, há mais contato com a água.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c027",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "💎 O diamante risca o vidro. Isso mostra que o diamante é:",
+"o": [
+"Mais duro que o vidro",
+"Mais mole que o vidro",
+"Mais elástico",
+"Mais leve"
+],
+"x": "Dureza é a resistência a ser riscado: o mais duro risca o mais mole.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c028",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🪨 O que é dureza de um material?",
+"o": [
+"A resistência a ser riscado ou arranhado",
+"O peso dele",
+"A cor dele",
+"O cheiro dele"
+],
+"x": "Um material duro risca outros mais moles.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c029",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🎾 A bola de borracha amassa ao bater no chão e volta ao formato. Essa propriedade é a:",
+"o": [
+"Elasticidade",
+"Dureza",
+"Solubilidade",
+"Transparência"
+],
+"x": "Materiais elásticos voltam à forma depois de deformados.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c030",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🍪 Massinha de modelar amassada fica no formato novo. Ela é:",
+"o": [
+"Plástica, não volta ao formato",
+"Elástica, volta ao formato",
+"Muito dura",
+"Transparente"
+],
+"x": "Materiais plásticos mantêm a nova forma depois de amassados.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c031",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🪟 O vidro da janela deixa a luz passar e a gente vê do outro lado. Ele é:",
+"o": [
+"Transparente",
+"Opaco",
+"Magnético",
+"Elástico"
+],
+"x": "Transparente deixa passar a luz e a imagem.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c032",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧱 Uma parede de tijolos não deixa a luz passar. Ela é:",
+"o": [
+"Opaca",
+"Transparente",
+"Translúcida",
+"Elástica"
+],
+"x": "Opaco não deixa a luz atravessar.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c033",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🛁 O vidro fosco do box do banheiro deixa a luz passar, mas não dá para ver nitidamente. Ele é:",
+"o": [
+"Translúcido",
+"Transparente",
+"Opaco",
+"Magnético"
+],
+"x": "Translúcido deixa passar a luz, mas embaralha a imagem.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c034",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧥 Por que as capas de chuva são de plástico?",
+"o": [
+"O plástico é impermeável, não deixa a água passar",
+"O plástico absorve água",
+"O plástico é magnético",
+"O plástico conduz calor"
+],
+"x": "Material impermeável protege da chuva.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c035",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧽 A esponja de cozinha absorve água. Ela é:",
+"o": [
+"Absorvente",
+"Impermeável",
+"Magnética",
+"Transparente"
+],
+"x": "Materiais com muitos buraquinhos absorvem líquidos.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c036",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🍶 Por que as panelas costumam ser de metal?",
+"o": [
+"Metal conduz bem o calor e esquenta a comida",
+"Metal é isolante",
+"Metal é transparente",
+"Metal é elástico"
+],
+"x": "O calor do fogo passa rápido pelo metal até o alimento.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c037",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🏠 Telhas de cerâmica ajudam a casa a ficar menos quente que telhas de metal porque:",
+"o": [
+"A cerâmica conduz menos o calor",
+"A cerâmica é magnética",
+"O metal é isolante",
+"A cerâmica é transparente"
+],
+"x": "Materiais que conduzem menos calor protegem melhor do sol forte.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c038",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🍾 A rolha de cortiça fecha bem a garrafa porque é:",
+"o": [
+"Leve, flexível e impermeável",
+"Dura como pedra",
+"Atraída por ímã",
+"Solúvel em água"
+],
+"x": "A cortiça se ajusta ao gargalo e não deixa líquido passar.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c039",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "⚖️ Uma bola de isopor e uma bola de massinha do mesmo tamanho. Qual é mais densa?",
+"o": [
+"A de massinha",
+"A de isopor",
+"As duas iguais",
+"Depende da cor"
+],
+"x": "No mesmo volume, a massinha tem mais massa: é mais densa.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c040",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧪 Na experiência de Lia, ela colocou num pote d'água: rolha, clipe, borracha e folha seca. Quais devem boiar?",
+"o": [
+"Rolha e folha seca",
+"Clipe e borracha",
+"Clipe e rolha",
+"Todos afundam"
+],
+"x": "Rolha e folha seca são menos densas que a água.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c041",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧈 Manteiga na geladeira fica dura; fora dela, mole. A propriedade que muda com a temperatura é a:",
+"o": [
+"Consistência, de sólido firme para mole",
+"Cor",
+"Magnetismo",
+"Transparência"
+],
+"x": "O calor amolece a manteiga.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c042",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🔩 Aço é usado em pontes e prédios porque é:",
+"o": [
+"Resistente e duro",
+"Mole e elástico como borracha",
+"Transparente",
+"Solúvel"
+],
+"x": "O aço aguenta muito peso.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c043",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🎸 As cordas do violão vibram e voltam à posição. Isso tem a ver com a:",
+"o": [
+"Elasticidade",
+"Solubilidade",
+"Densidade da água",
+"Transparência"
+],
+"x": "A corda esticada volta ao lugar e vibra, fazendo som.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c044",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧶 O algodão da camiseta absorve o suor. Por isso, no calor, ele é:",
+"o": [
+"Confortável",
+"Impermeável",
+"Magnético",
+"Elétrico"
+],
+"x": "Tecidos que absorvem suor ajudam a refrescar.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c045",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧲 A porta da geladeira fecha sozinha porque tem:",
+"o": [
+"Um ímã na borracha da porta",
+"Cola",
+"Mola de borracha só",
+"Um motor escondido"
+],
+"x": "A borracha da porta tem uma faixa magnética que gruda no metal.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c046",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "⚡ Por que não se deve mexer em aparelhos ligados na tomada com as mãos molhadas?",
+"o": [
+"A água com sais conduz eletricidade e pode dar choque",
+"A água deixa o aparelho mais frio",
+"A água é isolante",
+"A água apaga a luz"
+],
+"x": "A água da torneira conduz eletricidade.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c047",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧯 Os eletricistas usam luvas de borracha porque a borracha:",
+"o": [
+"É isolante elétrica",
+"Conduz eletricidade",
+"É magnética",
+"Derrete rápido"
+],
+"x": "A borracha protege contra choques.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c048",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🍦 O pote térmico mantém o sorvete gelado por mais tempo porque:",
+"o": [
+"É feito de material isolante",
+"É feito de metal fino",
+"Tem furos",
+"É transparente"
+],
+"x": "Isolantes dificultam a entrada do calor.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c049",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🪨 Por que o mármore da pia é bom para trabalhar massas?",
+"o": [
+"É duro, liso e fica fresco",
+"É elástico",
+"É solúvel",
+"É magnético"
+],
+"x": "O mármore é resistente e conduz o calor para longe da massa.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c050",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧊 Por que o chão de cerâmica parece mais frio para o pé descalço do que o tapete, no mesmo quarto?",
+"o": [
+"A cerâmica tira o calor do pé mais rápido",
+"A cerâmica está mais gelada que o ar",
+"O tapete esquenta sozinho",
+"O tapete é magnético"
+],
+"x": "A cerâmica conduz melhor o calor; o tapete é isolante.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c051",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🥤 O canudo de papel amolece no suco porque o papel:",
+"o": [
+"Absorve líquido",
+"É impermeável",
+"É magnético",
+"Conduz eletricidade"
+],
+"x": "O papel absorve líquido e perde a firmeza.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c052",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🏊 Ao entrar no mar, a pessoa boia um pouco melhor do que na piscina. Por quê?",
+"o": [
+"A água salgada é mais densa",
+"A água do mar é mais quente",
+"As ondas puxam para cima",
+"A piscina tem menos água"
+],
+"x": "A água salgada sustenta melhor os corpos.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c053",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🎈 Balão cheio de ar comum, solto na sala, tende a:",
+"o": [
+"Cair devagar",
+"Subir até o teto",
+"Ficar flutuando parado para sempre",
+"Estourar sozinho"
+],
+"x": "O ar dentro e a borracha juntos são um pouco mais densos que o ar da sala.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c054",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧪 Desafio da densidade: 1 kg de algodão e 1 kg de ferro. Qual ocupa mais espaço?",
+"o": [
+"O algodão",
+"O ferro",
+"Os dois igual",
+"Nenhum"
+],
+"x": "O algodão é muito menos denso: precisa de mais espaço para ter a mesma massa.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c055",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🍋 Por que o limão pode boiar e a pedra afunda?",
+"o": [
+"O limão é menos denso que a água; a pedra é mais densa",
+"O limão é mais pesado",
+"A pedra é oca",
+"O limão tem ímã"
+],
+"x": "Densidade decide se boia ou afunda.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c056",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧴 O sabonete líquido demora a escorrer do frasco porque é:",
+"o": [
+"Viscoso, grosso",
+"Muito leve",
+"Gasoso",
+"Transparente"
+],
+"x": "Líquidos viscosos escorrem devagar, como o mel.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c057",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "💧 Qual destes líquidos escorre mais rápido?",
+"o": [
+"Água",
+"Mel",
+"Óleo de cozinha grosso",
+"Xampu"
+],
+"x": "A água é pouco viscosa e escorre rápido.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c058",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🔋 O que acontece com a lâmpada de um circuito se trocarmos um pedaço de fio de cobre por um barbante?",
+"o": [
+"Ela apaga",
+"Ela fica mais forte",
+"Ela muda de cor",
+"Nada muda"
+],
+"x": "O barbante é isolante e interrompe a corrente.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c059",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧲 Uma bússola é atraída por:",
+"o": [
+"Ímãs e objetos de ferro próximos",
+"Madeira",
+"Plástico",
+"Papel"
+],
+"x": "A agulha magnética reage a ímãs e ao ferro.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c060",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🔨 Um prego entra na madeira, mas não entra no aço. Isso mostra que o aço é:",
+"o": [
+"Mais duro que a madeira",
+"Mais mole que a madeira",
+"Mais elástico que borracha",
+"Solúvel"
+],
+"x": "O material mais duro resiste mais.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c061",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🦷 Qual material é usado para cortar vidro porque é muito duro?",
+"o": [
+"Diamante",
+"Algodão",
+"Borracha",
+"Isopor"
+],
+"x": "O diamante é um dos materiais mais duros.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c062",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧢 A cama elástica faz a gente pular alto porque o tecido:",
+"o": [
+"Estica e volta, devolvendo o impulso",
+"É duro como pedra",
+"É magnético",
+"Absorve todo o impulso"
+],
+"x": "A elasticidade devolve o movimento.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c063",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🎯 O estilingue lança a pedrinha porque o elástico:",
+"o": [
+"Estica e volta ao tamanho",
+"É magnético",
+"É transparente",
+"Se dissolve"
+],
+"x": "A borracha esticada volta e empurra a pedrinha.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c064",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🍫 Chocolate em barra quebra com um estalo; chiclete mastigado estica. A diferença é que o chiclete é:",
+"o": [
+"Flexível e estica",
+"Mais duro",
+"Mais quebradiço",
+"Mais transparente"
+],
+"x": "Materiais flexíveis esticam sem quebrar.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c065",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🪟 Por que o vidro quebra fácil quando cai?",
+"o": [
+"É duro, mas quebradiço",
+"É elástico",
+"É mole",
+"É magnético"
+],
+"x": "Duro não quer dizer resistente a quedas: o vidro é quebradiço.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c066",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🏗️ Para guardar ferramentas sem enferrujar, é melhor uma caixa:",
+"o": [
+"Seca e fechada",
+"Com água",
+"Aberta na chuva",
+"Enterrada no quintal"
+],
+"x": "Sem umidade, o ferro enferruja muito menos.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c067",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🔥 Por que as panelas de barro mantêm a comida quente por mais tempo depois de tirar do fogo?",
+"o": [
+"O barro guarda o calor e o solta devagar",
+"O barro é magnético",
+"O barro gela a comida",
+"O barro é transparente"
+],
+"x": "Panelas de barro demoram a esfriar.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c068",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧊 Gelo em cima de uma placa de metal e de uma tábua de madeira, na mesma sala. Onde derrete mais rápido?",
+"o": [
+"Na placa de metal",
+"Na tábua de madeira",
+"Igual nos dois",
+"Não derrete"
+],
+"x": "O metal conduz o calor do ambiente até o gelo mais depressa.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c069",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧲 Um clipe preso a um ímã pode atrair outro clipe. Por quê?",
+"o": [
+"O clipe fica imantado enquanto toca o ímã",
+"O clipe vira ímã para sempre sozinho",
+"O segundo clipe é de plástico",
+"O ímã solta cola"
+],
+"x": "Objetos de ferro tocando um ímã passam a agir como ímãs.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c070",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "💡 Qual material deixa a eletricidade passar?",
+"o": [
+"Papel-alumínio",
+"Folha de papel",
+"Pano seco",
+"Elástico de borracha"
+],
+"x": "O papel-alumínio é metal e conduz eletricidade.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c071",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧂 O que se dissolve na água?",
+"o": [
+"Açúcar",
+"Areia",
+"Pedrinhas",
+"Óleo"
+],
+"x": "O açúcar é solúvel em água.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c072",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🛢️ Por que a mancha de óleo fica por cima da água do mar?",
+"o": [
+"O óleo é menos denso e não se dissolve na água",
+"O óleo é mais denso",
+"O óleo se dissolve",
+"O vento segura o óleo"
+],
+"x": "Por isso vazamentos de óleo formam manchas na superfície.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c073",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧼 O sabão ajuda a tirar a gordura da louça porque:",
+"o": [
+"Faz a gordura se misturar com a água",
+"Deixa a gordura mais dura",
+"Deixa a água mais densa",
+"Atrai a gordura como ímã"
+],
+"x": "O sabão junta água e gordura e a sujeira sai no enxágue.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c074",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "⚖️ Densidade relaciona:",
+"o": [
+"A massa de um material com o espaço que ele ocupa",
+"A cor com o cheiro",
+"A temperatura com a hora",
+"O tamanho com a forma"
+],
+"x": "Materiais densos têm muita massa em pouco espaço.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c075",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧪 Na feira de ciências, Leo colocou água, depois óleo e, por fim, um pouco de álcool colorido num copo. O álcool ficou:",
+"o": [
+"Por cima do óleo",
+"No fundo do copo",
+"Misturado ao óleo",
+"Entre a água e o óleo, sempre"
+],
+"x": "O álcool é menos denso que o óleo e fica por cima.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c076",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🏺 Uma jarra de barro sem esmalte deixa a água mais fresca porque:",
+"o": [
+"Um pouco de água atravessa o barro e evapora, levando calor",
+"O barro é magnético",
+"O barro tem gelo dentro",
+"O barro é transparente"
+],
+"x": "A evaporação na superfície esfria a jarra.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c077",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🔦 A lanterna funciona porque a pilha empurra a corrente por:",
+"o": [
+"Fios e partes de metal",
+"Pedaços de borracha",
+"Tampinhas de plástico",
+"Fitas de pano"
+],
+"x": "Os metais conduzem a eletricidade pelo circuito.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c078",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🎒 Por que a mochila de náilon protege os cadernos na garoa?",
+"o": [
+"O náilon é quase impermeável",
+"O náilon absorve toda a água",
+"O náilon é magnético",
+"O náilon é transparente"
+],
+"x": "Tecidos impermeáveis seguram a água do lado de fora.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c079",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧱 Por que tijolos e telhas são feitos de barro cozido?",
+"o": [
+"Ficam duros e resistentes ao tempo",
+"Ficam elásticos",
+"Ficam solúveis",
+"Ficam magnéticos"
+],
+"x": "O calor do forno endurece o barro.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c080",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧲 Ímã de geladeira gruda na porta porque a porta é de:",
+"o": [
+"Aço",
+"Madeira",
+"Vidro",
+"Plástico"
+],
+"x": "A porta de aço é atraída pelo ímã.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c081",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🌡️ O termômetro de cozinha tem a ponta de metal porque o metal:",
+"o": [
+"Conduz bem o calor até o sensor",
+"É isolante",
+"É transparente",
+"É solúvel"
+],
+"x": "A ponta de metal recebe o calor do alimento rapidinho.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c082",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🍵 A caneca de louça esquenta mais devagar na mão do que uma caneca de metal fino porque a louça:",
+"o": [
+"Conduz menos o calor",
+"Conduz mais o calor",
+"É magnética",
+"É elástica"
+],
+"x": "A louça é pior condutora de calor que o metal.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c083",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🛶 A canoa de madeira boia e carrega pessoas porque:",
+"o": [
+"A madeira e o formato oco deixam o conjunto menos denso que a água",
+"A madeira é mais densa que a água",
+"A água empurra só madeira pintada",
+"A canoa tem ímãs"
+],
+"x": "Formato e material fazem a canoa flutuar.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c084",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🍶 Óleo de cozinha e vinagre na salada, depois de parados:",
+"o": [
+"Se separam em camadas",
+"Se dissolvem por completo",
+"Viram sólido",
+"Evaporam"
+],
+"x": "Óleo não se dissolve no vinagre, que é quase todo água.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c085",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🔍 Qual propriedade usamos ao escolher um material para fazer janela?",
+"o": [
+"Transparência",
+"Magnetismo",
+"Elasticidade",
+"Solubilidade"
+],
+"x": "A janela precisa deixar a luz passar.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c086",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🏐 Por que bolas de vôlei não são feitas de ferro?",
+"o": [
+"O ferro é muito denso e duro, não quica nem é leve",
+"O ferro é transparente",
+"O ferro é solúvel",
+"O ferro é elástico demais"
+],
+"x": "Bolas precisam ser leves e elásticas.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c087",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🪣 Um balde de plástico e um de metal com água fervente: qual deixa a alça mais quente?",
+"o": [
+"O de metal",
+"O de plástico",
+"Os dois iguais",
+"Nenhum"
+],
+"x": "O metal conduz o calor da água até a alça.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c088",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧩 Qual dupla traz só bons condutores de calor?",
+"o": [
+"Alumínio e cobre",
+"Lã e isopor",
+"Madeira e cortiça",
+"Plástico e borracha"
+],
+"x": "Metais são bons condutores de calor.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c089",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧩 Qual dupla traz só isolantes térmicos?",
+"o": [
+"Lã e isopor",
+"Alumínio e cobre",
+"Ferro e aço",
+"Prata e ouro"
+],
+"x": "Lã e isopor dificultam a passagem do calor.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c090",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧩 Qual dupla traz só materiais atraídos por ímã?",
+"o": [
+"Ferro e aço",
+"Alumínio e cobre",
+"Vidro e plástico",
+"Madeira e papel"
+],
+"x": "O ímã atrai ferro e o aço, que tem ferro.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c091",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧩 Qual dupla traz só materiais solúveis em água?",
+"o": [
+"Sal e açúcar",
+"Areia e pedra",
+"Óleo e areia",
+"Vidro e plástico"
+],
+"x": "Sal e açúcar se dissolvem na água.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c092",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧪 Por que o açúcar para de se dissolver quando colocamos demais no copo?",
+"o": [
+"A água tem um limite de quanto consegue dissolver",
+"O açúcar vira sal",
+"A água congela",
+"O copo fica cheio de ar"
+],
+"x": "Passando do limite, o açúcar sobra no fundo.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c093",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🛠️ A chave de fenda tem cabo de plástico e ponta de metal. O cabo serve para:",
+"o": [
+"Isolar a mão de choques e do calor",
+"Conduzir eletricidade para a mão",
+"Atrair parafusos",
+"Deixar a ferramenta mais pesada"
+],
+"x": "O plástico é isolante; a ponta de metal é resistente.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c094",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🔍 Ao escolher um material para o cabo de uma panela, o mais importante é que ele seja:",
+"o": [
+"Isolante térmico",
+"Bom condutor de calor",
+"Transparente",
+"Magnético"
+],
+"x": "Isolante protege a mão do calor.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c095",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🧲 Clara passou um ímã por cima de uma mistura de areia e alfinetes de aço. O que aconteceu?",
+"o": [
+"Os alfinetes grudaram no ímã",
+"A areia grudou no ímã",
+"Nada grudou",
+"O ímã derreteu"
+],
+"x": "O aço é atraído pelo ímã; a areia não.",
+"s": false
+},
+{
+"id": "cie-5-materiais:c096",
+"topico": "cie-5-materiais",
+"hab": "EF05CI01",
+"e": "🏺 Vidro, louça e cerâmica são usados em travessas de forno porque:",
+"o": [
+"Aguentam o calor sem derreter",
+"Derretem fácil",
+"São magnéticos",
+"Conduzem eletricidade"
+],
+"x": "Esses materiais resistem a altas temperaturas.",
+"s": false
+}
+]
+}

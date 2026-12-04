@@ -1,0 +1,1672 @@
+{
+"topico": "cie-4-misturas",
+"autor": "claude",
+"itens": [
+{
+"id": "cie-4-misturas:c001",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🥣 No café da manhã, Caio misturou leite com achocolatado em pó e mexeu. Depois de mexer, dá para ver o pó separado?",
+"o": [
+"Não, a mistura fica com aparência de um só material",
+"Sim, o pó fica boiando",
+"Sim, o pó vira pedrinhas",
+"Sim, o leite fica no fundo"
+],
+"x": "O achocolatado se dissolve e a mistura parece um só material.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c002",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🏖️ Água do mar tem sal dissolvido. Olhando a água, você consegue ver o sal?",
+"o": [
+"Não, porque ele está dissolvido",
+"Sim, em pedaços grandes",
+"Sim, ele fica no fundo do copo",
+"Sim, ele boia em cima"
+],
+"x": "O sal se dissolve e some de vista, mas continua na água.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c003",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🍚 Arroz e feijão crus misturados num pote. Dá para separar os dois?",
+"o": [
+"Sim, catando com a mão",
+"Não, eles viraram um só material",
+"Só derretendo",
+"Só congelando"
+],
+"x": "Dá para ver cada grão: é fácil separar catando.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c004",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🧲 Limalha de ferro misturada com areia. Qual é o jeito mais fácil de separar?",
+"o": [
+"Passar um ímã",
+"Colocar na geladeira",
+"Soprar com força",
+"Misturar mais"
+],
+"x": "O ímã atrai o ferro e deixa a areia.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c005",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🫗 Água com areia num copo. Depois de um tempo parado, o que acontece?",
+"o": [
+"A areia vai para o fundo",
+"A areia some",
+"A água vira areia",
+"A areia sobe e boia"
+],
+"x": "A areia é mais densa e se deposita no fundo: é a decantação.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c006",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "☕ Para separar o pó de café da bebida, a gente usa:",
+"o": [
+"Um coador, para filtrar",
+"Um ímã",
+"Um termômetro",
+"Uma lupa"
+],
+"x": "O coador segura o pó e deixa passar o líquido: é a filtração.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c007",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🌾 Na peneira, a farinha passa e os pedacinhos maiores ficam. Esse jeito de separar se chama:",
+"o": [
+"Peneiração",
+"Evaporação",
+"Imantação",
+"Congelamento"
+],
+"x": "A peneira separa partes de tamanhos diferentes.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c008",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🧂 Nas salinas, a água do mar fica ao sol e o sal aparece. Como o sal foi separado?",
+"o": [
+"A água evaporou e o sal ficou",
+"O sal subiu para as nuvens",
+"O vento levou a água e o sal juntos",
+"A areia segurou o sal"
+],
+"x": "O calor do Sol evapora a água; o sal não evapora e fica.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c009",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🥗 Qual destas é uma mistura em que dá para ver as partes diferentes?",
+"o": [
+"Salada de frutas",
+"Água com açúcar bem mexida",
+"Suco em pó dissolvido",
+"Água com sal dissolvido"
+],
+"x": "Na salada, cada fruta continua visível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c010",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🛢️ Água e óleo no mesmo copo. Eles ficam:",
+"o": [
+"Separados, com o óleo por cima",
+"Misturados por inteiro",
+"O óleo no fundo",
+"Virando um material novo"
+],
+"x": "Óleo e água não se misturam, e o óleo é menos denso.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c011",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🍋 Suco de limão com água e açúcar é uma mistura. Por quê?",
+"o": [
+"Junta vários materiais diferentes",
+"É um material só, puro",
+"Não tem água",
+"Foi feito numa fábrica"
+],
+"x": "Toda limonada junta água, suco e açúcar: é uma mistura.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c012",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🪨 Granito, pedra usada em pias, tem pontinhos de cores diferentes. Isso mostra que ele é:",
+"o": [
+"Uma mistura de minerais",
+"Um material só",
+"Feito de plástico",
+"Uma pedra pintada"
+],
+"x": "Os pontinhos coloridos são minerais diferentes misturados.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c013",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🍬 Balas de várias cores num pote. Isso é uma mistura?",
+"o": [
+"Sim, dá para ver as balas diferentes",
+"Não, porque tem açúcar",
+"Não, porque estão num pote",
+"Só se derreterem"
+],
+"x": "Materiais juntos que continuam visíveis formam uma mistura.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c014",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🔎 Propriedade física é algo que dá para observar ou medir sem mudar o material. Qual é um exemplo?",
+"o": [
+"A cor",
+"O gosto de queimado",
+"A ferrugem",
+"O apodrecimento"
+],
+"x": "Cor, tamanho, cheiro e estado físico são propriedades observáveis.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c015",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🧴 Shampoo, água e ar batidos fazem espuma. A espuma é:",
+"o": [
+"Uma mistura de líquido com ar",
+"Um material puro",
+"Um sólido duro",
+"Uma pedra"
+],
+"x": "A espuma tem bolhinhas de ar presas no líquido.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c016",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🌫️ O ar que respiramos é:",
+"o": [
+"Uma mistura de gases",
+"Um gás só",
+"Um líquido",
+"Um sólido invisível"
+],
+"x": "O ar mistura nitrogênio, oxigênio, gás carbônico e outros gases.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c017",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🥛 Leite com chocolate em pó, depois de mexer, parece um só material. Que nome se dá a esse tipo de mistura?",
+"o": [
+"Mistura de uma fase só",
+"Mistura com fases separadas",
+"Material puro",
+"Rocha"
+],
+"x": "Quando não dá para ver as partes separadas, a mistura tem uma fase só.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c018",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🏝️ Areia da praia com conchinhas. É uma mistura em que:",
+"o": [
+"Dá para ver as partes separadas",
+"Não dá para ver as partes",
+"Tudo virou areia",
+"Tudo virou concha"
+],
+"x": "Areia e conchas continuam visíveis: mistura com fases diferentes.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c019",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🧪 Na feira de ciências, Duda pôs areia e sal na água e mexeu. Depois, filtrou. O que ficou no filtro?",
+"o": [
+"A areia",
+"O sal",
+"A água",
+"Nada"
+],
+"x": "O sal se dissolveu e passou com a água; a areia ficou presa.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c020",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "💧 Depois de filtrar a água salgada com areia, como Duda pode recuperar o sal?",
+"o": [
+"Deixando a água evaporar",
+"Passando um ímã",
+"Colocando mais água",
+"Peneirando"
+],
+"x": "Quando a água evapora, o sal fica no recipiente.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c021",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🍝 Para tirar o macarrão da água fervente, usamos um escorredor. Isso é parecido com:",
+"o": [
+"Filtração",
+"Evaporação",
+"Imantação",
+"Dissolução"
+],
+"x": "O escorredor segura o sólido e deixa a água passar.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c022",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🎨 Tinta azul misturada com tinta amarela dá verde. Dá para ver as duas tintas separadas depois?",
+"o": [
+"Não, a cor vira uma só",
+"Sim, em listras",
+"Sim, a azul fica no fundo",
+"Sim, a amarela boia"
+],
+"x": "As tintas se misturam por inteiro e formam uma cor nova.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c023",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🌧️ A água barrenta de uma enxurrada, deixada num balde, fica mais clara depois de um tempo porque:",
+"o": [
+"A terra se deposita no fundo",
+"A terra evapora",
+"A água vira gelo",
+"A terra vira água"
+],
+"x": "É a decantação: as partículas mais pesadas descem.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c024",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🍯 Mel com água morna, mexido, parece um só líquido. Isso mostra que o mel:",
+"o": [
+"Se dissolveu na água",
+"Virou sólido",
+"Ficou boiando",
+"Desapareceu do copo"
+],
+"x": "O mel se dissolve na água, formando mistura de uma fase só.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c025",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "⚙️ Clipes de ferro e botões de plástico caíram juntos no chão. Como separar rápido?",
+"o": [
+"Com um ímã",
+"Com água",
+"Com uma peneira fina",
+"Com fogo"
+],
+"x": "O ímã atrai só os clipes de ferro.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c026",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🍓 Na vitamina de frutas batida no liquidificador, dá para ver os pedaços de cada fruta?",
+"o": [
+"Não, tudo vira uma mistura cremosa",
+"Sim, todos inteiros",
+"Sim, cada fruta numa camada",
+"Sim, o leite fica separado"
+],
+"x": "Batidas, as frutas se misturam de um jeito que não dá para separar à vista.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c027",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🔍 Qual destes NÃO é uma mistura?",
+"o": [
+"Água destilada de laboratório",
+"Água do mar",
+"Ar",
+"Suco de laranja"
+],
+"x": "A água destilada não tem sais dissolvidos; os outros juntam vários materiais.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c028",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🧹 Varrendo o quintal, a vassoura separa folhas e pedrinhas do chão. As folhas e pedrinhas juntas são:",
+"o": [
+"Uma mistura",
+"Um material puro",
+"Uma única pedra",
+"Um líquido"
+],
+"x": "Materiais diferentes juntos formam uma mistura.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c029",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🫘 Feijão com pedrinhas antes de cozinhar: o jeito de separar que a vovó usa é:",
+"o": [
+"Catar com a mão",
+"Evaporar",
+"Congelar",
+"Dissolver"
+],
+"x": "Catar é um jeito de separar sólidos grandes que dá para ver.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c030",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🧊 Um cubo de gelo saiu do congelador e ficou na mesa. O que acontece?",
+"o": [
+"Derrete e vira água líquida",
+"Vira vapor na hora",
+"Fica igual para sempre",
+"Vira areia"
+],
+"x": "Com o calor do ambiente, o gelo passa de sólido para líquido.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c031",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🍫 O chocolate ficou no bolso num dia quente. O que aconteceu?",
+"o": [
+"Amoleceu e derreteu",
+"Endureceu",
+"Ficou gelado",
+"Virou gás"
+],
+"x": "O calor derrete o chocolate.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c032",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🥚 O que acontece com a clara do ovo quando vai para a frigideira quente?",
+"o": [
+"Fica branca e firme",
+"Fica transparente de novo",
+"Vira água",
+"Some"
+],
+"x": "O calor transforma a clara de um jeito que não volta.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c033",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🌞 A camiseta colorida ficou meses pendurada no sol. A cor dela:",
+"o": [
+"Ficou mais clara, desbotou",
+"Ficou mais forte",
+"Mudou para outra cor viva",
+"Não mudou nada"
+],
+"x": "A luz do Sol faz muitos corantes desbotarem.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c034",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🔩 Ferramentas de ferro esquecidas no quintal úmido ficam:",
+"o": [
+"Enferrujadas",
+"Mais brilhantes",
+"Mais leves e novas",
+"Transparentes"
+],
+"x": "A umidade e o ar fazem o ferro enferrujar.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c035",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🍞 Pão guardado em lugar úmido por muitos dias fica:",
+"o": [
+"Com bolor (mofo)",
+"Mais macio e fresco",
+"Transparente",
+"Duro como pedra de ferro"
+],
+"x": "A umidade ajuda fungos a crescer no pão.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c036",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🕯️ Ao acender a vela, a parafina perto do pavio:",
+"o": [
+"Derrete e vira líquido",
+"Congela",
+"Vira água",
+"Fica mais dura"
+],
+"x": "O calor da chama derrete a parafina.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c037",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🧈 A manteiga que saiu da geladeira e ficou na mesa:",
+"o": [
+"Amoleceu",
+"Endureceu mais",
+"Virou gelo",
+"Virou pó"
+],
+"x": "Fora da geladeira, ela recebe calor e amolece.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c038",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "💦 A roupa molhada no varal seca porque:",
+"o": [
+"A água evapora com o calor e o vento",
+"A água vira pedra",
+"A roupa absorve toda a água para sempre",
+"A água entra no chão"
+],
+"x": "O calor e o vento ajudam a água a evaporar.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c039",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "❄️ Água no congelador por algumas horas:",
+"o": [
+"Vira gelo, sólido",
+"Vira vapor",
+"Continua líquida",
+"Some"
+],
+"x": "No frio do congelador, a água passa de líquida para sólida.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c040",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🫖 Na chaleira no fogo, a água começa a borbulhar. Isso é:",
+"o": [
+"Ebulição, a água fervendo e virando vapor",
+"Congelamento",
+"Derretimento",
+"Ferrugem"
+],
+"x": "Com muito calor, a água ferve e vira vapor.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c041",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🪞 O espelho do banheiro embaça depois do banho quente porque:",
+"o": [
+"O vapor esfria no espelho e vira gotinhas",
+"O espelho derrete",
+"O espelho fica sujo de sabão",
+"A luz apaga"
+],
+"x": "É a condensação: o vapor encontra a superfície fria e vira líquido.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c042",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🥤 Um copo com água gelada fica molhado por fora. De onde vem essa água?",
+"o": [
+"Do vapor do ar, que condensa no copo frio",
+"De um furo no copo",
+"Do gelo que atravessa o vidro",
+"Da mesa"
+],
+"x": "O ar tem vapor; ao tocar o copo gelado, ele vira gotinhas.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c043",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🍌 A casca da banana fica escura depois de alguns dias fora da geladeira. É uma transformação causada por:",
+"o": [
+"O tempo e o ar, que amadurecem a fruta",
+"O barulho da cozinha",
+"A luz da televisão",
+"O vento do ventilador"
+],
+"x": "A banana amadurece e escurece com o tempo e o contato com o ar.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c044",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🔥 A madeira queimando na fogueira vira:",
+"o": [
+"Cinzas e fumaça",
+"Madeira nova",
+"Água",
+"Gelo"
+],
+"x": "A queima transforma a madeira em outros materiais.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c045",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🎈 Bexiga cheia levada para o sol quente:",
+"o": [
+"Fica mais estufada",
+"Murcha na hora",
+"Vira líquido",
+"Congela"
+],
+"x": "O ar dentro esquenta e se expande.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c046",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🧊 Bexiga cheia levada para dentro da geladeira:",
+"o": [
+"Fica um pouco murcha",
+"Fica mais estufada",
+"Estoura sempre",
+"Vira gelo"
+],
+"x": "O ar dentro esfria e ocupa menos espaço.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c047",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🌡️ O que acontece com o leite esquecido fora da geladeira num dia quente?",
+"o": [
+"Azeda",
+"Fica mais fresco",
+"Vira manteiga sozinho",
+"Congela"
+],
+"x": "O calor ajuda microrganismos a se multiplicarem e o leite azeda.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c048",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "📰 Jornal velho deixado ao sol fica:",
+"o": [
+"Amarelado",
+"Mais branco",
+"Azul",
+"Transparente"
+],
+"x": "A luz e o ar amarelam o papel com o tempo.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c049",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🍪 A massa crua de biscoito vai ao forno. O que muda?",
+"o": [
+"Fica dura, dourada e cheirosa",
+"Continua mole e crua",
+"Vira líquido",
+"Fica transparente"
+],
+"x": "O calor do forno transforma a massa.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c050",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🧽 Esponja de aço molhada, esquecida na pia, fica:",
+"o": [
+"Enferrujada",
+"Mais brilhante",
+"Mais macia",
+"De plástico"
+],
+"x": "A esponja de aço tem ferro, que enferruja com água e ar.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c051",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🍦 O picolé fora do congelador num dia de sol:",
+"o": [
+"Derrete rápido",
+"Fica mais duro",
+"Vira vapor na hora",
+"Não muda"
+],
+"x": "Com calor, o gelo do picolé derrete.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c052",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🌿 Folha verde que fica muitos dias no escuro, sem luz:",
+"o": [
+"Fica amarelada",
+"Fica mais verde",
+"Vira flor",
+"Fica azul"
+],
+"x": "Sem luz, a planta não mantém a cor verde.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c053",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🍯 Mel guardado no frio por muito tempo pode:",
+"o": [
+"Ficar mais grosso e cristalizar",
+"Virar água",
+"Ferver",
+"Evaporar"
+],
+"x": "O frio deixa o mel mais grosso e com cristais de açúcar.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c054",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🧱 Para fazer tijolos, o barro mole vai para o forno quente. Depois disso, ele:",
+"o": [
+"Fica duro e resistente",
+"Volta a ser barro mole",
+"Derrete",
+"Vira água"
+],
+"x": "O calor transforma o barro em tijolo.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c055",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🌧️ O que a umidade faz com um biscoito crocante deixado aberto?",
+"o": [
+"Deixa o biscoito murcho",
+"Deixa mais crocante",
+"Faz ele brilhar",
+"Faz ele derreter"
+],
+"x": "O biscoito absorve a umidade do ar e perde a crocância.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c056",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🍳 Para fritar o ovo, usamos qual condição que transforma o material?",
+"o": [
+"Aquecimento",
+"Resfriamento",
+"Escuridão",
+"Silêncio"
+],
+"x": "O calor da frigideira transforma o ovo.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c057",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🧪 Na experiência da Gabi, um prego ficou num copo com água e outro num copo seco. Qual enferrujou mais?",
+"o": [
+"O prego na água",
+"O prego no copo seco",
+"Os dois igual",
+"Nenhum"
+],
+"x": "A umidade acelera a ferrugem.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c058",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🥶 Uma garrafa cheia de água, fechada e esquecida no congelador, pode rachar. Por quê?",
+"o": [
+"A água aumenta de volume ao virar gelo",
+"A água encolhe e puxa o vidro",
+"O frio derrete o vidro",
+"O gelo vira vapor"
+],
+"x": "Ao congelar, a água ocupa mais espaço e empurra a garrafa.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c059",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "☀️ Uvas deixadas ao sol por muitos dias viram:",
+"o": [
+"Uvas-passas",
+"Suco",
+"Vinagre",
+"Sementes novas"
+],
+"x": "O sol evapora a água e a uva seca.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c060",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🍅 O tomate cortado e esquecido fora da geladeira, depois de dias, fica:",
+"o": [
+"Estragado, com mofo",
+"Mais firme",
+"Mais vermelho e novo",
+"Igual"
+],
+"x": "Calor e umidade ajudam fungos e bactérias a estragar o tomate.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c061",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🔆 Fotografias impressas expostas ao sol por anos ficam:",
+"o": [
+"Desbotadas",
+"Mais coloridas",
+"Em preto e branco de propósito",
+"Maiores"
+],
+"x": "A luz desbota as tintas da foto.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c062",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "⏪ Qual destas mudanças dá para desfazer?",
+"o": [
+"Água virando gelo",
+"Papel virando cinza",
+"Bolo assando",
+"Ovo fritando"
+],
+"x": "O gelo pode derreter e voltar a ser água: é reversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c063",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🪵 Na fogueira do acampamento, qual destas mudanças fica sem volta?",
+"o": [
+"Madeira queimada virando carvão",
+"Manteiga derretida",
+"Gelo derretido",
+"Chocolate derretido"
+],
+"x": "A madeira queimada não volta a ser madeira: é irreversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c064",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🍫 Chocolate derretido colocado na geladeira:",
+"o": [
+"Endurece de novo",
+"Continua líquido para sempre",
+"Vira leite",
+"Vira cacau em pó"
+],
+"x": "Derreter o chocolate é reversível: o frio faz ele endurecer.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c065",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🎂 Depois de assado, o bolo pode voltar a ser massa crua?",
+"o": [
+"Não, é uma mudança irreversível",
+"Sim, se for para a geladeira",
+"Sim, se molhar",
+"Sim, se esperar"
+],
+"x": "Assar transforma os ingredientes de um jeito que não volta.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c066",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🧊 Gelo → água → vapor. Essas mudanças de estado são:",
+"o": [
+"Reversíveis",
+"Irreversíveis",
+"Impossíveis",
+"Mágicas"
+],
+"x": "Esfriando o vapor e a água, dá para voltar ao gelo.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c067",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🍿 O milho de pipoca estourou. Ele pode voltar a ser grão?",
+"o": [
+"Não, a mudança é irreversível",
+"Sim, na geladeira",
+"Sim, na água",
+"Sim, no escuro"
+],
+"x": "O grão estourado não volta a ser como era.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c068",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🕯️ A parafina derretida da vela, quando esfria:",
+"o": [
+"Endurece de novo",
+"Vira fumaça",
+"Vira água",
+"Some"
+],
+"x": "Derreter e endurecer a parafina é reversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c069",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🔥 O papel queimado vira cinza. Essa cinza pode voltar a ser papel?",
+"o": [
+"Não",
+"Sim, molhando",
+"Sim, congelando",
+"Sim, passando ferro"
+],
+"x": "A queima é uma transformação irreversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c070",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🍳 O ovo cozido pode voltar a ser cru?",
+"o": [
+"Não",
+"Sim, esfriando",
+"Sim, na geladeira",
+"Sim, quebrando a casca"
+],
+"x": "O calor muda o ovo de forma irreversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c071",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🧈 Manteiga derretida na panela, depois de ir para a geladeira:",
+"o": [
+"Fica firme de novo",
+"Continua líquida",
+"Vira óleo para sempre",
+"Some"
+],
+"x": "Derreter manteiga é reversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c072",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "💧 Água fervendo vira vapor. Se o vapor bater numa tampa fria, ele:",
+"o": [
+"Volta a ser água líquida",
+"Vira gelo na hora",
+"Some para sempre",
+"Vira sal"
+],
+"x": "O vapor condensa: a mudança é reversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c073",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🍞 Pão torrado volta a ser pão macio?",
+"o": [
+"Não, a torra é irreversível",
+"Sim, se molhar",
+"Sim, se esfriar",
+"Sim, se guardar"
+],
+"x": "A torra transforma o pão de um jeito que não volta.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c074",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🧱 Massinha de modelar endurecida pelo frio, depois de amassada na mão quente:",
+"o": [
+"Amolece de novo",
+"Vira pedra",
+"Some",
+"Derrete inteira"
+],
+"x": "O calor da mão amolece a massinha: é reversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c075",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🔩 Prego enferrujado volta a ser prego brilhante sozinho?",
+"o": [
+"Não, a ferrugem é uma transformação que não volta sozinha",
+"Sim, secando",
+"Sim, no sol",
+"Sim, no escuro"
+],
+"x": "A ferrugem forma um material novo; não volta sozinha.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c076",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🍬 Açúcar dissolvido na água pode ser recuperado?",
+"o": [
+"Sim, deixando a água evaporar",
+"Não, sumiu para sempre",
+"Só com ímã",
+"Só congelando a água"
+],
+"x": "Quando a água evapora, o açúcar fica.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c077",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🥕 A cenoura cozida pode voltar a ser crua?",
+"o": [
+"Não",
+"Sim, na geladeira",
+"Sim, de molho na água",
+"Sim, ao sol"
+],
+"x": "Cozinhar muda o alimento de forma irreversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c078",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🌊 Sal dissolvido na água do mar é uma mudança:",
+"o": [
+"Reversível, pois o sal pode ser recuperado",
+"Irreversível",
+"Que cria um material novo",
+"Que destrói o sal"
+],
+"x": "Evaporando a água, o sal volta a aparecer.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c079",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🧪 Desafio: qual destas é uma transformação que cria um material novo?",
+"o": [
+"Ferro virando ferrugem",
+"Gelo derretendo",
+"Água evaporando",
+"Chocolate derretendo"
+],
+"x": "A ferrugem é um material diferente do ferro.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c080",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🧊 Desafio: qual destas é só uma mudança de estado físico?",
+"o": [
+"Gelo derretendo",
+"Madeira queimando",
+"Bolo assando",
+"Leite azedando"
+],
+"x": "No gelo derretendo, a água continua sendo água: muda só o estado.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c081",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🍭 Pirulito que derreteu no carro quente e depois esfriou em casa:",
+"o": [
+"Endureceu de novo, mas com outro formato",
+"Voltou exatamente igual ao começo",
+"Virou água",
+"Virou gás"
+],
+"x": "O açúcar derretido endurece ao esfriar.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c082",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🥛 Leite azedo pode voltar a ser leite fresco?",
+"o": [
+"Não",
+"Sim, na geladeira",
+"Sim, mexendo",
+"Sim, fervendo"
+],
+"x": "O leite azeda por uma transformação que não volta.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c083",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🧊 Picolé derretido, colocado de novo no congelador:",
+"o": [
+"Congela de novo, mas sem o formato original",
+"Vira sorvete cremoso",
+"Continua líquido",
+"Vira vapor"
+],
+"x": "Derreter e congelar é reversível, mas o formato pode mudar.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c084",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🔥 Carvão queimando na churrasqueira vira cinza. Essa mudança é:",
+"o": [
+"Irreversível",
+"Reversível",
+"Uma mudança de estado só",
+"Uma dissolução"
+],
+"x": "A queima transforma o carvão em cinza e gases que não voltam.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c085",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🌡️ O que as mudanças reversíveis têm em comum?",
+"o": [
+"O material pode voltar a ser como era",
+"Sempre usam fogo",
+"Sempre criam material novo",
+"Sempre acontecem no escuro"
+],
+"x": "Na mudança reversível, dá para voltar ao estado inicial.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c086",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🍮 O pudim de leite condensado foi ao forno e ficou firme. Ele pode voltar a ser líquido como antes?",
+"o": [
+"Não, é irreversível",
+"Sim, no congelador",
+"Sim, batendo",
+"Sim, no sol"
+],
+"x": "O calor transforma os ingredientes do pudim de forma irreversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c087",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "❄️ Neve derretida no sol virou água. Se esfriar muito de novo, ela:",
+"o": [
+"Pode congelar outra vez",
+"Nunca mais congela",
+"Vira areia",
+"Vira nuvem na hora"
+],
+"x": "A água pode congelar de novo: mudança reversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c088",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🧴 Gelatina em pó com água quente, depois de ir para a geladeira, fica firme. Se esquentar de novo, ela:",
+"o": [
+"Amolece e volta a ficar líquida",
+"Fica mais dura",
+"Vira pó",
+"Vira gelo"
+],
+"x": "A gelatina firme derrete com calor: essa mudança é reversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c089",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🌽 Pamonha cozida pode voltar a ser milho cru?",
+"o": [
+"Não",
+"Sim, esfriando",
+"Sim, secando",
+"Sim, moendo"
+],
+"x": "Cozinhar é uma transformação irreversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c090",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🧊 Água do suco congelada na forminha virou picolé. Isso é reversível porque:",
+"o": [
+"O picolé pode derreter e voltar a ser suco",
+"O picolé vira fruta",
+"O suco some",
+"A forminha muda"
+],
+"x": "Congelar e derreter são mudanças de estado reversíveis.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c091",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🥤 Suco de laranja natural, depois de um tempo parado, fica com a polpa no fundo. Isso mostra que ele é:",
+"o": [
+"Uma mistura",
+"Um material puro",
+"Um sólido",
+"Um gás"
+],
+"x": "A polpa se separa: o suco é mistura de água, açúcares e pedaços da fruta.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c092",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🔦 Propriedade que ajuda a separar materiais: o ímã separa pelo:",
+"o": [
+"Magnetismo",
+"Cheiro",
+"Gosto",
+"Tamanho"
+],
+"x": "Só alguns materiais, como o ferro, são atraídos pelo ímã.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c093",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🪣 Na peneira de garimpo, a água passa e as pedrinhas ficam. Que propriedade está sendo usada?",
+"o": [
+"O tamanho das partículas",
+"A cor",
+"O cheiro",
+"A temperatura"
+],
+"x": "Partes maiores ficam na peneira; menores passam.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c094",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🍵 Chá de saquinho na água quente: a cor sai do saquinho e se espalha. A água com chá é:",
+"o": [
+"Uma mistura",
+"Água pura",
+"Um sólido",
+"Um material novo que não tem água"
+],
+"x": "A água recebe substâncias da erva: forma uma mistura.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c095",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "💨 Na fumaça da fogueira há gases e pequenas partículas sólidas. A fumaça é:",
+"o": [
+"Uma mistura",
+"Um gás puro",
+"Um líquido",
+"Um material só"
+],
+"x": "Gases e partículas juntos formam uma mistura.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c096",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🧃 Qual mistura tem as partes que dá para ver separadas?",
+"o": [
+"Água com pedrinhas",
+"Água com sal dissolvido",
+"Água com açúcar dissolvido",
+"Água com suco em pó dissolvido"
+],
+"x": "As pedrinhas não se dissolvem e ficam visíveis.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c097",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🧪 Por que a areia não some na água como o sal?",
+"o": [
+"Porque a areia não se dissolve na água",
+"Porque a areia é mais leve",
+"Porque a areia é salgada",
+"Porque a água estava fria"
+],
+"x": "Alguns materiais se dissolvem na água e outros não.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c098",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🍨 Granulado colorido no sorvete. Isso é uma mistura em que:",
+"o": [
+"Dá para ver as partes",
+"Não dá para ver as partes",
+"Tudo derreteu junto",
+"Só tem um material"
+],
+"x": "O granulado continua visível sobre o sorvete.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c099",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🧂 Sal e pimenta-do-reino moída misturados. Qual propriedade ajuda a perceber que é mistura?",
+"o": [
+"As cores diferentes dos grãos",
+"O peso total",
+"O cheiro da cozinha",
+"O tamanho do pote"
+],
+"x": "Dá para ver grãos brancos e pretos: é mistura.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c100",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "⛏️ Para tirar ouro do cascalho do rio, garimpeiros usam água e uma bateia. O ouro fica no fundo porque:",
+"o": [
+"É mais pesado que o cascalho",
+"É mais leve",
+"É magnético",
+"Se dissolve na água"
+],
+"x": "O ouro é denso e se deposita no fundo da bateia.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c101",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🍶 Iogurte com granola: dá para separar as partes?",
+"o": [
+"Sim, a granola está visível",
+"Não, virou um só material",
+"Só congelando",
+"Só fervendo"
+],
+"x": "Os pedaços de granola continuam visíveis no iogurte.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c102",
+"topico": "cie-4-misturas",
+"hab": "EF04CI01",
+"e": "🌬️ Num dia de ventania, a poeira fica no ar. O ar com poeira é:",
+"o": [
+"Uma mistura",
+"Ar puro",
+"Um líquido",
+"Um material novo"
+],
+"x": "Partículas de poeira misturadas ao ar formam uma mistura.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c103",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🌡️ No inverno, o azeite de oliva na geladeira pode ficar meio sólido. Fora dela, volta a ser líquido. Isso acontece por causa da:",
+"o": [
+"Temperatura",
+"Luz da geladeira",
+"Cor do azeite",
+"Forma da garrafa"
+],
+"x": "O frio engrossa o azeite; o calor deixa líquido de novo.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c104",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🍉 Melancia cortada, guardada sem tampa na geladeira, fica ressecada por cima. O que saiu dela?",
+"o": [
+"Água, que evaporou",
+"Açúcar",
+"Sementes",
+"Cor"
+],
+"x": "Mesmo no frio, parte da água evapora da superfície.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c105",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "☀️ Por que a fruta seca ao sol dura mais tempo sem estragar?",
+"o": [
+"Porque perde água, e os microrganismos crescem menos",
+"Porque fica mais doce de propósito",
+"Porque o sol mata o sabor",
+"Porque vira plástico"
+],
+"x": "Sem água, fungos e bactérias têm mais dificuldade de crescer.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c106",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🧲 Um ímã esquecido na umidade por muito tempo pode:",
+"o": [
+"Enferrujar, se tiver ferro",
+"Virar plástico",
+"Ficar transparente",
+"Derreter"
+],
+"x": "Ímãs de ferro enferrujam com água e ar.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c107",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🌧️ Livro que molhou na chuva e secou fica:",
+"o": [
+"Com as folhas enrugadas",
+"Igual a novo",
+"Com folhas mais lisas",
+"Mais leve que antes, sem papel"
+],
+"x": "A água muda o formato das fibras do papel.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c108",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🕶️ Brinquedo de plástico esquecido no sol por anos fica:",
+"o": [
+"Desbotado e quebradiço",
+"Mais colorido",
+"Mais macio",
+"Maior"
+],
+"x": "A luz do Sol estraga muitos plásticos com o tempo.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c109",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🔆 A lente de aumento concentra a luz do Sol num ponto do papel. O que pode acontecer?",
+"o": [
+"O papel esquenta e pode até queimar",
+"O papel congela",
+"O papel fica molhado",
+"Nada acontece"
+],
+"x": "A luz concentrada aquece muito; por isso não se brinca com lupa ao sol.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c110",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🍲 A sopa quente deixada na mesa, depois de uma hora:",
+"o": [
+"Esfria",
+"Fica mais quente",
+"Congela",
+"Vira vapor inteira"
+],
+"x": "O calor passa da sopa para o ambiente.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c111",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🥶 Massa de pão colocada na geladeira cresce:",
+"o": [
+"Mais devagar",
+"Mais rápido",
+"Do mesmo jeito",
+"Nunca mais"
+],
+"x": "O frio deixa o fermento trabalhar mais devagar.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c112",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🪟 Nas manhãs frias, aparece orvalho nas folhas. É água que:",
+"o": [
+"Condensou do vapor do ar",
+"Caiu de uma nuvem",
+"Subiu do chão por dentro da folha",
+"Veio do Sol"
+],
+"x": "O ar esfria à noite e o vapor vira gotinhas.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c113",
+"topico": "cie-4-misturas",
+"hab": "EF04CI02",
+"e": "🫙 Pote de vidro com tampa de metal emperrada: colocar a tampa sob água quente ajuda a abrir porque:",
+"o": [
+"O metal esquenta e se expande um pouco",
+"O vidro derrete",
+"A tampa encolhe",
+"A água cola a tampa"
+],
+"x": "Com o calor, a tampa de metal aumenta um pouco e solta.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c114",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🧪 Na feira de ciências, Theo mostrou duas mudanças: gelo derretendo e papel queimando. Qual é reversível?",
+"o": [
+"Gelo derretendo",
+"Papel queimando",
+"As duas",
+"Nenhuma"
+],
+"x": "A água do gelo pode congelar de novo; o papel queimado não volta.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c115",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🍯 Açúcar derretido no fogo até virar caramelo pode voltar a ser açúcar branco?",
+"o": [
+"Não, o caramelo é um material novo",
+"Sim, esfriando",
+"Sim, dissolvendo",
+"Sim, peneirando"
+],
+"x": "Caramelizar é uma transformação irreversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c116",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🌫️ A água da poça sumiu num dia quente. Ela pode voltar a ser água líquida?",
+"o": [
+"Sim, quando o vapor esfria e condensa",
+"Não, sumiu para sempre",
+"Só virando gelo",
+"Só se queimar"
+],
+"x": "A água evaporada volta como chuva ou orvalho: a mudança é reversível.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c117",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🔥 Fósforo aceso vira um palito preto. Essa mudança é:",
+"o": [
+"Irreversível",
+"Reversível",
+"Uma mudança de estado",
+"Uma mistura"
+],
+"x": "A queima transforma a madeira do palito para sempre.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c118",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🧀 O queijo derretido do misto-quente, depois de esfriar:",
+"o": [
+"Fica firme de novo",
+"Volta a ser leite",
+"Vira gelo",
+"Some"
+],
+"x": "O queijo amolece com calor e firma ao esfriar.",
+"s": false
+},
+{
+"id": "cie-4-misturas:c119",
+"topico": "cie-4-misturas",
+"hab": "EF04CI03",
+"e": "🍏 A maçã cortada que escureceu pode voltar a ficar clara sozinha?",
+"o": [
+"Não",
+"Sim, na geladeira",
+"Sim, lavando",
+"Sim, no escuro"
+],
+"x": "O escurecimento é uma transformação que não volta.",
+"s": false
+}
+]
+}

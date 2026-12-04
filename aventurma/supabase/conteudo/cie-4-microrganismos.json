@@ -1,0 +1,1476 @@
+{
+"topico": "cie-4-microrganismos",
+"autor": "claude",
+"itens": [
+{
+"id": "cie-4-microrganismos:c001",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🔬 Microrganismos são seres vivos tão pequenos que só dá para ver:",
+"o": [
+"Com um microscópio",
+"A olho nu, de longe",
+"Com uma luneta",
+"Com um binóculo"
+],
+"x": "Micro quer dizer pequeno: eles só aparecem ampliados no microscópio.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c002",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🍄 Quais destes seres vivos fazem a decomposição na natureza?",
+"o": [
+"Fungos e bactérias",
+"Pássaros e peixes",
+"Árvores e flores",
+"Pedras e areia"
+],
+"x": "Fungos e bactérias decompõem restos de seres vivos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c003",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🍊 A laranja esquecida na fruteira ficou coberta de pó verde-azulado. Esse pó é:",
+"o": [
+"Bolor, um tipo de fungo",
+"Tinta",
+"Areia",
+"Açúcar"
+],
+"x": "O bolor é formado por fungos que decompõem a fruta.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c004",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🌳 Na floresta, um tronco caído vai ficando mole e esfarelando com os anos. Quem causa isso?",
+"o": [
+"Fungos e bactérias decompositores",
+"O vento sozinho",
+"A sombra das árvores",
+"O barulho dos animais"
+],
+"x": "Os decompositores transformam a madeira em nutrientes.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c005",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "♻️ Por que a decomposição é importante para a natureza?",
+"o": [
+"Devolve nutrientes ao solo para novas plantas",
+"Deixa o chão mais sujo",
+"Tira a água dos rios",
+"Esfria o planeta"
+],
+"x": "Sem decomposição, os nutrientes ficariam presos nos restos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c006",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🌡️ A decomposição acontece mais rápido em lugares:",
+"o": [
+"Quentes e úmidos",
+"Frios e secos",
+"Sem ar e gelados",
+"Dentro do congelador"
+],
+"x": "Calor e umidade ajudam fungos e bactérias a trabalhar.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c007",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "❄️ Por que a geladeira ajuda os alimentos a durarem mais?",
+"o": [
+"O frio deixa os microrganismos mais lentos",
+"O frio deixa os alimentos mais doces",
+"A luz da geladeira limpa a comida",
+"A geladeira tira o ar dos alimentos"
+],
+"x": "No frio, fungos e bactérias se multiplicam devagar.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c008",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🧂 Por que salgar a carne-seca ajuda a conservar?",
+"o": [
+"O sal tira a água, e os microrganismos crescem menos",
+"O sal deixa a carne mais mole",
+"O sal é um tipo de fungo",
+"O sal atrai os decompositores"
+],
+"x": "Sem água disponível, fica difícil para os microrganismos crescerem.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c009",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🥫 Por que os alimentos em lata fechada duram muito tempo?",
+"o": [
+"A lata fechada e aquecida impede a entrada de microrganismos",
+"A lata deixa a comida mais leve",
+"O metal alimenta a comida",
+"A lata gela a comida"
+],
+"x": "Sem microrganismos entrando, o alimento não se decompõe.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c010",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🍂 Na composteira, os restos de frutas viram adubo graças a:",
+"o": [
+"Fungos, bactérias e minhocas",
+"Plástico e vidro",
+"Luz da Lua",
+"Sal e açúcar"
+],
+"x": "Os decompositores transformam restos orgânicos em adubo.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c011",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🗑️ Qual destes restos pode ir para a composteira?",
+"o": [
+"Casca de banana",
+"Lata de alumínio",
+"Garrafa de vidro",
+"Pilha usada"
+],
+"x": "Cascas e restos de vegetais são decompostos e viram adubo.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c012",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🧪 Na experiência, Ana deixou uma fatia de pão num pote úmido e outra num pote seco. Qual mofou primeiro?",
+"o": [
+"A do pote úmido",
+"A do pote seco",
+"As duas ao mesmo tempo",
+"Nenhuma"
+],
+"x": "A umidade ajuda os fungos a crescer.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c013",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🔥 Pão que acabou de sair do forno demora mais para mofar do que pão velho úmido porque:",
+"o": [
+"O calor do forno eliminou muitos microrganismos",
+"O forno deixa o pão salgado",
+"O pão quente atrai mais fungos",
+"O forno tira o fermento"
+],
+"x": "O calor elimina muitos microrganismos, mas com o tempo outros chegam.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c014",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🌿 A decomposição de folhas na mata produz uma camada escura e fofa no solo. Ela se chama:",
+"o": [
+"Húmus",
+"Areia",
+"Argila seca",
+"Pedra"
+],
+"x": "O húmus é rico em nutrientes e deixa o solo fértil.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c015",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🍞 O mofo no pão aparece em manchas porque:",
+"o": [
+"Os fungos crescem e se espalham a partir de pequenos pontos",
+"O pão foi pintado",
+"O pão derreteu",
+"A luz desenhou as manchas"
+],
+"x": "Cada mancha é uma colônia de fungos crescendo.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c016",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🦠 As bactérias são:",
+"o": [
+"Seres vivos microscópicos",
+"Pedrinhas minúsculas",
+"Gotas de água",
+"Grãos de areia"
+],
+"x": "Bactérias são seres vivos tão pequenos que só aparecem no microscópio.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c017",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🌊 No fundo do lago, restos de plantas e peixes são decompostos por:",
+"o": [
+"Bactérias",
+"Pedras",
+"Peixes grandes",
+"Raios de sol"
+],
+"x": "Bactérias decompõem restos também debaixo da água.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c018",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🍎 Por que guardar frutas cortadas em pote fechado na geladeira ajuda?",
+"o": [
+"Frio e pouco contato com o ar deixam a decomposição mais lenta",
+"A fruta vira gelo de propósito",
+"O pote produz vitaminas",
+"A geladeira tira a casca"
+],
+"x": "Menos calor e menos contato com o ar atrasam a decomposição.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c019",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🧊 Carne no congelador dura meses porque:",
+"o": [
+"No gelo, os microrganismos quase não se multiplicam",
+"O gelo cozinha a carne",
+"O congelador tem sal",
+"O frio tira a carne do pacote"
+],
+"x": "Em temperaturas muito baixas, os microrganismos ficam quase parados.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c020",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🌱 Agricultores usam esterco curtido na horta. \"Curtido\" quer dizer que:",
+"o": [
+"Já foi decomposto por microrganismos",
+"Foi pintado",
+"Foi congelado",
+"Foi queimado"
+],
+"x": "O esterco decomposto vira adubo seguro e rico em nutrientes.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c021",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🍯 Mel bem fechado quase não estraga porque:",
+"o": [
+"Tem muito açúcar e pouca água, o que dificulta os microrganismos",
+"É feito de plástico",
+"É sempre gelado",
+"Tem sal"
+],
+"x": "Com pouca água disponível, os microrganismos não crescem bem.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c022",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🌾 No campo, a palha deixada sobre o solo depois da colheita vira:",
+"o": [
+"Nutrientes, com a ajuda dos decompositores",
+"Pedra",
+"Plástico",
+"Água de chuva"
+],
+"x": "A palha é decomposta e enriquece o solo.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c023",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🦴 Por que um osso demora muito mais para se decompor do que uma folha?",
+"o": [
+"Porque é muito duro e resistente",
+"Porque é mais leve",
+"Porque é verde",
+"Porque fica sempre molhado"
+],
+"x": "Materiais duros demoram mais para ser decompostos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c024",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🥤 Garrafa plástica jogada na natureza demora centenas de anos para sumir porque:",
+"o": [
+"Os decompositores quase não conseguem decompor o plástico",
+"O plástico é um ser vivo",
+"O plástico se esconde",
+"O sol protege o plástico"
+],
+"x": "O plástico não serve de alimento para fungos e bactérias.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c025",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🧫 No laboratório, cientistas cultivam bactérias numa placa com gelatina nutritiva. Por quê?",
+"o": [
+"Para estudar como elas crescem",
+"Para fazer gelatina de sobremesa",
+"Para pintar a placa",
+"Para congelar as bactérias"
+],
+"x": "A placa dá alimento para as bactérias se multiplicarem e serem estudadas.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c026",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🌳 Sem fungos e bactérias, as florestas:",
+"o": [
+"Ficariam cheias de folhas e troncos sem se decompor",
+"Cresceriam mais rápido",
+"Teriam mais frutos",
+"Ficariam mais limpas"
+],
+"x": "Os decompositores reciclam os restos da floresta.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c027",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🍇 Uvas esquecidas ficam murchas e com pó branco. Esse pó pode ser:",
+"o": [
+"Fungos",
+"Açúcar refinado",
+"Sal",
+"Tinta"
+],
+"x": "Fungos crescem na casca das frutas que começam a se decompor.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c028",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🧺 Qual destas atitudes deixa a decomposição dos alimentos mais lenta?",
+"o": [
+"Guardar na geladeira",
+"Deixar ao sol",
+"Deixar destampado num lugar úmido",
+"Deixar na pia molhada"
+],
+"x": "O frio atrasa os microrganismos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c029",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🪵 Cogumelos que nascem num tronco caído estão:",
+"o": [
+"Se alimentando do tronco e decompondo a madeira",
+"Fazendo fotossíntese",
+"Protegendo o tronco",
+"Produzindo chuva"
+],
+"x": "Os cogumelos são fungos decompositores.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c030",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🌍 Os decompositores fecham o ciclo da matéria porque:",
+"o": [
+"Devolvem ao ambiente os nutrientes dos seres vivos",
+"Fabricam luz",
+"Produzem o Sol",
+"Criam pedras"
+],
+"x": "Eles transformam restos em nutrientes que voltam ao solo, à água e ao ar.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c031",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🧄 Alho e cebola guardados em local seco e arejado duram mais porque:",
+"o": [
+"Sem umidade, os fungos crescem menos",
+"O ar engorda o alimento",
+"A luz faz eles crescerem",
+"O seco deixa doce"
+],
+"x": "Ambiente seco e arejado atrasa os fungos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c032",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🫙 Conservas em vinagre duram mais porque:",
+"o": [
+"O vinagre dificulta a vida de muitos microrganismos",
+"O vinagre é um fungo",
+"O vinagre congela",
+"O vinagre tira a cor"
+],
+"x": "O ambiente ácido do vinagre atrapalha os microrganismos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c033",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🍁 Folhas no chão da mata fria do Sul se decompõem mais devagar do que na Amazônia porque:",
+"o": [
+"O frio deixa os decompositores mais lentos",
+"No Sul não há fungos",
+"As folhas do Sul são de plástico",
+"Na Amazônia não chove"
+],
+"x": "Calor e umidade aceleram a decomposição.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c034",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🌽 Silagem é capim guardado bem fechado para alimentar o gado. Ela dura porque:",
+"o": [
+"Fica sem ar e muitos microrganismos de decomposição não agem",
+"Fica no sol forte",
+"Vira plástico",
+"Ganha sal"
+],
+"x": "Fechar bem impede a entrada de ar e conserva o capim.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c035",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🧪 Na experiência de Rafa, dois pedaços de tomate: um na geladeira e outro na mesa. Qual mofou primeiro?",
+"o": [
+"O da mesa",
+"O da geladeira",
+"Os dois juntos",
+"Nenhum, nunca"
+],
+"x": "Fora da geladeira, o calor ajuda os fungos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c036",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🐛 Larvas de mosca, fungos e bactérias trabalhando juntos num resto de fruta. O que eles fazem?",
+"o": [
+"Decompõem a fruta",
+"Fabricam a fruta",
+"Pintam a fruta",
+"Congelam a fruta"
+],
+"x": "Vários seres vivos participam da decomposição.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c037",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🥛 O iogurte é feito do leite com a ajuda de:",
+"o": [
+"Bactérias",
+"Areia",
+"Ímã",
+"Sal grosso"
+],
+"x": "Bactérias transformam o leite em iogurte.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c038",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🍞 O fermento biológico que faz o pão crescer é formado por:",
+"o": [
+"Leveduras, que são fungos",
+"Pedrinhas de sal",
+"Pó de giz",
+"Areia fina"
+],
+"x": "As leveduras soltam gás dentro da massa, e ela cresce.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c039",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🫧 Os buraquinhos dentro do pão aparecem por causa:",
+"o": [
+"Do gás que as leveduras soltam",
+"Do ar do forno entrando",
+"De insetos",
+"Da farinha estragada"
+],
+"x": "As leveduras produzem gás, que forma bolhas na massa.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c040",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🧀 Alguns queijos têm manchas azuis feitas de propósito. Essas manchas são:",
+"o": [
+"Fungos usados para dar sabor",
+"Tinta azul",
+"Mofo perigoso sempre",
+"Pedaços de plástico"
+],
+"x": "Certos queijos usam fungos escolhidos para criar sabor e aroma.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c041",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🥒 O pepino em conserva que fica azedinho pode ter passado por fermentação feita por:",
+"o": [
+"Bactérias",
+"Pedras",
+"Raios de sol",
+"Pássaros"
+],
+"x": "Bactérias transformam açúcares do pepino e dão o sabor azedo.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c042",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🧉 A coalhada é feita de leite talhado com a ajuda de:",
+"o": [
+"Bactérias",
+"Ferro",
+"Areia",
+"Ímã"
+],
+"x": "Bactérias fazem o leite engrossar e ficar azedinho.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c043",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🍞 Por que a massa de pão precisa descansar antes de ir ao forno?",
+"o": [
+"Para as leveduras terem tempo de produzir gás",
+"Para a farinha virar açúcar",
+"Para a massa esfriar",
+"Para os fungos irem embora"
+],
+"x": "O descanso dá tempo para as leveduras fazerem a massa crescer.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c044",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🌡️ A massa de pão cresce mais rápido em lugar morno do que na geladeira porque:",
+"o": [
+"As leveduras trabalham melhor no morno",
+"O frio acelera as leveduras",
+"A geladeira tem mais ar",
+"O morno derrete a farinha"
+],
+"x": "As leveduras são seres vivos e preferem temperaturas mornas.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c045",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "💊 A penicilina, primeiro antibiótico muito usado, foi descoberta a partir de:",
+"o": [
+"Um fungo",
+"Uma pedra",
+"Uma planta de jardim",
+"Um peixe"
+],
+"x": "Alexander Fleming percebeu que um fungo impedia o crescimento de bactérias.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c046",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🚗 O etanol, combustível usado em carros no Brasil, é feito a partir da cana-de-açúcar com a ajuda de:",
+"o": [
+"Leveduras, na fermentação",
+"Ímãs",
+"Bactérias do mar",
+"Sal"
+],
+"x": "As leveduras transformam o açúcar da cana em álcool.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c047",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🔥 Biogás é um gás combustível que pode sair do lixo orgânico e do esterco. Quem produz esse gás?",
+"o": [
+"Bactérias que decompõem a matéria sem ar",
+"Plantas com luz",
+"Pedras aquecidas",
+"Peixes"
+],
+"x": "Na decomposição sem oxigênio, bactérias liberam biogás.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c048",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🏭 Usinas no Brasil produzem etanol. Por que a cana-de-açúcar é usada?",
+"o": [
+"Porque tem muito açúcar para as leveduras transformarem",
+"Porque é azul",
+"Porque é salgada",
+"Porque não tem água"
+],
+"x": "Quanto mais açúcar, mais álcool as leveduras produzem.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c049",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🧫 Vacinas e alguns remédios são produzidos com a ajuda de microrganismos cultivados em laboratório. Isso mostra que eles:",
+"o": [
+"Também podem ser úteis para as pessoas",
+"São sempre perigosos",
+"Não servem para nada",
+"Só existem no lixo"
+],
+"x": "Muitos microrganismos ajudam na produção de alimentos e remédios.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c050",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🥖 Sem as leveduras, o pão francês ficaria:",
+"o": [
+"Baixinho e duro, sem bolhas",
+"Mais alto",
+"Mais leve",
+"Com mais buracos"
+],
+"x": "Sem o gás das leveduras, a massa não cresce.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c051",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🫘 Na plantação de feijão e soja, bactérias que vivem nas raízes ajudam a planta a:",
+"o": [
+"Conseguir nutrientes do ar para crescer",
+"Se proteger da chuva",
+"Mudar de cor",
+"Se esconder dos insetos"
+],
+"x": "Essas bactérias transformam um gás do ar em nutriente para a planta.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c052",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🐄 No estômago dos bois vivem microrganismos que ajudam a:",
+"o": [
+"Digerir o capim",
+"Produzir leite em pó",
+"Fazer o boi voar",
+"Esquentar o pasto"
+],
+"x": "Os microrganismos quebram as fibras do capim que o boi sozinho não digere.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c053",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🌱 O adubo da composteira é útil para a horta porque:",
+"o": [
+"Os microrganismos transformaram restos em nutrientes",
+"Tem açúcar",
+"É feito de plástico",
+"Espanta a chuva"
+],
+"x": "O adubo orgânico é rico em nutrientes reciclados.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c054",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🧪 Qual destes alimentos NÃO depende de microrganismos para ser feito?",
+"o": [
+"Suco de laranja espremido na hora",
+"Iogurte",
+"Pão com fermento",
+"Queijo"
+],
+"x": "O suco espremido é só a fruta; os outros usam fungos ou bactérias.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c055",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🍫 Até o chocolate depende de microrganismos! As sementes de cacau passam por:",
+"o": [
+"Fermentação",
+"Congelamento",
+"Imantação",
+"Peneiração"
+],
+"x": "Depois da colheita, as sementes fermentam, o que ajuda a formar o sabor.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c056",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🥣 Kefir é uma bebida feita com leite e grãozinhos que são:",
+"o": [
+"Colônias de bactérias e leveduras",
+"Pedras",
+"Sementes de feijão",
+"Bolinhas de plástico"
+],
+"x": "Os grãos de kefir são grupos de microrganismos que fermentam o leite.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c057",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🍶 O vinagre pode ser feito a partir do suco de frutas com a ajuda de:",
+"o": [
+"Bactérias",
+"Ímãs",
+"Areia",
+"Raios de luz apenas"
+],
+"x": "Bactérias transformam o álcool em ácido, formando vinagre.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c058",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🌊 No tratamento de esgoto, bactérias ajudam a:",
+"o": [
+"Decompor a sujeira e limpar a água",
+"Sujar mais a água",
+"Esquentar o rio",
+"Fazer peixes nascerem"
+],
+"x": "As estações de tratamento usam bactérias para decompor resíduos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c059",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🛢️ Em vazamentos de óleo, cientistas podem usar certas bactérias para:",
+"o": [
+"Ajudar a decompor o óleo",
+"Espalhar mais óleo",
+"Pintar o mar",
+"Congelar a água"
+],
+"x": "Algumas bactérias conseguem se alimentar do óleo e ajudam a limpar.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c060",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🍞 Na receita do pão caseiro, Lia misturou fermento biológico com água morna e um pouco de açúcar. Para que o açúcar?",
+"o": [
+"Para alimentar as leveduras",
+"Para deixar o pão salgado",
+"Para tirar os fungos",
+"Para a massa ficar dura"
+],
+"x": "As leveduras usam o açúcar como alimento e soltam gás.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c061",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🧀 Para fazer queijo, o leite talha e se separa em parte sólida e soro. Microrganismos ajudam:",
+"o": [
+"A dar sabor e textura ao queijo",
+"A transformar o queijo em leite",
+"A deixar o queijo azul sempre",
+"A esquentar o leite"
+],
+"x": "Bactérias e fungos escolhidos dão sabor e textura a cada queijo.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c062",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🌾 Por que dizemos que alguns microrganismos são \"ajudantes invisíveis\"?",
+"o": [
+"Porque participam da produção de alimentos, remédios e combustíveis",
+"Porque são mágicos",
+"Porque ficam escondidos no céu",
+"Porque só trabalham à noite"
+],
+"x": "Muitos microrganismos são úteis para as pessoas.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c063",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🧫 O fermento químico em pó do bolo e o fermento biológico do pão são diferentes porque:",
+"o": [
+"O biológico tem seres vivos (leveduras) e o químico não",
+"Os dois têm leveduras",
+"O químico é feito de fungos",
+"O biológico é feito de sal"
+],
+"x": "O fermento químico solta gás por uma reação; o biológico, por seres vivos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c064",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "💡 Que combustível usado no Brasil é produzido com ajuda de leveduras?",
+"o": [
+"Etanol",
+"Carvão mineral",
+"Gás de cozinha do petróleo",
+"Gasolina pura"
+],
+"x": "O etanol vem da fermentação do açúcar da cana.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c065",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🌽 A pamonha estragada e o iogurte têm algo em comum:",
+"o": [
+"Os dois têm a ação de microrganismos, mas só um foi feito de propósito",
+"Os dois estão estragados",
+"Nenhum tem microrganismos",
+"Os dois são feitos de milho"
+],
+"x": "No iogurte, as bactérias são escolhidas; na pamonha estragada, agiram sem controle.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c066",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🧪 Na feira de ciências, Nina encheu uma bexiga na boca de uma garrafa com água morna, açúcar e fermento biológico. A bexiga encheu porque:",
+"o": [
+"As leveduras soltaram gás",
+"A água ferveu",
+"O açúcar virou pedra",
+"A garrafa esquentou sozinha"
+],
+"x": "As leveduras se alimentaram do açúcar e liberaram gás.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c067",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🍯 Na experiência da bexiga, Nina repetiu sem açúcar. O que deve acontecer?",
+"o": [
+"A bexiga enche muito menos",
+"A bexiga enche mais",
+"A bexiga estoura",
+"A garrafa vira gelo"
+],
+"x": "Sem açúcar, as leveduras têm pouco alimento e soltam pouco gás.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c068",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "❄️ Na experiência da bexiga, Nina usou água gelada em vez de morna. O que deve acontecer?",
+"o": [
+"A bexiga enche mais devagar",
+"A bexiga enche mais rápido",
+"A bexiga congela",
+"Nada muda"
+],
+"x": "No frio, as leveduras trabalham mais devagar.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c069",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🥬 O chucrute é repolho que fica azedinho pela ação de:",
+"o": [
+"Bactérias na fermentação",
+"Sal grosso apenas",
+"Ímãs",
+"Luz do Sol"
+],
+"x": "As bactérias transformam açúcares do repolho e deixam o sabor azedo.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c070",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🧉 O polvilho azedo, usado no pão de queijo, ganha esse nome porque:",
+"o": [
+"Fermenta pela ação de microrganismos",
+"É feito com limão",
+"É salgado",
+"Fica velho na prateleira"
+],
+"x": "O polvilho de mandioca fermenta e fica azedinho.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c071",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🌱 Fungos que vivem junto às raízes de muitas plantas ajudam a planta a:",
+"o": [
+"Absorver água e nutrientes do solo",
+"Fazer fotossíntese no escuro",
+"Andar",
+"Mudar de cor"
+],
+"x": "Raiz e fungo trocam ajuda: a planta recebe nutrientes, o fungo recebe alimento.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c072",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🧴 Por que os cientistas estudam microrganismos para produzir remédios?",
+"o": [
+"Alguns produzem substâncias que combatem outras bactérias",
+"Porque são coloridos",
+"Porque são grandes",
+"Porque são fáceis de ver"
+],
+"x": "Antibióticos como a penicilina vêm de microrganismos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c073",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🍇 Na produção do suco de uva integral, a fruta é aquecida e engarrafada. Isso serve para:",
+"o": [
+"Evitar que microrganismos fermentem o suco",
+"Fazer o suco fermentar",
+"Deixar o suco azul",
+"Colocar leveduras"
+],
+"x": "O calor elimina microrganismos e conserva o suco.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c074",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🫓 O beiju e a farinha de mandioca vêm da mandioca. Algumas farinhas de mandioca, como a d'água, passam por:",
+"o": [
+"Fermentação, deixando a mandioca de molho",
+"Congelamento rápido",
+"Queima",
+"Imantação"
+],
+"x": "A mandioca fica de molho e fermenta antes de virar farinha d'água.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c075",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI07",
+"e": "🧪 O que a fermentação do pão e a do iogurte têm em comum?",
+"o": [
+"Microrganismos transformam os alimentos",
+"As duas usam ímã",
+"As duas acontecem no congelador",
+"As duas usam pedras"
+],
+"x": "Leveduras ou bactérias transformam os ingredientes.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c076",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🍎 A fruta podre no pé de árvore cai e some com o tempo. Os nutrientes dela:",
+"o": [
+"Voltam ao solo e servem para a própria árvore",
+"Somem do planeta",
+"Viram pedra",
+"Vão para o céu"
+],
+"x": "A decomposição devolve os nutrientes ao solo.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c077",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🧺 Na feira, frutas machucadas estragam mais rápido. Por quê?",
+"o": [
+"A casca rompida deixa microrganismos entrarem",
+"A fruta machucada fica mais fria",
+"A casca rompida fica mais doce",
+"Machucar faz a fruta crescer"
+],
+"x": "A casca protege a fruta; aberta, ela fica exposta aos microrganismos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c078",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🫙 Doce de fruta com muito açúcar, como a goiabada, dura bastante porque:",
+"o": [
+"O açúcar deixa pouca água livre para os microrganismos",
+"O açúcar é um antibiótico",
+"A goiabada fica gelada",
+"A goiabada é de plástico"
+],
+"x": "Muito açúcar atrapalha o crescimento de microrganismos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c079",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🌿 O que acontece com uma folha enterrada num solo úmido e cheio de vida?",
+"o": [
+"É decomposta mais depressa",
+"Dura para sempre",
+"Vira pedra",
+"Fica mais verde"
+],
+"x": "Solo úmido e rico em decompositores acelera a decomposição.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c080",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🧪 Clara fez dois potes com restos de verdura: um com terra de jardim e outro com areia lavada e seca. Em qual a decomposição vai mais rápido?",
+"o": [
+"No pote com terra de jardim",
+"No pote com areia seca",
+"Nos dois igual",
+"Em nenhum"
+],
+"x": "A terra de jardim tem umidade e decompositores.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c081",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🦠 Os microrganismos estão:",
+"o": [
+"Em quase todos os lugares: ar, água, solo e nos seres vivos",
+"Só no lixo",
+"Só nos hospitais",
+"Só dentro dos ovos"
+],
+"x": "Eles existem em todo lugar, e a maioria não faz mal.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c082",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🧊 Leite fervido e guardado na geladeira dura mais do que leite cru fora dela porque:",
+"o": [
+"Ferver elimina microrganismos e o frio atrasa os que restam",
+"Ferver deixa o leite doce",
+"A geladeira engrossa o leite",
+"O frio cria vitaminas"
+],
+"x": "Calor e frio são aliados na conservação.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c083",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🍞 Por que a padaria vende pão fresco todo dia?",
+"o": [
+"Porque com o tempo o pão endurece e pode mofar",
+"Porque o pão some sozinho",
+"Porque o pão vira bolo",
+"Porque o forno quer assim"
+],
+"x": "Com o tempo, o pão perde umidade e fica sujeito ao mofo.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c084",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🪱 Num minhocário, as minhocas e os microrganismos transformam restos de cozinha em:",
+"o": [
+"Húmus, um adubo rico",
+"Plástico",
+"Areia de praia",
+"Água pura"
+],
+"x": "O minhocário acelera a decomposição e produz húmus.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c085",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🌳 A madeira dos móveis dura muitos anos dentro de casa porque:",
+"o": [
+"Fica seca, longe da umidade que ajuda os fungos",
+"É feita de pedra",
+"Não tem nada para decompor",
+"Os fungos não existem em casa"
+],
+"x": "Madeira seca e protegida se decompõe muito devagar.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c086",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "☀️ Por que antigamente se secava carne e peixe ao sol?",
+"o": [
+"Para tirar a água e conservar por mais tempo",
+"Para deixar mais molhado",
+"Para atrair fungos",
+"Para mudar de cor"
+],
+"x": "Sem água, os microrganismos crescem menos.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c087",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI06",
+"e": "🗑️ Lixo orgânico misturado com plástico demora mais para virar adubo porque:",
+"o": [
+"O plástico não se decompõe e atrapalha",
+"O plástico acelera tudo",
+"O plástico é adubo",
+"O orgânico some sozinho"
+],
+"x": "Separar o lixo ajuda a compostagem.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:c088",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🧼 Por que lavar as mãos antes das refeições?",
+"o": [
+"Para tirar microrganismos que podem causar doenças",
+"Para as mãos ficarem mais quentes",
+"Para o alimento ficar mais doce",
+"Para economizar água"
+],
+"x": "Água e sabão removem muitos microrganismos das mãos.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c089",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🍎 Lavar frutas e verduras antes de consumir ajuda a:",
+"o": [
+"Remover sujeira e microrganismos",
+"Deixar a fruta mais doce",
+"Mudar a cor da fruta",
+"Fazer a fruta crescer"
+],
+"x": "A lavagem reduz o risco de doenças transmitidas por alimentos.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c090",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🤧 Ao espirrar, a atitude que protege os outros é:",
+"o": [
+"Cobrir a boca e o nariz com o braço",
+"Espirrar perto dos colegas",
+"Espirrar na mão e cumprimentar",
+"Não fazer nada"
+],
+"x": "Cobrir o espirro evita espalhar microrganismos no ar.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c091",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "💧 Por que beber água filtrada ou fervida?",
+"o": [
+"Para evitar microrganismos que podem causar doenças",
+"Para a água ficar salgada",
+"Para a água ficar colorida",
+"Para a água ficar mais pesada"
+],
+"x": "Filtrar e ferver ajudam a deixar a água segura para beber.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c092",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🦟 Para evitar o mosquito da dengue, o que devemos fazer com vasos de plantas?",
+"o": [
+"Não deixar água parada nos pratinhos",
+"Encher os pratinhos de água",
+"Deixar os vasos virados para cima com água",
+"Nada"
+],
+"x": "O mosquito põe ovos em água parada.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c093",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "💉 Por que tomar as vacinas do calendário?",
+"o": [
+"Elas preparam o corpo para se defender de doenças",
+"Elas deixam a pessoa mais alta",
+"Elas substituem a alimentação",
+"Elas servem para dormir melhor"
+],
+"x": "A vacina ensina o corpo a reconhecer um microrganismo.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c094",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🚰 Saneamento básico, com água tratada e esgoto coletado, ajuda a:",
+"o": [
+"Prevenir doenças na população",
+"Aumentar a poluição",
+"Espalhar microrganismos",
+"Secar os rios"
+],
+"x": "Água limpa e esgoto tratado evitam muitas doenças.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c095",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🦷 Escovar os dentes depois das refeições ajuda a:",
+"o": [
+"Tirar restos de alimento e bactérias da boca",
+"Deixar os dentes mais compridos",
+"Mudar a cor da língua",
+"Esquentar a boca"
+],
+"x": "As bactérias da placa causam cáries quando ficam nos dentes.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c096",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🍗 Por que não deixar comida pronta fora da geladeira por muitas horas?",
+"o": [
+"Microrganismos se multiplicam e podem causar doenças",
+"A comida esfria demais",
+"A comida fica mais gostosa",
+"A geladeira reclama"
+],
+"x": "No calor, os microrganismos crescem rápido.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c097",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🥤 Dividir a mesma garrafa de água com muitas pessoas pode:",
+"o": [
+"Passar microrganismos de uma pessoa para outra",
+"Deixar a água mais fresca",
+"Aumentar a água",
+"Proteger de doenças"
+],
+"x": "Cada um com sua garrafa evita a transmissão.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c098",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🪟 Deixar a sala de aula com janelas abertas ajuda porque:",
+"o": [
+"O ar circula e diminui microrganismos no ambiente",
+"A sala fica mais escura",
+"Entram mais mosquitos de propósito",
+"O barulho aumenta"
+],
+"x": "Ambientes arejados espalham menos doenças pelo ar.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c099",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🦟 O mosquito Aedes aegypti pode transmitir:",
+"o": [
+"Dengue, zika e chikungunya",
+"Catapora e sarampo",
+"Cárie",
+"Resfriado comum"
+],
+"x": "Esse mosquito transmite vírus pela picada.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c100",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🔬 Os vírus são diferentes das bactérias porque:",
+"o": [
+"Só conseguem se multiplicar dentro de células de outro ser vivo",
+"São maiores que um gato",
+"Fazem fotossíntese",
+"São visíveis a olho nu"
+],
+"x": "Os vírus precisam das células de outros seres para se multiplicar.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c101",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🥩 Carnes devem ser bem cozidas porque:",
+"o": [
+"O calor elimina microrganismos que causam doenças",
+"Fica mais crua",
+"Fica mais pesada",
+"Ganha vitaminas"
+],
+"x": "Cozinhar bem é uma forma de prevenção.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c102",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🧴 Quando não há água e sabão por perto, o que ajuda a limpar as mãos?",
+"o": [
+"Álcool em gel",
+"Areia",
+"Suco",
+"Terra molhada"
+],
+"x": "O álcool em gel elimina muitos microrganismos das mãos.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c103",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🐕 Levar o cachorro ao veterinário e manter as vacinas dele em dia também protege:",
+"o": [
+"As pessoas da casa",
+"Só os vizinhos",
+"Ninguém",
+"Só os gatos da rua"
+],
+"x": "Algumas doenças passam dos animais para as pessoas.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c104",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🚽 Lavar as mãos depois de usar o banheiro evita:",
+"o": [
+"Espalhar microrganismos",
+"Gastar sabão à toa",
+"Que a água acabe",
+"Que o banheiro suje"
+],
+"x": "É um dos hábitos mais importantes de prevenção.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:c105",
+"topico": "cie-4-microrganismos",
+"hab": "EF04CI08",
+"e": "🍽️ Na cozinha, separar a tábua de cortar carne crua da tábua de verduras ajuda a:",
+"o": [
+"Evitar que microrganismos da carne crua passem para a salada",
+"Deixar a salada mais doce",
+"Economizar louça",
+"Mudar o sabor da carne"
+],
+"x": "Assim os microrganismos da carne crua não chegam a alimentos consumidos crus.",
+"s": true
+}
+]
+}
