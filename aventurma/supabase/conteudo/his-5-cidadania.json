@@ -1,0 +1,1294 @@
+{
+"topico": "his-5-cidadania",
+"autor": "claude",
+"itens": [
+{
+"id": "his-5-cidadania:c001",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🪪 Uma pessoa que tem direitos e deveres numa sociedade é um:",
+"o": [
+"Cidadão",
+"Turista",
+"Visitante",
+"Personagem"
+],
+"x": "Cidadania é participar da vida em sociedade com direitos e deveres.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c002",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "📜 A Declaração Universal dos Direitos Humanos diz que todas as pessoas nascem:",
+"o": [
+"Livres e iguais em dignidade e direitos",
+"Com direitos diferentes conforme a cor",
+"Sem nenhum direito",
+"Iguais só se forem ricas"
+],
+"x": "É o primeiro artigo da Declaração de 1948.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c003",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🌍 A Declaração Universal dos Direitos Humanos foi aprovada pela:",
+"o": [
+"ONU",
+"Fifa",
+"Unesco sozinha",
+"Prefeitura de Paris"
+],
+"x": "A ONU foi criada em 1945.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c004",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🤝 Respeitar a diversidade significa:",
+"o": [
+"Aceitar e valorizar as diferenças entre as pessoas",
+"Querer que todos sejam iguais",
+"Rir de quem é diferente",
+"Excluir quem pensa diferente"
+],
+"x": "A diversidade enriquece a convivência.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c005",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧑‍🦽 Uma escola inclusiva é aquela que:",
+"o": [
+"Recebe e adapta o ensino para todos os alunos",
+"Só aceita alguns alunos",
+"Separa quem é diferente",
+"Não tem rampas"
+],
+"x": "A inclusão é um direito.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c006",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🌈 Pluralidade quer dizer:",
+"o": [
+"Existência de muitas formas de pensar e viver",
+"Um só jeito certo",
+"Ninguém pensando",
+"Todos iguais"
+],
+"x": "A sociedade é plural.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c007",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "⚖️ No Brasil, discriminar alguém pela cor da pele é:",
+"o": [
+"Crime",
+"Permitido",
+"Brincadeira",
+"Opinião sem consequência"
+],
+"x": "A Constituição e as leis punem o racismo.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c008",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🗣️ Uma piada que humilha alguém por sua origem ou aparência é:",
+"o": [
+"Preconceito e pode machucar",
+"Engraçada para todos",
+"Uma forma de carinho",
+"Aceitável"
+],
+"x": "O respeito vale também nas brincadeiras.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c009",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧒 O ECA, de 1990, é a lei que protege os direitos de:",
+"o": [
+"Crianças e adolescentes",
+"Apenas adultos",
+"Somente idosos",
+"Somente empresas"
+],
+"x": "ECA quer dizer Estatuto da Criança e do Adolescente.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c010",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "📚 Segundo o ECA, toda criança tem direito a:",
+"o": [
+"Educação, saúde, lazer e convivência familiar",
+"Trabalhar o dia todo",
+"Ficar sem escola",
+"Nenhum direito"
+],
+"x": "A criança é prioridade absoluta.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c011",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🎈 Para o ECA, brincar e ter lazer é:",
+"o": [
+"Um direito da criança garantido por lei",
+"Perda de tempo",
+"Proibido na escola",
+"Só para fim de semana"
+],
+"x": "O ECA garante o direito ao lazer.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c012",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧓 O Estatuto da Pessoa Idosa garante direitos a quem tem:",
+"o": [
+"60 anos ou mais",
+"18 anos",
+"30 anos",
+"45 anos"
+],
+"x": "Ele foi criado em 2003.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c013",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🚌 Por que idosos têm assentos preferenciais no ônibus?",
+"o": [
+"Para garantir conforto e segurança a quem tem mais dificuldade",
+"Por sorteio",
+"Porque pagam mais",
+"Sem motivo"
+],
+"x": "Os direitos levam em conta as necessidades de cada grupo.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c014",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "♿ A Lei Brasileira de Inclusão, de 2015, protege os direitos das:",
+"o": [
+"Pessoas com deficiência",
+"Empresas",
+"Apenas crianças",
+"Apenas turistas"
+],
+"x": "Ela garante acessibilidade e igualdade de oportunidades.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c015",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🪶 A Constituição de 1988 reconheceu aos povos indígenas o direito à:",
+"o": [
+"Sua cultura, língua e terras tradicionais",
+"Nenhuma terra",
+"Proibição da língua",
+"Mudança obrigatória para a cidade"
+],
+"x": "É o artigo 231 da Constituição.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c016",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "📖 Uma lei de 2003 tornou obrigatório nas escolas o ensino de:",
+"o": [
+"História e cultura afro-brasileira",
+"Somente história da Europa",
+"Apenas inglês",
+"Só matemática"
+],
+"x": "Depois, em 2008, incluiu-se também a história indígena.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c017",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧑‍🤝‍🧑 Viver numa sociedade plural exige:",
+"o": [
+"Diálogo e respeito às opiniões diferentes",
+"Brigas sempre",
+"Silêncio obrigatório",
+"Que todos pensem igual"
+],
+"x": "Divergir com respeito é parte da democracia.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c018",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🙏 A Constituição garante a liberdade de crença. Isso significa que cada pessoa pode:",
+"o": [
+"Seguir a religião que quiser ou nenhuma",
+"Seguir só a religião do governo",
+"Ser punida por sua fé",
+"Obrigar outros a seguir sua fé"
+],
+"x": "O Brasil é um Estado laico.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c019",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "👫 Meninas e meninos têm os mesmos direitos de:",
+"o": [
+"Estudar, brincar e participar",
+"Nenhum direito",
+"Direitos só para meninos",
+"Direitos só para meninas"
+],
+"x": "A igualdade entre gêneros está na Constituição.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c020",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧕 Respeitar a roupa, o cabelo e os costumes de um colega é:",
+"o": [
+"Respeitar a diversidade",
+"Algo opcional e sem valor",
+"Proibido",
+"Desnecessário"
+],
+"x": "Cada pessoa expressa sua identidade.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c021",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🏥 O SUS, criado pela Constituição de 1988, garante:",
+"o": [
+"Atendimento de saúde público para todos",
+"Saúde só para quem paga",
+"Atendimento só a estrangeiros",
+"Nada"
+],
+"x": "A saúde é direito de todos e dever do Estado.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c022",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🏫 Segundo a Constituição, a educação é:",
+"o": [
+"Direito de todos e dever do Estado e da família",
+"Privilégio de poucos",
+"Proibida",
+"Só para adultos"
+],
+"x": "A escola pública é gratuita.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c023",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🗳️ O voto é um direito e também um:",
+"o": [
+"Dever para quem tem entre 18 e 70 anos",
+"Crime",
+"Jogo",
+"Privilégio de poucos"
+],
+"x": "Para jovens de 16 e 17 anos e para quem tem mais de 70, é opcional.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c024",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧹 Qual destas atitudes é um dever de quem vive na cidade?",
+"o": [
+"Cuidar dos espaços públicos e respeitar as leis",
+"Sujar a praça",
+"Desrespeitar os vizinhos",
+"Ignorar as regras"
+],
+"x": "Direitos e deveres andam juntos.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c025",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🚦 Respeitar a faixa de pedestres e o semáforo é:",
+"o": [
+"Um dever que protege a vida de todos",
+"Uma opção sem importância",
+"Algo só para motoristas",
+"Proibido"
+],
+"x": "As leis de trânsito fazem parte da cidadania.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c026",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "💬 Liberdade de expressão significa que posso:",
+"o": [
+"Dizer o que penso, com respeito e responsabilidade",
+"Ofender quem eu quiser",
+"Mentir sobre os outros",
+"Nunca falar"
+],
+"x": "A liberdade tem limites no respeito ao outro.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c027",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🛑 Se um colega sofre bullying na escola, a atitude cidadã é:",
+"o": [
+"Apoiar o colega e avisar um adulto de confiança",
+"Rir junto",
+"Fingir que não viu",
+"Espalhar o caso"
+],
+"x": "O bullying fere os direitos e a dignidade.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c028",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🌎 Os direitos humanos valem para:",
+"o": [
+"Todas as pessoas, de qualquer país",
+"Só os brasileiros",
+"Só os adultos",
+"Só quem tem dinheiro"
+],
+"x": "Eles são universais.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c029",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧭 Ventura viu uma colega nova sendo deixada de lado por ter vindo de outro país. Qual atitude mostra cidadania?",
+"o": [
+"Convidar a colega para o grupo",
+"Ignorar",
+"Rir do sotaque",
+"Pedir que ela mude de escola"
+],
+"x": "Acolher é praticar o respeito à diversidade.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c030",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🎨 Por que é importante ter livros e filmes com personagens de diferentes origens?",
+"o": [
+"Para que todas as crianças se vejam representadas",
+"Para confundir",
+"Não é importante",
+"Para excluir alguns"
+],
+"x": "A representação valoriza a diversidade.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c031",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "👂 Ouvir a opinião de todos antes de decidir algo na turma é uma atitude:",
+"o": [
+"Democrática",
+"Autoritária",
+"Injusta",
+"Desnecessária"
+],
+"x": "A democracia começa no dia a dia.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c032",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "📢 Uma criança que tem um direito desrespeitado pode procurar ajuda no:",
+"o": [
+"Conselho Tutelar",
+"Shopping",
+"Estádio",
+"Cinema"
+],
+"x": "O Conselho Tutelar protege crianças e adolescentes.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c033",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "📞 O Disque 100 é um serviço para:",
+"o": [
+"Denunciar violações de direitos humanos",
+"Pedir pizza",
+"Saber a previsão do tempo",
+"Ouvir música"
+],
+"x": "A ligação é gratuita e pode ser anônima.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c034",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧑‍🤝‍🧑 Pessoas com deficiência visual podem frequentar a escola com materiais em:",
+"o": [
+"Braille e áudio",
+"Só papel comum",
+"Nada",
+"Só vídeo sem som"
+],
+"x": "A acessibilidade garante o direito de estudar.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c035",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🤟 Ter intérprete de Libras na escola garante o direito de estudar a alunos:",
+"o": [
+"Surdos",
+"Que enxergam pouco",
+"Que usam óculos",
+"De outro país"
+],
+"x": "A Libras é língua oficial da comunidade surda.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c036",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🌱 Cuidar do meio ambiente também é um direito e um dever porque:",
+"o": [
+"Todos precisam de um ambiente saudável para viver",
+"O ambiente é de uma pessoa só",
+"Não afeta ninguém",
+"É proibido"
+],
+"x": "A Constituição garante o direito ao meio ambiente equilibrado.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c037",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🕰️ Os direitos que temos hoje foram:",
+"o": [
+"Conquistados com lutas ao longo da história",
+"Sempre existiram",
+"Dados por acaso",
+"Inventados ontem"
+],
+"x": "Muitas pessoas lutaram por eles.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c038",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🇫🇷 A Revolução Francesa, em 1789, ficou famosa pelo lema:",
+"o": [
+"Liberdade, igualdade e fraternidade",
+"Ordem e progresso",
+"Paz e amor",
+"Trabalho e silêncio"
+],
+"x": "Ela inspirou direitos em muitos países.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c039",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📜 A Declaração dos Direitos do Homem e do Cidadão foi escrita durante a:",
+"o": [
+"Revolução Francesa",
+"Independência do Brasil",
+"Copa do Mundo",
+"Idade da Pedra"
+],
+"x": "Ela afirmava que os homens nascem livres e iguais.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c040",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🗳️ Em que ano o Código Eleitoral garantiu às brasileiras o direito ao voto?",
+"o": [
+"1932",
+"1500",
+"1822",
+"2002"
+],
+"x": "O voto feminino foi garantido pelo Código Eleitoral de 1932.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c041",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "👩‍⚖️ Antes de 1932, as mulheres no Brasil:",
+"o": [
+"Não podiam votar nas eleições nacionais",
+"Votavam mais que os homens",
+"Eram obrigadas a votar",
+"Escolhiam o rei"
+],
+"x": "O voto feminino foi uma conquista das lutas das mulheres.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c042",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧑‍🏫 Bertha Lutz foi uma importante líder brasileira na luta pelo:",
+"o": [
+"Direito de voto das mulheres",
+"Fim dos trens",
+"Descobrimento do Brasil",
+"Futebol feminino apenas"
+],
+"x": "Ela também era cientista.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c043",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📖 Por muito tempo, quem não sabia ler e escrever no Brasil não podia votar. Esse direito foi conquistado em:",
+"o": [
+"1985",
+"1500",
+"1889",
+"1932"
+],
+"x": "Hoje o voto dos analfabetos é facultativo.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c044",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🎓 Jovens de 16 e 17 anos podem votar no Brasil desde a Constituição de:",
+"o": [
+"1988",
+"1824",
+"1891",
+"1937"
+],
+"x": "Para eles o voto é opcional.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c045",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📜 A Lei Áurea, assinada em 13 de maio de 1888, aboliu no Brasil a:",
+"o": [
+"Escravidão",
+"Monarquia",
+"Imprensa",
+"Escola"
+],
+"x": "O Brasil foi o último país das Américas a abolir a escravidão.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c046",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "✊ A abolição da escravidão foi resultado de:",
+"o": [
+"Lutas de pessoas escravizadas, quilombolas e abolicionistas",
+"Um presente sem luta",
+"Um acaso",
+"Uma decisão de turistas"
+],
+"x": "A resistência negra foi fundamental.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c047",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📰 Luiz Gama, que nasceu livre, foi escravizado ainda criança e depois se tornou advogado, lutou pela:",
+"o": [
+"Libertação de pessoas escravizadas",
+"Construção de Brasília",
+"Chegada dos japoneses",
+"Invenção do rádio"
+],
+"x": "Ele libertou centenas de pessoas na Justiça.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c048",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🏛️ Depois da abolição, os libertos enfrentaram dificuldades porque:",
+"o": [
+"Não receberam terras, escola nem apoio",
+"Ganharam fazendas",
+"Viraram governantes",
+"Receberam salários altos"
+],
+"x": "A falta de apoio deixou marcas de desigualdade.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c049",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🏭 No início do século 20, os operários brasileiros fizeram greves para conquistar:",
+"o": [
+"Jornadas menores e melhores condições de trabalho",
+"Menos salário",
+"Mais horas de trabalho",
+"Nada"
+],
+"x": "A greve de 1917 em São Paulo foi um marco.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c050",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧾 A CLT, Consolidação das Leis do Trabalho, de 1943, garantiu direitos como:",
+"o": [
+"Férias, descanso semanal e salário mínimo",
+"Trabalho sem pausa",
+"Trabalho infantil",
+"Nenhum salário"
+],
+"x": "Ela reuniu as leis trabalhistas.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c051",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🗳️ O movimento Diretas Já, em 1984, pedia:",
+"o": [
+"Eleições diretas para presidente",
+"O fim das escolas",
+"A volta da monarquia",
+"Menos direitos"
+],
+"x": "Milhões de pessoas foram às ruas.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c052",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🇧🇷 A Constituição de 1988 ficou conhecida como Constituição:",
+"o": [
+"Cidadã",
+"Imperial",
+"Secreta",
+"Provisória"
+],
+"x": "Ela ampliou muito os direitos dos brasileiros.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c053",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📅 Entre 1964 e 1985, o Brasil viveu um período de governo militar em que:",
+"o": [
+"Muitos direitos políticos foram limitados",
+"Todos votavam para presidente",
+"A imprensa era totalmente livre",
+"Não havia governo"
+],
+"x": "A volta da democracia foi uma conquista da sociedade.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c054",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧑‍🤝‍🧑 Os movimentos sociais são grupos de pessoas que se organizam para:",
+"o": [
+"Lutar por direitos e mudanças na sociedade",
+"Jogar futebol apenas",
+"Vender produtos",
+"Esconder problemas"
+],
+"x": "Muitos direitos vieram dessas lutas.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c055",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🪶 Os povos indígenas se organizaram em movimentos para conquistar:",
+"o": [
+"O reconhecimento de suas terras e culturas",
+"Mais desmatamento",
+"A proibição de suas línguas",
+"O fim das aldeias"
+],
+"x": "A Constituição de 1988 reconheceu esses direitos.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c056",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧑‍⚕️ O direito à saúde pública para todos foi conquistado com a criação do:",
+"o": [
+"SUS",
+"INSS de carros",
+"Detran",
+"Banco Central"
+],
+"x": "O movimento pela reforma sanitária lutou por isso.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c057",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🌎 Em 1948, a ONU aprovou a Declaração Universal dos Direitos Humanos logo depois de:",
+"o": [
+"Um grande conflito mundial que causou enorme sofrimento",
+"Uma Copa do Mundo",
+"A invenção da internet",
+"O descobrimento do Brasil"
+],
+"x": "A declaração quis evitar que aquilo se repetisse.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c058",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🇿🇦 Nelson Mandela, da África do Sul, lutou contra o apartheid, um sistema que:",
+"o": [
+"Separava as pessoas pela cor da pele",
+"Separava as pessoas pela altura",
+"Unia todos os povos",
+"Dava direitos iguais"
+],
+"x": "Mandela foi eleito presidente em 1994.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c059",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🇺🇸 Martin Luther King, nos Estados Unidos, lutou de forma pacífica pelos:",
+"o": [
+"Direitos civis da população negra",
+"Direitos dos reis",
+"Impostos mais altos",
+"Fim das escolas"
+],
+"x": "Ele ficou famoso pelo discurso Eu tenho um sonho.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c060",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🇮🇳 Gandhi liderou a independência da Índia usando:",
+"o": [
+"A resistência pacífica",
+"Armas e exércitos",
+"Navios piratas",
+"Magia"
+],
+"x": "A não violência inspirou movimentos no mundo todo.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c061",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧒 Malala Yousafzai, do Paquistão, ganhou o Prêmio Nobel da Paz por defender o direito das meninas à:",
+"o": [
+"Educação",
+"Herança",
+"Fama",
+"Mineração"
+],
+"x": "Ela ganhou o prêmio aos 17 anos.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c062",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🏳️ Os direitos civis incluem:",
+"o": [
+"Liberdade de ir e vir, de expressão e de crença",
+"Só o direito de votar",
+"Só o direito de trabalhar",
+"Nenhum"
+],
+"x": "Eles protegem a liberdade individual.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c063",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🗳️ Os direitos políticos incluem:",
+"o": [
+"Votar e ser votado",
+"Ter casa própria",
+"Ir à praia",
+"Ter animal de estimação"
+],
+"x": "Eles garantem a participação no governo.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c064",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🏫 Os direitos sociais incluem:",
+"o": [
+"Educação, saúde, trabalho e moradia",
+"Só votar",
+"Só viajar",
+"Nada"
+],
+"x": "Eles buscam garantir uma vida digna para todos.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c065",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📜 A primeira Constituição do Brasil, de 1824, permitia votar apenas a:",
+"o": [
+"Homens livres com certa renda",
+"Todas as pessoas",
+"Mulheres e crianças",
+"Pessoas escravizadas"
+],
+"x": "O voto era censitário, baseado na renda.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c066",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🗳️ O voto secreto, que impede que alguém saiba em quem você votou, foi adotado no Brasil em:",
+"o": [
+"1932",
+"1500",
+"1822",
+"2020"
+],
+"x": "Antes, o voto aberto facilitava pressões sobre o eleitor.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c067",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧑‍💻 A urna eletrônica começou a ser usada no Brasil em:",
+"o": [
+"1996",
+"1889",
+"1932",
+"1950"
+],
+"x": "Ela tornou a apuração dos votos muito mais rápida.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c068",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📣 Quando as pessoas se organizam pacificamente para pedir mudanças, elas estão:",
+"o": [
+"Exercendo a cidadania",
+"Desrespeitando a lei sempre",
+"Perdendo tempo",
+"Atrapalhando o país"
+],
+"x": "Manifestar-se pacificamente é um direito.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c069",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧓 Os direitos dos idosos foram ampliados com o Estatuto de 2003 graças a:",
+"o": [
+"Movimentos e organizações que lutaram por eles",
+"Acaso",
+"Ninguém",
+"Uma decisão sem debate"
+],
+"x": "Cada grupo luta por seus direitos.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c070",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧑‍🦽 As pessoas com deficiência conquistaram direitos lutando com o lema:",
+"o": [
+"Nada sobre nós sem nós",
+"Cada um por si",
+"Ordem e progresso",
+"Tudo como está"
+],
+"x": "O lema pede participação nas decisões que as afetam.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c071",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧒 O ECA, de 1990, foi uma conquista de movimentos que defendiam:",
+"o": [
+"Que crianças e adolescentes têm direitos próprios",
+"Que crianças devem trabalhar",
+"Que crianças não têm voz",
+"Que escolas devem fechar"
+],
+"x": "Antes, as leis tratavam mal as crianças pobres.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c072",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📅 O Dia Nacional da Consciência Negra, 20 de novembro, passou a ser feriado nacional a partir de:",
+"o": [
+"2024",
+"1888",
+"1500",
+"1950"
+],
+"x": "A data homenageia Zumbi dos Palmares.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c073",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧭 Ventura descobriu que sua bisavó não pôde votar quando jovem. Isso mostra que:",
+"o": [
+"Os direitos mudaram com o tempo",
+"Os direitos nunca mudam",
+"A bisavó escolheu não votar",
+"Ninguém votava"
+],
+"x": "O voto feminino foi conquistado em 1932.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c074",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🏛️ A cidadania é uma conquista histórica porque:",
+"o": [
+"Os direitos foram ampliados aos poucos, com lutas",
+"Sempre foi igual para todos",
+"Foi dada pelos reis sem pedir",
+"Não existe"
+],
+"x": "Cada geração conquistou novos direitos.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c075",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧑‍🏭 O Dia do Trabalhador, 1º de maio, lembra:",
+"o": [
+"As lutas dos operários por direitos",
+"O descobrimento da América",
+"A chegada do Natal",
+"Uma festa de colheita"
+],
+"x": "A data tem origem em greves do século 19.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c076",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🎓 Antes, poucas meninas podiam estudar além das primeiras séries. Hoje, as mulheres são:",
+"o": [
+"Maioria entre os estudantes universitários no Brasil",
+"Proibidas de estudar",
+"Só 1% dos estudantes",
+"Ausentes das escolas"
+],
+"x": "O acesso à educação foi ampliado.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c077",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧭 Qual é a ordem certa destas conquistas no Brasil?",
+"o": [
+"Lei Áurea, voto feminino, Constituição de 1988",
+"Constituição de 1988, Lei Áurea, voto feminino",
+"Voto feminino, Lei Áurea, Constituição",
+"Constituição, voto feminino, Lei Áurea"
+],
+"x": "1888, 1932 e 1988.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c078",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📚 Por que é importante estudar como os direitos foram conquistados?",
+"o": [
+"Para valorizá-los e defendê-los",
+"Para esquecê-los",
+"Porque são eternos sem cuidado",
+"Não é importante"
+],
+"x": "Direitos precisam ser cuidados para não serem perdidos.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c079",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🕊️ A Organização das Nações Unidas foi criada em 1945 com o objetivo de:",
+"o": [
+"Promover a paz e a cooperação entre os países",
+"Organizar campeonatos",
+"Vender produtos",
+"Fechar fronteiras"
+],
+"x": "Hoje quase todos os países fazem parte da ONU.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c080",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧑‍🏫 Na assembleia da turma, cada aluno pode dar sua opinião e votar. Isso ensina:",
+"o": [
+"A prática da democracia",
+"Que só o professor decide",
+"Que votar é inútil",
+"Que ninguém deve falar"
+],
+"x": "A escola é lugar de aprender cidadania.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c081",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "📜 Criar as regras da sala junto com a turma ajuda porque:",
+"o": [
+"Todos entendem e se comprometem com elas",
+"Ninguém precisa cumprir",
+"Fica mais confuso",
+"Só o líder decide"
+],
+"x": "Regras combinadas são mais respeitadas.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c082",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "👵 Ajudar uma vizinha idosa a atravessar a rua é uma atitude de:",
+"o": [
+"Solidariedade",
+"Desrespeito",
+"Indiferença",
+"Competição"
+],
+"x": "A solidariedade fortalece a convivência.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c083",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🍲 Campanhas de doação de alimentos e agasalhos são exemplos de:",
+"o": [
+"Solidariedade e cidadania ativa",
+"Desperdício",
+"Comércio",
+"Obrigação legal"
+],
+"x": "Ajudar quem precisa fortalece a comunidade.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c084",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧑‍🤝‍🧑 Um grupo de alunos que organiza a limpeza do pátio está exercendo:",
+"o": [
+"Cidadania",
+"Desobediência",
+"Preguiça",
+"Competição"
+],
+"x": "Cuidar do espaço coletivo é dever de todos.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c085",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🗳️ Votar para representante de turma é um exemplo de:",
+"o": [
+"Participação democrática",
+"Bagunça",
+"Imposição",
+"Sorteio sem regras"
+],
+"x": "A escola é um espaço de participação.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c086",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧑‍⚖️ Todos são iguais perante a lei. Isso significa que:",
+"o": [
+"A lei vale do mesmo jeito para todas as pessoas",
+"Os ricos têm mais direitos",
+"Os famosos não cumprem leis",
+"Cada um faz a sua lei"
+],
+"x": "É o princípio da igualdade.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c087",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🎭 Uma festa na escola que mostra culturas indígenas, africanas, europeias e asiáticas ajuda a:",
+"o": [
+"Valorizar a diversidade do Brasil",
+"Escolher a melhor cultura",
+"Esquecer as origens",
+"Separar os alunos"
+],
+"x": "Todas as culturas formam o Brasil.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c088",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧭 Ventura leu que no passado crianças trabalhavam em fábricas. Hoje isso é proibido porque:",
+"o": [
+"Criança tem direito à educação e ao lazer",
+"As fábricas fecharam",
+"Crianças não sabem trabalhar",
+"É feriado"
+],
+"x": "O trabalho infantil é proibido no Brasil.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c089",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧑‍🤝‍🧑 Pessoas com opiniões políticas diferentes podem conviver bem quando:",
+"o": [
+"Dialogam com respeito",
+"Se ofendem",
+"Se agridem",
+"Se proíbem de falar"
+],
+"x": "O respeito é base da democracia.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c090",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🏙️ O direito à cidade inclui ter acesso a:",
+"o": [
+"Transporte, moradia, lazer e serviços públicos",
+"Só shoppings",
+"Só estradas",
+"Nada"
+],
+"x": "Movimentos urbanos lutam por esse direito.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c091",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧾 O Código de Defesa do Consumidor, de 1990, protege quem:",
+"o": [
+"Compra produtos e serviços",
+"Vende de forma desonesta",
+"Fabrica sem regras",
+"Engana clientes"
+],
+"x": "Ele garante informação clara e trocas justas.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c092",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🌳 Chico Mendes, seringueiro do Acre, lutou pela:",
+"o": [
+"Proteção da floresta e dos povos que vivem dela",
+"Derrubada da floresta",
+"Construção de shoppings",
+"Fim das reservas"
+],
+"x": "As reservas extrativistas foram inspiradas em sua luta.",
+"s": false
+}
+]
+}
