@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#3c0907">
 <title>Bandoli Bastos Advocacia · protótipo ESPX</title>
-<meta name="description" content="Direito da Saúde em Barra de São João (RJ), desde 2006: negativas de plano de saúde, SUS, consumidor e famílias. Protótipo da plataforma ESPX.">
+<meta name="description" content="Direito da Saúde em Barra de São João (RJ), desde 2006: negativas de plano de saúde, SUS, consumidor e famílias.">
 <link rel="icon" href="bandolibastos/logo-bandoli-bastos.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -372,6 +372,14 @@ button.kpi:hover { border-color: var(--ouro); }
 .passos-ia { display: grid; gap: 6px; font-size: 14px; }
 .passos-ia div { display: flex; gap: 8px; align-items: flex-start; }
 .codigo { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 12.5px; background: #1e1a19; color: #f1e7da; border-radius: 12px; padding: 12px 14px; white-space: pre-wrap; overflow-x: auto; line-height: 1.5; }
+
+/* gráfico do kit */
+.chart { position: relative; }
+.chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+.chart .grid { stroke: var(--linha-2); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.chart .axis { font-size: 11px; fill: var(--tinta-3); font-family: var(--f-txt); }
+.chart .cross { stroke: var(--tinta-3); stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
+.chart .tip { position: absolute; top: 0; transform: translateX(-50%); background: var(--tinta); color: #fff; border-radius: 10px; padding: 6px 10px; font-size: 12.5px; pointer-events: none; white-space: nowrap; display: grid; }
 </style>
 </head>
 <body>
@@ -529,15 +537,29 @@ window.SEED = function () {
 
   // honorários: parcelas contratadas por caso (valor fixo dividido) e êxito recebido
   const parcelas = [];
-  const parc = (casoId, total, n, primeiraDias, pagas) => { for (let i = 0; i < n; i++) { const venc = dc(primeiraDias + i * 30, 12); parcelas.push({ id: 'h' + casoId + i, casoId, tipo: 'Honorário', desc: `Parcela ${i + 1}/${n}`, valor: Math.round(total / n), venc, pago: i < pagas ? venc : null }); } };
+  // casos já encerrados (não aparecem no quadro): dão histórico ao Financeiro e ao gráfico de recebimentos
+  [['k90', 'Wilson Barreto', 'plano', 'Home care para pai com Alzheimer'], ['k91', 'Simone Arruda', 'plano', 'Cirurgia cardíaca negada'], ['k92', 'Gerson Pinto', 'consumidor', 'Cobrança de seguro não contratado'],
+   ['k93', 'Neusa Vieira', 'familia', 'Inventário judicial'], ['k94', 'Rita Moraes', 'sus', 'Medicamento para esclerose múltipla'], ['k95', 'Cláudio Reis', 'plano', 'Reembolso de cirurgia']].forEach(([id, cliente, area, titulo]) =>
+    casos.push({ id, cliente, tel: '', area, titulo, fase: 'Encerrado', liminar: null, numero: '', vara: '', contra: '', resp: 'e1', criado: dc(-200), ultima: { data: dc(-20), txt: 'Caso encerrado.' }, proxima: '', valorCausa: 0 }));
+  // CONTRATO de honorários de cada caso: tabela da área, desconto concedido, preço cobrado, êxito e custo direto previsto.
+  // Como no item de pedido do kit: o que vale é o que foi gravado no contrato, não o texto da conversa.
+  const tabelaEsp = { k4: 1200, k8: 1200, k9: 1200 }; const descontos = { k2: 350, k7: 500, k11: 450 };
+  const custoPrev = { plano: 250, sus: 180, consumidor: 60, familia: 400, civil: 100 };
+  casos.forEach(k => { const a = areas.find(x => x.id === k.area); const tabela = tabelaEsp[k.id] || a.honorario.fixo; const desc = descontos[k.id] || 0;
+    k.contrato = { tabela, desc, preco: tabela - desc, exito: a.honorario.exito, custo: custoPrev[a.id], motivoDesc: desc ? (k.id === 'k7' ? 'Condição social' : 'Indicação de cliente') : '' }; });
+  const parc = (casoId, _total, n, primeiraDias, pagas) => { const ct = casos.find(k => k.id === casoId).contrato; for (let i = 0; i < n; i++) { const venc = dc(primeiraDias + i * 30, 12); parcelas.push({ id: 'h' + casoId + i, casoId, tipo: 'Honorário', desc: `Parcela ${i + 1}/${n}`, tabela: Math.round(ct.tabela / n), valor: Math.round(ct.preco / n), venc, pago: i < pagas ? venc : null }); } };
   parc('k1', 3500, 5, -38, 2); parc('k2', 3500, 5, -96, 4); parc('k3', 3500, 5, -2, 1); parc('k6', 2500, 4, -12, 1); parc('k7', 2500, 4, -70, 3);
   parc('k8', 1200, 3, -20, 1); parc('k9', 1200, 3, -85, 3); parc('k10', 4500, 3, -9, 1); parc('k11', 4500, 3, -120, 3); parc('k12', 3500, 5, -300, 5); parc('k4', 1200, 3, -210, 3);
+  // recebimentos dos casos encerrados nas últimas 12 semanas (ilustrativo)
+  [['k90', -4, 1170], ['k91', -9, 1170], ['k92', -13, 400], ['k93', -16, 1500], ['k94', -20, 830], ['k95', -24, 1170], ['k90', -34, 1170], ['k91', -39, 1170], ['k93', -46, 1500], ['k95', -53, 1170], ['k94', -60, 830], ['k92', -66, 400], ['k93', -74, 1500], ['k91', -81, 1170]].forEach(([casoId, d, v], i) =>
+    parcelas.push({ id: 'hh' + i, casoId, tipo: 'Honorário', desc: 'Parcela', tabela: v, valor: v, venc: dc(d, 12), pago: dc(d, 12) }));
+  parcelas.push({ id: 'hx91', casoId: 'k91', tipo: 'Êxito', desc: 'Êxito de 20% sobre a condenação', tabela: 4200, valor: 4200, venc: dc(-27, 12), pago: dc(-27, 15) });
   // uma parcela vence hoje e já foi paga (aparece no Caixa de hoje)
-  const hj = parcelas.find(p => p.casoId === 'k3'); hj.venc = dc(0, 9); hj.pago = dc(0, 9, 40);
+  const hj = parcelas.find(p => p.casoId === 'k3'); hj.venc = dc(0, 9); hj.pago = new Date(Math.min(Date.now() - 6e4, +new Date(dc(0, 9, 40)))).toISOString();
   // duas atrasadas
   parcelas.find(p => p.casoId === 'k1' && p.desc.startsWith('Parcela 3')).venc = dc(-8, 12);
   parcelas.find(p => p.casoId === 'k7' && p.desc.startsWith('Parcela 4')).venc = dc(-5, 12);
-  parcelas.push({ id: 'hx5', casoId: 'k5', tipo: 'Êxito', desc: 'Êxito de 20% sobre a condenação', valor: 6800, venc: dc(-6, 12), pago: dc(-6, 15) });
+  parcelas.push({ id: 'hx5', casoId: 'k5', tipo: 'Êxito', desc: 'Êxito de 20% sobre a condenação', tabela: 6800, valor: 6800, venc: dc(-6, 12), pago: dc(-6, 15) });
 
   // custas e despesas por caso (adaptação de "insumos": o que cada caso consome)
   const despesas = [
@@ -606,7 +628,11 @@ window.SEED = function () {
     { id: 'pr6', item: 'Publicidade dentro das regras da OAB', situ: 'Conteúdo informativo, sem promessa de resultado', ok: true, dica: 'Provimento 205/2021.' },
   ];
 
-  return { equipe, areas, casos, prazos, publicacoes, triagens, conversas, parcelas, despesas, tabelaCustas, atendimentos, automacoes, feitosIA, regras, presenca,
+  // perdas: honorário que não vai ser recebido e despesa que não volta (entram como custo, como as perdas do kit)
+  const perdas = [
+    { id: 'pd1', data: dc(-11), casoId: 'k9', tipo: 'Despesa', desc: 'Cópias e deslocamento sem reembolso', valor: 64, motivo: 'Não previsto no contrato' },
+  ];
+  return { perdas, equipe, areas, casos, prazos, publicacoes, triagens, conversas, parcelas, despesas, tabelaCustas, atendimentos, automacoes, feitosIA, regras, presenca,
     fixos: [
       { id: 'cf1', nome: 'Aluguel e condomínio da sala', valor: null }, { id: 'cf2', nome: 'Salários e encargos (assistente e estágio)', valor: null },
       { id: 'cf3', nome: 'Pró-labore da Dra. Carla', valor: null }, { id: 'cf4', nome: 'Contador, sistemas e internet', valor: null }, { id: 'cf5', nome: 'Anuidade da OAB (mensal)', valor: null },
@@ -723,12 +749,28 @@ const R = {
   reembolsar: s => s.despesas.filter(d => d.reembolsavel && !d.reembolsado),
   exitoCarteira: s => s.casos.filter(k => k.fase !== 'Encerrado' && k.valorCausa && R.area(s, k.area)?.honorario.exito).reduce((t, k) => t + k.valorCausa * R.area(s, k.area).honorario.exito / 100 * 0.5, 0),
   margemArea: (s, dias) => s.areas.map(a => {
-    const ks = new Set(s.casos.filter(k => k.area === a.id).map(k => k.id));
+    const ks = new Set(s.casos.filter(k => k.area === a.id).map(k => k.id)); const perd = (s.perdas || []).filter(x => ks.has(x.casoId) && diasDesde(x.data) < dias).reduce((t, x) => t + x.valor, 0);
     const rec = R.pagasEm(s, dias).filter(p => ks.has(p.casoId)).reduce((t, p) => t + p.valor, 0);
     const desp = R.despesasEm(s, dias).filter(d => ks.has(d.casoId) && !d.reembolsavel).reduce((t, d) => t + d.valor, 0);
     const adi = R.despesasEm(s, dias).filter(d => ks.has(d.casoId) && d.reembolsavel && !d.reembolsado).reduce((t, d) => t + d.valor, 0);
-    return { a, rec, desp, adi, margem: rec - desp, casos: ks.size };
+    return { a, rec, desp: desp + perd, adi, margem: rec - desp - perd, casos: ks.size };
   }).filter(x => x.casos),
+  ativos: s => s.casos.filter(k => k.fase !== 'Encerrado'),
+  // FINANCEIRO (como o R.fin do kit): o que foi cobrado contra a tabela, custo direto, perdas, margem, fixos e ponto de equilíbrio
+  fin: (s, dias) => {
+    const pg = R.pagasEm(s, dias); const receita = pg.reduce((t, p) => t + p.valor, 0); const tabela = pg.reduce((t, p) => t + (p.tabela ?? p.valor), 0);
+    const desp = R.despesasEm(s, dias); const corresp = desp.filter(d => d.tipo === 'Correspondente').reduce((t, d) => t + d.valor, 0);
+    const custas = desp.filter(d => !d.reembolsavel && d.tipo !== 'Correspondente').reduce((t, d) => t + d.valor, 0);
+    const perdas = (s.perdas || []).filter(x => diasDesde(x.data) < dias).reduce((t, x) => t + x.valor, 0);
+    const mc = receita - corresp - custas - perdas; const mcPct = receita ? mc / receita : 0;
+    const fixoMes = R.fixosTotal(s); const fixo = fixoMes == null ? null : fixoMes * dias / 30;
+    const ativas = s.areas.filter(a => a.ativo); const ticket = ativas.reduce((t, a) => t + a.honorario.fixo, 0) / Math.max(1, ativas.length);
+    return { receita, tabela, descontos: tabela - receita, corresp, custas, perdas, mc, mcPct, fixo, fixoMes, lucro: fixo == null ? null : mc - fixo, ticket,
+      peReceita: fixoMes && mcPct > 0 ? fixoMes / mcPct : null, peCasos: fixoMes && mcPct > 0 ? Math.ceil(fixoMes / mcPct / ticket) : null };
+  },
+  // recebimentos por semana (12 semanas), para o gráfico
+  semanas: (s, n = 12) => Array.from({ length: n }, (_, i) => { const k = n - 1 - i; const v = s.parcelas.filter(p => p.pago && Math.floor(diasDesde(p.pago) / 7) === k && diasDesde(p.pago) >= 0).reduce((t, p) => t + p.valor, 0);
+    const d = new Date(hojeMeia() - k * 7 * DIA); return { x: k === 0 ? 'esta' : dataCurta(d.toISOString()), y: v, tip: k === 0 ? 'Últimos 7 dias' : `Semana até ${dataCurta(d.toISOString())}` }; }),
   fixosTotal: s => s.fixos.every(f => f.valor != null && f.valor !== '') ? s.fixos.reduce((t, f) => t + (+f.valor || 0), 0) : null,
   alertas: s => {
     const out = []; const on = t => { const r = R.regra(s, t); return r && r.ativo ? r : null; }; let r;
@@ -737,6 +779,8 @@ const R = {
     if ((r = on('conflito'))) R.triPendentes(s).filter(t => R.conflito(t)).forEach(t => out.push({ id: 'cf' + t.id, nivel: 'critico', mod: 'triagem', titulo: `Possível impedimento: ${t.nome}`, detalhe: R.conflito(t) }));
     if ((r = on('triagem'))) R.triPendentes(s).filter(t => t.status === 'Nova' && (Date.now() - new Date(t.data)) / 36e5 >= r.limiar).forEach(t => out.push({ id: 'tr' + t.id, nivel: 'atencao', mod: 'triagem', titulo: `${t.nome} espera retorno ${haQuanto(t.data)}`, detalhe: `${R.area(s, t.area)?.nome} · chegou pelo ${t.canal}` }));
     if ((r = on('honorario'))) R.atrasadas(s).filter(p => diasDesde(p.venc) >= r.limiar).forEach(p => out.push({ id: 'hn' + p.id, nivel: 'atencao', mod: 'financeiro', titulo: `Honorário atrasado: ${R.caso(s, p.casoId).cliente}`, detalhe: `${p.desc}, ${brl(p.valor)}, venceu há ${diasDesde(p.venc)} dias` }));
+    if ((r = on('capacidade'))) s.areas.filter(a => a.ativo && R.vagas(a) > 0).forEach(a => { const fila = R.triPendentes(s).filter(t => t.area === a.id).length;
+      if (fila > R.vagas(a)) out.push({ id: 'pl' + a.id, nivel: 'atencao', mod: 'triagem', titulo: `${a.nome}: ${R.vagas(a)} vaga${R.vagas(a) === 1 ? '' : 's'} no mês e ${fila} contatos na triagem`, detalhe: 'A demanda já na fila passa da capacidade: decida quem entra agora e quem vai para a lista de espera' }); });
     if ((r = on('capacidade'))) s.areas.filter(a => a.ativo && R.vagas(a) <= 0).forEach(a => out.push({ id: 'cp' + a.id, nivel: 'info', mod: 'areas', titulo: `${a.nome}: sem vaga para casos novos este mês`, detalhe: 'O site passou a oferecer lista de espera para essa área' }));
     if ((r = on('parado'))) R.parados(s).forEach(k => out.push({ id: 'pd' + k.id, nivel: 'info', mod: 'casos', titulo: `Caso parado há ${diasDesde(k.ultima.data)} dias: ${k.cliente}`, detalhe: k.titulo }));
     if ((r = on('reembolso'))) { const l = R.reembolsar(s); if (l.length) out.push({ id: 'rb', nivel: 'info', mod: 'custas', titulo: `${brl(l.reduce((t, d) => t + d.valor, 0))} em despesas adiantadas para reembolsar`, detalhe: `${l.length} lançamento${l.length > 1 ? 's' : ''} de clientes` }); }
@@ -839,11 +883,12 @@ const A = {
       const t = R.tri(s, tid); const a = R.area(s, t.area); const completo = !R.docsFaltando(s, t).length;
       k = { id: uid('k'), cliente: t.nome, tel: t.tel, area: t.area, titulo: `${t.problema}${t.urgencia === 'Sim' ? ' (urgente)' : ''}`, fase: completo ? 'Petição' : 'Documentos', liminar: null, numero: '', vara: '', contra: t.area === 'sus' ? 'Estado do RJ' : t.area === 'plano' ? 'Operadora de saúde' : '—', resp: completo ? 'e4' : 'e2', criado: new Date().toISOString(),
         ultima: { data: new Date().toISOString(), txt: completo ? 'Caso aceito. A IA começou a minuta da inicial.' : 'Caso aceito. Aguardando documentos do cliente.' }, proxima: completo ? 'Revisar minuta da inicial' : 'Receber documentos', valorCausa: t.area === 'plano' ? 40000 : t.area === 'sus' ? 30000 : 10000 };
+      k.contrato = { tabela: a.honorario.fixo, desc: 0, preco: a.honorario.fixo, exito: a.honorario.exito, custo: { plano: 250, sus: 180, consumidor: 60, familia: 400 }[a.id] || 100, motivoDesc: '' };
       s.casos.unshift(k); t.status = 'Aceita'; t.casoId = k.id;
       a.ocupadas = (a.ocupadas || 0) + 1; if (R.vagas(a) <= 0) lotou = a.nome;
       const z = s.conversas.find(z => z.triagemId === tid); if (z) z.casoId = k.id;
       // honorário contratado em 3 parcelas (valor de tabela da área, ilustrativo)
-      for (let i = 0; i < 3; i++) { const v = new Date(); v.setDate(v.getDate() + i * 30); s.parcelas.push({ id: uid('h'), casoId: k.id, tipo: 'Honorário', desc: `Parcela ${i + 1}/3`, valor: Math.round(a.honorario.fixo / 3), venc: v.toISOString(), pago: null }); }
+      for (let i = 0; i < 3; i++) { const v = new Date(); v.setDate(v.getDate() + i * 30); s.parcelas.push({ id: uid('h'), casoId: k.id, tipo: 'Honorário', desc: `Parcela ${i + 1}/3`, tabela: Math.round(k.contrato.tabela / 3), valor: Math.round(k.contrato.preco / 3), venc: v.toISOString(), pago: null }); }
       s.prazos.push({ id: uid('p'), casoId: k.id, tipo: 'Prazo', titulo: completo ? 'Revisar e protocolar a inicial' : 'Cobrar documentos do cliente', data: somaUteis(t.urgencia === 'Sim' ? 1 : 3), origem: 'Manual', resp: completo ? 'e1' : 'e2', status: completo ? 'Minuta pronta' : 'Aberto', obs: '' });
       if (completo) s.feitosIA.unshift({ id: uid('f'), hora: new Date().toISOString(), txt: `Minuta da inicial: ${t.nome}`, min: 120 });
     }, { tipo: 'caso', txt: 'Caso aceito na triagem' });
@@ -864,6 +909,15 @@ const A = {
     Store.toast('Prazo cumprido. O cliente pode receber a atualização pelo WhatsApp.', 'ok', 'gestao'); },
   moverCaso(kid, fase) { Store.set(s => { const k = R.caso(s, kid); k.fase = fase; k.ultima = { data: new Date().toISOString(), txt: `Fase atualizada para "${fase}".` }; }); },
   marcarPago(hid) { Store.set(s => { const p = s.parcelas.find(x => x.id === hid); p.pago = new Date().toISOString(); }, { tipo: 'fin', txt: 'Honorário recebido' }); Store.toast('Recebimento registrado no Caixa de hoje', 'ok', 'gestao', { hash: 'gestao-financeiro', rotulo: 'Ver Financeiro' }); },
+  perdaParcela(hid) { Store.set(s => { const p = s.parcelas.find(x => x.id === hid); s.parcelas = s.parcelas.filter(x => x !== p);
+    s.perdas = [{ id: uid('pd'), data: new Date().toISOString(), casoId: p.casoId, tipo: 'Honorário', desc: `${p.desc} não recebida`, valor: p.valor, motivo: 'Cliente não pagou' }, ...(s.perdas || [])]; }, { tipo: 'fin', txt: 'Perda registrada' });
+    Store.toast('Perda registrada: sai do a receber e entra como custo no Financeiro', 'aviso', 'gestao'); },
+  perdaDespesa(did) { Store.set(s => { const d = s.despesas.find(x => x.id === did); d.reembolsavel = false;
+    s.perdas = [{ id: uid('pd'), data: new Date().toISOString(), casoId: d.casoId, tipo: 'Despesa', desc: `${d.desc} sem reembolso`, valor: d.valor, motivo: 'Cliente não reembolsou' }, ...(s.perdas || [])]; d.perdida = true; });
+    Store.toast('Despesa baixada como perda', 'aviso', 'gestao'); },
+  desconto(kid, v) { Store.set(s => { const k = R.caso(s, kid); const ct = k.contrato; ct.desc = Math.max(0, Math.min(ct.tabela, +v || 0)); ct.preco = ct.tabela - ct.desc;
+    const ab = s.parcelas.filter(p => p.casoId === kid && !p.pago && p.tipo === 'Honorário'); const pago = s.parcelas.filter(p => p.casoId === kid && p.pago && p.tipo === 'Honorário').reduce((t, p) => t + p.valor, 0);
+    ab.forEach(p => { p.valor = Math.max(0, Math.round((ct.preco - pago) / ab.length)); }); }); Store.toast('Desconto gravado no contrato e nas parcelas em aberto', 'ok', 'gestao', { hash: 'gestao-financeiro', rotulo: 'Ver no Financeiro' }); },
   reembolsado(did) { Store.set(s => { s.despesas.find(d => d.id === did).reembolsado = true; }); Store.toast('Reembolso registrado', 'ok', 'gestao'); },
   novaDespesa(casoId, tc) { Store.set(s => { const t = s.tabelaCustas.find(x => x.id === tc); s.despesas.unshift({ id: uid('d'), casoId, desc: t.nome, tipo: /corresp/i.test(t.nome) ? 'Correspondente' : 'Custas', valor: t.valor, data: new Date().toISOString(), reembolsavel: !/corresp/i.test(t.nome), reembolsado: false }); });
     Store.toast('Despesa lançada no caso e no Financeiro', 'ok', 'gestao', { hash: 'gestao-financeiro', rotulo: 'Ver margem' }); },
@@ -926,11 +980,11 @@ function Icon({ n, s = 18, w = 1.9 }) {
 
 function Toasts({ lado }) {
   useStore();
-  const ts = Store.toasts.slice(-3);
+  const ts = Store.toasts.filter(t => t.lado === 'todos' || t.lado === lado).slice(-3);
   if (!ts.length) return null;
   return html`<div class="toasts" role="status" aria-live="polite">${ts.map(t => html`<div class=${'toast ' + t.tom} key=${t.id}>
     <span class="t">${t.texto}</span>
-    ${t.ir && html`<button onClick=${() => { Store.toasts = Store.toasts.filter(x => x !== t); irPara_(t.ir.hash); }}>${t.ir.rotulo}</button>`}
+    ${t.ir && !(lado === 'site' && t.ir.hash.startsWith('site')) && !(lado === 'gestao' && t.ir.hash.startsWith('gestao') && location.hash === '#' + t.ir.hash) && html`<button onClick=${() => { Store.toasts = Store.toasts.filter(x => x !== t); irPara_(t.ir.hash); }}>${t.ir.rotulo}</button>`}
   </div>`)}</div>`;
 }
 
@@ -943,6 +997,34 @@ function Gaveta({ titulo, sub, fechar, children }) {
         <button class="fechar" aria-label="Fechar" onClick=${fechar}><${Icon} n="x" /></button></div>
       ${children}
     </aside></div>`;
+}
+
+/* interruptor acessível (igual ao kit) */
+const Switch = ({ on, onChange, label, style }) => html`<button role="switch" aria-checked=${on ? 'true' : 'false'} aria-label=${label} class=${cx('chave', on && 'on')} style=${style} onClick=${e => { e.stopPropagation(); onChange(!on); }}></button>`;
+
+/* gráfico de área do kit (SVG à mão), com as cores da marca */
+function AreaChart({ pontos, altura = 180, fmt = brl0, cor = 'var(--vinho)', rotulo }) {
+  const [hi, setHi] = useState(null); const ref = useRef();
+  const W = 640, H = altura, pl = 46, pr = 12, pt = 14, pb = 26;
+  const max = Math.max(...pontos.map(p => p.y)) * 1.12 || 1;
+  const step = Math.pow(10, Math.floor(Math.log10(max))); const tick = max / step > 5 ? step * 2 : max / step > 2 ? step : step / 2;
+  const ticks = []; for (let v = 0; v <= max; v += tick) ticks.push(v);
+  const X = i => pl + (i * (W - pl - pr)) / Math.max(pontos.length - 1, 1), Y = v => H - pb - (v / max) * (H - pt - pb);
+  const linha = pontos.map((p, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)} ${Y(p.y).toFixed(1)}`).join('');
+  const area = linha + `L${X(pontos.length - 1)} ${H - pb}L${X(0)} ${H - pb}Z`;
+  const mover = e => { const b = ref.current.getBoundingClientRect(); const xv = ((e.clientX - b.left) / b.width) * W; const i = Math.round(((xv - pl) / (W - pl - pr)) * (pontos.length - 1)); setHi(Math.max(0, Math.min(pontos.length - 1, i))); };
+  const ult = pontos.length - 1;
+  return html`<div class="chart" onMouseLeave=${() => setHi(null)}>
+    <svg ref=${ref} viewBox=${`0 0 ${W} ${H}`} preserveAspectRatio="none" onMouseMove=${mover} role="img" aria-label=${rotulo || 'gráfico'}>
+      ${ticks.map(v => html`<line x1=${pl} x2=${W - pr} y1=${Y(v)} y2=${Y(v)} class="grid" /><text x=${pl - 8} y=${Y(v) + 4} text-anchor="end" class="axis">${v >= 1000 ? (Math.round(v / 100) / 10).toLocaleString('pt-BR') + ' mil' : Math.round(v)}</text>`)}
+      ${pontos.map((p, i) => (i % Math.ceil(pontos.length / 6) === 0 || i === ult) && html`<text x=${X(i)} y=${H - 6} text-anchor="middle" class="axis">${p.x}</text>`)}
+      <path d=${area} fill=${cor} opacity=".12" />
+      <path d=${linha} fill="none" stroke=${cor} stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
+      <circle cx=${X(ult)} cy=${Y(pontos[ult].y)} r="4" fill=${cor} stroke="#fff" stroke-width="2" />
+      ${hi != null && html`<line x1=${X(hi)} x2=${X(hi)} y1=${pt} y2=${H - pb} class="cross" /><circle cx=${X(hi)} cy=${Y(pontos[hi].y)} r="5" fill=${cor} stroke="#fff" stroke-width="2" />`}
+    </svg>
+    ${hi != null && html`<div class="tip" style=${`left:${(X(hi) / W) * 100}%`}><b>${fmt(pontos[hi].y)}</b><span>${pontos[hi].tip || pontos[hi].x}</span></div>`}
+  </div>`;
 }
 /* =====================================================================
    SITE PÚBLICO: tudo que aparece aqui vem do cadastro da gestão.
@@ -1315,11 +1397,11 @@ function WhatsApp({ s, irMod }) {
 /* ---------------- CASOS ---------------- */
 function Casos({ s, irMod }) {
   const [area, setArea] = useState('todas'); const [aberto, setAberto] = useState(null);
-  const lista = s.casos.filter(k => area === 'todas' || k.area === area); const parados = new Set(R.parados(s).map(k => k.id));
+  const lista = R.ativos(s).filter(k => area === 'todas' || k.area === area); const parados = new Set(R.parados(s).map(k => k.id));
   const k = aberto && R.caso(s, aberto);
   return html`<div>
-    <${Tit} t="Casos" sub=${`${s.casos.length} casos ativos. Cada cartão mostra a fase, quem cuida e se está parado. Clique para ver prazos, honorários, despesas e a minuta da IA.`} />
-    <div class="filtros"><button class=${cx('filtro', area === 'todas' && 'on')} onClick=${() => setArea('todas')}>Todas</button>${s.areas.filter(a => s.casos.some(k => k.area === a.id)).map(a => html`<button class=${cx('filtro', area === a.id && 'on')} onClick=${() => setArea(a.id)}>${a.nome}</button>`)}</div>
+    <${Tit} t="Casos" sub=${`${R.ativos(s).length} casos ativos. Cada cartão mostra a fase, quem cuida e se está parado. Clique para ver prazos, honorários, despesas e a minuta da IA.`} />
+    <div class="filtros"><button class=${cx('filtro', area === 'todas' && 'on')} onClick=${() => setArea('todas')}>Todas</button>${s.areas.filter(a => R.ativos(s).some(k => k.area === a.id)).map(a => html`<button class=${cx('filtro', area === a.id && 'on')} onClick=${() => setArea(a.id)}>${a.nome}</button>`)}</div>
     <div class="quadro">${C.fases.map(f => { const cs = lista.filter(k => k.fase === f); return html`<div class="coluna"><h3><span>${f}</span><span>${cs.length}</span></h3>
       ${cs.map(k => { const e = R.eq(s, k.resp); return html`<button class="caso" key=${k.id} onClick=${() => setAberto(k.id)}><b>${k.cliente}</b><small>${k.titulo}</small>
         <div class="tags"><span class="tag">${R.area(s, k.area).nome}</span>${k.liminar && html`<span class=${'tag ' + (k.liminar === 'Deferida' ? 'ok' : 'aviso')}>Liminar ${k.liminar.toLowerCase()}</span>`}${parados.has(k.id) && html`<span class="tag aviso">Parado ${diasDesde(k.ultima.data)}d</span>`}</div>
@@ -1328,7 +1410,7 @@ function Casos({ s, irMod }) {
   </div>`;
 }
 function CasoDet({ s, k, fechar, irMod }) {
-  const ps = s.prazos.filter(p => p.casoId === k.id && p.status !== 'Cumprido'); const hs = s.parcelas.filter(p => p.casoId === k.id); const ds = s.despesas.filter(d => d.casoId === k.id);
+  const ct = k.contrato; const ps = s.prazos.filter(p => p.casoId === k.id && p.status !== 'Cumprido'); const hs = s.parcelas.filter(p => p.casoId === k.id); const ds = s.despesas.filter(d => d.casoId === k.id);
   const [tc, setTc] = useState(s.tabelaCustas[0].id); const [minuta, setMinuta] = useState(k.fase === 'Petição');
   const z = s.conversas.find(z => z.casoId === k.id);
   const atualizar = () => { const txt = `Olá, ${primeiro(k.cliente)}! Atualização do seu processo: ${k.ultima.txt}${k.proxima ? ' Próximo passo: ' + k.proxima.toLowerCase() + '.' : ''}`;
@@ -1341,7 +1423,16 @@ function CasoDet({ s, k, fechar, irMod }) {
       <div class="linha-acao"><button class="btn btn-l btn-s" onClick=${atualizar}><${Icon} n="whatsapp" s=${15} /> Mandar atualização ao cliente</button></div></div>
     <div class="card"><h2>Prazos do caso</h2>${ps.length ? ps.map(p => html`<div class="item"><span class=${'ponto ' + R.nivelPrazo(s, p)}></span><div class="corpo"><b>${p.titulo}</b><small>${p.tipo} · ${R.rotPrazo(p)} · ${R.eq(s, p.resp).nome}</small></div><button class="btn btn-l btn-s" onClick=${() => A.concluirPrazo(p.id)}>Cumprido</button></div>`) : html`<div class="vazio">Sem prazo aberto.</div>`}</div>
     ${(k.fase === 'Petição' || k.fase === 'Documentos') && html`<div class="card"><h2><span><${Icon} n="ia" s=${16} /> Minuta da inicial</span><button class="btn btn-g btn-s" onClick=${() => setMinuta(!minuta)}>${minuta ? 'Esconder' : 'Ver'}</button></h2>${minuta && html`<div class="minuta">${IA.minuta(s, k)}</div>`}</div>`}
-    <div class="card"><h2>Honorários <span class="ilus">ilustrativo</span></h2>${hs.map(p => html`<div class="item"><div class="corpo"><b>${p.desc} · ${brl(p.valor)}</b><small>${p.pago ? 'Pago em ' + dataCurta(p.pago) : (diasDesde(p.venc) >= 1 ? 'Atrasado desde ' : 'Vence ') + dataCurta(p.venc)}</small></div>${p.pago ? html`<span class="tag ok">Pago</span>` : html`<button class="btn btn-l btn-s" onClick=${() => A.marcarPago(p.id)}>Recebi</button>`}</div>`)}</div>
+    ${ct && html`<div class="card"><h2>Contrato de honorários <span class="ilus">ilustrativo</span></h2>
+      <table class="tabela"><tbody>
+        <tr><td>Tabela da área</td><td class="n">${brl(ct.tabela)}</td></tr>
+        <tr><td>Desconto concedido${ct.motivoDesc ? html` <span class="mini">(${ct.motivoDesc})</span>` : ''}</td><td class="n"><input class="inp inp-r" inputmode="decimal" value=${ct.desc} onChange=${e => A.desconto(k.id, e.target.value.replace(/\./g, '').replace(',', '.'))} aria-label="Desconto concedido" /></td></tr>
+        <tr class="tot"><td>Valor cobrado</td><td class="n">${brl(ct.preco)}</td></tr>
+        <tr><td>Êxito</td><td class="n">${ct.exito ? ct.exito + '% do proveito' : 'sem êxito'}</td></tr>
+        <tr><td>Custo direto previsto (correspondente, cópias)</td><td class="n">${brl(ct.custo)}</td></tr>
+      </tbody></table>
+      <p class="mini" style="margin:8px 0 0">O desconto fica gravado no contrato e nas parcelas, nunca só na conversa do WhatsApp.</p></div>`}
+    <div class="card"><h2>Parcelas</h2>${hs.map(p => { const at = !p.pago && diasDesde(p.venc) >= 1; return html`<div class="item"><div class="corpo"><b>${p.desc} · ${brl(p.valor)}</b><small>${p.pago ? 'Pago em ' + dataCurta(p.pago) : (at ? 'Atrasada desde ' : 'Vence ') + dataCurta(p.venc)}</small></div>${p.pago ? html`<span class="tag ok">Pago</span>` : html`${at && html`<button class="btn btn-g btn-s" onClick=${() => A.perdaParcela(p.id)}>Perda</button>`}<button class="btn btn-l btn-s" onClick=${() => A.marcarPago(p.id)}>Recebi</button>`}</div>`; })}</div>
     <div class="card"><h2>Custas e despesas</h2>${ds.map(d => html`<div class="item"><div class="corpo"><b>${d.desc}</b><small>${dataCurta(d.data)} · ${d.reembolsavel ? (d.reembolsado ? 'reembolsada' : 'a reembolsar pelo cliente') : 'custo do escritório'}</small></div><b>${brl(d.valor)}</b></div>`)}
       <div class="linha-acao"><select class="inp" style="flex:1;min-width:0" value=${tc} onChange=${e => setTc(e.target.value)}>${s.tabelaCustas.map(t => html`<option value=${t.id}>${t.nome} (${brl0(t.valor)})</option>`)}</select><button class="btn btn-l btn-s" onClick=${() => A.novaDespesa(k.id, tc)}>Lançar</button></div></div>
   </${Gaveta}>`;
@@ -1383,7 +1474,7 @@ function Areas_({ s }) {
       <button class="btn btn-l btn-s" onClick=${() => irPara_('site-areas')}><${Icon} n="site" s=${15} /> Ver no site</button></${Tit}>
     <div class="faixa ouro"><${Icon} n="escudo" s=${20} /><div class="corpo"><b>“Não adianta chegar cliente, cliente, cliente e eu não dar conta.”</b><p>Este é o freio: o escritório só promete o que consegue entregar bem. Quando a estrutura crescer, é só aumentar o número de vagas.</p></div></div>
     <div class="grade g2">${s.areas.map(a => { const v = R.vagas(a); const fora = R.motivoFora(a); return html`<div class="card" key=${a.id}>
-      <h2><span>${a.nome}</span><button class=${cx('chave', a.ativo && 'on')} aria-label=${'Mostrar no site: ' + a.nome} aria-pressed=${a.ativo} onClick=${() => A.areaAtiva(a.id)}></button></h2>
+      <h2><span>${a.nome}</span><${Switch} on=${a.ativo} label=${'Mostrar no site: ' + a.nome} onChange=${() => A.areaAtiva(a.id)} /></h2>
       <p class="mini" style="margin:-6px 0 10px">${a.resumo}</p>
       <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span>Casos novos no mês: <b>${a.ocupadas || 0} de ${a.capacidade}</b></span>
         <span style="display:flex;gap:6px;align-items:center"><button class="btn btn-l btn-s" aria-label="Menos uma vaga" onClick=${() => A.areaCap(a.id, -1)}><${Icon} n="menos" s=${14} /></button><button class="btn btn-l btn-s" aria-label="Mais uma vaga" onClick=${() => A.areaCap(a.id, 1)}><${Icon} n="mais" s=${14} /></button></span></div>
@@ -1407,7 +1498,7 @@ function Custas({ s }) {
     </div>
     <div class="card"><h2>Lançamentos</h2><div class="rolagem"><table class="tabela"><thead><tr><th>Data</th><th>Caso</th><th>Despesa</th><th class="n">Valor</th><th>Situação</th></tr></thead><tbody>
       ${s.despesas.map(d => html`<tr key=${d.id}><td>${dataCurta(d.data)}</td><td>${R.caso(s, d.casoId)?.cliente}</td><td>${d.desc}<div class="mini">${d.tipo}</div></td><td class="n">${brl(d.valor)}</td>
-        <td>${d.reembolsavel ? (d.reembolsado ? html`<span class="tag ok">Reembolsada</span>` : html`<button class="btn btn-l btn-s" onClick=${() => A.reembolsado(d.id)}>Cliente reembolsou</button>`) : html`<span class="tag">Custo do escritório</span>`}</td></tr>`)}
+        <td>${d.reembolsavel ? (d.reembolsado ? html`<span class="tag ok">Reembolsada</span>` : html`<span style="display:flex;gap:4px;flex-wrap:wrap"><button class="btn btn-l btn-s" onClick=${() => A.reembolsado(d.id)}>Cliente reembolsou</button><button class="btn btn-g btn-s" onClick=${() => A.perdaDespesa(d.id)}>Baixar como perda</button></span>`) : html`<span class="tag">${d.perdida ? 'Perda' : 'Custo do escritório'}</span>`}</td></tr>`)}
     </tbody></table></div></div>
     <div class="card"><h2>Tabela de referência <span class="ilus">valores ilustrativos</span></h2><div class="lista">${s.tabelaCustas.map(t => html`<div class="item"><div class="corpo"><b>${t.nome}</b><small>${t.un}</small></div><b>${brl(t.valor)}</b></div>`)}</div></div>
   </div>`;
@@ -1415,44 +1506,42 @@ function Custas({ s }) {
 
 /* ---------------- FINANCEIRO ---------------- */
 function Financeiro({ s }) {
-  const [per, setPer] = useState(30); const caixa = R.caixaHoje(s);
-  const rec = R.recebido(s, per); const desp = R.despesasEm(s, per); const custo = desp.filter(d => !d.reembolsavel).reduce((t, d) => t + d.valor, 0);
-  const corr = desp.filter(d => d.tipo === 'Correspondente').reduce((t, d) => t + d.valor, 0); const outros = custo - corr;
-  const margem = rec - custo; const fixos = R.fixosTotal(s); const fixosPer = fixos == null ? null : fixos * per / 30;
+  const [per, setPer] = useState(30); const caixa = R.caixaHoje(s); const f = R.fin(s, per);
   const atr = R.atrasadas(s); const prox = R.aReceber(s, 30); const ma = R.margemArea(s, per); const maxMa = Math.max(1, ...ma.map(x => x.rec));
-  const ticket = s.areas.filter(a => a.ativo).reduce((t, a) => t + a.honorario.fixo, 0) / Math.max(1, s.areas.filter(a => a.ativo).length);
-  const pctMargem = rec ? margem / rec : 0.9; const pe = fixos ? Math.ceil(fixos / (ticket * pctMargem)) : null;
+  const linhas = [
+    ['Honorários pela tabela', f.tabela], ['− Descontos concedidos', -f.descontos], ['= Honorários recebidos', f.receita, 'tot'],
+    ['− Correspondentes', -f.corresp], ['− Custas e cópias não reembolsáveis', -f.custas], ['− Perdas (não recebido, sem reembolso)', -f.perdas],
+    ['= Margem de contribuição', f.mc, 'tot'] ];
   return html`<div class="grade">
     <${Tit} t="Financeiro" sub="Honorários que entram, despesas que saem e quanto sobra em cada área. O que só a Dra. Carla sabe (aluguel, salários, pró-labore) fica em branco até ela informar.">
       <div class="filtros" style="margin:0">${[[1, 'Hoje'], [7, '7 dias'], [30, '30 dias']].map(([d, n]) => html`<button class=${cx('filtro', per === d && 'on')} onClick=${() => setPer(d)}>${n}</button>`)}</div></${Tit}>
     <div class="faixa vinho"><${Icon} n="fin" s=${22} /><div class="corpo"><b>Caixa de hoje: ${brl(caixa.reduce((t, p) => t + p.valor, 0))}</b>
       <p>${caixa.length ? caixa.map(p => `${R.caso(s, p.casoId).cliente} (${p.desc.toLowerCase()}, ${brl0(p.valor)})`).join(' · ') + '.' : 'Nenhum recebimento ainda hoje.'} Marque "Recebi" numa parcela e veja o caixa mudar.</p></div></div>
     <div class="grade g4">
-      <${Kpi} r=${`Recebido (${per === 1 ? 'hoje' : per + ' dias'})`} v=${brl0(rec)} d="Honorários e êxito" />
+      <${Kpi} r=${`Recebido (${per === 1 ? 'hoje' : per + ' dias'})`} v=${brl0(f.receita)} d=${f.descontos ? `${brl0(f.descontos)} em descontos` : 'Honorários e êxito'} />
       <${Kpi} r="A receber em 30 dias" v=${brl0(prox.reduce((t, p) => t + p.valor, 0))} d=${`${prox.length} parcelas`} />
       <${Kpi} r="Atrasado" v=${brl0(atr.reduce((t, p) => t + p.valor, 0))} d=${`${atr.length} parcela${atr.length === 1 ? '' : 's'}`} alerta=${atr.length > 0} />
       <${Kpi} r="Êxito em carteira" v=${brl0(R.exitoCarteira(s))} d="Estimativa conservadora (50%)" />
     </div>
+    <div class="card"><h2>Recebimentos por semana <span class="sub">12 semanas · inclui casos já encerrados</span></h2><${AreaChart} pontos=${R.semanas(s, 12)} rotulo="Honorários recebidos por semana" /></div>
     <div class="grade g2">
       <div class="card"><h2>A conta do período <span class="ilus">dados ilustrativos</span></h2><table class="tabela"><tbody>
-        <tr><td>Honorários recebidos</td><td class="n">${brl(rec)}</td></tr>
-        <tr><td>− Correspondentes</td><td class="n">${brl(corr)}</td></tr>
-        <tr><td>− Custas e cópias não reembolsáveis</td><td class="n">${brl(outros)}</td></tr>
-        <tr class="tot"><td>= Margem de contribuição</td><td class="n">${brl(margem)}</td></tr>
-        <tr><td>− Custos fixos do período</td><td class="n">${fixosPer == null ? html`<span class="tag aviso">informe abaixo</span>` : brl(fixosPer)}</td></tr>
-        <tr class="tot"><td>= Lucro do escritório</td><td class="n">${fixosPer == null ? '—' : brl(margem - fixosPer)}</td></tr>
+        ${linhas.map(([t, v, cl]) => html`<tr class=${cl || ''}><td>${t}</td><td class="n">${brl(v)}</td></tr>`)}
+        <tr><td>− Custos fixos do período</td><td class="n">${f.fixo == null ? html`<span class="tag aviso">informe abaixo</span>` : brl(-f.fixo)}</td></tr>
+        <tr class="tot"><td>= Lucro do escritório</td><td class="n">${f.lucro == null ? '—' : brl(f.lucro)}</td></tr>
       </tbody></table>
-      <p class="mini" style="margin:10px 0 0">${pe ? `Ponto de equilíbrio: cerca de ${pe} casos novos por mês (honorário médio de tabela de ${brl0(ticket)}) pagam os custos fixos.` : 'O ponto de equilíbrio aparece quando os custos fixos forem informados.'}</p></div>
+      <p class="mini" style="margin:10px 0 0">${f.peCasos ? `Ponto de equilíbrio: ${brl0(f.peReceita)} por mês em honorários, ou cerca de ${f.peCasos} casos novos (honorário médio de tabela de ${brl0(f.ticket)}).` : 'O lucro e o ponto de equilíbrio aparecem quando os custos fixos forem informados.'}</p></div>
       <div class="card"><h2>Margem por área <span class="sub">${per === 1 ? 'hoje' : per + ' dias'}</span></h2>
         ${ma.filter(x => x.rec || x.desp).length ? html`<div class="barras">${ma.filter(x => x.rec || x.desp).map(x => html`<div class="barra-l"><span>${x.a.nome}</span><div class="trilho"><span style=${{ width: Math.max(0, x.margem) / maxMa * 100 + '%', background: 'var(--vinho)' }}></span><span style=${{ width: x.desp / maxMa * 100 + '%', background: 'var(--ouro)' }}></span></div><span class="vl">${brl0(x.margem)}</span></div>`)}</div>
-          <p class="mini" style="margin:10px 0 0"><span style="color:var(--vinho)">■</span> margem <span style="color:var(--ouro)">■</span> despesas do escritório. ${ma.some(x => x.adi) ? `Há ${brl0(ma.reduce((t, x) => t + x.adi, 0))} adiantados que voltam com reembolso.` : ''}</p>`
+          <p class="mini" style="margin:10px 0 0"><span style="color:var(--vinho)">■</span> margem <span style="color:var(--ouro)">■</span> custos diretos e perdas. ${ma.some(x => x.adi) ? `Há ${brl0(ma.reduce((t, x) => t + x.adi, 0))} adiantados que voltam com reembolso.` : ''}</p>`
           : html`<div class="vazio">Sem movimento no período.</div>`}</div>
     </div>
     <div class="grade g2">
-      <div class="card"><h2>Custos fixos do mês <span class="sub">só a Dra. Carla sabe</span></h2>${s.fixos.map(f => html`<div class="item"><div class="corpo"><b>${f.nome}</b></div><input class="inp inp-r" inputmode="decimal" placeholder="informe" value=${f.valor ?? ''} onChange=${e => A.fixo(f.id, e.target.value.replace(/\./g, '').replace(',', '.'))} aria-label=${f.nome} /></div>`)}</div>
+      <div class="card"><h2>Custos fixos do mês <span class="sub">só a Dra. Carla sabe</span></h2>${s.fixos.map(x => html`<div class="item"><div class="corpo"><b>${x.nome}</b></div><input class="inp inp-r" inputmode="decimal" placeholder="informe" value=${x.valor ?? ''} onChange=${e => A.fixo(x.id, e.target.value.replace(/\./g, '').replace(',', '.'))} aria-label=${x.nome} /></div>`)}</div>
       <div class="card"><h2>Parcelas a receber</h2><div class="lista">${[...atr, ...prox].slice(0, 8).map(p => { const k = R.caso(s, p.casoId); const at = diasDesde(p.venc) >= 1;
-        return html`<div class="item" key=${p.id}><span class=${'ponto ' + (at ? 'erro' : 'info')}></span><div class="corpo"><b>${k.cliente} · ${brl(p.valor)}</b><small>${p.desc} · ${at ? 'atrasada desde ' : 'vence '}${dataCurta(p.venc)}</small></div><button class="btn btn-l btn-s" onClick=${() => A.marcarPago(p.id)}>Recebi</button></div>`; })}</div></div>
+        return html`<div class="item" key=${p.id}><span class=${'ponto ' + (at ? 'erro' : 'info')}></span><div class="corpo"><b>${k.cliente} · ${brl(p.valor)}</b><small>${p.desc} · ${at ? 'atrasada desde ' : 'vence '}${dataCurta(p.venc)}</small></div>${at && html`<button class="btn btn-g btn-s" onClick=${() => A.perdaParcela(p.id)}>Perda</button>`}<button class="btn btn-l btn-s" onClick=${() => A.marcarPago(p.id)}>Recebi</button></div>`; })}</div></div>
     </div>
+    <div class="card"><h2>Perdas <span class="sub">entram como custo</span></h2><div class="lista">${(s.perdas || []).length ? s.perdas.slice(0, 6).map(x => html`<div class="item"><span class="ponto aviso"></span><div class="corpo"><b>${R.caso(s, x.casoId)?.cliente}: ${x.desc}</b><small>${dataCurta(x.data)} · ${x.motivo}</small></div><b>${brl(x.valor)}</b></div>`) : html`<div class="vazio">Nenhuma perda registrada.</div>`}</div></div>
   </div>`;
 }
 
@@ -1469,7 +1558,7 @@ function Equipe({ s }) {
   const [feito, setFeito] = useState({});
   return html`<div class="grade">
     <${Tit} t="Equipe e rotinas" sub="Quem faz o quê. A IA entra como mais uma pessoa da equipe: prepara, mas não decide nem envia sozinha. Assim o escritório cresce sem depender de contratar mais advogados." />
-    <div class="grade g3">${s.equipe.map(e => { const ks = s.casos.filter(k => k.resp === e.id).length; const ps = R.prazosAbertos(s).filter(p => p.resp === e.id).length;
+    <div class="grade g3">${s.equipe.map(e => { const ks = R.ativos(s).filter(k => k.resp === e.id).length; const ps = R.prazosAbertos(s).filter(p => p.resp === e.id).length;
       return html`<div class="card" key=${e.id} style=${e.tipo === 'ia' ? { background: 'linear-gradient(120deg,#f3eefc,#fff)', borderColor: '#e1d7f5' } : {}}>
         <h2><span>${e.tipo === 'ia' ? '✦ ' : ''}${e.nome}</span><span class=${'tag ' + (e.tipo === 'ia' ? 'ia' : e.tipo === 'externo' ? '' : 'vinho')}>${e.tipo === 'ia' ? 'IA' : e.tipo === 'externo' ? 'Parceiro' : e.tipo === 'adv' ? 'Titular' : 'Equipe'}</span></h2>
         <p class="mini" style="margin:-6px 0 10px">${e.funcao}</p>
@@ -1496,7 +1585,7 @@ function IAMod({ s }) {
     </div>
     <div class="card"><h2>Rotinas</h2>
       ${s.automacoes.map(a => html`<div class="item" style="align-items:flex-start" key=${a.id}>
-        <button class=${cx('chave', a.ativo && 'on')} style="margin-top:3px" aria-label=${'Ligar ' + a.nome} aria-pressed=${a.ativo} onClick=${() => A.autoAtiva(a.id)}></button>
+        <${Switch} on=${a.ativo} label=${'Ligar ' + a.nome} style="margin-top:3px" onChange=${() => A.autoAtiva(a.id)} />
         <div class="corpo"><b>${a.nome}</b><small>${a.faz}</small><small><b style="display:inline;font-weight:600">${a.quando}</b> · ${a.aprova} · ${a.semana}× nesta semana</small></div>
         <button class="btn btn-l btn-s" disabled=${!a.ativo} onClick=${() => A.rodar(a.id)}>Rodar agora</button></div>`)}</div>
     <div class="grade g2">
@@ -1524,7 +1613,7 @@ function Alertas({ s, irMod }) {
     <${Tit} t="Alertas" sub="O sistema avisa a Dra. Carla, e não o contrário. Ligue, desligue e ajuste o limite de cada aviso." />
     <div class="card"><h2>Agora <span class="sub">${al.length}</span></h2><div class="lista">${al.length ? al.map(a => html`<div class="item clic" key=${a.id} onClick=${() => irMod(a.mod)}><span class=${'ponto ' + nivelTag[a.nivel]}></span><div class="corpo"><b>${a.titulo}</b><small>${a.detalhe}</small></div><${Icon} n="seta" s=${16} /></div>`) : html`<div class="vazio">Tudo em dia.</div>`}</div></div>
     <div class="card"><h2>Configurar avisos</h2>${s.regras.map(r => html`<div class="item" key=${r.tipo}>
-      <button class=${cx('chave', r.ativo && 'on')} aria-label=${'Ligar ' + r.nome} aria-pressed=${r.ativo} onClick=${() => A.regra(r.tipo, 'ativo', !r.ativo)}></button>
+      <${Switch} on=${r.ativo} label=${'Ligar ' + r.nome} onChange=${() => A.regra(r.tipo, 'ativo', !r.ativo)} />
       <div class="corpo"><b>${r.nome}</b><small>${r.desc}</small></div>
       ${r.limiar != null && html`<span style="display:flex;gap:6px;align-items:center;white-space:nowrap"><input class="inp" type="number" min="0" style="width:66px" value=${r.limiar} onChange=${e => A.regra(r.tipo, 'limiar', +e.target.value)} aria-label=${'Limite: ' + r.nome} /><span class="mini">${r.un}</span></span>`}
     </div>`)}<p class="mini" style="margin:10px 0 0">Canal de cada aviso: na plataforma, no WhatsApp da Dra. Carla ou por e-mail.</p></div>
