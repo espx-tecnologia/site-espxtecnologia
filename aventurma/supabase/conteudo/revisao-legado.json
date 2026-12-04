@@ -1,0 +1,550 @@
+{
+"autor": "claude",
+"itens": [
+{
+"id": "cie-4-cadeias:5",
+"acao": "corrigir",
+"motivo": "linguagem-clara 2: troca \"come/comem\" por \"se alimenta de\" (mesmo conteúdo já aprovado pelo administrador)",
+"hab": "EF04CI04",
+"e": "🐄 A vaca se alimenta só de capim e folhas. Ela é:",
+"o": [
+"Herbívora",
+"Carnívora",
+"Onívora",
+"Decompositora"
+],
+"x": "Herbívoros se alimentam de plantas.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:5",
+"acao": "corrigir",
+"motivo": "regras-gerais 2 e linguagem-clara 6: a resposta não combinava com a pergunta",
+"hab": "EF04CI06",
+"e": "♻️ Fungos e bactérias decompõem folhas e frutas caídas. O que isso faz pelo solo?",
+"o": [
+"Devolve nutrientes ao solo",
+"Deixa o solo sem vida",
+"Seca as plantas em volta",
+"Esquenta o planeta"
+],
+"x": "Os nutrientes voltam ao solo e alimentam novas plantas.",
+"s": false
+},
+{
+"id": "cie-4-misturas:5",
+"acao": "corrigir",
+"motivo": "linguagem-clara 6: \"Quem foi o culpado?\" com respostas que não são seres",
+"hab": "EF04CI03",
+"e": "🍎 Mistério da maçã: você cortou uma maçã e esqueceu na mesa. Ela ficou escura. O que causou isso?",
+"o": [
+"O contato com o ar",
+"A luz da lua",
+"O barulho da cozinha",
+"O frio da geladeira"
+],
+"x": "A maçã escurece em contato com o ar (oxidação).",
+"s": false
+},
+{
+"id": "cie-4-orientacao:5",
+"acao": "corrigir",
+"motivo": "psicopedagoga: alternativa confusa (\"Desaparece à noite só\")",
+"hab": "EF04CI09",
+"e": "🕛 Meio-dia no acampamento, com o Sol bem alto. A sombra da vara fica:",
+"o": [
+"Bem curta",
+"Muito comprida",
+"Do mesmo tamanho da vara",
+"Maior que a da manhã"
+],
+"x": "Com o Sol alto no céu, a sombra é a mais curta do dia.",
+"s": false
+},
+{
+"id": "cie-4-orientacao:6",
+"acao": "corrigir",
+"motivo": "psicologa: falava do aniversário da própria criança; cenário com personagem",
+"hab": "EF04CI11",
+"e": "🎂 Do aniversário da Bia até o aniversário seguinte dela, a Terra deu uma volta completa ao redor do Sol. Quanto tempo isso leva?",
+"o": [
+"Cerca de 1 ano",
+"1 dia",
+"1 mês",
+"1 semana"
+],
+"x": "A volta da Terra ao redor do Sol (translação) dura cerca de 365 dias.",
+"s": false
+},
+{
+"id": "cie-5-agua:8",
+"acao": "corrigir",
+"motivo": "linguagem-clara 2 e 6: \"comem\" e plural sem sujeito",
+"hab": "EF05CI03",
+"e": "🍃 Por que as florestas ajudam a manter o ar bom de respirar?",
+"o": [
+"As plantas absorvem gás carbônico e liberam oxigênio",
+"As plantas soltam fumaça",
+"As plantas esfriam o Sol",
+"As plantas prendem as nuvens no chão"
+],
+"x": "Na fotossíntese, as plantas retiram gás carbônico do ar e liberam oxigênio.",
+"s": false
+},
+{
+"id": "cie-5-materiais:5",
+"acao": "corrigir",
+"motivo": "linguagem-clara 6: tempo verbal da resposta",
+"hab": "EF05CI01",
+"e": "🧂 Você colocou sal na água e mexeu bem. O que aconteceu com o sal?",
+"o": [
+"Dissolveu-se na água",
+"Ficou boiando",
+"Virou gelo",
+"Pegou fogo"
+],
+"x": "O sal é solúvel em água: ele se espalha e some de vista.",
+"s": false
+},
+{
+"id": "cie-4-microrganismos:4",
+"acao": "sensivel-corrigir",
+"motivo": "psicologa: saúde e doenças; linguagem-clara 2 (\"comer\")",
+"hab": "EF04CI08",
+"e": "🧼 Escudo contra germes! Qual atitude ajuda a evitar doenças?",
+"o": [
+"Lavar bem as mãos com água e sabão",
+"Dividir a mesma garrafa com todos",
+"Lanchar frutas sem lavar",
+"Tossir sem cobrir a boca"
+],
+"x": "Lavar as mãos remove muitos microrganismos.",
+"s": true
+},
+{
+"id": "cie-4-microrganismos:6",
+"acao": "sensivel",
+"motivo": "psicologa: saúde e doenças (dengue)"
+},
+{
+"id": "cie-4-microrganismos:7",
+"acao": "sensivel",
+"motivo": "psicologa: saúde (vacina)"
+},
+{
+"id": "cie-4-microrganismos:8",
+"acao": "sensivel",
+"motivo": "psicologa: saúde (remédio)"
+},
+{
+"id": "cie-5-alimentacao:1",
+"acao": "sensivel",
+"motivo": "psicologa: alimentação e corpo"
+},
+{
+"id": "cie-5-alimentacao:2",
+"acao": "sensivel",
+"motivo": "psicologa: alimentação e corpo"
+},
+{
+"id": "cie-5-alimentacao:3",
+"acao": "sensivel",
+"motivo": "psicologa: alimentação e corpo"
+},
+{
+"id": "cie-5-alimentacao:4",
+"acao": "sensivel",
+"motivo": "psicologa: alimentação e corpo"
+},
+{
+"id": "cie-5-alimentacao:5",
+"acao": "sensivel",
+"motivo": "psicologa: alimentação e corpo"
+},
+{
+"id": "cie-5-alimentacao:6",
+"acao": "sensivel-corrigir",
+"motivo": "psicologa: alimentação; linguagem-clara 2 e psicologa (alternativa \"parar de comer\" sugere dieta)",
+"hab": "EF05CI09",
+"e": "⚽ Quem joga bola o dia inteiro precisa de:",
+"o": [
+"Mais energia dos alimentos",
+"Menos água",
+"Só doces",
+"Menos horas de sono"
+],
+"x": "Quanto mais atividade, mais energia o corpo gasta.",
+"s": true
+},
+{
+"id": "cie-5-alimentacao:7",
+"acao": "sensivel-reprovar",
+"motivo": "psicologa: doença e restrição alimentar (\"comer pouco\"); recomendo não usar com 9 a 11 anos"
+},
+{
+"id": "cie-5-alimentacao:8",
+"acao": "sensivel-corrigir",
+"motivo": "psicologa: alimentação e corpo; linguagem-clara 2 (\"comer\")",
+"hab": "EF05CI09",
+"e": "😴 Além de se alimentar bem, o que mais ajuda a ficar saudável?",
+"o": [
+"Atividade física e boas horas de sono",
+"Ficar o dia todo sentado",
+"Dormir pouco",
+"Pular refeições"
+],
+"x": "Movimento e sono completam os hábitos saudáveis.",
+"s": true
+},
+{
+"id": "cie-5-corpo:1",
+"acao": "sensivel",
+"motivo": "psicologa: corpo humano"
+},
+{
+"id": "cie-5-corpo:2",
+"acao": "sensivel",
+"motivo": "psicologa: corpo humano"
+},
+{
+"id": "cie-5-corpo:3",
+"acao": "sensivel",
+"motivo": "psicologa: corpo humano"
+},
+{
+"id": "cie-5-corpo:4",
+"acao": "sensivel",
+"motivo": "psicologa: corpo humano"
+},
+{
+"id": "cie-5-corpo:5",
+"acao": "sensivel",
+"motivo": "psicologa: corpo humano"
+},
+{
+"id": "cie-5-corpo:6",
+"acao": "sensivel",
+"motivo": "psicologa: corpo humano"
+},
+{
+"id": "cie-5-corpo:7",
+"acao": "sensivel",
+"motivo": "psicologa: corpo humano"
+},
+{
+"id": "cie-5-corpo:8",
+"acao": "sensivel",
+"motivo": "psicologa: corpo humano"
+},
+{
+"id": "mat-4-geometria:9",
+"acao": "corrigir",
+"motivo": "linguagem-clara 1: \"letra no espelho\" e \"dobrar de cima para baixo\" davam duas leituras",
+"hab": "EF04MA19",
+"e": "🪞 Dobre a letra com uma linha em pé, bem no meio. Qual letra fica com as duas metades iguais?",
+"o": [
+"A",
+"F",
+"J",
+"R"
+],
+"x": "O A tem um eixo de simetria em pé: as duas metades se encaixam.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:7",
+"acao": "corrigir",
+"motivo": "linguagem-clara 2 e 6: resposta não combinava e alternativa com \"comer\"",
+"hab": "EF04GE07",
+"e": "🚜 Chegaram tratores e máquinas no campo. O que mudou no trabalho?",
+"o": [
+"Menos pessoas passaram a fazer o mesmo trabalho",
+"O campo parou de produzir",
+"As cidades sumiram",
+"Os alimentos acabaram"
+],
+"x": "A mecanização reduziu a mão de obra no campo.",
+"s": false
+},
+{
+"id": "geo-4-mapas:7",
+"acao": "corrigir",
+"motivo": "psicologa: falava da casa da própria criança",
+"hab": "EF04GE10",
+"e": "🏠 A planta de uma casa mostra a casa vista:",
+"o": [
+"De cima",
+"De lado",
+"De baixo",
+"De dentro do chão"
+],
+"x": "Plantas e mapas são desenhados como se víssemos de cima.",
+"s": false
+},
+{
+"id": "geo-4-culturas:2",
+"acao": "sensivel-corrigir",
+"motivo": "psicologa: menciona povos escravizados; explicação suavizava a violência",
+"hab": "EF04GE01",
+"e": "🥁 A capoeira e o acarajé são heranças da cultura:",
+"o": [
+"Afro-brasileira",
+"Japonesa",
+"Alemã",
+"Inglesa"
+],
+"x": "Vieram de povos africanos trazidos à força ao Brasil, que mantiveram e recriaram sua cultura.",
+"s": true
+},
+{
+"id": "geo-4-culturas:4",
+"acao": "sensivel",
+"motivo": "psicologa: escravidão"
+},
+{
+"id": "geo-5-cidades:3",
+"acao": "corrigir",
+"motivo": "pedagoga: a resposta repetia a pergunta",
+"hab": "EF05GE03",
+"e": "🌆 Uma cidade gigante, que influencia as cidades em volta, é chamada de:",
+"o": [
+"Metrópole",
+"Vila",
+"Aldeia",
+"Povoado"
+],
+"x": "Metrópole é uma cidade muito grande que influencia outras ao redor, como São Paulo.",
+"s": false
+},
+{
+"id": "geo-5-cidades:7",
+"acao": "corrigir",
+"motivo": "linguagem-clara 6: a resposta não combinava com a pergunta",
+"hab": "EF05GE01",
+"e": "🛍️ O que as cidades costumam oferecer?",
+"o": [
+"Comércio e serviços",
+"Só plantações",
+"Só reservas de mata",
+"Nenhum serviço"
+],
+"x": "A cidade concentra comércio, serviços e indústria.",
+"s": false
+},
+{
+"id": "his-4-marcos:6",
+"acao": "corrigir",
+"motivo": "linguagem-clara 6: \"Quem\" com resposta \"Pelas ações\"",
+"hab": "EF04HI01",
+"e": "📖 Como a história é feita?",
+"o": [
+"Pelas ações das pessoas ao longo do tempo",
+"Só pelos reis",
+"Só pelos livros",
+"Só pelo acaso"
+],
+"x": "Todos fazemos parte da história.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:3",
+"acao": "corrigir",
+"motivo": "linguagem-clara 8: rótulo \"pegadinha\"",
+"hab": "EF05HI06",
+"e": "⛵ Desafio do século! O ano de 1500 é de qual século?",
+"o": [
+"Século XV",
+"Século XVI",
+"Século XIV",
+"Século V"
+],
+"x": "Os anos de 1401 a 1500 formam o século XV.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:7",
+"acao": "sensivel",
+"motivo": "psicologa: segurança digital"
+},
+{
+"id": "his-4-comunicacao:8",
+"acao": "sensivel",
+"motivo": "psicologa: renda e desigualdade"
+},
+{
+"id": "his-4-migracoes:6",
+"acao": "sensivel",
+"motivo": "psicologa: escravidão e violência"
+},
+{
+"id": "his-4-migracoes:8",
+"acao": "sensivel",
+"motivo": "psicologa: guerra e perseguição"
+},
+{
+"id": "his-5-cidadania:2",
+"acao": "sensivel",
+"motivo": "psicologa: escravidão"
+},
+{
+"id": "his-5-povos:7",
+"acao": "sensivel",
+"motivo": "psicologa: religião"
+},
+{
+"id": "por-0-leitura:5",
+"acao": "sensivel",
+"motivo": "psicologa: emoções (vergonha)"
+},
+{
+"id": "por-0-leitura:6",
+"acao": "corrigir",
+"motivo": "linguagem-clara 2: \"O que ele come?\"",
+"hab": "EF15LP03",
+"e": "🐺 \"O lobo-guará é tímido e sai mais à noite para procurar frutas, como a lobeira.\" Do que ele se alimenta, segundo o texto?",
+"o": [
+"Frutas, como a lobeira",
+"Só carne",
+"Peixes",
+"Folhas de árvore"
+],
+"x": "O texto diz: procura frutas, como a lobeira.",
+"s": false
+},
+{
+"id": "por-0-narrativa:4",
+"acao": "corrigir",
+"motivo": "regras-gerais 2: quase igual à :3 (checagem de parecidas)",
+"hab": "EF35LP29",
+"e": "🗺️ \"O menino abriu a mochila e tirou um mapa velho.\" Quem conta essa história fala em:",
+"o": [
+"Terceira pessoa",
+"Primeira pessoa",
+"Segunda pessoa",
+"Não tem narrador"
+],
+"x": "O narrador observa o menino de fora: terceira pessoa.",
+"s": false
+},
+{
+"id": "por-0-pronomes:6",
+"acao": "corrigir",
+"motivo": "linguagem-clara 6: a resposta não combinava com \"De quem é?\"",
+"hab": "EF35LP06",
+"e": "🏅 \"Pedro e eu fizemos o trabalho. NOSSO trabalho ficou ótimo.\" De quem é o trabalho?",
+"o": [
+"De Pedro e de quem está falando",
+"Só de Pedro",
+"Do professor",
+"De ninguém"
+],
+"x": "Nosso = de nós (Pedro e eu).",
+"s": false
+},
+{
+"id": "por-4-noticia:7",
+"acao": "corrigir",
+"motivo": "lei (Conanda 163/2014, CDC 37): anúncio de produto; palavra bloqueada \"compre já\"",
+"hab": "EF04LP15",
+"e": "📣 Cartaz no corredor: \"Venham ver a feira de ciências mais incrível do ano!\" Esse cartaz quer:",
+"o": [
+"Convidar e convencer, usando opinião",
+"Informar um fato medido",
+"Ensinar uma receita",
+"Contar uma história inventada"
+],
+"x": "\"Mais incrível do ano\" é opinião: o cartaz quer convencer as pessoas a irem.",
+"s": false
+},
+{
+"id": "por-4-ortografia:4",
+"acao": "corrigir",
+"motivo": "linguagem-clara 8: rótulo \"pegadinha\"",
+"hab": "EF04LP01",
+"e": "🕵️ Desafio do Ç! Três palavras foram escritas com Ç de um jeito impossível. Qual é a única certa?",
+"o": [
+"caçula",
+"çapato",
+"çinema",
+"çebola"
+],
+"x": "O Ç nunca começa palavra e não vem antes de E ou I.",
+"s": false
+},
+{
+"id": "por-4-ortografia:7",
+"acao": "corrigir",
+"motivo": "regras-gerais 4: alternativa do tipo \"nenhuma das duas\"",
+"hab": "EF04LP01",
+"e": "🎋 Segredo das letras: antes de P e B, qual letra aparece?",
+"o": [
+"M, como em campo e bambu",
+"N, como em canpo e banbu",
+"R, como em carpo e barbu",
+"L, como em calpo e balbu"
+],
+"x": "Antes de P e B, sempre M: campo, bambu, tempo.",
+"s": false
+},
+{
+"id": "por-4-sufixos:8",
+"acao": "corrigir",
+"motivo": "linguagem-clara 8: rótulo \"pegadinha\"",
+"hab": "EF04LP08",
+"e": "🧳 Desafio das malas! \"Fizemos uma ___ para a praia.\"",
+"o": [
+"viagem",
+"viajem",
+"viagen",
+"viajen"
+],
+"x": "O substantivo é viagem, com G. \"Viajem\" com J é verbo: \"que eles viajem\".",
+"s": false
+},
+{
+"id": "por-5-sentidos:3",
+"acao": "corrigir",
+"motivo": "psicopedagoga: sentido \"célula de trabalho\" é raro para a idade",
+"hab": "EF05LP02",
+"e": "🔋 \"A pilha do controle acabou\" e \"A pilha de livros caiu\". Em qual frase pilha é um monte de coisas uma em cima da outra?",
+"o": [
+"Na frase dos livros",
+"Na frase do controle",
+"Nas duas frases",
+"Em nenhuma das frases"
+],
+"x": "Pelo contexto: pilha de livros = livros empilhados; pilha do controle = bateria.",
+"s": false
+},
+{
+"id": "por-5-verbos:4",
+"acao": "corrigir",
+"motivo": "linguagem-clara 2: verbo \"comer\"",
+"hab": "EF05LP05",
+"e": "🥤 Leve a frase para o passado: \"Eu bebo suco.\" vira...",
+"o": [
+"Eu bebi suco.",
+"Eu beberei suco.",
+"Eu beber suco.",
+"Eu bebendo suco."
+],
+"x": "Bebi é passado (pretérito perfeito).",
+"s": false
+},
+{
+"id": "por-5-verbos:8",
+"acao": "corrigir",
+"motivo": "linguagem-clara 8: rótulo \"pegadinha\"",
+"hab": "EF05LP06",
+"e": "📝 \"A turma toda ___ a prova.\" (fazer, passado) Atenção: turma é uma só!",
+"o": [
+"fez",
+"fizeram",
+"faz",
+"farão"
+],
+"x": "\"A turma\" é singular: fez.",
+"s": false
+}
+]
+}
