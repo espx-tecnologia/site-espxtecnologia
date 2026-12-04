@@ -1,0 +1,1644 @@
+{
+"topico": "geo-4-campo-cidade",
+"autor": "claude",
+"itens": [
+{
+"id": "geo-4-campo-cidade:c001",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🍅 O tomate da feira foi plantado no sítio e vendido na cidade. Isso mostra que:",
+"o": [
+"Campo e cidade dependem um do outro",
+"O campo não precisa da cidade",
+"A cidade produz todo tomate",
+"A feira planta o tomate"
+],
+"x": "O campo fornece alimentos e a cidade fornece produtos e serviços.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c002",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🚜 O trator usado na fazenda foi fabricado numa indústria da cidade. Isso é um exemplo de:",
+"o": [
+"Ligação entre campo e cidade",
+"Isolamento do campo",
+"Trabalho só urbano",
+"Produto natural"
+],
+"x": "Máquinas da cidade ajudam a produzir no campo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c003",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🏥 Seu Zé mora no sítio e vai à cidade para consultar o médico. Ele busca na cidade:",
+"o": [
+"Serviços",
+"Matéria-prima",
+"Pasto",
+"Sementes nativas"
+],
+"x": "Hospitais, bancos e lojas são serviços que ficam mais na cidade.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c004",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🥕 Que produtos costumam sair do campo e ir para a cidade?",
+"o": [
+"Frutas, verduras, leite e carne",
+"Celulares e computadores",
+"Carros e ônibus",
+"Remédios prontos"
+],
+"x": "O campo produz alimentos e matérias-primas.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c005",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "📦 Que produtos costumam sair da cidade e chegar ao campo?",
+"o": [
+"Ferramentas, adubos e roupas",
+"Leite cru e ovos",
+"Milho colhido",
+"Lenha do mato"
+],
+"x": "A indústria da cidade abastece o campo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c006",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "📻 Notícias da cidade chegam ao campo pelo rádio, TV e internet. Isso é um fluxo de:",
+"o": [
+"Informações",
+"Mercadorias",
+"Água",
+"Gado"
+],
+"x": "Fluxos são movimentos de pessoas, produtos e informações.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c007",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🚌 Todo dia, jovens do campo pegam o ônibus para estudar na cidade. Isso é um fluxo de:",
+"o": [
+"Pessoas",
+"Produtos",
+"Energia",
+"Água"
+],
+"x": "O deslocamento diário de pessoas liga o campo à cidade.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c008",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🛣️ O que é essencial para o feijão do campo chegar ao mercado da cidade?",
+"o": [
+"Estradas e transporte",
+"Rios poluídos",
+"Prédios altos",
+"Praças"
+],
+"x": "Sem estrada e transporte, a produção não circula.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c009",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🏞️ Famílias da cidade passam o fim de semana num hotel fazenda. Esse é um exemplo de:",
+"o": [
+"Turismo rural",
+"Indústria pesada",
+"Mineração",
+"Pesca industrial"
+],
+"x": "O turismo rural leva visitantes ao campo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c010",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🧺 Na feira livre, o agricultor vende direto para quem mora na cidade. Uma vantagem disso é:",
+"o": [
+"Produto fresco e renda direta para o agricultor",
+"Produto sempre mais velho",
+"Agricultor não recebe",
+"Precisa de fábrica"
+],
+"x": "A venda direta aproxima campo e cidade.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c011",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🌐 Com internet no campo, o produtor pode:",
+"o": [
+"Ver previsão do tempo e vender online",
+"Parar de plantar",
+"Ficar sem notícias",
+"Fechar a estrada"
+],
+"x": "A tecnologia aproxima o campo da cidade.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c012",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "⚡ A energia elétrica que chega às fazendas permite:",
+"o": [
+"Usar máquinas, bombas de água e geladeiras",
+"Só acender fogueira",
+"Desligar o rádio",
+"Parar de irrigar"
+],
+"x": "A eletricidade mudou o trabalho e a vida no campo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c013",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🏘️ Uma cidade pequena cercada de fazendas costuma ter comércio voltado para:",
+"o": [
+"Venda de ferramentas, sementes e ração",
+"Navios e portos",
+"Grandes bolsas de valores",
+"Metrô"
+],
+"x": "O comércio local atende quem trabalha no campo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c014",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🎓 Uma ideia nova de plantio, criada numa universidade, chega ao agricultor. Isso é um fluxo de:",
+"o": [
+"Ideias e conhecimento",
+"Gado",
+"Água",
+"Areia"
+],
+"x": "Pesquisas da cidade ajudam a produzir melhor no campo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c015",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🚚 Um caminhão leva soja da fazenda até o porto. A soja vai ser:",
+"o": [
+"Vendida para outros lugares e até outros países",
+"Plantada no porto",
+"Guardada para sempre",
+"Jogada fora"
+],
+"x": "A produção do campo circula pelo país e pelo mundo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c016",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "💧 A água que abastece muitas cidades vem de rios e represas que ficam:",
+"o": [
+"Fora da área urbana, no campo",
+"Dentro dos prédios",
+"No asfalto",
+"Nas lojas"
+],
+"x": "A cidade depende de áreas rurais para ter água.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c017",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🧀 O queijo artesanal feito no sítio e vendido na cidade mostra o trabalho de:",
+"o": [
+"Produtores do campo",
+"Mineiros de carvão",
+"Pescadores do mar",
+"Operários de navio"
+],
+"x": "Muitas famílias rurais transformam o leite em queijo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c018",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🏫 Uma escola rural fica:",
+"o": [
+"No campo",
+"No centro da cidade grande",
+"Dentro de um shopping",
+"No porto"
+],
+"x": "Escolas rurais atendem crianças que moram no campo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c019",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🔄 Se as estradas que ligam o campo à cidade ficarem bloqueadas, o que acontece no mercado?",
+"o": [
+"Pode faltar alimento fresco",
+"Sobra comida",
+"Nada muda",
+"Chegam mais frutas"
+],
+"x": "O abastecimento da cidade depende do transporte.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c020",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🌽 Se a seca estraga a colheita de milho, o preço do milho na cidade tende a:",
+"o": [
+"Subir",
+"Cair pela metade",
+"Sumir",
+"Ficar sempre igual"
+],
+"x": "Com menos produto, o preço costuma aumentar.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c021",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🛒 Um supermercado da cidade compra laranjas de vários estados. Isso mostra que a cidade depende de:",
+"o": [
+"Produção do campo de muitos lugares",
+"Só de fábricas",
+"Só de shoppings",
+"Só de bancos"
+],
+"x": "Os alimentos vêm de áreas rurais de várias regiões.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c022",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🏡 Chácaras perto da cidade que produzem verduras para a feira formam o:",
+"o": [
+"Cinturão verde",
+"Centro comercial",
+"Distrito industrial",
+"Porto seco"
+],
+"x": "O cinturão verde abastece a cidade com produtos frescos.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c023",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "📱 O agricultor fez o pagamento das sementes pelo celular. Ele usou um serviço:",
+"o": [
+"Bancário",
+"De pesca",
+"De mineração",
+"De pastagem"
+],
+"x": "Serviços da cidade também chegam ao campo pela tecnologia.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c024",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🎉 Festas como a do peão ou da colheita atraem gente da cidade. Isso é uma troca:",
+"o": [
+"Cultural",
+"De matéria-prima",
+"De energia",
+"De água"
+],
+"x": "Campo e cidade também trocam cultura e costumes.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c025",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "👩‍🌾 Quem trabalha plantando e colhendo alimentos é o:",
+"o": [
+"Agricultor",
+"Pecuarista",
+"Caixa de banco",
+"Motorista de ônibus"
+],
+"x": "A agricultura é o cultivo de plantas.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c026",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🐄 Quem cria gado, porcos ou galinhas trabalha na:",
+"o": [
+"Pecuária",
+"Agricultura de grãos",
+"Indústria têxtil",
+"Construção"
+],
+"x": "A pecuária é a criação de animais.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c027",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🐟 Quem vive de pegar peixes no rio ou no mar trabalha na:",
+"o": [
+"Pesca",
+"Pecuária",
+"Mineração",
+"Agricultura"
+],
+"x": "A pesca é uma atividade do setor primário.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c028",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🍯 Quem cria abelhas para produzir mel é o:",
+"o": [
+"Apicultor",
+"Avicultor",
+"Piscicultor",
+"Agricultor de soja"
+],
+"x": "Apicultura é a criação de abelhas.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c029",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🐔 A criação de galinhas para ovos e carne se chama:",
+"o": [
+"Avicultura",
+"Apicultura",
+"Piscicultura",
+"Silvicultura"
+],
+"x": "Aves são criadas em granjas.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c030",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🐠 Criar peixes em tanques é a:",
+"o": [
+"Piscicultura",
+"Avicultura",
+"Apicultura",
+"Agricultura"
+],
+"x": "Muitos sítios criam tilápias em tanques.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c031",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🌿 Juntar castanhas, açaí e frutos da floresta sem derrubá-la é o:",
+"o": [
+"Extrativismo vegetal",
+"Pecuária",
+"Indústria",
+"Comércio"
+],
+"x": "O extrativismo retira da natureza o que ela oferece.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c032",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🥜 A castanha-do-pará é coletada por trabalhadores chamados:",
+"o": [
+"Castanheiros",
+"Seringueiros de carro",
+"Pescadores de lagosta",
+"Mineiros"
+],
+"x": "A coleta da castanha é tradicional na Amazônia.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c033",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🌳 Quem extrai o látex das seringueiras para fazer borracha é o:",
+"o": [
+"Seringueiro",
+"Castanheiro",
+"Pescador",
+"Vaqueiro"
+],
+"x": "O látex é retirado por pequenos cortes no tronco.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c034",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🤠 No sertão, quem cuida do gado montado a cavalo é o:",
+"o": [
+"Vaqueiro",
+"Pescador",
+"Seringueiro",
+"Feirante"
+],
+"x": "O vaqueiro conduz e cuida do rebanho.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c035",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "👷 Quem trabalha construindo prédios e casas na cidade é o:",
+"o": [
+"Pedreiro ou operário da construção",
+"Agricultor",
+"Vaqueiro",
+"Pescador"
+],
+"x": "A construção civil é um trabalho comum na cidade.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c036",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🏭 Quem trabalha nas fábricas transformando materiais em produtos é o:",
+"o": [
+"Operário",
+"Agricultor",
+"Apicultor",
+"Castanheiro"
+],
+"x": "O trabalho industrial predomina nas cidades.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c037",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🛍️ Vender produtos numa loja é um trabalho do:",
+"o": [
+"Comércio",
+"Extrativismo",
+"Pecuária",
+"Pesca"
+],
+"x": "O comércio faz os produtos chegarem às pessoas.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c038",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "💻 Programar aplicativos, dar aulas e atender em hospitais são trabalhos de:",
+"o": [
+"Serviços",
+"Agricultura",
+"Pecuária",
+"Mineração"
+],
+"x": "O setor de serviços é muito forte nas cidades.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c039",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "⏰ O trabalho no campo muitas vezes começa bem cedo porque:",
+"o": [
+"Depende da luz do dia e do clima",
+"É proibido trabalhar à tarde",
+"Os animais dormem de dia",
+"Não há relógio"
+],
+"x": "Plantio, colheita e ordenha seguem o ritmo da natureza.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c040",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "☔ Uma chuva forte pode atrapalhar mais o trabalho de quem:",
+"o": [
+"Colhe na lavoura",
+"Trabalha num escritório",
+"Atende numa loja fechada",
+"Dá aula numa sala"
+],
+"x": "O trabalho ao ar livre depende do tempo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c041",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🗓️ A época de plantar e colher no campo depende principalmente:",
+"o": [
+"Das estações e das chuvas",
+"Do horário do ônibus",
+"Dos feriados da cidade",
+"Da novela"
+],
+"x": "Cada cultura tem sua época certa.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c042",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🚜 Uma colheitadeira faz em poucas horas o trabalho de muitas pessoas. Isso é a:",
+"o": [
+"Mecanização do campo",
+"Urbanização",
+"Extrativismo",
+"Artesanato"
+],
+"x": "Máquinas mudaram o trabalho rural.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c043",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🧑‍🌾 A agricultura feita pela própria família, em pequenas propriedades, se chama:",
+"o": [
+"Agricultura familiar",
+"Agronegócio de exportação",
+"Indústria pesada",
+"Comércio exterior"
+],
+"x": "Grande parte dos alimentos do dia a dia vem da agricultura familiar.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c044",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🌾 Grandes fazendas com muitas máquinas que plantam soja para exportar praticam a:",
+"o": [
+"Agricultura comercial em larga escala",
+"Agricultura de quintal",
+"Extrativismo",
+"Pesca artesanal"
+],
+"x": "É produção em grande escala, voltada para venda.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c045",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🎣 O pescador que usa canoa, rede pequena e vende no próprio vilarejo faz a pesca:",
+"o": [
+"Artesanal",
+"Industrial",
+"Esportiva de navio",
+"Proibida"
+],
+"x": "A pesca artesanal é feita em pequena escala.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c046",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🛳️ Grandes barcos com redes enormes e congeladores fazem a pesca:",
+"o": [
+"Industrial",
+"Artesanal",
+"De quintal",
+"Com vara"
+],
+"x": "A pesca industrial captura grandes quantidades.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c047",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🧑‍💼 Uma diferença entre o trabalho na cidade e no campo é que, na cidade, há mais trabalho:",
+"o": [
+"Em lojas, escritórios e fábricas",
+"Em lavouras",
+"Com gado solto",
+"Com colheita de frutas"
+],
+"x": "Cada espaço tem atividades mais comuns.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c048",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🤝 Num mutirão, vizinhos do campo se juntam para:",
+"o": [
+"Ajudar uns aos outros numa tarefa",
+"Competir",
+"Fechar a estrada",
+"Vender terras"
+],
+"x": "O mutirão é uma tradição de trabalho coletivo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c049",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🌱 Uma cooperativa de agricultores serve para:",
+"o": [
+"Juntar forças para produzir e vender melhor",
+"Acabar com as plantações",
+"Cobrar mais caro dos sócios",
+"Proibir a venda"
+],
+"x": "Na cooperativa, os associados dividem custos e ganhos.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c050",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🧒 No Brasil, crianças podem trabalhar na lavoura no lugar de ir à escola?",
+"o": [
+"Não, a lei protege as crianças do trabalho infantil",
+"Sim, sempre",
+"Só nas férias de inverno o dia todo",
+"Só se o patrão deixar"
+],
+"x": "O ECA garante que criança estuda e brinca, e não trabalha.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c051",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "⛑️ O agricultor que aplica produtos na plantação precisa usar:",
+"o": [
+"Luvas, máscara e roupa de proteção",
+"Chinelo e bermuda",
+"Nada",
+"Óculos de sol só"
+],
+"x": "Equipamentos de proteção evitam acidentes.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c052",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🧑‍🔧 O mecânico que conserta tratores trabalha num serviço que ajuda o:",
+"o": [
+"Campo",
+"Mar",
+"Céu",
+"Deserto"
+],
+"x": "Serviços da cidade apoiam a produção rural.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c053",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🌄 Hoje muitas pessoas que moram na cidade trabalham no campo, e o contrário também. Isso mostra que:",
+"o": [
+"Campo e cidade estão cada vez mais ligados",
+"Ninguém trabalha no campo",
+"A cidade não tem trabalho",
+"Estradas não existem"
+],
+"x": "As pessoas circulam entre os dois espaços.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c054",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🛠️ O artesão que faz cestos de palha numa comunidade rural transforma:",
+"o": [
+"Matéria-prima natural em produto",
+"Plástico em petróleo",
+"Carro em bicicleta",
+"Leite em pedra"
+],
+"x": "O artesanato usa materiais da natureza.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c055",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🧺 O trabalho de quem vende na feira começa cedo porque:",
+"o": [
+"É preciso montar a barraca antes dos clientes chegarem",
+"A feira só abre à noite",
+"As frutas acordam cedo",
+"Não há outro motivo"
+],
+"x": "O feirante organiza tudo de madrugada.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c056",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🚛 O motorista de caminhão que leva a colheita até a cidade trabalha no setor de:",
+"o": [
+"Transporte",
+"Pesca",
+"Pecuária",
+"Mineração"
+],
+"x": "O transporte liga quem produz a quem compra.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c057",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🌱 A matéria-prima é aquilo que:",
+"o": [
+"Vira outro produto depois de transformada",
+"Já está pronta para usar",
+"Só existe na cidade",
+"Não vem da natureza"
+],
+"x": "Algodão vira tecido, trigo vira farinha.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c058",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🌾 O trigo, depois de moído no moinho, vira:",
+"o": [
+"Farinha",
+"Açúcar",
+"Sal",
+"Leite"
+],
+"x": "A farinha é usada para fazer pães e massas.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c059",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🍬 A cana-de-açúcar é a matéria-prima de:",
+"o": [
+"Açúcar e etanol",
+"Farinha de trigo",
+"Papel de seda",
+"Chocolate"
+],
+"x": "A cana é processada em usinas.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c060",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🍫 O chocolate é feito a partir das sementes do:",
+"o": [
+"Cacau",
+"Café",
+"Coco",
+"Milho"
+],
+"x": "O cacau é cultivado na Bahia e no Pará.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c061",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "📄 O papel é feito principalmente com:",
+"o": [
+"Madeira de árvores plantadas",
+"Pedra",
+"Areia",
+"Petróleo puro"
+],
+"x": "Florestas plantadas de eucalipto abastecem as fábricas de papel.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c062",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🧥 A lã de ovelha vira fio e depois:",
+"o": [
+"Roupa, como blusa e cachecol",
+"Papel",
+"Vidro",
+"Tijolo"
+],
+"x": "A lã é tecida para virar agasalho.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c063",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🍶 O vidro é fabricado principalmente com:",
+"o": [
+"Areia derretida em alta temperatura",
+"Madeira",
+"Leite",
+"Algodão"
+],
+"x": "A areia é aquecida até ficar líquida e depois é moldada.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c064",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🧱 O tijolo é feito de:",
+"o": [
+"Barro cozido no forno",
+"Plástico",
+"Algodão",
+"Açúcar"
+],
+"x": "As olarias moldam e queimam o barro.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c065",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🛢️ O plástico das garrafas vem do:",
+"o": [
+"Petróleo",
+"Algodão",
+"Leite",
+"Trigo"
+],
+"x": "O petróleo é refinado e transformado em plástico.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c066",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🥤 O suco de caixinha passa por quais etapas?",
+"o": [
+"Colheita da fruta, fábrica, transporte e loja",
+"Loja, fruta e árvore",
+"Só a árvore",
+"Só a fábrica"
+],
+"x": "Produção, circulação e consumo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c067",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🔄 Produção, circulação e consumo. Levar o produto da fábrica até a loja é a etapa de:",
+"o": [
+"Circulação",
+"Produção",
+"Consumo",
+"Plantio"
+],
+"x": "Circular é transportar e distribuir.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c068",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🛍️ Quando a família compra e usa o produto, chegamos à etapa de:",
+"o": [
+"Consumo",
+"Produção",
+"Circulação",
+"Extração"
+],
+"x": "O consumo é o uso do produto final.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c069",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🏭 Transformar o leite em iogurte numa fábrica é a etapa de:",
+"o": [
+"Produção ou transformação",
+"Consumo",
+"Circulação",
+"Descarte"
+],
+"x": "A indústria transforma a matéria-prima.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c070",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🥛 Qual é a ordem certa do leite até a geladeira de casa?",
+"o": [
+"Fazenda, laticínio, mercado, casa",
+"Casa, mercado, fazenda",
+"Mercado, fazenda, casa",
+"Laticínio, casa, fazenda"
+],
+"x": "O leite é ordenhado, processado e vendido.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c071",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "👟 O couro de um sapato veio da:",
+"o": [
+"Pecuária",
+"Pesca",
+"Mineração",
+"Agricultura de arroz"
+],
+"x": "O couro é retirado do gado criado no campo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c072",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🍞 O pão da padaria é feito com farinha, que vem do trigo. O trigo foi produzido:",
+"o": [
+"No campo",
+"No forno",
+"Na loja",
+"No caminhão"
+],
+"x": "A matéria-prima vem da agricultura.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c073",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🪙 O ferro usado para fazer panelas e carros é extraído na:",
+"o": [
+"Mineração",
+"Pecuária",
+"Pesca",
+"Agricultura"
+],
+"x": "O minério de ferro é retirado do solo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c074",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🔩 Depois de extraído, o minério de ferro é levado para a siderúrgica, onde vira:",
+"o": [
+"Aço",
+"Papel",
+"Vidro",
+"Borracha"
+],
+"x": "O aço é usado em construções, carros e eletrodomésticos.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c075",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🛞 Os pneus podem ser feitos com borracha natural, retirada da:",
+"o": [
+"Seringueira",
+"Bananeira",
+"Laranjeira",
+"Mangueira"
+],
+"x": "O látex da seringueira vira borracha.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c076",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "☕ O café passa por colheita, secagem e torra. A torra acontece:",
+"o": [
+"Na indústria, antes de ir para o mercado",
+"No pé de café",
+"Na xícara",
+"No caminhão"
+],
+"x": "Depois de torrado e moído, o café é embalado.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c077",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🍊 Para o suco de laranja chegar a outros países, ele viaja principalmente de:",
+"o": [
+"Navio",
+"Bicicleta",
+"Carroça",
+"Balão"
+],
+"x": "O Brasil exporta suco de laranja por navios.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c078",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "📦 A embalagem de um produto serve para:",
+"o": [
+"Proteger e informar sobre o produto",
+"Deixar o produto mais pesado",
+"Esconder a data de validade",
+"Estragar o produto"
+],
+"x": "A embalagem traz validade, ingredientes e origem.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c079",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🗓️ Por que é importante olhar a data de validade dos alimentos?",
+"o": [
+"Para não consumir produto estragado",
+"Para saber a cor",
+"Para saber o peso do caminhão",
+"Para escolher a música"
+],
+"x": "A validade mostra até quando o alimento é seguro.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c080",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "♻️ Depois do consumo, a garrafa de vidro pode voltar para a fábrica pela:",
+"o": [
+"Reciclagem",
+"Extração",
+"Mineração",
+"Pesca"
+],
+"x": "O vidro pode ser reciclado muitas vezes.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c081",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🧑‍🏭 Um produto artesanal é feito:",
+"o": [
+"À mão, em pequena quantidade",
+"Por robôs em grande quantidade",
+"Só em fábricas enormes",
+"Sem nenhuma pessoa"
+],
+"x": "O artesanato valoriza o trabalho manual.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c082",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🤖 Um produto industrial costuma ser feito:",
+"o": [
+"Em grande quantidade, com máquinas",
+"Um por vez à mão sempre",
+"Sem matéria-prima",
+"Só no campo"
+],
+"x": "A indústria produz em série.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c083",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🏷️ Na etiqueta da camiseta está escrito 100% algodão. A matéria-prima veio:",
+"o": [
+"Da plantação de algodão",
+"Do petróleo",
+"Da ovelha",
+"Da mineração"
+],
+"x": "O algodão é uma planta cultivada no campo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c084",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🌽 Milho pode virar pipoca, fubá e ração. Isso mostra que uma matéria-prima:",
+"o": [
+"Pode virar vários produtos",
+"Só vira um produto",
+"Não pode ser transformada",
+"Só serve para plantar"
+],
+"x": "A mesma matéria-prima gera produtos diferentes.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c085",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🥥 Do coco se fazem água de coco, doces e óleo. O coco é uma matéria-prima:",
+"o": [
+"Vegetal",
+"Mineral",
+"Animal",
+"Sintética"
+],
+"x": "Ele vem de uma planta, o coqueiro.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c086",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🧈 Manteiga e queijo vêm do leite. O leite é uma matéria-prima:",
+"o": [
+"Animal",
+"Vegetal",
+"Mineral",
+"Plástica"
+],
+"x": "Ele é produzido por vacas, cabras e búfalas.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c087",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🪨 Sal, ferro e areia são matérias-primas:",
+"o": [
+"Minerais",
+"Vegetais",
+"Animais",
+"Industriais"
+],
+"x": "Vêm do solo, das rochas ou do mar.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c088",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🧂 O sal de cozinha pode ser obtido evaporando a água do mar em:",
+"o": [
+"Salinas",
+"Fábricas de papel",
+"Pastos",
+"Pomares"
+],
+"x": "O Rio Grande do Norte é grande produtor de sal marinho.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c089",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🛳️ Os portos são importantes na circulação porque:",
+"o": [
+"Recebem e enviam mercadorias por navio",
+"Plantam alimentos",
+"Fabricam roupas",
+"Criam gado"
+],
+"x": "Muito do que o Brasil vende ao exterior sai pelos portos.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c090",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🚂 Trens de carga levam minério das minas até os portos. Isso faz parte da etapa de:",
+"o": [
+"Circulação",
+"Consumo",
+"Extração",
+"Descarte"
+],
+"x": "O transporte faz a mercadoria circular.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c091",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🏬 Quem compra do produtor em grande quantidade para revender às lojas é o:",
+"o": [
+"Atacadista",
+"Consumidor final",
+"Agricultor",
+"Minerador"
+],
+"x": "O atacado faz a ponte entre produção e varejo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c092",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "💰 Por que uma fruta pode custar mais caro na cidade do que no sítio?",
+"o": [
+"Inclui transporte, armazenamento e lucro do comércio",
+"Na cidade a fruta é maior",
+"A fruta da cidade é de ouro",
+"O sítio cobra mais"
+],
+"x": "Cada etapa até a loja tem um custo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c093",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🍓 Comprar frutas da época e produzidas perto de casa ajuda a:",
+"o": [
+"Reduzir o transporte e apoiar produtores locais",
+"Gastar mais combustível",
+"Prejudicar o agricultor",
+"Aumentar a poluição"
+],
+"x": "Produtos locais viajam menos.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c094",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🌎 Uma bicicleta pode ter peças feitas em vários países. Isso mostra que a produção:",
+"o": [
+"Envolve lugares do mundo todo",
+"Acontece num lugar só",
+"Não precisa de transporte",
+"Não usa matéria-prima"
+],
+"x": "Muitas mercadorias são montadas com peças de várias origens.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c095",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🍦 O sorvete de açaí junta produtos de onde?",
+"o": [
+"Do campo (açaí e leite) e da indústria (embalagem e congelamento)",
+"Só da cidade",
+"Só do mar",
+"Só da mineração"
+],
+"x": "Campo e indústria participam juntos.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c096",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🧃 Na fábrica de sucos, a fruta é lavada, espremida e embalada. Essa fábrica está no setor:",
+"o": [
+"Secundário, da indústria",
+"Primário",
+"Terciário",
+"Doméstico"
+],
+"x": "A indústria transforma matérias-primas.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c097",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🌾 Plantar e colher arroz fazem parte do setor:",
+"o": [
+"Primário",
+"Secundário",
+"Terciário",
+"Industrial"
+],
+"x": "O setor primário retira produtos da natureza.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c098",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🏪 Vender o arroz no supermercado faz parte do setor:",
+"o": [
+"Terciário, de comércio e serviços",
+"Primário",
+"Secundário",
+"Extrativo"
+],
+"x": "O comércio pertence ao setor terciário.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c099",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🧵 Qual é a ordem certa para fazer uma camiseta?",
+"o": [
+"Algodão, fio, tecido, costura",
+"Costura, algodão, fio",
+"Tecido, algodão, fio",
+"Fio, costura, algodão"
+],
+"x": "Primeiro a fibra, depois o fio e o tecido, por último a costura.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c100",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🍫 Qual é a ordem certa até a barra de chocolate?",
+"o": [
+"Cacau colhido, sementes secas, fábrica, loja",
+"Loja, fábrica, cacau",
+"Fábrica, cacau, loja",
+"Cacau, loja, fábrica"
+],
+"x": "O cacau é processado na fábrica e depois vendido.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c101",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🍯 Antes de chegar ao pote do mercado, o mel é:",
+"o": [
+"Retirado das colmeias, filtrado e embalado",
+"Fabricado com açúcar e corante",
+"Tirado das flores pelo apicultor",
+"Feito na loja"
+],
+"x": "As abelhas produzem o mel e o apicultor o coleta.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c102",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🥚 Os ovos do mercado chegam lá depois de:",
+"o": [
+"Saírem da granja, serem selecionados e embalados",
+"Serem fabricados numa indústria de plástico",
+"Nascerem no mercado",
+"Virem do mar"
+],
+"x": "A granja produz e o transporte leva às lojas.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c103",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🪑 Uma cadeira de madeira certificada indica que a madeira veio de:",
+"o": [
+"Floresta manejada de forma responsável",
+"Floresta derrubada ilegalmente",
+"Plástico reciclado",
+"Lugar desconhecido"
+],
+"x": "O selo mostra a origem legal e responsável.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c104",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "📱 Um celular velho não deve ir para o lixo comum porque:",
+"o": [
+"Tem materiais que podem poluir e podem ser reaproveitados",
+"É feito só de papel",
+"Não tem nada dentro",
+"Vira adubo"
+],
+"x": "Lixo eletrônico deve ir para pontos de coleta.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c105",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🛒 Consumir de forma consciente significa:",
+"o": [
+"Comprar só o necessário e pensar no ambiente",
+"Comprar tudo o que aparece",
+"Jogar fora coisas novas",
+"Nunca reaproveitar nada"
+],
+"x": "O consumo consciente reduz desperdício.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c106",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🗑️ Que etapa vem depois do consumo de um produto?",
+"o": [
+"O descarte ou a reciclagem",
+"A plantação",
+"A extração",
+"A fabricação de novo do zero"
+],
+"x": "Pensar no descarte faz parte do ciclo do produto.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c107",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🍌 A banana colhida verde amadurece no caminho até a cidade. Isso ajuda a:",
+"o": [
+"Chegar boa para o consumo, sem estragar",
+"Ficar azul",
+"Pesar menos de propósito",
+"Virar outra fruta"
+],
+"x": "Colher no ponto certo evita perdas no transporte.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c108",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🧊 Por que carnes e leite precisam de caminhões refrigerados?",
+"o": [
+"Para não estragarem durante a viagem",
+"Para ficarem mais pesados",
+"Para mudar o sabor",
+"Para economizar estrada"
+],
+"x": "O frio conserva os alimentos.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c109",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🍅 Muitos alimentos se perdem no caminho entre o campo e a mesa. Isso se chama:",
+"o": [
+"Desperdício",
+"Reciclagem",
+"Plantio",
+"Exportação"
+],
+"x": "Embalagem e transporte melhores ajudam a reduzir perdas.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c110",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🏷️ Saber de onde vem um alimento ajuda o consumidor a:",
+"o": [
+"Escolher produtos de origem conhecida",
+"Pagar sempre mais",
+"Esquecer a validade",
+"Desperdiçar"
+],
+"x": "A origem aparece no rótulo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c111",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🌱 Um produto orgânico é cultivado:",
+"o": [
+"Sem agrotóxicos e adubos químicos",
+"Com mais veneno",
+"Em fábrica",
+"Dentro de plástico"
+],
+"x": "A produção orgânica segue regras próprias.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c112",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE08",
+"e": "🥖 A padaria do bairro compra farinha, faz pães e vende. Ela faz parte de quais etapas?",
+"o": [
+"Produção e consumo local, ligando campo e cidade",
+"Só de mineração",
+"Só de pesca",
+"Nenhuma"
+],
+"x": "A padaria transforma e vende para o bairro.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c113",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🧭 Ventura fez uma lista: soja, parafuso, alface, ônibus. Quais vieram do campo?",
+"o": [
+"Soja e alface",
+"Parafuso e ônibus",
+"Soja e ônibus",
+"Alface e parafuso"
+],
+"x": "Parafusos e ônibus são produtos industriais.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c114",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE04",
+"e": "🗺️ Uma cidade que depende da colheita da laranja em volta dela mostra que:",
+"o": [
+"A economia do campo movimenta a cidade",
+"A cidade não precisa do campo",
+"A laranja nasce na praça",
+"A fazenda fica no centro"
+],
+"x": "Muitos empregos urbanos dependem do campo.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c115",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🌻 Numa horta comunitária da cidade, os moradores:",
+"o": [
+"Plantam juntos em terrenos do bairro",
+"Criam gado",
+"Mineram ferro",
+"Pescam no mar"
+],
+"x": "A agricultura também pode existir dentro da cidade.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c116",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "🏙️ Hortas em cima de prédios e em terrenos vazios da cidade são exemplos de agricultura:",
+"o": [
+"Urbana",
+"Industrial",
+"Extrativista",
+"De larga escala"
+],
+"x": "Plantar na cidade aproxima as pessoas dos alimentos.",
+"s": false
+},
+{
+"id": "geo-4-campo-cidade:c117",
+"topico": "geo-4-campo-cidade",
+"hab": "EF04GE07",
+"e": "👵 A vovó lembra que antes se colhia o feijão à mão. Hoje muitas fazendas usam máquinas. O que mudou?",
+"o": [
+"A tecnologia no trabalho do campo",
+"O feijão",
+"O Sol",
+"A chuva"
+],
+"x": "A mecanização mudou a forma de trabalhar.",
+"s": false
+}
+]
+}
