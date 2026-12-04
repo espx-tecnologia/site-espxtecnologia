@@ -1,0 +1,776 @@
+{
+"topico": "por-4-noticia",
+"autor": "claude",
+"itens": [
+{
+"id": "por-4-noticia:c001",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🐢 Notícia: \"Na manhã de terça-feira, voluntários soltaram 200 filhotes de tartaruga na praia de Pirambu, em Sergipe.\" QUANDO aconteceu?",
+"o": [
+"Na manhã de terça-feira",
+"Em Pirambu",
+"Os voluntários",
+"200 filhotes"
+],
+"x": "Quando indica o momento do fato.",
+"s": false
+},
+{
+"id": "por-4-noticia:c002",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🐢 Voltando à notícia das tartarugas soltas por voluntários: em que lugar os filhotes foram levados até o mar?",
+"o": [
+"Na praia de Pirambu, em Sergipe",
+"Na terça-feira",
+"Os voluntários",
+"Na manhã"
+],
+"x": "Onde indica o lugar do fato.",
+"s": false
+},
+{
+"id": "por-4-noticia:c003",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🐢 Ainda a mesma notícia das tartarugas: QUEM soltou os filhotes?",
+"o": [
+"Voluntários",
+"Turistas de Sergipe",
+"Pescadores",
+"Professores"
+],
+"x": "Quem indica os participantes.",
+"s": false
+},
+{
+"id": "por-4-noticia:c004",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🐢 Na notícia das tartarugas, O QUE aconteceu?",
+"o": [
+"Filhotes de tartaruga foram soltos na praia",
+"Uma escola foi inaugurada",
+"Choveu muito",
+"Um barco afundou"
+],
+"x": "O que é o fato principal.",
+"s": false
+},
+{
+"id": "por-4-noticia:c005",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "📚 \"A biblioteca municipal de Ouro Branco ganhou 3 mil livros novos na última segunda-feira, doados por uma editora.\" Quem doou os livros?",
+"o": [
+"Uma editora",
+"A biblioteca",
+"Os leitores",
+"A prefeitura"
+],
+"x": "A notícia informa o doador.",
+"s": false
+},
+{
+"id": "por-4-noticia:c006",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "📚 Na notícia da biblioteca de Ouro Branco, quantos livros foram doados?",
+"o": [
+"3 mil",
+"300",
+"30",
+"3"
+],
+"x": "A quantidade aparece no texto.",
+"s": false
+},
+{
+"id": "por-4-noticia:c007",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🌳 \"Alunos da Escola Esperança plantaram 50 mudas de ipê na praça central, no sábado, para comemorar o Dia da Árvore.\" POR QUE plantaram as mudas?",
+"o": [
+"Para comemorar o Dia da Árvore",
+"Porque choveu",
+"Porque a praça fechou",
+"Para vender as mudas"
+],
+"x": "Por que indica o motivo do fato.",
+"s": false
+},
+{
+"id": "por-4-noticia:c008",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🌳 Na notícia das mudas de ipê, ONDE elas foram plantadas?",
+"o": [
+"Na praça central",
+"Na Escola Esperança",
+"No sábado",
+"No Dia da Árvore"
+],
+"x": "O lugar foi a praça central.",
+"s": false
+},
+{
+"id": "por-4-noticia:c009",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🌳 Na notícia das mudas de ipê, QUANDO foi o plantio?",
+"o": [
+"No sábado",
+"Na praça central",
+"Na escola",
+"Em 50 dias"
+],
+"x": "O tempo do fato foi sábado.",
+"s": false
+},
+{
+"id": "por-4-noticia:c010",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🚒 \"Um gato que estava preso no alto de uma árvore foi resgatado pelos bombeiros na tarde de ontem, no bairro Jardim.\" Quem foi resgatado?",
+"o": [
+"Um gato",
+"Os bombeiros",
+"Uma árvore",
+"O bairro"
+],
+"x": "O gato é o participante resgatado.",
+"s": false
+},
+{
+"id": "por-4-noticia:c011",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🚒 Na notícia do gato na árvore, quem fez o resgate?",
+"o": [
+"Os bombeiros",
+"Os vizinhos",
+"O dono do gato",
+"A polícia"
+],
+"x": "Os bombeiros são os participantes que agiram.",
+"s": false
+},
+{
+"id": "por-4-noticia:c012",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🗞️ Numa notícia, o texto pequeno logo abaixo do título, que resume o fato, se chama:",
+"o": [
+"Linha fina ou subtítulo",
+"Legenda da foto",
+"Rodapé",
+"Assinatura"
+],
+"x": "Ele dá mais detalhes do que o título.",
+"s": false
+},
+{
+"id": "por-4-noticia:c013",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "📰 O primeiro parágrafo da notícia, que responde o que, quem, quando e onde, se chama:",
+"o": [
+"Lide",
+"Conclusão",
+"Legenda",
+"Manchete"
+],
+"x": "O lide traz as informações principais.",
+"s": false
+},
+{
+"id": "por-4-noticia:c014",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "📷 O texto curto que explica uma foto na notícia se chama:",
+"o": [
+"Legenda",
+"Manchete",
+"Lide",
+"Título do jornal"
+],
+"x": "A legenda descreve a imagem.",
+"s": false
+},
+{
+"id": "por-4-noticia:c015",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🧑‍💼 O profissional que apura os fatos e escreve notícias é o:",
+"o": [
+"Jornalista ou repórter",
+"Ator",
+"Cozinheiro",
+"Piloto"
+],
+"x": "Ele investiga e confere as informações.",
+"s": false
+},
+{
+"id": "por-4-noticia:c016",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🔎 Antes de publicar uma notícia, o jornalista deve:",
+"o": [
+"Conferir se as informações são verdadeiras",
+"Inventar detalhes",
+"Publicar só boatos",
+"Esconder o lugar"
+],
+"x": "Apurar é checar os fatos.",
+"s": false
+},
+{
+"id": "por-4-noticia:c017",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🏆 \"O time de vôlei da Escola Sol venceu o campeonato municipal neste domingo, no ginásio da cidade, por 3 sets a 1.\" Qual foi o placar?",
+"o": [
+"3 sets a 1",
+"1 a 0",
+"2 a 2",
+"3 a 3"
+],
+"x": "O resultado aparece no fim da frase.",
+"s": false
+},
+{
+"id": "por-4-noticia:c018",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🏆 Na notícia do vôlei, QUEM venceu?",
+"o": [
+"O time da Escola Sol",
+"O ginásio da cidade",
+"A prefeitura",
+"O time visitante"
+],
+"x": "O participante vencedor foi a Escola Sol.",
+"s": false
+},
+{
+"id": "por-4-noticia:c019",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🏆 Na notícia do vôlei, ONDE foi o jogo?",
+"o": [
+"No ginásio da cidade",
+"Na Escola Sol",
+"No domingo",
+"Na praia"
+],
+"x": "O local é o ginásio.",
+"s": false
+},
+{
+"id": "por-4-noticia:c020",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🌧️ \"Uma chuva forte alagou ruas do centro de Belém na noite de quinta-feira. Ninguém se feriu.\" Qual foi o fato?",
+"o": [
+"Ruas alagaram por causa da chuva",
+"Uma festa no centro",
+"Uma escola fechou",
+"Um show aconteceu"
+],
+"x": "O fato principal é o alagamento.",
+"s": false
+},
+{
+"id": "por-4-noticia:c021",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🌧️ Na notícia da chuva em Belém, QUANDO aconteceu?",
+"o": [
+"Na noite de quinta-feira",
+"No centro de Belém",
+"Ninguém se feriu",
+"Uma chuva forte"
+],
+"x": "O tempo é a noite de quinta.",
+"s": false
+},
+{
+"id": "por-4-noticia:c022",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🦜 \"Pesquisadores encontraram uma nova espécie de sapo na Mata Atlântica do Espírito Santo, em março.\" O que foi descoberto?",
+"o": [
+"Uma nova espécie de sapo",
+"Uma árvore gigante",
+"Um rio novo",
+"Uma caverna"
+],
+"x": "O fato é a descoberta da espécie.",
+"s": false
+},
+{
+"id": "por-4-noticia:c023",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🦜 Na notícia da nova espécie, QUEM fez a descoberta?",
+"o": [
+"Pesquisadores",
+"Turistas",
+"Alunos de uma escola",
+"Bombeiros"
+],
+"x": "Os participantes são os pesquisadores.",
+"s": false
+},
+{
+"id": "por-4-noticia:c024",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🎨 \"A exposição de desenhos dos alunos do 4º ano fica aberta até sexta-feira no saguão da escola.\" ATÉ QUANDO a exposição fica aberta?",
+"o": [
+"Até sexta-feira",
+"Até o 4º ano",
+"Até o saguão",
+"Até o fim do ano"
+],
+"x": "A data limite está no texto.",
+"s": false
+},
+{
+"id": "por-4-noticia:c025",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🎨 Na notícia da exposição, ONDE ela acontece?",
+"o": [
+"No saguão da escola",
+"Na sexta-feira",
+"No 4º ano",
+"No museu da cidade"
+],
+"x": "O local é o saguão.",
+"s": false
+},
+{
+"id": "por-4-noticia:c026",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🧭 Ventura vai escrever uma notícia sobre a feira de livros da escola. Qual informação NÃO pode faltar?",
+"o": [
+"Quando e onde a feira vai acontecer",
+"O sabor do lanche dela",
+"A cor do tênis do diretor",
+"A opinião do cachorro"
+],
+"x": "Quando e onde são informações essenciais da notícia.",
+"s": false
+},
+{
+"id": "por-4-noticia:c027",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "📻 Por que as notícias costumam usar verbos no passado, como venceu e plantaram?",
+"o": [
+"Porque contam fatos que já aconteceram",
+"Porque falam só do futuro",
+"Porque são poemas",
+"Porque são inventadas"
+],
+"x": "A notícia relata acontecimentos.",
+"s": false
+},
+{
+"id": "por-4-noticia:c028",
+"topico": "por-4-noticia",
+"hab": "EF04LP14",
+"e": "🗺️ Uma notícia sobre um fato que aconteceu na sua cidade é uma notícia:",
+"o": [
+"Local",
+"Internacional",
+"Inventada",
+"Antiga sempre"
+],
+"x": "Notícias locais falam da cidade ou do bairro.",
+"s": false
+},
+{
+"id": "por-4-noticia:c029",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "📏 Qual frase é um FATO, que pode ser conferido?",
+"o": [
+"A ponte tem 200 metros de comprimento.",
+"A ponte é a mais bonita do mundo.",
+"Todo mundo ama aquela ponte.",
+"A ponte é chata de atravessar."
+],
+"x": "Fatos podem ser medidos ou comprovados.",
+"s": false
+},
+{
+"id": "por-4-noticia:c030",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🗣️ Qual frase é uma OPINIÃO?",
+"o": [
+"O filme de ontem foi o melhor do ano.",
+"O filme durou duas horas.",
+"O filme estreou ontem.",
+"O filme é de animação."
+],
+"x": "Melhor do ano é um julgamento pessoal.",
+"s": false
+},
+{
+"id": "por-4-noticia:c031",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🍕 \"A pizzaria abriu às 18 horas.\" Isso é:",
+"o": [
+"Um fato",
+"Uma opinião",
+"Uma sugestão",
+"Um desejo"
+],
+"x": "O horário pode ser comprovado.",
+"s": false
+},
+{
+"id": "por-4-noticia:c032",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🍕 \"A pizza dessa pizzaria é a mais deliciosa da cidade.\" Isso é:",
+"o": [
+"Uma opinião",
+"Um fato",
+"Uma notícia comprovada",
+"Uma medida"
+],
+"x": "O sabor preferido muda de pessoa para pessoa.",
+"s": false
+},
+{
+"id": "por-4-noticia:c033",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🌡️ \"Hoje fez 32 graus em Cuiabá.\" Isso é:",
+"o": [
+"Um fato",
+"Uma opinião",
+"Um conselho",
+"Uma piada"
+],
+"x": "A temperatura foi medida.",
+"s": false
+},
+{
+"id": "por-4-noticia:c034",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🥵 \"Hoje fez um calor insuportável.\" Isso é:",
+"o": [
+"Uma opinião",
+"Um fato medido",
+"Um número",
+"Uma data"
+],
+"x": "Insuportável depende de quem sente.",
+"s": false
+},
+{
+"id": "por-4-noticia:c035",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🎒 Qual palavra costuma indicar opinião numa frase?",
+"o": [
+"Acho",
+"Mediu",
+"Contou",
+"Aconteceu"
+],
+"x": "Expressões como acho, na minha opinião e para mim indicam opinião.",
+"s": false
+},
+{
+"id": "por-4-noticia:c036",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "💡 \"Na minha opinião, a escola deveria ter mais aulas de música.\" Essa frase é:",
+"o": [
+"Uma opinião com sugestão",
+"Um fato comprovado",
+"Uma notícia",
+"Uma medida"
+],
+"x": "Deveria indica sugestão.",
+"s": false
+},
+{
+"id": "por-4-noticia:c037",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🛍️ Um anúncio diz: \"O tênis Pulo é o mais confortável do mundo!\" Essa frase quer:",
+"o": [
+"Convencer você a comprar",
+"Informar uma medida",
+"Contar uma notícia",
+"Ensinar uma receita"
+],
+"x": "Anúncios usam opiniões para persuadir.",
+"s": false
+},
+{
+"id": "por-4-noticia:c038",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "📢 Por que os anúncios usam palavras como incrível, melhor e imperdível?",
+"o": [
+"Para chamar atenção e convencer",
+"Porque são fatos comprovados",
+"Para informar números",
+"Por acaso"
+],
+"x": "São recursos de persuasão.",
+"s": false
+},
+{
+"id": "por-4-noticia:c039",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🐕 \"O cachorro da vizinha tem 3 anos.\" Isso é um fato porque:",
+"o": [
+"Pode ser comprovado",
+"É o que alguém sente",
+"É um desejo",
+"Não pode ser conferido"
+],
+"x": "A idade pode ser verificada.",
+"s": false
+},
+{
+"id": "por-4-noticia:c040",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🐕 \"O cachorro da vizinha é o mais fofo da rua.\" Isso é uma opinião porque:",
+"o": [
+"Depende do gosto de cada um",
+"Foi medido",
+"Está num documento",
+"É uma data"
+],
+"x": "Fofo é um julgamento pessoal.",
+"s": false
+},
+{
+"id": "por-4-noticia:c041",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🧭 Ventura leu: \"Brasília foi inaugurada em 1960 e é uma cidade linda.\" Qual parte é opinião?",
+"o": [
+"É uma cidade linda",
+"Brasília foi inaugurada",
+"Em 1960",
+"Foi inaugurada em 1960"
+],
+"x": "A data é fato; linda é opinião.",
+"s": false
+},
+{
+"id": "por-4-noticia:c042",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🏊 \"A piscina do clube tem 25 metros e é a mais divertida do bairro.\" Qual parte é fato?",
+"o": [
+"Tem 25 metros",
+"É a mais divertida",
+"Do bairro é a melhor",
+"Todas as partes são opinião"
+],
+"x": "A medida pode ser conferida.",
+"s": false
+},
+{
+"id": "por-4-noticia:c043",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "📰 Numa notícia, o jornalista deve principalmente:",
+"o": [
+"Informar fatos",
+"Dar só a sua opinião",
+"Inventar",
+"Vender produtos"
+],
+"x": "Opiniões aparecem em outros gêneros, como o artigo de opinião.",
+"s": false
+},
+{
+"id": "por-4-noticia:c044",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "✍️ Um texto em que o autor defende o que pensa sobre um assunto é um:",
+"o": [
+"Artigo de opinião",
+"Boletim de chuva",
+"Lista de compras",
+"Receita"
+],
+"x": "Nele o autor argumenta.",
+"s": false
+},
+{
+"id": "por-4-noticia:c045",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🎬 Uma resenha de filme costuma ter:",
+"o": [
+"Informações sobre o filme e a opinião de quem escreveu",
+"Só números",
+"Só a receita da pipoca",
+"Só o horário"
+],
+"x": "A resenha mistura fato e opinião.",
+"s": false
+},
+{
+"id": "por-4-noticia:c046",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🧃 \"O suco tem 200 mililitros.\" e \"O suco é delicioso.\" Qual é fato?",
+"o": [
+"O suco tem 200 mililitros.",
+"O suco é delicioso.",
+"As duas",
+"Nenhuma"
+],
+"x": "A quantidade é medida; o sabor é opinião.",
+"s": false
+},
+{
+"id": "por-4-noticia:c047",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "📊 \"Segundo o IBGE, o Brasil tem mais de 200 milhões de habitantes.\" Isso é um fato porque:",
+"o": [
+"Tem uma fonte confiável e pode ser conferido",
+"É o que alguém acha",
+"É um desejo",
+"É uma propaganda"
+],
+"x": "Citar a fonte ajuda a comprovar.",
+"s": false
+},
+{
+"id": "por-4-noticia:c048",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🧑‍🏫 A professora disse: \"Sugiro que vocês leiam mais livros de aventura.\" Essa frase é:",
+"o": [
+"Uma sugestão",
+"Um fato",
+"Uma notícia",
+"Uma medida"
+],
+"x": "Sugiro indica conselho.",
+"s": false
+},
+{
+"id": "por-4-noticia:c049",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🌍 \"Precisamos cuidar melhor dos rios da cidade.\" Essa frase expressa:",
+"o": [
+"Uma opinião ou sugestão",
+"Um fato medido",
+"Uma data",
+"Um número"
+],
+"x": "Precisamos indica um posicionamento.",
+"s": false
+},
+{
+"id": "por-4-noticia:c050",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🎪 Cartaz: \"Venha ao circo mais emocionante do planeta! Sábado, às 15 horas, na praça.\" Qual parte é fato?",
+"o": [
+"Sábado, às 15 horas, na praça",
+"Mais emocionante do planeta",
+"Venha ao circo",
+"O planeta todo adora"
+],
+"x": "Data, hora e local são fatos.",
+"s": false
+},
+{
+"id": "por-4-noticia:c051",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🍦 Cartaz da sorveteria: \"O sorvete mais cremoso da cidade! Aberto todos os dias das 10h às 22h.\" Qual parte é opinião?",
+"o": [
+"O sorvete mais cremoso da cidade",
+"Aberto todos os dias",
+"Das 10h às 22h",
+"Sorveteria aberta"
+],
+"x": "Mais cremoso é julgamento.",
+"s": false
+},
+{
+"id": "por-4-noticia:c052",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🧭 Ventura quer escrever um texto só com fatos sobre o parque. Qual frase ela deve usar?",
+"o": [
+"O parque tem dois lagos e uma pista de caminhada.",
+"O parque é maravilhoso.",
+"Todo mundo deveria ir ao parque.",
+"É o lugar mais feliz do mundo."
+],
+"x": "Fatos descrevem o que pode ser conferido.",
+"s": false
+},
+{
+"id": "por-4-noticia:c053",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "📱 Numa rede social, alguém escreveu: \"Essa notícia é verdade, confia!\" O que Ventura deve fazer?",
+"o": [
+"Procurar a notícia em fontes confiáveis",
+"Acreditar sem pensar",
+"Compartilhar com todos",
+"Ignorar todas as notícias"
+],
+"x": "Opinião não é prova; é preciso checar.",
+"s": false
+},
+{
+"id": "por-4-noticia:c054",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🐾 \"Os gatos dormem cerca de 15 horas por dia.\" Essa frase é:",
+"o": [
+"Um fato que pode ser pesquisado",
+"Uma opinião",
+"Uma sugestão",
+"Uma piada"
+],
+"x": "Pode ser conferido em fontes científicas.",
+"s": false
+},
+{
+"id": "por-4-noticia:c055",
+"topico": "por-4-noticia",
+"hab": "EF04LP15",
+"e": "🌈 \"O arco-íris é a coisa mais bonita do céu.\" Essa frase é:",
+"o": [
+"Uma opinião",
+"Um fato científico",
+"Uma medida",
+"Uma data"
+],
+"x": "Bonita depende do gosto.",
+"s": false
+}
+]
+}
