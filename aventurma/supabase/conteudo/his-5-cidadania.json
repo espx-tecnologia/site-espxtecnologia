@@ -1709,6 +1709,174 @@
 ],
 "x": "Os direitos foram conquistados em momentos diferentes.",
 "s": false
+},
+{
+"id": "his-5-cidadania:c123",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🏫 A escola pública deve aceitar todas as crianças, sem discriminação de:",
+"o": [
+"Cor, origem, religião ou deficiência",
+"Nada, pode escolher quem quiser",
+"Só por altura",
+"Só por bairro"
+],
+"x": "A educação é direito de todos.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c124",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "👂 Escutar com atenção quem pensa diferente é uma atitude de:",
+"o": [
+"Respeito",
+"Fraqueza",
+"Desobediência",
+"Desinteresse"
+],
+"x": "O diálogo é base da convivência democrática.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c125",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "⚽ Num jogo, respeitar o adversário e as regras é um exemplo de:",
+"o": [
+"Cidadania no dia a dia",
+"Fraqueza",
+"Desrespeito",
+"Desorganização"
+],
+"x": "O espírito esportivo também ensina convivência.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c126",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧑‍🤝‍🧑 Uma regra justa da turma é aquela que:",
+"o": [
+"Vale para todos do mesmo jeito",
+"Vale só para alguns",
+"Muda para cada um",
+"Ninguém conhece"
+],
+"x": "A justiça está na igualdade das regras.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c127",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧭 Ventura descobriu que o avô votou pela primeira vez para presidente só em 1989, depois de muitos anos sem eleições diretas. Isso mostra que:",
+"o": [
+"O voto direto foi reconquistado",
+"Sempre houve eleições diretas",
+"O avô não queria votar",
+"Ninguém votava no mundo"
+],
+"x": "A redemocratização trouxe de volta as eleições diretas.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c128",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📜 A Constituição de 1988 foi escrita por uma Assembleia Constituinte que recebeu:",
+"o": [
+"Milhares de sugestões da população",
+"Nenhuma sugestão",
+"Ordens de outro país",
+"Só ideias de um rei"
+],
+"x": "A participação popular marcou essa Constituição.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c129",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧑‍🏫 Paulo Freire, educador brasileiro, criou um método para:",
+"o": [
+"Alfabetizar adultos a partir da realidade deles",
+"Ensinar só crianças ricas",
+"Proibir a leitura",
+"Ensinar só em latim"
+],
+"x": "Ele é patrono da educação brasileira.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c130",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧓 Por que os idosos, as crianças e as pessoas com deficiência têm leis específicas?",
+"o": [
+"Porque precisam de proteções especiais",
+"Porque têm menos direitos",
+"Por acaso",
+"Para ficarem separados"
+],
+"x": "As leis buscam garantir igualdade de fato.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c131",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧒 O ECA diz que crianças e adolescentes têm direito de ser ouvidos em assuntos que os afetam. Isso significa que:",
+"o": [
+"A opinião deles deve ser levada em conta",
+"Só adultos podem falar",
+"Crianças devem ficar caladas",
+"Nada"
+],
+"x": "Participar é um direito.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c132",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🏙️ Uma cidade que garante calçadas, praças e ônibus para todos está respeitando o direito:",
+"o": [
+"De ir e vir e ao lazer",
+"De herança",
+"De propriedade de carros",
+"De silêncio absoluto"
+],
+"x": "O espaço público deve ser acessível.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c133",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📅 O Dia Internacional dos Direitos Humanos, 10 de dezembro, lembra a data em que foi aprovada:",
+"o": [
+"A Declaração Universal dos Direitos Humanos",
+"A Lei Áurea",
+"A Constituição de 1988",
+"A Independência"
+],
+"x": "A Declaração foi aprovada em 1948.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c134",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧑‍🤝‍🧑 Os direitos das mulheres ao estudo, ao voto e ao trabalho foram conquistados graças:",
+"o": [
+"À luta de muitas mulheres ao longo da história",
+"A um presente sem luta",
+"Ao acaso",
+"A nenhuma mudança"
+],
+"x": "A conquista de direitos é um processo histórico.",
+"s": false
 }
 ]
 }

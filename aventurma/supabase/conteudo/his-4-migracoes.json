@@ -1695,6 +1695,90 @@
 ],
 "x": "As origens das famílias revelam a história do lugar.",
 "s": false
+},
+{
+"id": "his-4-migracoes:c122",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🏝️ No século 18, açorianos, vindos de ilhas portuguesas, se fixaram principalmente no litoral de:",
+"o": [
+"Santa Catarina e Rio Grande do Sul",
+"Amazonas",
+"Mato Grosso",
+"Goiás"
+],
+"x": "Florianópolis tem forte herança açoriana.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c123",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🎣 A renda de bilro, artesanato tradicional de Florianópolis, é uma herança dos imigrantes:",
+"o": [
+"Açorianos",
+"Japoneses",
+"Holandeses",
+"Coreanos"
+],
+"x": "As rendeiras mantêm essa tradição.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c124",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🍞 A broa, o bacalhau e o fado são heranças culturais trazidas por imigrantes:",
+"o": [
+"Portugueses",
+"Japoneses",
+"Alemães",
+"Árabes"
+],
+"x": "Os portugueses continuaram chegando no século 20.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c125",
+"topico": "his-4-migracoes",
+"hab": "EF04HI11",
+"e": "🧭 Ventura notou que muitos colegas têm avós de outros estados. Para mostrar isso, ela pode fazer:",
+"o": [
+"Um gráfico com as origens das famílias da turma",
+"Uma lista de compras",
+"Um desenho de nuvem",
+"Nada"
+],
+"x": "Os gráficos ajudam a ver a migração na turma.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c126",
+"topico": "his-4-migracoes",
+"hab": "EF04HI10",
+"e": "🧭 Ventura descobriu que a avó materna é descendente de indígenas, o avô de africanos e o bisavô veio da Itália. Isso mostra que:",
+"o": [
+"Muitas famílias brasileiras reúnem várias origens",
+"Isso é raro no Brasil",
+"A família é de um só povo",
+"Ninguém migrou"
+],
+"x": "A mistura de origens forma o povo brasileiro.",
+"s": false
+},
+{
+"id": "his-4-migracoes:c127",
+"topico": "his-4-migracoes",
+"hab": "EF04HI09",
+"e": "🧳 Por que algumas pessoas migram mais de uma vez na vida?",
+"o": [
+"Mudam conforme surgem novas oportunidades ou necessidades",
+"É obrigatório",
+"Por sorteio",
+"Nunca acontece"
+],
+"x": "As migrações fazem parte da trajetória das pessoas.",
+"s": false
 }
 ]
 }

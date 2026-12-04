@@ -2129,6 +2129,272 @@
 ],
 "x": "Dar uso a prédios antigos ajuda a conservá-los.",
 "s": false
+},
+{
+"id": "his-5-tempo-memoria:c153",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧮 Ventura completa 10 anos em 2026. Em que ano ela completará meio século?",
+"o": [
+"2066",
+"2036",
+"2050",
+"2076"
+],
+"x": "2016 mais 50 anos dá 2066.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c154",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "📅 Quantos séculos completos se passaram de 1500 a 2000?",
+"o": [
+"5",
+"50",
+"3",
+"15"
+],
+"x": "2000 menos 1500 são 500 anos, ou 5 séculos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c155",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🗓️ Se uma escola foi fundada em 1926, em 2026 ela completa:",
+"o": [
+"Um século",
+"Uma década",
+"Um milênio",
+"Meio século"
+],
+"x": "2026 menos 1926 dá 100 anos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c156",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🔠 O ano de 1789, da Revolução Francesa, é do século:",
+"o": [
+"XVIII",
+"XVII",
+"XIX",
+"XVI"
+],
+"x": "O século 18 vai de 1701 a 1800.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c157",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌙 O Ramadã, mês de jejum dos muçulmanos, muda de data a cada ano no nosso calendário porque o calendário islâmico é:",
+"o": [
+"Lunar",
+"Solar",
+"Maia",
+"Igual ao nosso"
+],
+"x": "O ano lunar é cerca de 11 dias mais curto.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c158",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🖼️ Uma charge de jornal usa desenho e humor para:",
+"o": [
+"Criticar ou comentar fatos da política e da sociedade",
+"Ensinar receitas",
+"Mostrar a previsão do tempo",
+"Vender carros"
+],
+"x": "A charge é uma linguagem de opinião.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c159",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "📮 Os selos dos Correios trazem imagens de pessoas e fatos considerados importantes. Eles também são:",
+"o": [
+"Marcos de memória",
+"Moedas",
+"Brinquedos",
+"Mapas"
+],
+"x": "O Brasil lançou seu primeiro selo, o Olho-de-Boi, em 1843.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c160",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "💵 As notas de real trazem animais da fauna brasileira, como a onça e a garoupa. Antes, as notas traziam mais:",
+"o": [
+"Retratos de pessoas homenageadas",
+"Desenhos animados",
+"Times de futebol",
+"Nada"
+],
+"x": "O dinheiro também é um marco de memória.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c161",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🏛️ Para incluir mais grupos nos marcos de memória da cidade, a comunidade pode:",
+"o": [
+"Propor novos nomes de ruas, placas e monumentos",
+"Derrubar todos os museus",
+"Esquecer o passado",
+"Proibir homenagens"
+],
+"x": "A memória coletiva pode ser ampliada.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c162",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🛕 Patrimônio mundial em perigo é aquele que está ameaçado por:",
+"o": [
+"Destruição, abandono ou mudanças no ambiente",
+"Visitas cuidadosas",
+"Restauração",
+"Proteção"
+],
+"x": "A Unesco mantém uma lista desses bens.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c163",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🎨 A arte de fazer panelas de barro das paneleiras de Goiabeiras, em Vitória, é patrimônio:",
+"o": [
+"Imaterial do Brasil",
+"Natural",
+"Industrial",
+"Digital"
+],
+"x": "Foi o primeiro bem registrado como patrimônio imaterial pelo Iphan, em 2002.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c164",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧭 Ventura comparou uma festa junina de hoje com uma de 50 anos atrás. Continuaram a quadrilha e as fogueiras, mas mudaram as músicas. Isso mostra:",
+"o": [
+"Mudanças e permanências no patrimônio imaterial",
+"Que nada mudou",
+"Que a festa acabou",
+"Que é outra festa"
+],
+"x": "As tradições se renovam.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c165",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🔢 Quantos anos tem um quarto de século?",
+"o": [
+"25",
+"4",
+"40",
+"250"
+],
+"x": "Um século dividido por 4 dá 25 anos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c166",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧮 Quantas décadas há em meio século?",
+"o": [
+"5",
+"50",
+"2",
+"10"
+],
+"x": "50 anos são 5 décadas.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c167",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🗓️ Em 2026, quantos anos faz que a família real portuguesa chegou ao Brasil, em 1808?",
+"o": [
+"218 anos",
+"118 anos",
+"208 anos",
+"318 anos"
+],
+"x": "2026 menos 1808 dá 218.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c168",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "📷 As fotos de família guardadas num álbum são uma linguagem:",
+"o": [
+"Visual que preserva memórias",
+"Sonora",
+"Tátil",
+"Secreta"
+],
+"x": "As imagens contam histórias.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c169",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🎗️ Uma escola que muda de nome para homenagear uma líder indígena da região está:",
+"o": [
+"Ampliando a memória coletiva",
+"Apagando a história",
+"Errando",
+"Fazendo propaganda"
+],
+"x": "Novos nomes podem reconhecer grupos esquecidos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c170",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏺 Objetos encontrados em escavações arqueológicas pertencem:",
+"o": [
+"Ao patrimônio público e devem ir para museus ou instituições",
+"A quem achou para vender",
+"Ao turista",
+"A ninguém"
+],
+"x": "A lei protege os sítios arqueológicos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c171",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧭 Ventura achou um caco de cerâmica antigo num terreno. A atitude certa é:",
+"o": [
+"Avisar os responsáveis para que especialistas avaliem",
+"Levar para casa e esconder",
+"Quebrar",
+"Vender"
+],
+"x": "Pode ser parte de um sítio arqueológico.",
+"s": false
 }
 ]
 }

@@ -1821,6 +1821,76 @@
 ],
 "x": "Tecnologias novas podem preservar memórias antigas.",
 "s": false
+},
+{
+"id": "his-4-comunicacao:c131",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🗞️ Os jornais de bairro e de cidades pequenas são importantes porque:",
+"o": [
+"Contam notícias locais que os grandes jornais não mostram",
+"Só falam de outros países",
+"São proibidos",
+"Não têm notícias"
+],
+"x": "A comunicação local fortalece a comunidade.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c132",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧭 Ventura listou: carta, telegrama, e-mail e mensagem instantânea. O que todos têm em comum?",
+"o": [
+"Servem para enviar mensagens escritas a alguém distante",
+"Precisam de internet",
+"São da mesma época",
+"São iguais em velocidade"
+],
+"x": "O objetivo é o mesmo, mas a tecnologia mudou.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c133",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📻 Em situações de emergência, como enchentes, o rádio ainda é muito útil porque:",
+"o": [
+"Funciona com pilhas mesmo sem energia e internet",
+"Precisa de Wi-Fi",
+"Só funciona em casa",
+"Mostra vídeos"
+],
+"x": "A Defesa Civil usa o rádio para alertas.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c134",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧒 Crianças de outras épocas brincavam de telefone sem fio. Nessa brincadeira, a mensagem:",
+"o": [
+"Muda ao passar de pessoa em pessoa",
+"Chega sempre perfeita",
+"Vai pela internet",
+"Não existe"
+],
+"x": "A brincadeira mostra como a informação pode se distorcer.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c135",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📚 Ler um livro e ver um vídeo sobre o mesmo assunto são formas diferentes de:",
+"o": [
+"Receber informação",
+"Plantar",
+"Cozinhar",
+"Dormir"
+],
+"x": "Cada meio tem suas vantagens.",
+"s": false
 }
 ]
 }

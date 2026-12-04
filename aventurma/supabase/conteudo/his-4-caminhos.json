@@ -1919,6 +1919,118 @@
 ],
 "x": "Muitas cidades nasceram em cruzamentos.",
 "s": false
+},
+{
+"id": "his-4-caminhos:c138",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚀 Hoje se pesquisam carros autônomos, que andam sem motorista. Isso mostra que o transporte:",
+"o": [
+"Continua mudando com a tecnologia",
+"Parou de mudar",
+"Voltou ao passado",
+"Não importa"
+],
+"x": "Novas tecnologias transformam o deslocamento.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c139",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🧭 Ventura perguntou ao avô como ele ia à escola. Ele respondeu: de bonde. Isso mostra que:",
+"o": [
+"Os meios de transporte mudaram de uma geração para outra",
+"O avô inventou",
+"Nada mudou",
+"Bondes são novos"
+],
+"x": "A memória dos mais velhos revela mudanças.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c140",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🛳️ O porto de Paranaguá, no Paraná, é muito importante para exportar:",
+"o": [
+"Grãos, como soja e milho",
+"Neve",
+"Petróleo do deserto",
+"Turistas"
+],
+"x": "O porto liga a produção do campo ao mundo.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c141",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🐪 Na Rota da Seda, as caravanas paravam em hospedarias chamadas:",
+"o": [
+"Caravançarás",
+"Hotéis cinco estrelas",
+"Rodoviárias",
+"Aeroportos"
+],
+"x": "Lá os viajantes descansavam e trocavam produtos.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c142",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏙️ Muitas cidades ganharam calçadões só para pedestres no centro. Essa mudança buscou:",
+"o": [
+"Facilitar as compras e o passeio a pé",
+"Aumentar o trânsito de carros",
+"Fechar as lojas",
+"Esvaziar o centro"
+],
+"x": "A cidade se transforma para atender às pessoas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c143",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🌽 Os tropeiros levavam do Sul para Minas Gerais e São Paulo principalmente:",
+"o": [
+"Mulas e gado",
+"Navios",
+"Petróleo",
+"Celulares"
+],
+"x": "A feira de Sorocaba era famosa pelo comércio de mulas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c144",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🏞️ Os rios da Amazônia continuam sendo o principal caminho para levar mercadorias a muitas cidades porque:",
+"o": [
+"Há poucas estradas na floresta",
+"Os barcos voam",
+"As estradas são proibidas",
+"Não há rios"
+],
+"x": "Os barcos levam alimentos, remédios e pessoas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c145",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🛤️ Uma vantagem do trem de passageiros entre cidades é que ele:",
+"o": [
+"Leva muita gente com menos poluição por pessoa",
+"Polui mais que carros",
+"Anda no mar",
+"Não tem horário"
+],
+"x": "Muitos países investem em trens.",
+"s": false
 }
 ]
 }

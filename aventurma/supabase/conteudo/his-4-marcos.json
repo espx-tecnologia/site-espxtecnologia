@@ -1947,6 +1947,132 @@
 ],
 "x": "Construções antigas mostram como as pessoas viviam.",
 "s": false
+},
+{
+"id": "his-4-marcos:c140",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧭 Ventura viu numa exposição uma ponta de flecha de pedra e um celular. O que esses objetos mostram?",
+"o": [
+"Como as técnicas humanas mudaram ao longo do tempo",
+"Que não houve mudanças",
+"Que são da mesma época",
+"Que são brinquedos"
+],
+"x": "Objetos revelam diferentes épocas.",
+"s": false
+},
+{
+"id": "his-4-marcos:c141",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🧊 As geladeiras elétricas, populares no século 20, mudaram a forma de:",
+"o": [
+"Conservar os alimentos em casa",
+"Plantar",
+"Caçar",
+"Escrever"
+],
+"x": "Antes, conservava-se com sal, fumaça ou gelo.",
+"s": false
+},
+{
+"id": "his-4-marcos:c142",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "⚡ A eletricidade nas fábricas, no fim do século 19, substituiu em parte a energia do:",
+"o": [
+"Vapor",
+"Vento solar",
+"Petróleo de avião",
+"Celular"
+],
+"x": "É chamada de Segunda Revolução Industrial.",
+"s": false
+},
+{
+"id": "his-4-marcos:c143",
+"topico": "his-4-marcos",
+"hab": "EF04HI04",
+"e": "🐟 Grupos que viviam de pesca às vezes se fixavam antes mesmo da agricultura porque:",
+"o": [
+"Havia alimento o ano todo no mesmo lugar",
+"Não sabiam andar",
+"Era proibido viajar",
+"O mar mandava"
+],
+"x": "Rios e mares fartos permitiam ficar.",
+"s": false
+},
+{
+"id": "his-4-marcos:c144",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🏜️ Um dos efeitos do desmatamento é a redução das chuvas em algumas regiões, porque:",
+"o": [
+"As árvores ajudam a levar umidade para o ar",
+"As árvores secam as nuvens",
+"O desmatamento traz neve",
+"Não há relação"
+],
+"x": "A floresta participa do ciclo da água.",
+"s": false
+},
+{
+"id": "his-4-marcos:c145",
+"topico": "his-4-marcos",
+"hab": "EF04HI05",
+"e": "🧑‍🌾 Hoje, muitos produtores combinam tecnologia e conservação para produzir alimentos sem:",
+"o": [
+"Destruir as matas e os rios",
+"Usar terra",
+"Plantar",
+"Colher"
+],
+"x": "Produzir e conservar podem andar juntos.",
+"s": false
+},
+{
+"id": "his-4-marcos:c146",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🧭 Ventura achou na gaveta da avó um boletim escolar de 1960. Esse documento é uma fonte:",
+"o": [
+"Escrita",
+"Oral",
+"Sonora",
+"Imaginária"
+],
+"x": "Ele mostra como era a escola naquela época.",
+"s": false
+},
+{
+"id": "his-4-marcos:c147",
+"topico": "his-4-marcos",
+"hab": "EF04HI01",
+"e": "🎙️ Uma gravação de áudio com a voz do bisavô contando histórias é uma fonte:",
+"o": [
+"Oral",
+"Escrita",
+"Material de pedra",
+"Imaginária"
+],
+"x": "A gravação preserva a memória falada.",
+"s": false
+},
+{
+"id": "his-4-marcos:c148",
+"topico": "his-4-marcos",
+"hab": "EF04HI02",
+"e": "🛞 A carroça, o trem e o carro mostram mudanças nos transportes. A roda é uma:",
+"o": [
+"Permanência presente nos três",
+"Mudança recente",
+"Invenção do século 21",
+"Coisa que sumiu"
+],
+"x": "Algumas invenções antigas continuam essenciais.",
+"s": false
 }
 ]
 }
