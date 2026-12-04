@@ -1,0 +1,1574 @@
+{
+"topico": "geo-4-paisagens",
+"autor": "claude",
+"itens": [
+{
+"id": "geo-4-paisagens:c001",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏞️ Tudo o que os nossos olhos alcançam num lugar, como morros, casas e rios, forma a:",
+"o": [
+"Paisagem",
+"Legenda",
+"Escala",
+"Fronteira"
+],
+"x": "Paisagem é o conjunto de elementos que vemos num lugar.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c002",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌲 Uma floresta que nunca foi derrubada é um exemplo de paisagem:",
+"o": [
+"Natural",
+"Construída",
+"Industrial",
+"Urbana"
+],
+"x": "Paisagem natural tem pouca ou nenhuma mudança feita pelas pessoas.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c003",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏭 Uma área com fábricas, ruas asfaltadas e pontes é uma paisagem:",
+"o": [
+"Transformada pelas pessoas",
+"Natural",
+"Intocada",
+"Selvagem"
+],
+"x": "Também se chama paisagem humanizada ou antrópica.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c004",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌉 Qual destes é um elemento construído pelas pessoas?",
+"o": [
+"Ponte",
+"Cachoeira",
+"Montanha",
+"Lago natural"
+],
+"x": "Pontes são obras humanas.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c005",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏔️ Qual destes é um elemento natural da paisagem?",
+"o": [
+"Serra",
+"Viaduto",
+"Calçada",
+"Represa"
+],
+"x": "Serras são formas de relevo naturais.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c006",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌊 A represa de uma usina é um lago:",
+"o": [
+"Feito pelas pessoas",
+"Que sempre existiu",
+"Que caiu do céu",
+"Formado por vulcões"
+],
+"x": "As represas são construídas barrando um rio.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c007",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌄 Área alta com o topo mais ou menos plano, onde estão muitas cidades brasileiras, é o:",
+"o": [
+"Planalto",
+"Planície",
+"Vale",
+"Litoral"
+],
+"x": "O planalto é uma forma de relevo elevada e com topo aplainado.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c008",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌾 Terreno baixo e plano, muitas vezes perto de rios, é chamado de:",
+"o": [
+"Planície",
+"Planalto",
+"Montanha",
+"Serra"
+],
+"x": "Nas planícies os rios depositam areia e lama.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c009",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏞️ A parte baixa entre dois morros, por onde muitas vezes passa um rio, é o:",
+"o": [
+"Vale",
+"Pico",
+"Planalto",
+"Cume"
+],
+"x": "O vale fica entre elevações.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c010",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "⛰️ Uma sequência de montanhas e morros enfileirados forma uma:",
+"o": [
+"Serra",
+"Planície",
+"Praia",
+"Lagoa"
+],
+"x": "Exemplos: Serra do Mar e Serra da Mantiqueira.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c011",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌋 A parte mais alta de uma montanha se chama:",
+"o": [
+"Cume ou pico",
+"Vale",
+"Base",
+"Foz"
+],
+"x": "O pico é o ponto mais alto.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c012",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏝️ Porção de terra cercada de água por todos os lados é uma:",
+"o": [
+"Ilha",
+"Península",
+"Baía",
+"Planície"
+],
+"x": "Florianópolis fica em grande parte numa ilha.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c013",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌊 Onde a terra encontra o mar fica o:",
+"o": [
+"Litoral",
+"Sertão",
+"Planalto",
+"Interior"
+],
+"x": "O litoral é a faixa de contato entre terra e mar.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c014",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "💧 O lugar onde um rio nasce se chama:",
+"o": [
+"Nascente",
+"Foz",
+"Margem",
+"Leito"
+],
+"x": "É na nascente que a água brota do solo.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c015",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌅 O lugar onde o rio termina, encontrando o mar ou outro rio, é a:",
+"o": [
+"Foz",
+"Nascente",
+"Cabeceira",
+"Margem"
+],
+"x": "A foz é o fim do caminho do rio.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c016",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🛶 As beiradas de um rio, dos dois lados, são as:",
+"o": [
+"Margens",
+"Nascentes",
+"Fozes",
+"Cachoeiras"
+],
+"x": "Cada rio tem margem direita e margem esquerda.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c017",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌿 A mata que cresce na beira dos rios e protege suas margens se chama mata:",
+"o": [
+"Ciliar",
+"Seca",
+"De pinheiros",
+"Artificial"
+],
+"x": "Ela protege o rio como os cílios protegem os olhos.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c018",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🪨 Sem a mata ciliar, a terra da margem desce para o rio com a chuva. O rio fica:",
+"o": [
+"Mais raso e barrento",
+"Mais fundo e limpo",
+"Mais salgado",
+"Mais gelado"
+],
+"x": "Esse acúmulo de terra no rio se chama assoreamento.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c019",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏜️ A vegetação adaptada à seca, com cactos como o mandacaru, é a:",
+"o": [
+"Caatinga",
+"Floresta Amazônica",
+"Mata de Araucárias",
+"Manguezal"
+],
+"x": "A caatinga é típica do sertão nordestino.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c020",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌳 A maior floresta tropical do mundo, que cobre boa parte do Norte do Brasil, é a:",
+"o": [
+"Floresta Amazônica",
+"Mata Atlântica",
+"Caatinga",
+"Pampa"
+],
+"x": "A Amazônia é cortada por muitos rios.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c021",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌲 A floresta que acompanhava o litoral e hoje está muito reduzida é a:",
+"o": [
+"Mata Atlântica",
+"Caatinga",
+"Cerrado",
+"Pampa"
+],
+"x": "Grande parte dela deu lugar a cidades e plantações.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c022",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌾 Árvores baixas de troncos tortos e casca grossa, no Centro-Oeste, formam o:",
+"o": [
+"Cerrado",
+"Manguezal",
+"Pampa",
+"Floresta Amazônica"
+],
+"x": "O cerrado tem árvores retorcidas e muitas gramíneas.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c023",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🐎 Campos com muita vegetação rasteira, no Sul do Brasil, formam o:",
+"o": [
+"Pampa",
+"Cerrado",
+"Caatinga",
+"Mangue"
+],
+"x": "O pampa é uma área de campos no Rio Grande do Sul.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c024",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🦀 Vegetação da beira do mar, com raízes que saem da lama e muitos caranguejos, é o:",
+"o": [
+"Manguezal",
+"Cerrado",
+"Pampa",
+"Caatinga"
+],
+"x": "O mangue é um berçário de peixes e crustáceos.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c025",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🐊 A maior planície alagável do mundo, em Mato Grosso e Mato Grosso do Sul, é o:",
+"o": [
+"Pantanal",
+"Pampa",
+"Sertão",
+"Cerrado"
+],
+"x": "No Pantanal, a água cobre grandes áreas na época das cheias.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c026",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌲 A araucária, árvore que dá o pinhão, é típica de qual região?",
+"o": [
+"Sul",
+"Norte",
+"Nordeste",
+"Centro-Oeste"
+],
+"x": "A Mata de Araucárias cresce nas áreas mais frias do Sul.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c027",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🪓 Cortar muitas árvores de uma floresta de uma vez é o:",
+"o": [
+"Desmatamento",
+"Reflorestamento",
+"Saneamento",
+"Plantio"
+],
+"x": "O desmatamento muda a paisagem e prejudica os animais.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c028",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌱 Plantar árvores numa área que foi desmatada é:",
+"o": [
+"Reflorestamento",
+"Desmatamento",
+"Queimada",
+"Erosão"
+],
+"x": "O reflorestamento ajuda a recuperar a paisagem.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c029",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🔥 Queimadas fora de controle prejudicam a paisagem porque:",
+"o": [
+"Destroem plantas, assustam animais e poluem o ar",
+"Deixam o solo mais forte",
+"Fazem chover mais",
+"Limpam o rio"
+],
+"x": "O fogo destrói a vegetação e a fumaça polui.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c030",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌧️ Quando a chuva leva embora a camada de cima do solo descoberto, acontece a:",
+"o": [
+"Erosão",
+"Irrigação",
+"Reciclagem",
+"Evaporação"
+],
+"x": "Sem plantas, o solo fica desprotegido.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c031",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌿 Como as raízes das plantas ajudam o solo?",
+"o": [
+"Seguram a terra no lugar",
+"Deixam o solo salgado",
+"Esquentam a terra",
+"Secam os rios"
+],
+"x": "As raízes funcionam como uma rede que prende o solo.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c032",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏚️ Construir casas em encostas muito inclinadas e sem plantas é perigoso porque:",
+"o": [
+"Pode haver deslizamento de terra",
+"O sol bate demais",
+"O vento é fraco",
+"Falta sombra"
+],
+"x": "Com chuva forte, a terra pode escorregar.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c033",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏙️ Por que a cidade costuma ficar mais quente que o campo em volta?",
+"o": [
+"Asfalto e concreto guardam calor e há poucas árvores",
+"Lá chove mais",
+"O Sol é maior na cidade",
+"Os prédios são frios"
+],
+"x": "Menos verde e mais concreto aumentam o calor.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c034",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌳 Uma rua cheia de árvores fica:",
+"o": [
+"Mais fresca e sombreada",
+"Mais quente",
+"Mais barulhenta",
+"Mais poluída"
+],
+"x": "As árvores dão sombra e umidade.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c035",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "💦 Quando chove muito, o asfalto não deixa a água entrar no chão. Isso pode causar:",
+"o": [
+"Alagamentos",
+"Secas",
+"Terremotos",
+"Neve"
+],
+"x": "O solo impermeável faz a água escorrer pelas ruas.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c036",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🗑️ Lixo jogado na rua vai parar nos bueiros. Na chuva, o que pode acontecer?",
+"o": [
+"Entupir e alagar a rua",
+"Limpar o rio",
+"Virar adubo na hora",
+"Sumir sozinho"
+],
+"x": "Bueiros entupidos impedem a água de escoar.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c037",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌄 Uma área protegida por lei para conservar a natureza é uma:",
+"o": [
+"Unidade de conservação",
+"Zona industrial",
+"Área de garimpo",
+"Rodovia"
+],
+"x": "Parques nacionais são exemplos.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c038",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🐆 O Parque Nacional do Iguaçu, famoso pelas cataratas, fica no estado do:",
+"o": [
+"Paraná",
+"Amazonas",
+"Bahia",
+"Goiás"
+],
+"x": "As Cataratas do Iguaçu ficam na fronteira com a Argentina.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c039",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "💧 As Cataratas do Iguaçu são formadas por um:",
+"o": [
+"Rio que cai de um desnível do terreno",
+"Lago parado",
+"Mar fechado",
+"Poço artificial"
+],
+"x": "Cachoeiras surgem quando o rio passa por um degrau no relevo.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c040",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🗻 O Pão de Açúcar, no Rio de Janeiro, é um morro de:",
+"o": [
+"Rocha",
+"Areia",
+"Gelo",
+"Madeira"
+],
+"x": "É um grande bloco de pedra à beira da baía de Guanabara.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c041",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏖️ Os Lençóis Maranhenses têm dunas de areia e lagoas de água da chuva. Ficam no estado do:",
+"o": [
+"Maranhão",
+"Pará",
+"Ceará",
+"Sergipe"
+],
+"x": "As lagoas se formam entre as dunas na época de chuvas.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c042",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌊 A paisagem muda com o tempo. Qual é uma mudança causada pela natureza?",
+"o": [
+"Um rio que muda de curso depois de grandes cheias",
+"Uma estrada nova",
+"Um prédio construído",
+"Uma praça reformada"
+],
+"x": "A natureza também transforma a paisagem.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c043",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🚜 Qual é uma mudança na paisagem feita pelas pessoas?",
+"o": [
+"Abrir uma estrada no meio do mato",
+"A chuva caindo",
+"O rio enchendo na cheia",
+"O vento levando areia"
+],
+"x": "Estradas são construções humanas.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c044",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "📸 A vovó mostrou uma foto antiga do bairro, com chácaras e terra batida. Hoje há prédios. Isso mostra que:",
+"o": [
+"A paisagem muda com o tempo",
+"O bairro é outro",
+"A foto está errada",
+"As paisagens nunca mudam"
+],
+"x": "Comparar fotos antigas e atuais revela mudanças.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c045",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏗️ Ao construir um bairro novo, o que ajuda a cuidar da paisagem?",
+"o": [
+"Manter áreas verdes e cuidar dos rios",
+"Asfaltar tudo",
+"Canalizar todo rio",
+"Cortar todas as árvores"
+],
+"x": "Planejar evita enchentes e calor excessivo.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c046",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌻 A turma quer melhorar o pátio da escola. Qual ideia ajuda a paisagem?",
+"o": [
+"Plantar uma horta e árvores",
+"Cimentar o jardim",
+"Jogar lixo no canto",
+"Pintar as folhas"
+],
+"x": "Mais plantas deixam o lugar mais agradável.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c047",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🐝 Por que conservar as matas ajuda também as plantações?",
+"o": [
+"As matas abrigam abelhas que polinizam as flores",
+"As matas tiram água das plantações",
+"Abelhas atrapalham",
+"Matas espantam a chuva"
+],
+"x": "Muitas frutas dependem dos polinizadores.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c048",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "⛏️ A mineração muda a paisagem porque:",
+"o": [
+"Abre grandes buracos e retira rochas e terra",
+"Planta árvores",
+"Limpa os rios",
+"Cria florestas"
+],
+"x": "Depois de minerar, a área precisa ser recuperada.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c049",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🐟 Uma barragem construída num rio pode mudar:",
+"o": [
+"O caminho dos peixes e o tamanho do rio",
+"A cor do céu",
+"O formato da Lua",
+"A direção do Sol"
+],
+"x": "A barragem forma um lago e muda o rio.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c050",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏘️ Muita gente construindo na beira do rio pode causar:",
+"o": [
+"Poluição e enchentes nas casas",
+"Mais peixes",
+"Rio mais limpo",
+"Mais mata ciliar"
+],
+"x": "Ocupar as margens tira a proteção do rio.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c051",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌾 Uma plantação enorme de uma só planta, como a soja, também é uma paisagem:",
+"o": [
+"Transformada pelas pessoas",
+"Natural",
+"Intocada",
+"Virgem"
+],
+"x": "A lavoura substitui a vegetação nativa.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c052",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🐮 Um pasto para o gado é um exemplo de paisagem:",
+"o": [
+"Modificada pelas pessoas",
+"Totalmente natural",
+"Urbana",
+"Marinha"
+],
+"x": "O pasto substitui a vegetação original.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c053",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏕️ Na trilha, Ventura encontrou garrafas jogadas. Qual atitude certa ela pode ter?",
+"o": [
+"Levar o lixo de volta para descartar",
+"Enterrar",
+"Jogar no rio",
+"Deixar lá"
+],
+"x": "Na natureza, o lixo que levamos deve voltar com a gente.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c054",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌍 O que é conservar uma área natural?",
+"o": [
+"Usar com cuidado e manter suas plantas, animais e água",
+"Derrubar tudo",
+"Pavimentar",
+"Deixar o lixo acumular"
+],
+"x": "Conservar é proteger para o futuro.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c055",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🗺️ No lugar onde você mora, qual destes é um elemento natural que pode aparecer?",
+"o": [
+"Um córrego",
+"Um semáforo",
+"Um muro",
+"Uma escada rolante"
+],
+"x": "Córregos são pequenos rios.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c056",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏙️ No centro de uma cidade grande, quais elementos predominam na paisagem?",
+"o": [
+"Prédios, ruas e lojas",
+"Florestas fechadas",
+"Dunas",
+"Geleiras"
+],
+"x": "É uma paisagem urbana.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c057",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌄 No campo, quais elementos costumam aparecer mais?",
+"o": [
+"Plantações, pastos e casas espaçadas",
+"Arranha-céus",
+"Metrô",
+"Shopping"
+],
+"x": "É uma paisagem rural.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c058",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🎧 Além de ver, também dá para perceber a paisagem pelos sons. Numa mata, o que se escuta mais?",
+"o": [
+"Canto de pássaros e barulho de água",
+"Buzinas",
+"Sirenes",
+"Britadeiras"
+],
+"x": "Os sons também caracterizam um lugar.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c059",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "👃 Numa cidade com muito trânsito, um sinal de que o ar está poluído é:",
+"o": [
+"Fumaça e cheiro forte de combustível",
+"Cheiro de flor",
+"Ar fresco da mata",
+"Brisa do mar"
+],
+"x": "A fumaça dos veículos polui o ar.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c060",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌊 Quando a maré sobe e desce, a paisagem da praia:",
+"o": [
+"Muda ao longo do dia",
+"Fica igual para sempre",
+"Some",
+"Vira deserto"
+],
+"x": "A faixa de areia aparece mais ou menos conforme a maré.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c061",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🍂 No Sul do país, algumas árvores perdem as folhas no outono. A paisagem muda com as:",
+"o": [
+"Estações do ano",
+"Fases da Lua só",
+"Horas do relógio",
+"Cores das casas"
+],
+"x": "As estações mudam a aparência da vegetação.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c062",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌵 Na caatinga, na época da seca, muitas árvores:",
+"o": [
+"Perdem as folhas para guardar água",
+"Ficam cheias de frutos sempre",
+"Viram cactos",
+"Afundam no chão"
+],
+"x": "Assim elas perdem menos água.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c063",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌧️ Na caatinga, quando volta a chuva, a paisagem:",
+"o": [
+"Fica verde rapidamente",
+"Fica branca",
+"Some",
+"Vira floresta tropical"
+],
+"x": "A vegetação brota logo com a água.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c064",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌴 Qual destas plantas é típica do litoral brasileiro?",
+"o": [
+"Coqueiro",
+"Araucária",
+"Mandacaru",
+"Pinheiro-do-paraná"
+],
+"x": "O coqueiro é comum nas praias do Nordeste.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c065",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🐢 Por que é importante proteger as praias onde as tartarugas marinhas botam ovos?",
+"o": [
+"Para os filhotes nascerem e chegarem ao mar",
+"Para ter mais areia",
+"Para as tartarugas virarem peixes",
+"Para afastar o mar"
+],
+"x": "O Projeto Tamar protege esses locais.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c066",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🦜 Quando a floresta é cortada, muitos animais:",
+"o": [
+"Perdem sua casa e seu alimento",
+"Ganham mais espaço",
+"Ficam iguais",
+"Mudam de cor"
+],
+"x": "A floresta é o habitat deles.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c067",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🧱 Calçada com pisos que deixam a água passar ajuda a cidade porque:",
+"o": [
+"A chuva entra no solo e evita alagamentos",
+"Deixa a rua mais quente",
+"Faz barulho",
+"Junta lixo"
+],
+"x": "Pisos permeáveis ajudam a água a infiltrar.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c068",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌳 Um telhado com plantas por cima, chamado telhado verde, ajuda a:",
+"o": [
+"Deixar a casa mais fresca",
+"Esquentar a casa",
+"Gastar mais água sempre",
+"Atrair poluição"
+],
+"x": "As plantas absorvem calor e seguram a água da chuva.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c069",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🗻 O Monte Roraima tem o topo plano como uma mesa. Ele fica na fronteira do Brasil com:",
+"o": [
+"Venezuela e Guiana",
+"Argentina e Chile",
+"Peru e Bolívia",
+"Uruguai e Paraguai"
+],
+"x": "É um tepui, formação típica do norte da América do Sul.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c070",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏞️ O rio São Francisco atravessa vários estados e leva água para o sertão. Ele nasce em:",
+"o": [
+"Minas Gerais",
+"Bahia",
+"Pernambuco",
+"Sergipe"
+],
+"x": "Ele nasce na Serra da Canastra, em Minas Gerais.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c071",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌊 O rio Amazonas desemboca em qual oceano?",
+"o": [
+"Atlântico",
+"Pacífico",
+"Índico",
+"Ártico"
+],
+"x": "Sua foz fica entre o Pará e o Amapá.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c072",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌲 A Serra do Mar acompanha o litoral do Sudeste e do Sul. Sobre ela cresce principalmente a:",
+"o": [
+"Mata Atlântica",
+"Caatinga",
+"Floresta de cactos",
+"Pampa"
+],
+"x": "Ali estão os maiores trechos preservados da Mata Atlântica.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c073",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🪵 Uma área de floresta com toras empilhadas e caminhões indica:",
+"o": [
+"Retirada de madeira",
+"Reflorestamento",
+"Plantio de flores",
+"Pesca"
+],
+"x": "A retirada sem controle prejudica a floresta.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c074",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🚰 Os rios da cidade às vezes são cobertos por ruas. Isso se chama:",
+"o": [
+"Canalização",
+"Irrigação",
+"Evaporação",
+"Desmatamento"
+],
+"x": "Canalizar é colocar o rio dentro de tubos ou canais.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c075",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🐸 Recuperar um córrego, limpando e replantando as margens, faz voltar:",
+"o": [
+"Plantas e animais que viviam ali",
+"O lixo",
+"A poluição",
+"O mau cheiro"
+],
+"x": "A natureza se recupera quando é cuidada.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c076",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏞️ Uma trilha marcada e com placas ajuda a natureza porque:",
+"o": [
+"As pessoas não pisam fora e não estragam as plantas",
+"Deixa entrar carros",
+"Permite fogueira em todo lugar",
+"Atrai lixo"
+],
+"x": "A trilha organiza a visita.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c077",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌋 No Brasil não há vulcões ativos. Então, quais forças da natureza mais mudam o relevo por aqui?",
+"o": [
+"Chuva, vento e rios",
+"Lava e erupções",
+"Geleiras gigantes",
+"Furacões todo mês"
+],
+"x": "A água e o vento desgastam as rochas aos poucos.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c078",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🪨 Ao longo de muitos anos, o vento e a chuva desgastam as rochas. Esse desgaste se chama:",
+"o": [
+"Intemperismo",
+"Reflorestamento",
+"Saneamento",
+"Urbanização"
+],
+"x": "Ele transforma rochas em pedaços menores e em solo.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c079",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏖️ A areia da praia vem, em grande parte, de:",
+"o": [
+"Rochas desgastadas pela água ao longo do tempo",
+"Açúcar",
+"Sal do mar",
+"Vidro quebrado"
+],
+"x": "Os grãos de areia são pedacinhos de rocha.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c080",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌄 Dunas mudam de lugar com o tempo por causa do:",
+"o": [
+"Vento",
+"Sol só",
+"Trânsito",
+"Frio"
+],
+"x": "O vento empurra os grãos de areia.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c081",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🧭 Num passeio, Ventura anotou: morro, rio, casas, estrada, plantação. Quantos desses são elementos naturais?",
+"o": [
+"2",
+"5",
+"3",
+"0"
+],
+"x": "Morro e rio são naturais; casas, estrada e plantação são construídos.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c082",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "📝 Na lista ponte, cachoeira, praça e lagoa natural, quais são elementos naturais?",
+"o": [
+"Cachoeira e lagoa natural",
+"Ponte e praça",
+"Ponte e cachoeira",
+"Praça e lagoa natural"
+],
+"x": "Ponte e praça foram construídas pelas pessoas.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c083",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏛️ Uma igreja histórica, um casarão antigo e uma praça antiga fazem parte da paisagem:",
+"o": [
+"Cultural",
+"Natural",
+"Marinha",
+"Selvagem"
+],
+"x": "Construções antigas mostram a história do lugar.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c084",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🗿 Por que é importante preservar as construções antigas da cidade?",
+"o": [
+"Elas contam a história do lugar",
+"Atrapalham o trânsito",
+"São feias",
+"Ocupam espaço"
+],
+"x": "O patrimônio guarda a memória da comunidade.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c085",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🚿 Economizar água em casa ajuda a paisagem porque:",
+"o": [
+"Menos água precisa ser retirada dos rios",
+"O chuveiro fica mais quente",
+"O rio enche de lixo",
+"A conta aumenta"
+],
+"x": "Os rios e represas abastecem as cidades.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c086",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏞️ A nascente de um rio precisa de cuidado especial porque:",
+"o": [
+"Sem ela, o rio pode secar",
+"Ela é enfeite",
+"Ela é salgada",
+"Ela produz areia"
+],
+"x": "Proteger a nascente garante a água do rio.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c087",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌳 Por lei, as matas em volta das nascentes e na beira dos rios são áreas de:",
+"o": [
+"Preservação permanente",
+"Garimpo livre",
+"Lixão",
+"Estacionamento"
+],
+"x": "São as chamadas APPs, previstas no Código Florestal.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c088",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🧑‍🌾 Um agricultor planta árvores entre as fileiras do café. Isso ajuda a:",
+"o": [
+"Proteger o solo e dar sombra",
+"Secar a terra",
+"Afastar a chuva",
+"Acabar com as abelhas"
+],
+"x": "Sistemas agroflorestais combinam lavoura e árvores.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c089",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌾 Fazer curvas de nível na plantação, acompanhando o morro, serve para:",
+"o": [
+"Segurar a água da chuva e evitar erosão",
+"Deixar a terra mais inclinada",
+"Jogar água no rio",
+"Atrair formigas"
+],
+"x": "A água escorre mais devagar e o solo fica no lugar.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c090",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌆 Um rio limpo no meio da cidade pode ser usado para:",
+"o": [
+"Lazer, passeio e paisagem bonita",
+"Jogar esgoto",
+"Despejar lixo",
+"Nada"
+],
+"x": "Rios limpos melhoram a vida na cidade.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c091",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌿 O que acontece com a temperatura de uma praça quando plantam muitas árvores?",
+"o": [
+"Fica mais fresca",
+"Fica mais quente",
+"Não muda nunca",
+"Fica gelada como neve"
+],
+"x": "A sombra e a umidade das árvores refrescam.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c092",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🐦 Os pássaros voltaram para o bairro depois que plantaram árvores. Isso mostra que:",
+"o": [
+"Ações humanas podem recuperar a paisagem",
+"Pássaros gostam de concreto",
+"Árvores afastam pássaros",
+"Nada mudou"
+],
+"x": "Cuidar do ambiente traz a vida de volta.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c093",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🗺️ Para descobrir como era o relevo de um lugar antes da cidade, podemos olhar:",
+"o": [
+"Mapas e fotos antigas",
+"Só o calendário",
+"O cardápio",
+"A previsão do tempo"
+],
+"x": "Documentos antigos mostram a paisagem do passado.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c094",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌄 A paisagem de uma serra coberta de neblina pela manhã é formada por elementos:",
+"o": [
+"Naturais, como relevo e nuvens",
+"Só construídos",
+"Só industriais",
+"Só urbanos"
+],
+"x": "Neblina e serra são elementos naturais.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c095",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🧑‍🤝‍🧑 Quem é responsável por cuidar das paisagens do município?",
+"o": [
+"Todos: governo e moradores",
+"Só os turistas",
+"Ninguém",
+"Só as crianças"
+],
+"x": "Cuidar do lugar onde vivemos é tarefa de todos.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c096",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌊 Pescar demais num rio, sem respeitar a época de reprodução, faz:",
+"o": [
+"Os peixes diminuírem",
+"Os peixes aumentarem",
+"O rio ficar mais fundo",
+"A água ficar doce"
+],
+"x": "Na época da piracema a pesca é proibida em muitos rios.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c097",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🐟 Piracema é a época em que os peixes:",
+"o": [
+"Sobem os rios para se reproduzir",
+"Dormem no fundo",
+"Vão para o mar",
+"Mudam de cor"
+],
+"x": "Por isso a pesca é controlada nesse período.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c098",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🪸 Os recifes de corais do litoral do Nordeste são importantes porque:",
+"o": [
+"Abrigam muitos peixes e protegem a costa",
+"Atrapalham os barcos sempre",
+"Esquentam a água",
+"São só pedras sem vida"
+],
+"x": "Corais são animais que formam abrigos no mar.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c099",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌾 No cerrado, o fogo natural às vezes acontece. Porém, queimadas provocadas em excesso:",
+"o": [
+"Destroem a vegetação e os animais",
+"Ajudam todas as plantas",
+"Limpam o ar",
+"Criam nascentes"
+],
+"x": "O excesso de fogo prejudica o cerrado.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c100",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏞️ Por que o cerrado é chamado de berço das águas?",
+"o": [
+"Muitas nascentes de rios importantes estão nele",
+"Lá chove todos os dias",
+"Tem mar",
+"É cheio de lagos salgados"
+],
+"x": "Rios de várias bacias nascem no cerrado.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c101",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🚗 Abrir uma estrada no meio da floresta pode levar a:",
+"o": [
+"Mais desmatamento ao longo da estrada",
+"Mais árvores",
+"Menos acesso",
+"Rios mais limpos"
+],
+"x": "Estradas facilitam a chegada de novas ocupações.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c102",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌱 Uma ação simples para ajudar a paisagem da rua de casa é:",
+"o": [
+"Cuidar de uma árvore na calçada",
+"Jogar entulho no terreno",
+"Queimar folhas",
+"Pintar o tronco"
+],
+"x": "Pequenas ações fazem diferença.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c103",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🖼️ Para estudar a paisagem do bairro, a turma pode:",
+"o": [
+"Observar, fotografar e desenhar o que vê",
+"Ficar só em casa",
+"Ler só sobre outro país",
+"Inventar tudo"
+],
+"x": "Observar é o primeiro passo da Geografia.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c104",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🧱 O que transforma mais rápido uma paisagem: o vento ou uma máquina de terraplenagem?",
+"o": [
+"A máquina de terraplenagem",
+"O vento",
+"Os dois do mesmo jeito",
+"Nenhum"
+],
+"x": "Obras humanas mudam a paisagem em dias; o vento leva muitos anos.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c105",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏔️ Qual forma de relevo é mais baixa: a planície ou a montanha?",
+"o": [
+"Planície",
+"Montanha",
+"As duas iguais",
+"Depende da cor"
+],
+"x": "A planície é baixa e plana.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c106",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🗻 Num desenho do relevo, o morro alto e pontudo representa uma:",
+"o": [
+"Montanha",
+"Planície",
+"Lagoa",
+"Praia"
+],
+"x": "Montanhas são grandes elevações.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c107",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌊 Uma lagoa perto do mar, separada dele por uma faixa de areia, é uma:",
+"o": [
+"Laguna",
+"Nascente",
+"Cachoeira",
+"Serra"
+],
+"x": "A Lagoa dos Patos, no Rio Grande do Sul, é uma laguna.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c108",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌴 Uma área no deserto com água e plantas é chamada de:",
+"o": [
+"Oásis",
+"Pampa",
+"Mangue",
+"Caatinga"
+],
+"x": "Oásis surgem onde há água no meio do deserto.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c109",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌁 Na cidade de São Paulo havia muitos rios que hoje estão sob as avenidas. Isso aconteceu porque:",
+"o": [
+"Os rios foram canalizados para abrir ruas",
+"Os rios secaram sozinhos",
+"Os rios foram para o mar",
+"Nunca existiram"
+],
+"x": "A cidade cresceu cobrindo seus rios.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c110",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🦋 Um corredor de mata ligando duas florestas ajuda os animais a:",
+"o": [
+"Passar de uma área para a outra",
+"Ficar presos",
+"Perder comida",
+"Fugir para a cidade"
+],
+"x": "Os corredores ecológicos unem áreas verdes.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c111",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🌍 Por que é bom ter parques na cidade?",
+"o": [
+"Lazer, ar mais limpo e abrigo para animais",
+"Mais trânsito",
+"Mais calor",
+"Menos lugar para brincar"
+],
+"x": "As áreas verdes melhoram a vida na cidade.",
+"s": false
+},
+{
+"id": "geo-4-paisagens:c112",
+"topico": "geo-4-paisagens",
+"hab": "EF04GE11",
+"e": "🏞️ Ventura comparou duas fotos do mesmo rio: antes limpo e com mata, depois barrento e sem mata. O que causou a mudança?",
+"o": [
+"O desmatamento das margens",
+"A chuva de um dia",
+"O canto dos pássaros",
+"A Lua cheia"
+],
+"x": "Sem mata ciliar, a terra cai no rio.",
+"s": false
+}
+]
+}

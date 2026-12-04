@@ -1,0 +1,1756 @@
+{
+"topico": "geo-4-mapas",
+"autor": "claude",
+"itens": [
+{
+"id": "geo-4-mapas:c001",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🌅 De manhã cedo, Ventura viu o Sol aparecer no horizonte. Para qual ponto cardeal ela estava olhando?",
+"o": [
+"Leste",
+"Oeste",
+"Norte",
+"Sul"
+],
+"x": "O Sol aparece no lado Leste, também chamado de nascente.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c002",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🌇 No fim da tarde, o Sol se esconde atrás dos morros. Esse lado do horizonte é o:",
+"o": [
+"Oeste",
+"Leste",
+"Norte",
+"Sul"
+],
+"x": "O Sol se põe no lado Oeste, também chamado de poente.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c003",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🙆 Abra o braço direito para onde o Sol nasce. Sua frente aponta para qual direção?",
+"o": [
+"Norte",
+"Sul",
+"Leste",
+"Oeste"
+],
+"x": "Com a direita no Leste, a frente fica no Norte e as costas no Sul.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c004",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🙋 Com o braço direito no nascente, o braço esquerdo aponta para o:",
+"o": [
+"Oeste",
+"Leste",
+"Norte",
+"Sul"
+],
+"x": "O braço esquerdo fica do lado oposto ao Leste, que é o Oeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c005",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🔙 Se o braço direito aponta o Leste e a frente aponta o Norte, as costas ficam viradas para o:",
+"o": [
+"Sul",
+"Norte",
+"Leste",
+"Oeste"
+],
+"x": "O Sul é o oposto do Norte.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c006",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🧭 A agulha da bússola é um ímã. Ela sempre se vira para o lado:",
+"o": [
+"Norte",
+"Sul",
+"Leste",
+"Oeste"
+],
+"x": "A agulha se alinha com o campo magnético da Terra e aponta o Norte.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c007",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🌹 O desenho com as direções que aparece num canto do mapa se chama:",
+"o": [
+"Rosa dos ventos",
+"Legenda",
+"Escala",
+"Título"
+],
+"x": "A rosa dos ventos mostra os pontos cardeais e colaterais.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c008",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "↘️ Entre o Sul e o Leste fica um ponto colateral. Qual é?",
+"o": [
+"Sudeste",
+"Sudoeste",
+"Nordeste",
+"Noroeste"
+],
+"x": "Sudeste junta Sul e Leste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c009",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "↙️ O vento sopra do lado que fica no meio do caminho entre o Sul e o Oeste. Que direção é essa?",
+"o": [
+"Sudoeste",
+"Sudeste",
+"Noroeste",
+"Nordeste"
+],
+"x": "Sudoeste junta Sul e Oeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c010",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "↖️ O pirata escreveu: siga entre o Norte e o Oeste. Que direção ele quis dizer?",
+"o": [
+"Noroeste",
+"Nordeste",
+"Sudoeste",
+"Sudeste"
+],
+"x": "Noroeste junta Norte e Oeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c011",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🔤 Na rosa dos ventos, a letra L quer dizer:",
+"o": [
+"Leste",
+"Lado",
+"Longe",
+"Linha"
+],
+"x": "L é a abreviação de Leste. Em alguns mapas aparece E, de East.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c012",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🔠 No mapa, a sigla NE indica qual direção?",
+"o": [
+"Nordeste",
+"Noroeste",
+"Sudeste",
+"Sudoeste"
+],
+"x": "NE é o Nordeste, entre o Norte e o Leste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c013",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🔡 Na rosa dos ventos, a sigla SO representa:",
+"o": [
+"Sudoeste",
+"Sudeste",
+"Noroeste",
+"Nordeste"
+],
+"x": "SO é o Sudoeste, entre o Sul e o Oeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c014",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🔢 Quantos são os pontos cardeais?",
+"o": [
+"4",
+"8",
+"2",
+"6"
+],
+"x": "Norte, Sul, Leste e Oeste são os quatro pontos cardeais.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c015",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🔢 E os pontos colaterais, que ficam entre os cardeais, são quantos?",
+"o": [
+"4",
+"8",
+"2",
+"3"
+],
+"x": "Nordeste, Noroeste, Sudeste e Sudoeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c016",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🔄 Qual é a direção oposta ao Nordeste?",
+"o": [
+"Sudoeste",
+"Sudeste",
+"Noroeste",
+"Sul"
+],
+"x": "Na rosa dos ventos, o Nordeste fica de frente para o Sudoeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c017",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🔁 Na rosa dos ventos, quem fica bem do lado contrário ao Noroeste?",
+"o": [
+"Sudeste",
+"Sudoeste",
+"Nordeste",
+"Leste"
+],
+"x": "Noroeste e Sudeste são opostos.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c018",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "↔️ Leste e Oeste são direções:",
+"o": [
+"Opostas",
+"Iguais",
+"Colaterais",
+"Vizinhas na rosa"
+],
+"x": "Uma fica de frente para a outra na rosa dos ventos.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c019",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🏫 A escola fica ao Norte da praça. Então a praça fica de que lado da escola?",
+"o": [
+"Ao Sul",
+"Ao Norte",
+"A Leste",
+"A Oeste"
+],
+"x": "Se A está ao Norte de B, B está ao Sul de A.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c020",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🏪 A padaria está a Leste da casa de Caio. Para quem está na padaria, a casa de Caio fica a:",
+"o": [
+"Oeste",
+"Leste",
+"Norte",
+"Sul"
+],
+"x": "Trocar o ponto de vista inverte a direção.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c021",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🌳 O parque está a Sudeste do museu. Então o museu fica a qual direção do parque?",
+"o": [
+"Noroeste",
+"Sudeste",
+"Nordeste",
+"Sudoeste"
+],
+"x": "O oposto de Sudeste é Noroeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c022",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🚶 Lia andou 3 quarteirões para o Norte e depois 3 para o Sul. Onde ela terminou?",
+"o": [
+"No mesmo lugar de onde saiu",
+"6 quarteirões ao Norte",
+"3 quarteirões ao Sul",
+"3 quarteirões a Leste"
+],
+"x": "Os passos para o Sul desfizeram os passos para o Norte.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c023",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🐾 O cachorro saiu de casa, foi para o Norte e depois virou para o Leste. Em relação à casa, ele está a:",
+"o": [
+"Nordeste",
+"Sudoeste",
+"Noroeste",
+"Sudeste"
+],
+"x": "Norte mais Leste dá Nordeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c024",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🚲 Duda pedalou para o Sul e depois para o Oeste. Agora ela está a que direção do ponto de partida?",
+"o": [
+"Sudoeste",
+"Nordeste",
+"Sudeste",
+"Noroeste"
+],
+"x": "Sul mais Oeste dá Sudoeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c025",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🎒 Caminhando de frente para o Norte, Tom virou para a direita. Agora ele anda para o:",
+"o": [
+"Leste",
+"Oeste",
+"Sul",
+"Norte"
+],
+"x": "Virando à direita de quem olha o Norte, chega-se ao Leste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c026",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🔃 Indo para o Sul, Ana virou à esquerda. Para que direção ela segue agora?",
+"o": [
+"Leste",
+"Oeste",
+"Norte",
+"Sul"
+],
+"x": "Quem olha para o Sul tem o Leste à esquerda.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c027",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🌞 Ao meio-dia, a sombra de um poste no Sul do Brasil costuma apontar para o:",
+"o": [
+"Sul",
+"Norte",
+"Leste",
+"Oeste"
+],
+"x": "No Sul do Brasil, o Sol do meio-dia fica mais ao Norte, então a sombra vai para o Sul.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c028",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "⛅ Logo cedo, quando o Sol está no Leste, para onde aponta a sombra de uma árvore?",
+"o": [
+"Para o Oeste",
+"Para o Leste",
+"Para o Norte",
+"Para lugar nenhum"
+],
+"x": "A sombra fica do lado contrário ao Sol.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c029",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🌄 No fim da tarde, com o Sol a Oeste, a sombra do seu corpo vai para o:",
+"o": [
+"Leste",
+"Oeste",
+"Norte",
+"Sul"
+],
+"x": "A sombra sempre aponta para o lado oposto ao Sol.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c030",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "⭐ À noite, sem bússola, no Brasil, que grupo de estrelas ajuda a achar o Sul?",
+"o": [
+"Cruzeiro do Sul",
+"Três Marias",
+"Estrela Dalva",
+"Ursa Maior"
+],
+"x": "O Cruzeiro do Sul aponta a direção Sul no céu do hemisfério sul.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c031",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "📱 O aplicativo de mapas do celular sabe onde a gente está usando sinais de:",
+"o": [
+"Satélites",
+"Rádio AM",
+"Faróis",
+"Telefone fixo"
+],
+"x": "O GPS calcula a posição com sinais de satélites.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c032",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🏝️ Ventura vai remar de uma ilha a Oeste até outra a Leste. Para onde ela rema?",
+"o": [
+"Para o Leste",
+"Para o Oeste",
+"Para o Norte",
+"Para o Sul"
+],
+"x": "Quem vai do Oeste para o Leste segue rumo ao Leste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c033",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🗺️ Num mapa comum, o Norte fica em cima. O Leste fica de que lado da folha?",
+"o": [
+"À direita",
+"À esquerda",
+"Embaixo",
+"No meio"
+],
+"x": "Com o Norte em cima, o Leste aparece à direita.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c034",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "📄 Com o Norte no alto da folha, o lado esquerdo do mapa mostra o:",
+"o": [
+"Oeste",
+"Leste",
+"Sul",
+"Nordeste"
+],
+"x": "O Oeste fica à esquerda quando o Norte está em cima.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c035",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "📍 No mapa do bairro, o hospital está no canto de cima, à direita. Em relação ao centro, ele está a:",
+"o": [
+"Nordeste",
+"Sudoeste",
+"Noroeste",
+"Sudeste"
+],
+"x": "Em cima é Norte e à direita é Leste: Nordeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c036",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "📌 Um ponto marcado no canto de baixo, à esquerda, do mapa fica a qual direção do centro?",
+"o": [
+"Sudoeste",
+"Nordeste",
+"Sudeste",
+"Noroeste"
+],
+"x": "Embaixo é Sul e à esquerda é Oeste: Sudoeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c037",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🇧🇷 O oceano Atlântico banha o Brasil de qual lado?",
+"o": [
+"Leste",
+"Oeste",
+"Norte só",
+"Sul só"
+],
+"x": "Todo o litoral brasileiro fica voltado para o Atlântico, a Leste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c038",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🏔️ A cordilheira dos Andes fica em que direção em relação ao Brasil?",
+"o": [
+"Oeste",
+"Leste",
+"Norte",
+"Sul"
+],
+"x": "Os Andes ficam a Oeste, já fora do território brasileiro.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c039",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🌊 Recife fica no litoral. Para um morador de Recife, o mar fica de que lado?",
+"o": [
+"Leste",
+"Oeste",
+"Sul",
+"Norte"
+],
+"x": "O litoral de Pernambuco é banhado pelo Atlântico, a Leste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c040",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🧊 O Uruguai fica a que direção do Brasil?",
+"o": [
+"Sul",
+"Norte",
+"Leste",
+"Nordeste"
+],
+"x": "O Uruguai faz fronteira com o Rio Grande do Sul, no extremo sul.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c041",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🌴 A Guiana Francesa faz fronteira com o Amapá. Ela fica a que direção do Brasil?",
+"o": [
+"Norte",
+"Sul",
+"Oeste",
+"Sudeste"
+],
+"x": "A Guiana Francesa está ao Norte do Brasil.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c042",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "☀️ Para dizer onde fica algo usando o Sol e o céu, usamos a orientação pelos pontos:",
+"o": [
+"Cardeais",
+"Decimais",
+"Finais",
+"Cardápios"
+],
+"x": "Os pontos cardeais são a base da orientação.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c043",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🛶 O rio corre do Sul para o Norte. Se a canoa desce com a correnteza, vai para o:",
+"o": [
+"Norte",
+"Sul",
+"Leste",
+"Oeste"
+],
+"x": "A correnteza leva para o lado para onde o rio corre.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c044",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🚀 Brincadeira do robô: dois passos ao Leste e dois ao Oeste. Onde o robô para?",
+"o": [
+"No ponto de partida",
+"4 passos a Leste",
+"2 passos a Oeste",
+"Ao Norte"
+],
+"x": "Um movimento cancela o outro.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c045",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🧩 Na rosa dos ventos, o Nordeste fica entre quais dois pontos cardeais?",
+"o": [
+"Norte e Leste",
+"Norte e Oeste",
+"Sul e Leste",
+"Sul e Oeste"
+],
+"x": "Nordeste junta Norte e Leste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c046",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🏞️ Na fazenda, o pasto fica ao Sul da casa e o rio ao Norte. Quem vai do pasto ao rio passa pela casa indo para o:",
+"o": [
+"Norte",
+"Sul",
+"Leste",
+"Oeste"
+],
+"x": "Do pasto, que está ao Sul, até o rio, ao Norte, segue-se para o Norte.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c047",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🏙️ Na cidade, a rodoviária fica a Oeste do centro e o estádio a Leste. Do estádio para a rodoviária, vamos para o:",
+"o": [
+"Oeste",
+"Leste",
+"Norte",
+"Sul"
+],
+"x": "A rodoviária está do lado Oeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c048",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🌻 A horta da escola está a Noroeste da quadra. Na rosa dos ventos, Noroeste fica entre:",
+"o": [
+"Norte e Oeste",
+"Norte e Leste",
+"Sul e Oeste",
+"Sul e Leste"
+],
+"x": "Noroeste é o colateral entre Norte e Oeste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c049",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🐄 No sítio, o curral fica entre a casa (ao Norte) e o lago (ao Sul). Da casa, o curral está ao:",
+"o": [
+"Sul",
+"Norte",
+"Leste",
+"Oeste"
+],
+"x": "Indo da casa em direção ao lago, segue-se para o Sul.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c050",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🧒 Pedro mora a Leste de Júlia, e Júlia mora a Leste de Rui. Pedro mora a que direção de Rui?",
+"o": [
+"Leste",
+"Oeste",
+"Norte",
+"Sul"
+],
+"x": "Se os dois passos são para o Leste, Pedro também está a Leste de Rui.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c051",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🧭 Antes da bússola, os navegantes se guiavam principalmente por:",
+"o": [
+"Sol e estrelas",
+"Placas de rua",
+"Celular",
+"Semáforos"
+],
+"x": "Observar o céu era a forma de se orientar no mar.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c052",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🌐 A linha do Equador divide a Terra em hemisférios. A maior parte do Brasil fica no hemisfério:",
+"o": [
+"Sul",
+"Norte",
+"Leste",
+"Oeste"
+],
+"x": "O Equador corta o norte do Brasil, e a maior parte do país fica ao Sul dele.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c053",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🧭 Se a agulha da bússola aponta para a porta da sala, a parede oposta à porta está para o:",
+"o": [
+"Sul",
+"Norte",
+"Leste",
+"Oeste"
+],
+"x": "O lado oposto ao Norte é o Sul.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c054",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🧑‍🚀 Lucas olha para o Oeste. O que fica atrás dele?",
+"o": [
+"Leste",
+"Oeste",
+"Norte",
+"Sul"
+],
+"x": "Leste e Oeste são opostos.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c055",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "👀 Bia está virada para o Sul. A mão direita dela aponta para o:",
+"o": [
+"Oeste",
+"Leste",
+"Norte",
+"Sul"
+],
+"x": "Quem olha para o Sul tem o Oeste à direita.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c056",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🗂️ Qual destes mapas mostra os limites entre países, estados e municípios?",
+"o": [
+"Mapa político",
+"Mapa do relevo",
+"Mapa do clima",
+"Mapa da vegetação"
+],
+"x": "O mapa político mostra divisões e limites.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c057",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🏔️ Um mapa com cores mostrando montanhas, planaltos e planícies é um mapa:",
+"o": [
+"Físico",
+"Político",
+"Turístico",
+"Rodoviário"
+],
+"x": "O mapa físico mostra o relevo e os rios.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c058",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🛣️ Para planejar uma viagem de carro, o mapa mais útil é o:",
+"o": [
+"Rodoviário",
+"Do clima",
+"Da vegetação",
+"Dos rios antigos"
+],
+"x": "O mapa rodoviário mostra estradas e distâncias.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c059",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🎡 Na entrada do parque de diversões há um mapa com brinquedos, banheiros e lanchonetes. É um mapa:",
+"o": [
+"Turístico",
+"Político",
+"Físico",
+"Do clima"
+],
+"x": "O mapa turístico mostra atrações e serviços para visitantes.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c060",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🚇 O desenho que mostra as linhas e estações do metrô se chama:",
+"o": [
+"Mapa de transporte",
+"Mapa do relevo",
+"Planisfério",
+"Globo"
+],
+"x": "Ele mostra trajetos e conexões entre estações.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c061",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🌍 Uma bola que representa a Terra inteira se chama:",
+"o": [
+"Globo terrestre",
+"Planisfério",
+"Croqui",
+"Planta baixa"
+],
+"x": "O globo é a representação mais parecida com o formato da Terra.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c062",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🗺️ O mapa que mostra o mundo todo aberto numa folha só é o:",
+"o": [
+"Planisfério",
+"Globo",
+"Croqui",
+"Planta"
+],
+"x": "Planisfério é o mapa-múndi plano.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c063",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "✏️ Um desenho rápido, feito à mão, mostrando o caminho da casa até a escola, é um:",
+"o": [
+"Croqui",
+"Planisfério",
+"Globo",
+"Mapa político"
+],
+"x": "Croqui é um esboço simples de um lugar ou caminho.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c064",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🛏️ O desenho dos cômodos de um apartamento, visto de cima, se chama:",
+"o": [
+"Planta",
+"Globo",
+"Planisfério",
+"Maquete"
+],
+"x": "A planta mostra o espaço em visão vertical.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c065",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🏗️ Uma cidadezinha feita em miniatura, de papelão, com casas e ruas em 3D, é uma:",
+"o": [
+"Maquete",
+"Planta",
+"Legenda",
+"Escala"
+],
+"x": "A maquete representa o espaço em três dimensões.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c066",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🌡️ Um mapa que usa cores para mostrar onde faz mais calor ou mais frio é um mapa:",
+"o": [
+"Temático do clima",
+"Político",
+"Rodoviário",
+"Turístico"
+],
+"x": "Mapas temáticos mostram um assunto específico.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c067",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "👥 Um mapa que mostra onde mora mais gente no Brasil trata de qual tema?",
+"o": [
+"População",
+"Relevo",
+"Rios",
+"Vegetação"
+],
+"x": "É um mapa temático de distribuição da população.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c068",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🌳 Áreas verdes de floresta, cerrado e caatinga pintadas no mapa formam um mapa de:",
+"o": [
+"Vegetação",
+"Estradas",
+"População",
+"Fronteiras"
+],
+"x": "O mapa de vegetação mostra os tipos de cobertura vegetal.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c069",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🏷️ O nome que aparece no alto do mapa, dizendo o assunto, é o:",
+"o": [
+"Título",
+"Escala",
+"Legenda",
+"Rosa dos ventos"
+],
+"x": "O título conta o tema e o lugar representados.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c070",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🔍 No mapa, um quadradinho azul aparece na lista ao lado com a palavra rio. Essa lista é a:",
+"o": [
+"Legenda",
+"Escala",
+"Título",
+"Fonte"
+],
+"x": "A legenda explica os símbolos e cores.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c071",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "📚 Num mapa oficial, a linha que diz quem fez e de onde vieram os dados é a:",
+"o": [
+"Fonte",
+"Legenda",
+"Escala",
+"Rosa dos ventos"
+],
+"x": "A fonte mostra a origem das informações, como o IBGE.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c072",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🏛️ No Brasil, o órgão que faz os mapas oficiais do país é o:",
+"o": [
+"IBGE",
+"INSS",
+"Detran",
+"Correios"
+],
+"x": "O IBGE produz mapas e dados oficiais do Brasil.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c073",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "📏 Num mapa, 1 cm equivale a 1 km. Duas cidades estão a 5 cm uma da outra. Qual é a distância real?",
+"o": [
+"5 km",
+"1 km",
+"50 km",
+"10 km"
+],
+"x": "São 5 vezes 1 km.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c074",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "📐 Na escala do mapa, 1 cm vale 10 km. Um rio mede 3 cm no papel. Quanto ele mede de verdade?",
+"o": [
+"30 km",
+"3 km",
+"13 km",
+"300 km"
+],
+"x": "3 vezes 10 km dá 30 km.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c075",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🧮 Se 1 cm no mapa representa 2 km, quantos centímetros terá um caminho de 8 km?",
+"o": [
+"4 cm",
+"8 cm",
+"2 cm",
+"16 cm"
+],
+"x": "8 dividido por 2 dá 4 centímetros.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c076",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "📏 A trilha tem 6 cm no mapa e cada centímetro vale 100 metros. Qual o comprimento real?",
+"o": [
+"600 metros",
+"106 metros",
+"60 metros",
+"6 metros"
+],
+"x": "6 vezes 100 metros.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c077",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🔎 Quanto mais detalhes o mapa mostra de um lugar pequeno, como um bairro, maior é a sua:",
+"o": [
+"Escala",
+"Legenda",
+"Fonte",
+"Título"
+],
+"x": "Mapas de grande escala mostram áreas pequenas com muitos detalhes.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c078",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🌎 Para mostrar o Brasil inteiro numa folha, é preciso diminuir muito o tamanho real. Isso é feito com a:",
+"o": [
+"Escala",
+"Legenda",
+"Rosa dos ventos",
+"Fonte"
+],
+"x": "A escala diz quantas vezes o lugar foi reduzido.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c079",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🔵 Em mapas, a cor azul costuma representar:",
+"o": [
+"Água, como rios e mares",
+"Florestas",
+"Cidades",
+"Estradas"
+],
+"x": "O azul é a cor tradicional para a água.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c080",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🟢 Em muitos mapas físicos, as áreas baixas, como planícies, aparecem em:",
+"o": [
+"Verde",
+"Azul",
+"Branco",
+"Preto"
+],
+"x": "O verde costuma indicar as altitudes mais baixas.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c081",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🟤 Nos mapas do relevo, as áreas mais altas costumam aparecer em tons de:",
+"o": [
+"Marrom ou laranja",
+"Azul-claro",
+"Verde-claro",
+"Branco"
+],
+"x": "Quanto mais alto, mais escuro o tom de marrom.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c082",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "✈️ Uma foto tirada de um avião, bem de cima para baixo, mostra o lugar em visão:",
+"o": [
+"Vertical",
+"Lateral",
+"Frontal",
+"De baixo"
+],
+"x": "A visão vertical é a mesma usada em mapas e plantas.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c083",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🏘️ Uma foto do bairro tirada de cima, mas meio de lado, mostra a visão:",
+"o": [
+"Oblíqua",
+"Vertical",
+"Frontal",
+"Subterrânea"
+],
+"x": "Visão oblíqua é de cima e um pouco inclinada.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c084",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🖼️ Ver uma casa de frente, da calçada, é observar em visão:",
+"o": [
+"Frontal",
+"Vertical",
+"Oblíqua",
+"Aérea"
+],
+"x": "A visão frontal mostra a fachada.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c085",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🛰️ Fotos da Terra tiradas lá do espaço por equipamentos em órbita são:",
+"o": [
+"Imagens de satélite",
+"Croquis",
+"Maquetes",
+"Plantas"
+],
+"x": "Satélites registram a superfície da Terra de cima.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c086",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🔄 Comparando um mapa com uma imagem de satélite do mesmo lugar, o mapa tem:",
+"o": [
+"Símbolos e legenda",
+"Fotos reais das pessoas",
+"Cheiro do lugar",
+"Movimento"
+],
+"x": "O mapa usa símbolos para representar o espaço.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c087",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🗃️ O que um mapa político e um mapa físico têm em comum?",
+"o": [
+"Os dois representam um espaço visto de cima",
+"Os dois mostram só estradas",
+"Os dois não têm título",
+"Os dois mostram só o clima"
+],
+"x": "Todos os mapas representam o espaço em visão vertical.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c088",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🧭 Por que todo mapa deveria ter a indicação do Norte?",
+"o": [
+"Para a gente saber se orientar",
+"Para enfeitar",
+"Para mostrar a chuva",
+"Para contar as cidades"
+],
+"x": "A indicação do Norte ajuda a ler as direções no mapa.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c089",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🌍 Por que o globo mostra o formato da Terra melhor que o planisfério?",
+"o": [
+"Porque é redondo como o planeta",
+"Porque é maior",
+"Porque tem mais cores",
+"Porque é mais novo"
+],
+"x": "Ao abrir a Terra numa folha plana, algumas áreas ficam distorcidas.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c090",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🧊 No planisfério, a Groenlândia parece enorme. Isso acontece porque:",
+"o": [
+"Ao planificar a Terra, as áreas perto dos polos ficam esticadas",
+"Ela é maior que a América do Sul",
+"O mapa está errado",
+"Ela cresce no inverno"
+],
+"x": "A América do Sul é bem maior; o mapa plano distorce os polos.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c091",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🔢 No mapa quadriculado, a escola está no quadrado C3. Isso quer dizer:",
+"o": [
+"Coluna C e linha 3",
+"Três escolas",
+"Terceira rua da cidade",
+"Cidade número 3"
+],
+"x": "Letras e números formam as coordenadas do quadriculado.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c092",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🟥 No mapa quadriculado do zoológico, os leões estão em B2 e as girafas em B4. Os dois ficam na mesma:",
+"o": [
+"Coluna",
+"Linha",
+"Cor",
+"Jaula"
+],
+"x": "Os dois estão na coluna B.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c093",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "📍 Num quadriculado, a pracinha está em A1 e a biblioteca em D1. Elas estão na mesma:",
+"o": [
+"Linha",
+"Coluna",
+"Rua",
+"Esquina"
+],
+"x": "As duas estão na linha 1.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c094",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🌐 As linhas imaginárias usadas para localizar qualquer lugar da Terra se chamam:",
+"o": [
+"Paralelos e meridianos",
+"Ruas e avenidas",
+"Rios e estradas",
+"Ventos e nuvens"
+],
+"x": "Elas formam as coordenadas geográficas.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c095",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "⭕ A linha imaginária que divide a Terra em Norte e Sul é o:",
+"o": [
+"Equador",
+"Meridiano de Greenwich",
+"Trópico de Câncer",
+"Polo Sul"
+],
+"x": "O Equador é o paralelo zero.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c096",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "📝 Para fazer o mapa da sala de aula, o que é preciso mostrar primeiro?",
+"o": [
+"Um título e a legenda dos objetos",
+"Só a cor da parede",
+"O nome dos colegas no canto",
+"Um desenho de nuvem"
+],
+"x": "Título e legenda ajudam qualquer pessoa a ler o mapa.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c097",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🪑 No mapa da sala, cada carteira virou um quadradinho. Esse quadradinho é um:",
+"o": [
+"Símbolo",
+"Título",
+"Escala",
+"Fonte"
+],
+"x": "Símbolos representam objetos reais no mapa.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c098",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "✈️ Que símbolo costuma indicar um aeroporto nos mapas?",
+"o": [
+"Um aviãozinho",
+"Uma cruz",
+"Uma árvore",
+"Uma onda azul"
+],
+"x": "Símbolos parecidos com o objeto facilitam a leitura.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c099",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "➕ Num mapa turístico, uma cruz vermelha geralmente indica:",
+"o": [
+"Hospital ou posto de saúde",
+"Igreja",
+"Estrada",
+"Escola"
+],
+"x": "A cruz vermelha é o símbolo de atendimento de saúde.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c100",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🟰 Linhas grossas vermelhas e amarelas num mapa rodoviário geralmente mostram:",
+"o": [
+"Estradas",
+"Rios",
+"Florestas",
+"Fronteiras de bairros"
+],
+"x": "A legenda confirma o que cada linha significa.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c101",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🌊 Uma linha azul fininha e cheia de curvas no mapa é, provavelmente, um:",
+"o": [
+"Rio",
+"Estrada",
+"Trilho",
+"Fronteira"
+],
+"x": "A água é representada em azul.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c102",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "⏳ Mapas antigos e mapas de hoje do mesmo lugar podem ser diferentes porque:",
+"o": [
+"O lugar mudou com o tempo e as técnicas melhoraram",
+"Os rios fogem",
+"O Norte trocou de lado",
+"Mapas antigos eram de brincadeira"
+],
+"x": "Cidades crescem e a tecnologia de fazer mapas evoluiu.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c103",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "👩‍🏫 Para que serve um mapa turístico de uma cidade?",
+"o": [
+"Ajudar visitantes a achar atrações e serviços",
+"Mostrar a altitude das montanhas",
+"Mostrar onde chove",
+"Contar quantos moradores há"
+],
+"x": "Ele mostra museus, praias, hotéis e outros pontos de interesse.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c104",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🏞️ Um guarda-parque quer saber onde ficam as trilhas e cachoeiras. Qual mapa ajuda?",
+"o": [
+"Mapa do parque com trilhas",
+"Mapa político do mundo",
+"Mapa de população",
+"Mapa de clima do planeta"
+],
+"x": "O mapa certo depende do objetivo.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c105",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🚒 Os bombeiros precisam chegar rápido a uma rua. Qual representação ajuda mais?",
+"o": [
+"Mapa de ruas da cidade",
+"Globo terrestre",
+"Planisfério",
+"Mapa de vegetação"
+],
+"x": "O mapa de ruas mostra os caminhos com detalhe.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c106",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🗺️ Para descobrir em qual estado fica uma cidade, o mapa mais útil é o:",
+"o": [
+"Político",
+"Físico",
+"De vegetação",
+"Do clima"
+],
+"x": "O mapa político mostra os limites dos estados.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c107",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🌧️ O meteorologista quer mostrar onde vai chover amanhã. Ele usa um mapa:",
+"o": [
+"Do tempo",
+"Rodoviário",
+"Turístico",
+"Político antigo"
+],
+"x": "Mapas do tempo mostram chuva, nuvens e temperatura.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c108",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🏠 Quem faz o desenho da planta de uma casa nova costuma ser:",
+"o": [
+"Arquiteto ou engenheiro",
+"Cartógrafo do IBGE",
+"Astronauta",
+"Piloto"
+],
+"x": "A planta é feita por quem projeta construções.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c109",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🧭 O mapa feito com a ajuda de computador, satélites e GPS é chamado de mapa:",
+"o": [
+"Digital",
+"De papel antigo",
+"Desenhado na areia",
+"Imaginário"
+],
+"x": "Hoje muitos mapas são digitais e atualizados com frequência.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c110",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "📲 Uma vantagem do mapa digital do celular é que ele:",
+"o": [
+"Pode mostrar onde você está agora",
+"Nunca precisa de bateria",
+"Funciona sem nenhum sinal sempre",
+"Mostra o futuro"
+],
+"x": "O mapa digital usa a localização do aparelho.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c111",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "📄 Uma vantagem do mapa de papel é que ele:",
+"o": [
+"Funciona sem bateria e sem internet",
+"Mostra a sua posição sozinho",
+"Se atualiza sozinho",
+"Fala o caminho"
+],
+"x": "O mapa de papel pode ser usado em qualquer lugar.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c112",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🏝️ Num mapa, a ilha aparece cercada de azul. Isso quer dizer que ela está cercada de:",
+"o": [
+"Água",
+"Floresta",
+"Estradas",
+"Montanhas"
+],
+"x": "O azul representa a água.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c113",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🔺 Num mapa físico, um pequeno triângulo com número ao lado costuma indicar:",
+"o": [
+"O pico de uma montanha e sua altitude",
+"Uma pirâmide",
+"Uma loja",
+"Uma placa"
+],
+"x": "O número mostra a altitude em metros.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c114",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🏔️ O ponto mais alto do Brasil, o Pico da Neblina, aparece no mapa físico. Ele fica no estado do:",
+"o": [
+"Amazonas",
+"Rio de Janeiro",
+"Minas Gerais",
+"Paraná"
+],
+"x": "O Pico da Neblina fica no Amazonas, perto da Venezuela.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c115",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🗺️ Comparando o croqui feito por um colega com o mapa oficial, o croqui geralmente:",
+"o": [
+"Tem menos detalhes e não segue escala exata",
+"É sempre mais exato",
+"Tem mais cores obrigatórias",
+"Mostra o mundo todo"
+],
+"x": "O croqui é um esboço simples.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c116",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🧑‍🔬 Quem estuda e produz mapas exerce a profissão de:",
+"o": [
+"Cartógrafo",
+"Astrônomo",
+"Biólogo",
+"Geólogo de pedras preciosas"
+],
+"x": "A ciência dos mapas é a cartografia.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c117",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "📖 Um livro com vários mapas reunidos se chama:",
+"o": [
+"Atlas",
+"Dicionário",
+"Diário",
+"Álbum de figurinhas"
+],
+"x": "O atlas reúne mapas de muitos lugares e temas.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c118",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🖍️ Na legenda do mapa da escola, o verde é jardim e o cinza é quadra. Uma área cinza no mapa é:",
+"o": [
+"A quadra",
+"O jardim",
+"A cantina",
+"O banheiro"
+],
+"x": "A legenda diz que o cinza representa a quadra.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c119",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "📐 A escala 1:100 quer dizer que 1 cm no desenho vale quanto na realidade?",
+"o": [
+"100 cm",
+"1 cm",
+"10 cm",
+"1000 km"
+],
+"x": "Cada centímetro no desenho vale 100 centímetros, ou 1 metro.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c120",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🛤️ Na escala gráfica, uma barrinha mostra que 1 cm vale 50 metros. A quadra tem 2 cm no mapa. Ela mede:",
+"o": [
+"100 metros",
+"52 metros",
+"25 metros",
+"50 metros"
+],
+"x": "2 vezes 50 metros.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c121",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🗾 Mapa político e mapa físico do mesmo país. O que muda de um para o outro?",
+"o": [
+"O tema que cada um mostra",
+"O país representado",
+"O formato do país",
+"O tamanho da Terra"
+],
+"x": "O lugar é o mesmo, mas o assunto é diferente.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c122",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🌄 Para um morador de Salvador, de que lado do horizonte o Sol aparece sobre o mar de manhã?",
+"o": [
+"Leste",
+"Oeste",
+"Sul",
+"Norte"
+],
+"x": "Salvador tem praias voltadas para o Leste, de onde o Sol nasce.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c123",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🏞️ O Rio Grande do Sul fica a que direção do Rio de Janeiro?",
+"o": [
+"Sudoeste",
+"Nordeste",
+"Noroeste",
+"Leste"
+],
+"x": "O Rio Grande do Sul está abaixo e à esquerda do Rio de Janeiro no mapa.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c124",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🗺️ No mapa do Brasil, o Amapá está em cima e à direita do Acre. O Amapá fica a que direção do Acre?",
+"o": [
+"Nordeste",
+"Sudoeste",
+"Noroeste",
+"Sudeste"
+],
+"x": "Em cima é Norte e à direita é Leste.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c125",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🧭 Brasília fica mais ou menos no centro do país. Belém fica ao Norte de Brasília, e Porto Alegre fica ao:",
+"o": [
+"Sul de Brasília",
+"Norte de Brasília",
+"Leste de Belém",
+"Oeste de Manaus"
+],
+"x": "Porto Alegre está no extremo sul do país.",
+"s": false
+}
+]
+}
