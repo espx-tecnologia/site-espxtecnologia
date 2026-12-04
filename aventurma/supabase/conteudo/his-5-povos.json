@@ -1,0 +1,1560 @@
+{
+"topico": "his-5-povos",
+"autor": "claude",
+"itens": [
+{
+"id": "his-5-povos:c001",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏜️ O Egito antigo se desenvolveu às margens do rio:",
+"o": [
+"Nilo",
+"Amazonas",
+"Tigre",
+"Ganges"
+],
+"x": "Sem o Nilo, o Egito seria quase todo deserto.",
+"s": false
+},
+{
+"id": "his-5-povos:c002",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🌊 As cheias anuais do Nilo eram importantes porque:",
+"o": [
+"Deixavam a terra fértil para plantar",
+"Destruíam tudo sempre",
+"Traziam neve",
+"Secavam o rio"
+],
+"x": "Os egípcios organizavam o calendário pelas cheias.",
+"s": false
+},
+{
+"id": "his-5-povos:c003",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏺 A Mesopotâmia ficava entre os rios Tigre e Eufrates, onde hoje é principalmente o:",
+"o": [
+"Iraque",
+"Brasil",
+"Japão",
+"México"
+],
+"x": "Mesopotâmia quer dizer terra entre rios.",
+"s": false
+},
+{
+"id": "his-5-povos:c004",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🧮 Os sumérios, povo da Mesopotâmia, criaram uma das primeiras formas de:",
+"o": [
+"Escrita",
+"Internet",
+"Fotografia",
+"Imprensa"
+],
+"x": "A escrita cuneiforme surgiu por volta de 3200 antes de Cristo.",
+"s": false
+},
+{
+"id": "his-5-povos:c005",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🕐 A divisão da hora em 60 minutos vem de um sistema de contagem criado na:",
+"o": [
+"Mesopotâmia",
+"Amazônia",
+"Austrália",
+"Antártida"
+],
+"x": "Os mesopotâmicos contavam de 60 em 60.",
+"s": false
+},
+{
+"id": "his-5-povos:c006",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🐉 A civilização chinesa antiga se desenvolveu perto dos rios:",
+"o": [
+"Amarelo e Azul",
+"Nilo e Congo",
+"Tigre e Eufrates",
+"Paraná e Uruguai"
+],
+"x": "O rio Amarelo é chamado de berço da China.",
+"s": false
+},
+{
+"id": "his-5-povos:c007",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🧱 A Grande Muralha da China foi construída ao longo de séculos para:",
+"o": [
+"Proteger o território de invasões",
+"Guardar água",
+"Servir de estrada para carros",
+"Enfeitar a paisagem"
+],
+"x": "Ela tem milhares de quilômetros.",
+"s": false
+},
+{
+"id": "his-5-povos:c008",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🧭 Os chineses antigos inventaram objetos muito importantes, como:",
+"o": [
+"Papel, bússola e pólvora",
+"Avião e internet",
+"Celular e TV",
+"Carro e trem"
+],
+"x": "Essas invenções mudaram o mundo.",
+"s": false
+},
+{
+"id": "his-5-povos:c009",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🌸 Uma das primeiras civilizações da Índia surgiu no vale do rio:",
+"o": [
+"Indo",
+"Nilo",
+"Danúbio",
+"Mississippi"
+],
+"x": "Cidades como Mohenjo-Daro tinham ruas planejadas.",
+"s": false
+},
+{
+"id": "his-5-povos:c010",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏛️ A Grécia antiga era formada por várias cidades independentes chamadas:",
+"o": [
+"Pólis",
+"Aldeias tupis",
+"Feudos",
+"Quilombos"
+],
+"x": "Atenas e Esparta eram as mais famosas.",
+"s": false
+},
+{
+"id": "his-5-povos:c011",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "⛰️ Por que a Grécia antiga tinha muitas cidades separadas?",
+"o": [
+"O relevo montanhoso dificultava a união",
+"Era proibido viajar",
+"Não havia gente",
+"O mar era doce"
+],
+"x": "As montanhas isolavam as cidades.",
+"s": false
+},
+{
+"id": "his-5-povos:c012",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "⛵ Os gregos se tornaram grandes navegadores e comerciantes porque:",
+"o": [
+"Viviam perto do mar Mediterrâneo",
+"Moravam no deserto",
+"Não tinham costa",
+"Odiavam o mar"
+],
+"x": "O mar ligava as cidades gregas.",
+"s": false
+},
+{
+"id": "his-5-povos:c013",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏅 Os Jogos Olímpicos da Antiguidade eram realizados em homenagem a Zeus na cidade de:",
+"o": [
+"Olímpia",
+"Roma",
+"Cairo",
+"Babilônia"
+],
+"x": "Eles começaram em 776 antes de Cristo.",
+"s": true
+},
+{
+"id": "his-5-povos:c014",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏟️ Roma antiga começou como uma pequena cidade e se tornou um enorme:",
+"o": [
+"Império",
+"Quilombo",
+"Aldeia",
+"Vilarejo"
+],
+"x": "O Império Romano dominou o Mediterrâneo.",
+"s": false
+},
+{
+"id": "his-5-povos:c015",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🛣️ Os romanos construíram estradas, pontes e aquedutos. Os aquedutos levavam:",
+"o": [
+"Água para as cidades",
+"Carros",
+"Trens",
+"Correspondência"
+],
+"x": "Alguns aquedutos romanos existem até hoje.",
+"s": false
+},
+{
+"id": "his-5-povos:c016",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🗣️ O português, o espanhol, o italiano e o francês vieram do:",
+"o": [
+"Latim, a língua dos romanos",
+"Grego",
+"Chinês",
+"Árabe"
+],
+"x": "Por isso são chamadas línguas latinas.",
+"s": false
+},
+{
+"id": "his-5-povos:c017",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🌽 Os maias viveram na região que hoje é o sul do:",
+"o": [
+"México e a América Central",
+"Brasil",
+"Canadá",
+"Chile"
+],
+"x": "Eles construíram grandes cidades de pedra.",
+"s": false
+},
+{
+"id": "his-5-povos:c018",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🔢 Os maias criaram um sistema de números que já usava o:",
+"o": [
+"Zero",
+"Algarismo romano",
+"Alfabeto latino",
+"Código Morse"
+],
+"x": "Eles eram ótimos matemáticos e astrônomos.",
+"s": false
+},
+{
+"id": "his-5-povos:c019",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏝️ A capital dos astecas, Tenochtitlán, foi construída sobre:",
+"o": [
+"Um lago",
+"Uma montanha de gelo",
+"O deserto",
+"O mar aberto"
+],
+"x": "Hoje, no lugar, fica a Cidade do México.",
+"s": false
+},
+{
+"id": "his-5-povos:c020",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🌱 Os astecas plantavam em ilhas artificiais flutuantes chamadas:",
+"o": [
+"Chinampas",
+"Pirâmides",
+"Terraços de gelo",
+"Quilombos"
+],
+"x": "Era uma técnica engenhosa de cultivo em lagos.",
+"s": false
+},
+{
+"id": "his-5-povos:c021",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏔️ Os incas viviam na cordilheira dos:",
+"o": [
+"Andes",
+"Alpes",
+"Himalaia",
+"Montes Urais"
+],
+"x": "Sua capital era Cusco, no atual Peru.",
+"s": false
+},
+{
+"id": "his-5-povos:c022",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🌄 Para plantar nas montanhas, os incas construíram:",
+"o": [
+"Terraços em degraus nas encostas",
+"Estufas de vidro",
+"Plantações no gelo",
+"Barcos agrícolas"
+],
+"x": "Os terraços evitavam que a terra escorresse.",
+"s": false
+},
+{
+"id": "his-5-povos:c023",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏯 Machu Picchu, cidade inca no alto das montanhas, fica no atual:",
+"o": [
+"Peru",
+"México",
+"Brasil",
+"Argentina"
+],
+"x": "Ela é uma das maravilhas do mundo moderno.",
+"s": false
+},
+{
+"id": "his-5-povos:c024",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🦙 Os incas usavam a lhama para:",
+"o": [
+"Transportar cargas e obter lã",
+"Arar a terra com motor",
+"Voar",
+"Pescar"
+],
+"x": "A lhama é um animal típico dos Andes.",
+"s": false
+},
+{
+"id": "his-5-povos:c025",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🌍 O Reino de Kush, ao sul do Egito, ficava no atual:",
+"o": [
+"Sudão",
+"Japão",
+"México",
+"Canadá"
+],
+"x": "Os kushitas também construíram pirâmides.",
+"s": false
+},
+{
+"id": "his-5-povos:c026",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🪙 O Império do Mali, na África Ocidental, ficou famoso pela riqueza em:",
+"o": [
+"Ouro",
+"Petróleo",
+"Gelo",
+"Café"
+],
+"x": "Seu governante Mansa Musa é lembrado como muito rico.",
+"s": false
+},
+{
+"id": "his-5-povos:c027",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "📚 A cidade de Tombuctu, no antigo Império do Mali, era famosa por suas:",
+"o": [
+"Bibliotecas e centros de estudo",
+"Fábricas de carros",
+"Praias",
+"Estações de esqui"
+],
+"x": "Ela guardava milhares de manuscritos.",
+"s": false
+},
+{
+"id": "his-5-povos:c028",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏰 O Grande Zimbábue foi uma cidade africana de pedra, construída sem:",
+"o": [
+"Argamassa entre as pedras",
+"Pedras",
+"Pessoas",
+"Planejamento"
+],
+"x": "As pedras eram encaixadas com precisão.",
+"s": false
+},
+{
+"id": "his-5-povos:c029",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🛶 No território que hoje é o Brasil, antes de 1500, os povos tupis viviam principalmente:",
+"o": [
+"No litoral e perto dos rios",
+"Nos Andes",
+"Em desertos",
+"Em geleiras"
+],
+"x": "O ambiente influenciava o modo de vida de cada povo.",
+"s": false
+},
+{
+"id": "his-5-povos:c030",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏞️ Os povos indígenas da Amazônia desenvolveram técnicas como a terra preta, que é:",
+"o": [
+"Um solo fértil criado por eles com restos orgânicos",
+"Uma tinta para o corpo",
+"Um tipo de rocha vulcânica",
+"Areia da praia"
+],
+"x": "A terra preta ainda é fértil hoje.",
+"s": false
+},
+{
+"id": "his-5-povos:c031",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏺 A cerâmica marajoara foi produzida por povos que viviam na ilha de:",
+"o": [
+"Marajó",
+"Itaparica",
+"Fernando de Noronha",
+"Ilha Grande"
+],
+"x": "Os desenhos são muito elaborados.",
+"s": false
+},
+{
+"id": "his-5-povos:c032",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🗺️ Por que os primeiros povos escolhiam o lugar onde iam viver com cuidado?",
+"o": [
+"Precisavam de água, alimento e proteção",
+"Gostavam de paisagens bonitas apenas",
+"Por sorteio",
+"Não escolhiam"
+],
+"x": "O espaço geográfico moldava cada cultura.",
+"s": false
+},
+{
+"id": "his-5-povos:c033",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏜️ Povos que viviam em desertos, como os beduínos, eram geralmente:",
+"o": [
+"Nômades, criando camelos e cabras",
+"Pescadores de baleia",
+"Agricultores de arroz",
+"Moradores de arranha-céus"
+],
+"x": "O deserto exige mudar em busca de água e pasto.",
+"s": false
+},
+{
+"id": "his-5-povos:c034",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "❄️ Os inuítes, do Ártico, adaptaram-se ao frio construindo abrigos de neve chamados:",
+"o": [
+"Iglus",
+"Ocas",
+"Pirâmides",
+"Palafitas"
+],
+"x": "Eles também caçam e pescam no gelo.",
+"s": false
+},
+{
+"id": "his-5-povos:c035",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏡 Casas construídas sobre estacas, em áreas alagáveis, são chamadas de:",
+"o": [
+"Palafitas",
+"Iglus",
+"Castelos",
+"Ocas"
+],
+"x": "Elas são comuns na Amazônia.",
+"s": false
+},
+{
+"id": "his-5-povos:c036",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🌿 A oca é a moradia tradicional de muitos povos indígenas do Brasil, feita de:",
+"o": [
+"Madeira e palha",
+"Concreto e vidro",
+"Neve",
+"Metal"
+],
+"x": "Várias famílias podiam morar numa mesma oca.",
+"s": false
+},
+{
+"id": "his-5-povos:c037",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🧭 O modo de vida de um povo costuma ter relação com:",
+"o": [
+"O ambiente em que ele vive",
+"A cor do céu apenas",
+"Nada",
+"O tamanho das pessoas"
+],
+"x": "Clima, relevo e rios influenciam as culturas.",
+"s": false
+},
+{
+"id": "his-5-povos:c038",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "👑 No Egito antigo, o governante máximo era o:",
+"o": [
+"Faraó",
+"Presidente",
+"Prefeito",
+"Cacique"
+],
+"x": "O faraó concentrava o poder político.",
+"s": false
+},
+{
+"id": "his-5-povos:c039",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "✍️ No Egito, os funcionários que sabiam ler e escrever e registravam os impostos eram os:",
+"o": [
+"Escribas",
+"Gladiadores",
+"Samurais",
+"Bandeirantes"
+],
+"x": "Ser escriba era uma profissão de prestígio.",
+"s": false
+},
+{
+"id": "his-5-povos:c040",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "📜 O Código de Hamurabi, da Babilônia, é um dos mais antigos conjuntos de:",
+"o": [
+"Leis escritas",
+"Receitas",
+"Músicas",
+"Mapas"
+],
+"x": "Ficou famoso pela regra olho por olho, dente por dente.",
+"s": false
+},
+{
+"id": "his-5-povos:c041",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "⚖️ Por que é importante que as leis sejam escritas?",
+"o": [
+"Para que todos possam conhecer as regras",
+"Para escondê-las",
+"Para mudá-las todo dia",
+"Não é importante"
+],
+"x": "Leis escritas dão mais clareza à convivência.",
+"s": false
+},
+{
+"id": "his-5-povos:c042",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏛️ Em Atenas, surgiu uma forma de governo em que os cidadãos votavam nas decisões. Ela se chama:",
+"o": [
+"Democracia",
+"Monarquia absoluta",
+"Ditadura",
+"Império"
+],
+"x": "Democracia quer dizer governo do povo.",
+"s": false
+},
+{
+"id": "his-5-povos:c043",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🙅 Na democracia de Atenas antiga, NÃO podiam votar:",
+"o": [
+"Mulheres, estrangeiros e escravizados",
+"Homens atenienses adultos",
+"Cidadãos livres",
+"Ninguém podia votar"
+],
+"x": "A democracia ateniense era limitada.",
+"s": false
+},
+{
+"id": "his-5-povos:c044",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🛡️ Esparta, na Grécia antiga, era conhecida por dar muita importância:",
+"o": [
+"À formação militar",
+"Ao comércio marítimo",
+"À filosofia",
+"Ao teatro"
+],
+"x": "Os meninos espartanos treinavam desde cedo.",
+"s": false
+},
+{
+"id": "his-5-povos:c045",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏛️ Na República Romana, os representantes mais importantes se reuniam no:",
+"o": [
+"Senado",
+"Coliseu",
+"Fórum de futebol",
+"Templo de Zeus"
+],
+"x": "O Senado romano influenciou os governos modernos.",
+"s": false
+},
+{
+"id": "his-5-povos:c046",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "👑 Uma monarquia é um governo comandado por:",
+"o": [
+"Um rei ou rainha",
+"Um presidente eleito",
+"Uma assembleia de crianças",
+"Ninguém"
+],
+"x": "O poder costuma passar de pai para filho.",
+"s": false
+},
+{
+"id": "his-5-povos:c047",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🗳️ Numa república, o chefe de governo é:",
+"o": [
+"Escolhido por um tempo determinado",
+"Rei para sempre",
+"Sorteado na rua",
+"Nascido no palácio"
+],
+"x": "O Brasil é uma república desde 1889.",
+"s": false
+},
+{
+"id": "his-5-povos:c048",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🇧🇷 O Brasil deixou de ser monarquia e virou república em:",
+"o": [
+"1889",
+"1500",
+"1822",
+"1988"
+],
+"x": "A Proclamação da República foi em 15 de novembro.",
+"s": false
+},
+{
+"id": "his-5-povos:c049",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏰 Na política, o que é um Estado, como o Brasil?",
+"o": [
+"Uma organização política com território, povo e governo",
+"Só um prédio",
+"Uma fazenda",
+"Um time de futebol"
+],
+"x": "O Estado faz e aplica as leis.",
+"s": false
+},
+{
+"id": "his-5-povos:c050",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🧩 Os três elementos básicos de um Estado são:",
+"o": [
+"Povo, território e governo",
+"Rio, montanha e mar",
+"Escola, praça e igreja",
+"Carro, ônibus e trem"
+],
+"x": "Sem esses elementos, não há Estado.",
+"s": false
+},
+{
+"id": "his-5-povos:c051",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "⚖️ No Brasil, o poder é dividido em três:",
+"o": [
+"Legislativo, Executivo e Judiciário",
+"Rei, rainha e príncipe",
+"Prefeito, vereador e síndico",
+"Norte, Sul e Centro"
+],
+"x": "A divisão evita que alguém tenha poder demais.",
+"s": false
+},
+{
+"id": "his-5-povos:c052",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "📜 O poder que faz as leis é o:",
+"o": [
+"Legislativo",
+"Executivo",
+"Judiciário",
+"Militar"
+],
+"x": "Deputados, senadores e vereadores fazem parte dele.",
+"s": false
+},
+{
+"id": "his-5-povos:c053",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏛️ O poder que governa e coloca as leis em prática é o:",
+"o": [
+"Executivo",
+"Legislativo",
+"Judiciário",
+"Religioso"
+],
+"x": "Presidente, governadores e prefeitos fazem parte dele.",
+"s": false
+},
+{
+"id": "his-5-povos:c054",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🧑‍⚖️ O poder que julga se as leis estão sendo cumpridas é o:",
+"o": [
+"Judiciário",
+"Executivo",
+"Legislativo",
+"Escolar"
+],
+"x": "Juízes e tribunais fazem parte dele.",
+"s": false
+},
+{
+"id": "his-5-povos:c055",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🪶 Em muitos povos indígenas do Brasil, a liderança da aldeia é exercida pelo:",
+"o": [
+"Cacique, junto com o conselho dos mais velhos",
+"Faraó",
+"Imperador romano",
+"Presidente da ONU"
+],
+"x": "As decisões costumam ser tomadas coletivamente.",
+"s": false
+},
+{
+"id": "his-5-povos:c056",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🧓 Em muitas sociedades tradicionais, os mais velhos são respeitados porque:",
+"o": [
+"Guardam a memória e os saberes do grupo",
+"Mandam em tudo por força",
+"São os mais ricos",
+"Não trabalham"
+],
+"x": "A sabedoria dos anciãos orienta a comunidade.",
+"s": false
+},
+{
+"id": "his-5-povos:c057",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏯 No Império Inca, o governante era chamado de:",
+"o": [
+"Inca ou Sapa Inca",
+"Faraó",
+"César",
+"Cacique tupi"
+],
+"x": "Ele era considerado filho do Sol.",
+"s": true
+},
+{
+"id": "his-5-povos:c058",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏃 Os incas tinham mensageiros que corriam em revezamento pelas estradas levando recados. Eles se chamavam:",
+"o": [
+"Chasquis",
+"Escribas",
+"Gladiadores",
+"Tropeiros"
+],
+"x": "O sistema permitia comunicar o império rapidamente.",
+"s": false
+},
+{
+"id": "his-5-povos:c059",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "💰 Para manter o governo, os Estados antigos cobravam:",
+"o": [
+"Impostos, em produtos ou trabalho",
+"Nada de ninguém",
+"Só dos estrangeiros",
+"Só das crianças"
+],
+"x": "Os impostos sustentavam obras e exércitos.",
+"s": false
+},
+{
+"id": "his-5-povos:c060",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🧱 As grandes pirâmides do Egito foram construídas com o trabalho de:",
+"o": [
+"Milhares de trabalhadores organizados pelo Estado",
+"Robôs",
+"Extraterrestres",
+"Uma só pessoa"
+],
+"x": "A organização do Estado permitiu grandes obras.",
+"s": false
+},
+{
+"id": "his-5-povos:c061",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏘️ Os quilombos, como Palmares, tinham sua própria forma de organização, com:",
+"o": [
+"Líderes, plantações e defesa própria",
+"Nenhuma regra",
+"Um faraó",
+"Um senado romano"
+],
+"x": "Palmares resistiu por quase um século.",
+"s": true
+},
+{
+"id": "his-5-povos:c062",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "👑 Zumbi e Ganga Zumba foram líderes do:",
+"o": [
+"Quilombo dos Palmares",
+"Império Romano",
+"Egito antigo",
+"Império Inca"
+],
+"x": "Palmares ficava na Serra da Barriga, em Alagoas.",
+"s": true
+},
+{
+"id": "his-5-povos:c063",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🧑‍🤝‍🧑 Por que os grupos humanos criam regras de convivência?",
+"o": [
+"Para organizar a vida em comum e resolver conflitos",
+"Para atrapalhar",
+"Para ninguém conviver",
+"Sem motivo"
+],
+"x": "Toda sociedade tem regras.",
+"s": false
+},
+{
+"id": "his-5-povos:c064",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏫 Na escola também existe organização de poder, como:",
+"o": [
+"Direção, conselhos e grêmio estudantil",
+"Faraó e escribas",
+"Rei e cavaleiros",
+"Nenhuma"
+],
+"x": "A escola tem regras e formas de participação.",
+"s": false
+},
+{
+"id": "his-5-povos:c065",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🗳️ Uma diferença entre democracia e ditadura é que, na democracia:",
+"o": [
+"O povo escolhe seus governantes e pode criticá-los",
+"Ninguém vota",
+"Um só manda sem limites",
+"É proibido opinar"
+],
+"x": "A liberdade de expressão é base da democracia.",
+"s": false
+},
+{
+"id": "his-5-povos:c066",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🧭 Ventura comparou o faraó do Egito com o presidente do Brasil. Uma diferença é que o presidente:",
+"o": [
+"É eleito e tem mandato com tempo definido",
+"Governa para sempre",
+"É considerado um deus",
+"Não segue leis"
+],
+"x": "Na república, ninguém está acima da lei.",
+"s": false
+},
+{
+"id": "his-5-povos:c067",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏰 Na Europa medieval, as terras eram divididas em feudos comandados por:",
+"o": [
+"Senhores feudais",
+"Presidentes",
+"Faraós",
+"Caciques"
+],
+"x": "Os camponeses trabalhavam nas terras do senhor.",
+"s": false
+},
+{
+"id": "his-5-povos:c068",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🧑‍🌾 Na Idade Média, os camponeses que trabalhavam nas terras dos senhores eram chamados de:",
+"o": [
+"Servos",
+"Faraós",
+"Senadores",
+"Escribas"
+],
+"x": "Eles entregavam parte da colheita ao senhor.",
+"s": false
+},
+{
+"id": "his-5-povos:c069",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🗡️ No Japão antigo, os guerreiros que serviam aos senhores de terras eram os:",
+"o": [
+"Samurais",
+"Gladiadores",
+"Vikings",
+"Chasquis"
+],
+"x": "Eles seguiam um código de honra.",
+"s": false
+},
+{
+"id": "his-5-povos:c070",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏛️ O Coliseu, em Roma, era usado para:",
+"o": [
+"Espetáculos públicos para o povo",
+"Plantar trigo",
+"Guardar água",
+"Fazer leis"
+],
+"x": "A política do pão e circo distraía a população.",
+"s": false
+},
+{
+"id": "his-5-povos:c071",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "☀️ Para os egípcios antigos, o deus Rá era ligado ao:",
+"o": [
+"Sol",
+"Mar",
+"Vento",
+"Gelo"
+],
+"x": "Os egípcios acreditavam em muitos deuses.",
+"s": true
+},
+{
+"id": "his-5-povos:c072",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🙏 Uma religião que acredita em muitos deuses é chamada de:",
+"o": [
+"Politeísta",
+"Monoteísta",
+"Ateia",
+"Científica"
+],
+"x": "Egípcios, gregos e romanos eram politeístas.",
+"s": true
+},
+{
+"id": "his-5-povos:c073",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "✡️ Uma religião que acredita num só deus é chamada de:",
+"o": [
+"Monoteísta",
+"Politeísta",
+"Animista",
+"Mitológica"
+],
+"x": "Judaísmo, cristianismo e islamismo são monoteístas.",
+"s": true
+},
+{
+"id": "his-5-povos:c074",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "⚡ Na mitologia grega, Zeus era considerado o rei dos deuses e morava no Monte:",
+"o": [
+"Olimpo",
+"Everest",
+"Fuji",
+"Vesúvio"
+],
+"x": "Os gregos contavam histórias sobre seus deuses.",
+"s": true
+},
+{
+"id": "his-5-povos:c075",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🏺 As múmias egípcias eram preparadas porque os egípcios acreditavam:",
+"o": [
+"Na vida após a passagem deste mundo",
+"Que o corpo virava pedra",
+"Que ninguém envelhecia",
+"Em nada"
+],
+"x": "A mumificação era um ritual religioso.",
+"s": true
+},
+{
+"id": "his-5-povos:c076",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🔺 As pirâmides do Egito foram construídas como:",
+"o": [
+"Túmulos para os faraós",
+"Casas comuns",
+"Escolas",
+"Mercados"
+],
+"x": "A Grande Pirâmide de Gizé tem mais de 4 mil anos.",
+"s": true
+},
+{
+"id": "his-5-povos:c077",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "📖 As histórias que os povos antigos contavam sobre seus deuses e heróis são chamadas de:",
+"o": [
+"Mitos",
+"Notícias",
+"Leis",
+"Receitas"
+],
+"x": "Os mitos explicavam a origem do mundo e da natureza.",
+"s": true
+},
+{
+"id": "his-5-povos:c078",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🦸 Hércules, herói de muitas histórias gregas, era famoso pela sua:",
+"o": [
+"Força",
+"Velocidade de voo",
+"Invisibilidade",
+"Inteligência artificial"
+],
+"x": "Ele realizou doze trabalhos.",
+"s": false
+},
+{
+"id": "his-5-povos:c079",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🎭 O teatro surgiu na Grécia antiga ligado a festas em homenagem ao deus:",
+"o": [
+"Dionísio",
+"Rá",
+"Tupã",
+"Odin"
+],
+"x": "As peças eram apresentadas ao ar livre.",
+"s": true
+},
+{
+"id": "his-5-povos:c080",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🌙 Muitos povos indígenas brasileiros explicam a origem das estrelas, dos rios e das plantas por meio de:",
+"o": [
+"Narrativas tradicionais",
+"Notícias de jornal",
+"Leis escritas",
+"Livros de química"
+],
+"x": "Essas histórias fazem parte da identidade de cada povo.",
+"s": false
+},
+{
+"id": "his-5-povos:c081",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🌽 A lenda indígena da mandioca conta a história de uma menina chamada:",
+"o": [
+"Mani",
+"Iara",
+"Cuca",
+"Alice"
+],
+"x": "Da casa de Mani teria nascido a raiz da mandioca.",
+"s": false
+},
+{
+"id": "his-5-povos:c082",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🌊 A Iara, personagem do folclore brasileiro, vive nos:",
+"o": [
+"Rios",
+"Desertos",
+"Céus",
+"Vulcões"
+],
+"x": "Ela tem origem em narrativas indígenas e europeias.",
+"s": false
+},
+{
+"id": "his-5-povos:c083",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🥁 Para muitos povos africanos, a música e a dança eram parte de:",
+"o": [
+"Celebrações e rituais da comunidade",
+"Nada importante",
+"Só diversão de crianças",
+"Proibições"
+],
+"x": "A cultura e a religiosidade se expressavam no corpo e no som.",
+"s": true
+},
+{
+"id": "his-5-povos:c084",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🕌 Os templos, igrejas e mesquitas são construções que mostram:",
+"o": [
+"A importância das religiões na vida dos povos",
+"Que ninguém tem crença",
+"Que só existe uma religião",
+"Nada"
+],
+"x": "As religiões marcam a arquitetura das cidades.",
+"s": true
+},
+{
+"id": "his-5-povos:c085",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🌏 O budismo surgiu na:",
+"o": [
+"Índia",
+"Itália",
+"Brasil",
+"Egito"
+],
+"x": "Ele se espalhou pela Ásia.",
+"s": true
+},
+{
+"id": "his-5-povos:c086",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🤲 O Brasil é um país laico. Isso quer dizer que:",
+"o": [
+"O Estado não tem religião oficial e respeita todas as crenças",
+"Todos devem ter a mesma religião",
+"As religiões são proibidas",
+"Só uma religião é permitida"
+],
+"x": "A liberdade de crença é garantida pela Constituição.",
+"s": true
+},
+{
+"id": "his-5-povos:c087",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🕊️ Respeitar a religião ou a falta de religião dos colegas é:",
+"o": [
+"Um direito de todos e uma atitude de convivência",
+"Uma obrigação só de alguns",
+"Proibido",
+"Uma brincadeira"
+],
+"x": "Ninguém deve ser discriminado por sua crença.",
+"s": true
+},
+{
+"id": "his-5-povos:c088",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🧩 A identidade de um povo é formada por:",
+"o": [
+"Língua, costumes, crenças, festas e memória",
+"Só pelo tamanho do território",
+"Só pelo dinheiro",
+"Só pelo clima"
+],
+"x": "A cultura une as pessoas de um povo.",
+"s": false
+},
+{
+"id": "his-5-povos:c089",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🎨 Os gregos antigos representavam seus deuses e heróis em:",
+"o": [
+"Esculturas e pinturas em vasos",
+"Fotografias",
+"Vídeos",
+"Mensagens de celular"
+],
+"x": "A arte grega influenciou o mundo todo.",
+"s": false
+},
+{
+"id": "his-5-povos:c090",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "📜 Os Vedas são textos antigos muito importantes para a cultura da:",
+"o": [
+"Índia",
+"China",
+"Grécia",
+"Roma"
+],
+"x": "Eles foram transmitidos oralmente por muito tempo antes de serem escritos.",
+"s": true
+},
+{
+"id": "his-5-povos:c091",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🐉 Na cultura chinesa, o dragão simboliza:",
+"o": [
+"Força, sorte e poder",
+"Azar e tristeza",
+"Medo do mar",
+"Nada"
+],
+"x": "O dragão chinês é diferente dos dragões das histórias europeias.",
+"s": false
+},
+{
+"id": "his-5-povos:c092",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🧘 Confúcio, pensador chinês, ensinava a importância de:",
+"o": [
+"Respeitar a família, os mais velhos e as regras",
+"Desobedecer a tudo",
+"Viver sozinho",
+"Não estudar"
+],
+"x": "Seus ensinamentos influenciaram a cultura chinesa.",
+"s": false
+},
+{
+"id": "his-5-povos:c093",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🌞 Os incas realizavam uma grande festa em homenagem ao Sol chamada:",
+"o": [
+"Inti Raymi",
+"Carnaval",
+"Halloween",
+"Oktoberfest"
+],
+"x": "Ela ainda é celebrada em Cusco, no Peru.",
+"s": true
+},
+{
+"id": "his-5-povos:c094",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🗓️ Os maias criaram calendários precisos porque observavam:",
+"o": [
+"O Sol, a Lua e os planetas",
+"Os relógios digitais",
+"A internet",
+"Os jornais"
+],
+"x": "A astronomia ajudava a marcar festas e plantios.",
+"s": false
+},
+{
+"id": "his-5-povos:c095",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🏛️ Muitos prédios públicos do mundo têm colunas inspiradas na arquitetura:",
+"o": [
+"Grega",
+"Japonesa",
+"Inca",
+"Egípcia de barro"
+],
+"x": "As colunas gregas são símbolo da cultura clássica.",
+"s": false
+},
+{
+"id": "his-5-povos:c096",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🔤 A palavra alfabeto vem das duas primeiras letras do alfabeto grego, que são:",
+"o": [
+"Alfa e beta",
+"A e B romanos",
+"Ômega e zeta",
+"Gama e delta"
+],
+"x": "Os gregos adaptaram o alfabeto dos fenícios.",
+"s": false
+},
+{
+"id": "his-5-povos:c097",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "⛵ Os fenícios, grandes comerciantes do Mediterrâneo, criaram um alfabeto que influenciou o:",
+"o": [
+"Grego e o latino",
+"Chinês",
+"Maia",
+"Japonês"
+],
+"x": "Seu alfabeto tinha poucas letras e era fácil de aprender.",
+"s": false
+},
+{
+"id": "his-5-povos:c098",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🧑‍🤝‍🧑 Por que é importante conhecer as culturas de povos antigos?",
+"o": [
+"Muitas ideias e invenções deles influenciam a vida hoje",
+"Porque eles ainda governam",
+"Para decorar nomes",
+"Não é importante"
+],
+"x": "Leis, escrita e números vêm de povos antigos.",
+"s": false
+},
+{
+"id": "his-5-povos:c099",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🧭 Ventura viajou no tempo para uma cidade construída sobre um lago, com canoas e jardins flutuantes. Ela está entre os:",
+"o": [
+"Astecas",
+"Egípcios",
+"Gregos",
+"Romanos"
+],
+"x": "Tenochtitlán era cortada por canais.",
+"s": false
+},
+{
+"id": "his-5-povos:c100",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏛️ Ventura chegou a uma cidade com assembleia de cidadãos, teatro e filosofia. Ela está na:",
+"o": [
+"Atenas antiga",
+"China antiga",
+"Babilônia",
+"Machu Picchu"
+],
+"x": "Atenas é lembrada pela democracia e pela filosofia.",
+"s": false
+},
+{
+"id": "his-5-povos:c101",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🔺 Ventura viu escribas, papiros e um grande rio com cheias anuais. Ela está no:",
+"o": [
+"Egito antigo",
+"Império Inca",
+"Japão medieval",
+"Grécia antiga"
+],
+"x": "O Nilo era o centro da vida egípcia.",
+"s": false
+},
+{
+"id": "his-5-povos:c102",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏔️ Ventura chegou a uma cidade de pedra no alto das montanhas, com terraços de plantio e lhamas. Ela está entre os:",
+"o": [
+"Incas",
+"Egípcios",
+"Vikings",
+"Gregos"
+],
+"x": "Os incas dominaram os Andes.",
+"s": false
+},
+{
+"id": "his-5-povos:c103",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🛶 Os vikings, povo do norte da Europa, ficaram conhecidos como:",
+"o": [
+"Navegadores e comerciantes",
+"Construtores de pirâmides",
+"Agricultores do deserto",
+"Inventores do papel"
+],
+"x": "Eles chegaram à América do Norte por volta do ano 1000.",
+"s": false
+},
+{
+"id": "his-5-povos:c104",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🧭 Os polinésios navegavam pelo oceano Pacífico usando:",
+"o": [
+"Estrelas, ondas e o voo das aves",
+"GPS",
+"Bússola elétrica",
+"Mapas de satélite"
+],
+"x": "Eles povoaram ilhas muito distantes.",
+"s": false
+},
+{
+"id": "his-5-povos:c105",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "📜 A Magna Carta, de 1215, na Inglaterra, limitou o poder do:",
+"o": [
+"Rei",
+"Povo",
+"Camponês",
+"Escravizado"
+],
+"x": "Ela é considerada um marco na história dos direitos.",
+"s": false
+},
+{
+"id": "his-5-povos:c106",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🗽 A Constituição é:",
+"o": [
+"A lei mais importante de um país",
+"Uma receita de bolo",
+"Um jornal",
+"Uma regra só da escola"
+],
+"x": "Todas as outras leis devem respeitar a Constituição.",
+"s": false
+},
+{
+"id": "his-5-povos:c107",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🇧🇷 A Constituição brasileira atual, chamada de Constituição Cidadã, é de:",
+"o": [
+"1988",
+"1500",
+"1822",
+"1889"
+],
+"x": "Ela garante muitos direitos aos brasileiros.",
+"s": false
+},
+{
+"id": "his-5-povos:c108",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🧑‍⚖️ Num Estado democrático, todos devem obedecer às leis, inclusive:",
+"o": [
+"Os governantes",
+"Ninguém",
+"Só as crianças",
+"Só os pobres"
+],
+"x": "Ninguém está acima da lei.",
+"s": false
+},
+{
+"id": "his-5-povos:c109",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🎎 O Ano-Novo Chinês é uma festa que marca o início do ano no calendário:",
+"o": [
+"Lunar chinês",
+"Gregoriano",
+"Maia",
+"Egípcio"
+],
+"x": "A data muda a cada ano.",
+"s": false
+},
+{
+"id": "his-5-povos:c110",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🪔 O Diwali, festa das luzes, é celebrado principalmente na:",
+"o": [
+"Índia",
+"Noruega",
+"Argentina",
+"Canadá"
+],
+"x": "As famílias acendem lamparinas e velas.",
+"s": true
+},
+{
+"id": "his-5-povos:c111",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🌍 Os povos iorubás, da África Ocidental, influenciaram a cultura brasileira com:",
+"o": [
+"Palavras, músicas, culinária e tradições",
+"Nada",
+"Só roupas de frio",
+"Esportes de neve"
+],
+"x": "Muitos iorubás foram trazidos à força ao Brasil.",
+"s": true
+}
+]
+}
