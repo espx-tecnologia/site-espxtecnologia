@@ -28,6 +28,25 @@ for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
  await p.evaluate(()=>{go('manage','funnel');detail(S.quotes.at(-1).id,false)});
  assert.ok(await p.getByText('Recepção original',{exact:true}).isVisible());
  assert.deepEqual(errors,[]);
+
+ // Integrated commercial journey, using the same browser state and actual application handlers.
+ await p.evaluate(()=>{let q=S.quotes.at(-1);assign(q.id,'u1');normalizeRFQ(q);q.items.forEach(i=>{i.intakePending=false;i.answers??={};delete i.answers.Quantidade;i.state='Pronto para cotar';i.price=100;i.lead='5 dias';});q.partial='Sim';update();detail(q.id,false)});
+ await p.evaluate(()=>propose(S.quotes.at(-1).id));
+ await p.locator('[name="Validade"]').fill('2027-01-31');
+ await p.getByRole('button',{name:'Registrar proposta enviada (simulação)',exact:true}).click();
+ const issued=await p.evaluate(()=>S.quotes.at(-1).revisions.at(-1));
+ assert.ok(issued.lines.length>0);
+ await p.evaluate(()=>purchase(S.quotes.at(-1).id));
+ await p.locator('[name="Número do PO"]').fill('QA-PO-001');
+ await p.locator('[name="Confirmar 0"]').fill('1');
+ await p.getByRole('button',{name:'Confirmar pedido',exact:true}).click();
+ const ordered=await p.evaluate(()=>{let q=S.quotes.at(-1);return {orders:q.orders.length,value:q.value,materials:buyerMaterials(q.cid).length}});
+ assert.equal(ordered.orders,1);assert.equal(ordered.value,100);assert.equal(ordered.materials,1);
+ await p.evaluate(()=>{portal=S.quotes.at(-1).cid;go('portal')});
+ assert.ok(await p.getByText('Materiais já adquiridos',{exact:true}).isVisible());
+ assert.deepEqual(errors,[]);
+ console.log('PASS viewport '+viewport.width+' — proposal, purchase order, customer history');
+
  await ctx.close();console.log('PASS viewport '+viewport.width+' — request, file, language, management');
 }
 }finally{await browser.close();server.close()}
