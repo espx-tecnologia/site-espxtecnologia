@@ -344,4 +344,41 @@ const languageRender=render;
 render=function(){languageRender();if(typeof document.documentElement!=='undefined')document.documentElement.lang=locale;let head=document.getElementById('head');localiseUI(head);localiseUI(app);let top=head.querySelector?.('.top');if(top)top.insertAdjacentHTML('beforeend','<div role="group" aria-label="Language / Idioma" class="row" style="gap:4px"><button type="button" aria-pressed="'+(locale==='pt-BR')+'" class="'+(locale==='pt-BR'?'active':'alt small')+'" onclick="setLocale(\'pt-BR\')">PT</button><button type="button" aria-pressed="'+(locale==='en')+'" class="'+(locale==='en'?'active':'alt small')+'" onclick="setLocale(\'en\')">EN</button></div>');if(locale==='en')app.insertAdjacentHTML?.('afterbegin','<p class="demo">English preview · Some technical content and management screens remain in Portuguese. Original request content is preserved.</p>')};
 const languageDialog=openDialog;openDialog=function(t,h){languageDialog(t,h);localiseUI(document.getElementById('modal'))};
 
+
+/* RC1 consolidation: coherent demo fixtures and recoverable local drafts. */
+function reconcileDemoFixtures(){
+ if(S.rc1Fixtures)return;
+ for(const q of S.quotes){
+  if(!['PT-1002','PT-1003'].includes(q.id)||q.revisions?.length||q.orders?.length)continue;
+  let c=client(q.cid);if(!['renata@example.test','paulo@example.test'].includes(c.email))continue;
+  if(q.id==='PT-1002'&&(q.stage!==5||q.value!==2400)||q.id==='PT-1003'&&(q.stage!==6||q.value!==8500))continue;
+  normalizeRFQ(q);if(q.items.length!==1||!(q.items[0].qty>0))continue;
+  let i=q.items[0],price=q.value/i.qty;Object.assign(i,{price,lead:'Prazo ilustrativo: 5 dias úteis',offer:i.code,state:'Pronto para cotar'});
+  let issued=q.events.find(e=>e.stage===5)?.date||q.created;
+  q.revisions.push({n:1,date:issued,lines:[{...structuredClone(i),priorConfirmed:0}],valid:String(issued).slice(0,10),terms:'Condições fictícias para demonstração',channel:'Central pública'});
+  if(q.stage===6)q.orders.push({ref:'PO-DEMO-1003',date:String(q.closed||q.created).slice(0,10),revision:1,owner:q.owner,lines:[structuredClone(i)]});
+  else q.value=0;
+ }
+ S.rc1Fixtures=true;save();
+}
+reconcileDemoFixtures();
+metrics=function(qs){let month=new Date().toISOString().slice(0,7),orders=q=>q.orders||[],closed=qs.filter(q=>q.stage>=6),won=qs.filter(q=>orders(q).length),att=qs.filter(q=>q.owner),sales=qs.reduce((sum,q)=>sum+orders(q).filter(o=>String(o.date).slice(0,7)===month&&(manager()||o.owner===person)).flatMap(o=>o.lines).reduce((a,i)=>a+Number(i.qty)*Number(i.price),0),0);return {sales,won:won.length,closed:closed.length,att:att.length,rate:closed.length?Math.round(closed.filter(q=>orders(q).length).length/closed.length*100)+'%':'—',service:qs.length?Math.round(att.length/qs.length*100)+'%':'—',proposal:qs.filter(q=>q.revisions?.length).length}};
+function draftKey(){return 'petrotec.rc1.draft.'+(portal||'guest')}
+function draftRead(key){try{return JSON.parse(localStorage.getItem(key)||'null')}catch(e){return null}}
+function draftWrite(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true}catch(e){return false}}
+function draftDelete(key){try{localStorage.removeItem(key)}catch(e){}}
+function storeCartDraft(){if(mode==='manage')return;let key=draftKey()+'.cart';if(cart.length)draftWrite(key,{items:cart});else draftDelete(key)}
+function restoreCartDraft(){let d=draftRead(draftKey()+'.cart');cart=Array.isArray(d?.items)?d.items:[]}
+restoreCartDraft();
+const draftRender=render;render=function(){if(mode!=='manage')storeCartDraft();draftRender()};
+const draftCheckout=checkout;checkout=function(){storeCartDraft();draftCheckout()};
+const draftQty=uxQty;uxQty=function(n,v){draftQty(n,v);storeCartDraft()};
+const draftGo=go;go=function(m,t){let was=mode;draftGo(m,t);if(was==='manage'&&m!=='manage'){restoreCartDraft();render()}};
+const draftSubmit=submitQuote;submitQuote=function(e){let n=S.quotes.length;draftSubmit(e);if(S.quotes.length>n)draftDelete(draftKey()+'.cart')};
+function intakeDraftKey(internal){return draftKey()+'.intake'+(internal?'.internal':'')}
+function intakeDraftData(f){return {text:f.querySelector('[name="Sua necessidade"]')?.value||'',priority:f.querySelector('[name="Prioridade"]')?.value||'Normal'}}
+const draftIntake=intakeForm;intakeForm=function(internal=false){draftIntake(internal);let f=document.querySelector('.dialog form');if(!f)return;let k=intakeDraftKey(internal),d=draftRead(k);if(d){let t=f.querySelector('[name="Sua necessidade"]'),p=f.querySelector('[name="Prioridade"]');if(t)t.value=d.text||'';if(p)p.value=d.priority||'Normal'}f.addEventListener('input',()=>draftWrite(k,intakeDraftData(f)));f.addEventListener('change',()=>draftWrite(k,intakeDraftData(f)));f.insertAdjacentHTML('afterbegin','<p class="mut">'+(locale==='en'?'Request text is saved locally as a draft. Files must be selected again after reopening.':'O texto da necessidade é salvo localmente como rascunho. Os arquivos precisam ser selecionados novamente ao reabrir.')+'</p>')};
+const draftReceive=receiveIntake;receiveIntake=async function(e,internal=false){let k=intakeDraftKey(internal),n=S.quotes.length;await draftReceive(e,internal);if(S.quotes.length>n)draftDelete(k)};
+const rcPublic=publicView;publicView=function(){let html=rcPublic();if(draftRead(intakeDraftKey(false))?.text)return html.replace('<section class="card section feature">','<section class="card section feature"><div class="notice">'+(locale==='en'?'You have a saved request draft.':'Você possui uma necessidade salva como rascunho.')+'</div>');return html};
+
 render();</script></body></html>
