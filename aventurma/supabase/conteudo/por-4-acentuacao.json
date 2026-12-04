@@ -1,0 +1,776 @@
+{
+"topico": "por-4-acentuacao",
+"autor": "claude",
+"itens": [
+{
+"id": "por-4-acentuacao:c001",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "✏️ \"Apontei o ___ antes da prova.\" Qual palavra completa certo?",
+"o": [
+"lápis",
+"lapis",
+"lapís",
+"lâpis"
+],
+"x": "Lápis é paroxítona terminada em -is e leva acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c002",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🚕 \"Pegamos um ___ até o aeroporto.\" Qual palavra completa?",
+"o": [
+"táxi",
+"taxi",
+"taxí",
+"tâxi"
+],
+"x": "Táxi é paroxítona terminada em -i e leva acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c003",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🎾 \"Calcei o ___ para correr.\" Qual palavra completa certo?",
+"o": [
+"tênis",
+"tenis",
+"tenís",
+"ténis"
+],
+"x": "No português do Brasil, tênis leva circunflexo.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c004",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧩 \"Esse desafio foi ___ de resolver.\" Qual palavra completa?",
+"o": [
+"fácil",
+"facil",
+"facíl",
+"fâcil"
+],
+"x": "Fácil é paroxítona terminada em -l e leva acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c005",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧗 \"Subir a montanha foi ___.\" Qual palavra completa certo?",
+"o": [
+"difícil",
+"dificil",
+"dificíl",
+"dífícil"
+],
+"x": "Difícil é paroxítona terminada em -l.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c006",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🛋️ \"Mudamos o ___ da sala de lugar.\" Qual palavra completa?",
+"o": [
+"móvel",
+"movel",
+"movél",
+"môvel"
+],
+"x": "Móvel é paroxítona terminada em -l.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c007",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🤗 \"A nova vizinha é muito ___.\" Qual palavra completa certo?",
+"o": [
+"amável",
+"amavel",
+"amavél",
+"ámavel"
+],
+"x": "Amável é paroxítona terminada em -l.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c008",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🎯 \"Com treino, tudo é ___.\" Qual palavra completa?",
+"o": [
+"possível",
+"possivel",
+"possivél",
+"póssivel"
+],
+"x": "Possível é paroxítona terminada em -l.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c009",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🍰 \"Coloquei uma colher de ___ no bolo.\" Qual palavra completa certo?",
+"o": [
+"açúcar",
+"açucar",
+"açucár",
+"áçucar"
+],
+"x": "Açúcar é paroxítona terminada em -r.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c010",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧲 \"O ___ grudou na geladeira.\" Qual palavra completa?",
+"o": [
+"ímã",
+"ima",
+"imã",
+"imá"
+],
+"x": "Ímã é paroxítona terminada em -ã.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c011",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "📸 \"Colei as fotos no ___ da família.\" Qual palavra completa certo?",
+"o": [
+"álbum",
+"album",
+"albúm",
+"âlbum"
+],
+"x": "Álbum é paroxítona terminada em -um.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c012",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🎹 \"O ___ da igreja tem tubos enormes.\" Qual palavra completa?",
+"o": [
+"órgão",
+"orgão",
+"orgâo",
+"órgao"
+],
+"x": "Órgão é paroxítona terminada em -ão e leva acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c013",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🏚️ \"Guardamos as caixas velhas no ___ da casa.\" Qual palavra completa certo?",
+"o": [
+"sótão",
+"sotão",
+"sotâo",
+"sotao"
+],
+"x": "Sótão é paroxítona terminada em -ão.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c014",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "💻 \"O programa de proteção achou um ___ no computador.\" Qual palavra completa?",
+"o": [
+"vírus",
+"virus",
+"virús",
+"vîrus"
+],
+"x": "Vírus é paroxítona terminada em -us e leva acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c015",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🎁 \"Ganhei um ponto de ___ no jogo.\" Qual palavra completa certo?",
+"o": [
+"bônus",
+"bonus",
+"bonús",
+"bónus"
+],
+"x": "No Brasil, bônus leva circunflexo.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c016",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧰 \"Esse martelo é muito ___ para consertos.\" Qual palavra completa?",
+"o": [
+"útil",
+"util",
+"utíl",
+"ûtil"
+],
+"x": "Útil é paroxítona terminada em -l.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c017",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🌡️ \"Esse problema é ___ de resolver com calma.\" Qual palavra completa certo?",
+"o": [
+"fácil",
+"facil",
+"fácill",
+"facíl"
+],
+"x": "O acento fica na sílaba forte: fá.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c018",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧑‍⚖️ \"Os jurados formam o ___ do concurso.\" Qual palavra completa?",
+"o": [
+"júri",
+"juri",
+"jurí",
+"jûri"
+],
+"x": "Júri é paroxítona terminada em -i.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c019",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "⛺ \"Montamos a ___ no acampamento.\" Qual palavra completa do jeito certo?",
+"o": [
+"barraca",
+"bárraca",
+"barráca",
+"barracá"
+],
+"x": "Barraca é paroxítona terminada em -a, sem acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c020",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "📚 Detetive do acento: qual destas paroxítonas está escrita SEM acento, do jeito certo?",
+"o": [
+"mesa",
+"méza",
+"mêsa",
+"mésa"
+],
+"x": "Paroxítonas terminadas em -a não levam acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c021",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🪀 Qual destas palavras está certa sem acento?",
+"o": [
+"bola",
+"bóla",
+"bôla",
+"bolá"
+],
+"x": "Bola é paroxítona terminada em -a, sem acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c022",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🌳 Qual destas palavras está escrita do jeito certo?",
+"o": [
+"livro",
+"lívro",
+"livró",
+"lîvro"
+],
+"x": "Livro é paroxítona terminada em -o, sem acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c023",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧒 \"O ___ jogador fez o gol.\" Qual palavra completa certo?",
+"o": [
+"jovem",
+"jóvem",
+"jovém",
+"jôvem"
+],
+"x": "Paroxítonas terminadas em -em não levam acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c024",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🔍 Em \"lápis\", a sílaba mais forte é:",
+"o": [
+"lá",
+"pis",
+"as duas iguais",
+"nenhuma"
+],
+"x": "A sílaba tônica de lápis é a penúltima: lá.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c025",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🎵 Palavra paroxítona é aquela em que a sílaba mais forte é a:",
+"o": [
+"Penúltima",
+"Última",
+"Antepenúltima",
+"Primeira sempre"
+],
+"x": "Pa-ro-xí-to-na: a força está na penúltima sílaba.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c026",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🔊 Fale \"fácil\" batendo palma na sílaba mais forte. Ela é:",
+"o": [
+"A penúltima",
+"A última",
+"A antepenúltima",
+"Não tem sílaba forte"
+],
+"x": "Fá-cil: a força está em fá.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c027",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧪 Por que \"fácil\" leva acento e \"fala\" não?",
+"o": [
+"Fácil termina em -l; fala termina em -a",
+"As duas levam acento",
+"Fala é mais curta",
+"Por sorteio"
+],
+"x": "Paroxítonas terminadas em -l levam acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c028",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🏷️ Por que \"táxi\" leva acento?",
+"o": [
+"É paroxítona terminada em -i",
+"É oxítona",
+"Termina em -a",
+"Nunca leva acento"
+],
+"x": "Paroxítonas terminadas em -i levam acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c029",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🔎 Por que \"açúcar\" leva acento?",
+"o": [
+"É paroxítona terminada em -r",
+"É proparoxítona",
+"Termina em -a",
+"Tem cedilha"
+],
+"x": "A regra vale para as terminações -r, -l, -i, -is, -us, -ão.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c030",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "📏 Qual destas terminações faz a paroxítona levar acento?",
+"o": [
+"-l, como em fácil",
+"-a, como em mesa",
+"-o, como em livro",
+"-e, como em dente"
+],
+"x": "Terminadas em -a, -o, -e e -em, as paroxítonas não levam acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c031",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧭 Ventura escreveu \"facil\". O que está faltando?",
+"o": [
+"O acento agudo no A",
+"Um S no final",
+"Um H no começo",
+"Nada"
+],
+"x": "O certo é fácil.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c032",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "📝 Ventura escreveu \"lapís\". Onde está o erro?",
+"o": [
+"O acento deveria estar no A",
+"Falta um S",
+"Sobra um L",
+"Não tem erro"
+],
+"x": "O certo é lápis.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c033",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🖊️ Ventura escreveu \"açucar\". Como fica certo?",
+"o": [
+"açúcar",
+"assúcar",
+"açucár",
+"asucar"
+],
+"x": "O acento vai na sílaba forte: çú.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c034",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🎨 \"As cores do arco-íris são ___!\" Qual palavra completa?",
+"o": [
+"incríveis",
+"incriveis",
+"incrivéis",
+"íncriveis"
+],
+"x": "Incríveis é o plural de incrível.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c035",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🛝 \"O parque tem brinquedos ___.\" Qual palavra completa certo?",
+"o": [
+"móveis",
+"moveis",
+"movéis",
+"môveis"
+],
+"x": "Móveis é o plural de móvel e mantém o acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c036",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧃 \"As garrafas são ___ para guardar água.\" Qual palavra completa?",
+"o": [
+"úteis",
+"uteis",
+"utéis",
+"ûteis"
+],
+"x": "Úteis é o plural de útil.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c037",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🤔 \"Essas contas são ___!\" Qual palavra completa certo?",
+"o": [
+"difíceis",
+"dificeis",
+"dificéis",
+"díficeis"
+],
+"x": "Difíceis é o plural de difícil.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c038",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧑‍🔬 O acento agudo (´) indica som:",
+"o": [
+"Aberto, como em lápis",
+"Fechado, como em você",
+"Nasal",
+"Mudo"
+],
+"x": "Ex.: á, é, ó abertos.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c039",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🎩 O acento circunflexo (^) indica som:",
+"o": [
+"Fechado, como em tênis",
+"Aberto",
+"Mudo",
+"Sem força"
+],
+"x": "Ex.: ê, ô, â fechados.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c040",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "👂 Em \"tênis\", o acento é circunflexo porque o E tem som:",
+"o": [
+"Fechado",
+"Aberto",
+"Mudo",
+"Nasal sempre"
+],
+"x": "O E de tênis é fechado no Brasil.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c041",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧲 Na palavra \"ímã\", quais sinais aparecem?",
+"o": [
+"Acento agudo e til",
+"Só o til",
+"Só o acento",
+"Cedilha"
+],
+"x": "Í com acento e ã com til.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c042",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧑‍🤝‍🧑 \"Os ___ de Ana adoram música.\" Qual palavra completa certo?",
+"o": [
+"irmãos",
+"irmâos",
+"irmaos",
+"írmãos"
+],
+"x": "O til marca o som nasal; irmãos é oxítona.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c043",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🌸 \"As ___ do jardim estão coloridas.\" Qual palavra completa certo?",
+"o": [
+"flores",
+"flóres",
+"florés",
+"flôres"
+],
+"x": "Flores é paroxítona terminada em -es, sem acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c044",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🎒 Ventura listou: lápis, táxi, fácil, mesa. Qual NÃO leva acento?",
+"o": [
+"mesa",
+"lápis",
+"táxi",
+"fácil"
+],
+"x": "Mesa termina em -a.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c045",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧺 Qual grupo tem só palavras que levam acento?",
+"o": [
+"lápis, útil, açúcar",
+"mesa, bola, livro",
+"casa, lápis, rato",
+"dente, gato, sapo"
+],
+"x": "As três são paroxítonas com terminações que pedem acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c046",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧑‍🏫 Qual grupo tem só palavras SEM acento?",
+"o": [
+"casa, livro, jovem",
+"táxi, lápis, útil",
+"fácil, mesa, açúcar",
+"vírus, bola, ímã"
+],
+"x": "Paroxítonas terminadas em -a, -o e -em não levam acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c047",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🐛 \"A lagarta se fecha no ___ antes de virar borboleta.\" Qual palavra completa?",
+"o": [
+"casulo",
+"cásulo",
+"casúlo",
+"casuló"
+],
+"x": "Casulo é paroxítona terminada em -o, sem acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c048",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🎈 \"Guardei as fotos da festa num ___.\" Qual palavra completa certo?",
+"o": [
+"álbum",
+"albúm",
+"album",
+"álbun"
+],
+"x": "Álbum leva acento e termina em -um.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c049",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "⚽ \"O ___ do jogo apitou o fim.\" Qual palavra completa certo?",
+"o": [
+"árbitro",
+"arbitro",
+"arbítro",
+"árbítro"
+],
+"x": "Árbitro é proparoxítona, por isso leva acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c050",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🌈 \"A ___ apareceu depois da chuva.\" Qual palavra completa sem erro?",
+"o": [
+"luz",
+"lúz",
+"lûz",
+"luzz"
+],
+"x": "Luz é monossílabo terminado em Z, sem acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c051",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧑‍🍳 \"O ___ fez uma sopa deliciosa.\" Qual palavra completa certo?",
+"o": [
+"cozinheiro",
+"cozínheiro",
+"cozinhéiro",
+"cózinheiro"
+],
+"x": "Cozinheiro é paroxítona terminada em -o, sem acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c052",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "📦 \"Recebi um ___ pelo correio.\" Qual palavra completa sem erro?",
+"o": [
+"pacote",
+"pacóte",
+"pacoté",
+"pâcote"
+],
+"x": "Pacote termina em -e, sem acento.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c053",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🎶 \"O ___ do Brasil foi tocado na escola.\" Qual palavra completa?",
+"o": [
+"hino",
+"híno",
+"hinó",
+"hîno"
+],
+"x": "Hino é paroxítona terminada em -o.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c054",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🧭 Ventura viu escrito \"tenis\" numa loja. Como ela corrige?",
+"o": [
+"tênis",
+"ténis",
+"tenís",
+"teniss"
+],
+"x": "No Brasil, escreve-se tênis.",
+"s": false
+},
+{
+"id": "por-4-acentuacao:c055",
+"topico": "por-4-acentuacao",
+"hab": "EF04LP04",
+"e": "🪧 Na placa estava escrito \"orfão\". Qual é a forma certa?",
+"o": [
+"órfão",
+"orfâo",
+"órfao",
+"orfãos"
+],
+"x": "Órfão é paroxítona terminada em -ão.",
+"s": false
+}
+]
+}
