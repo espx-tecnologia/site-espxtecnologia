@@ -1653,6 +1653,482 @@
 ],
 "x": "Metade de 100 anos.",
 "s": false
+},
+{
+"id": "his-5-tempo-memoria:c119",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "📆 Os meses de julho e agosto têm nomes em homenagem a dois governantes romanos:",
+"o": [
+"Júlio César e Augusto",
+"Nero e Calígula",
+"Zeus e Apolo",
+"Cabral e Caminha"
+],
+"x": "O calendário que usamos tem origem romana.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c120",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🔢 O nome do mês de setembro vem de sete porque, no calendário romano antigo, ele era o:",
+"o": [
+"Sétimo mês",
+"Nono mês",
+"Primeiro mês",
+"Último mês"
+],
+"x": "O ano romano começava em março.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c121",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌗 A semana de 7 dias tem relação com a observação:",
+"o": [
+"Das fases da Lua",
+"Das marés de rio",
+"Dos ventos",
+"Dos terremotos"
+],
+"x": "Cada fase dura cerca de uma semana.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c122",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧭 O horário de verão foi usado no Brasil para:",
+"o": [
+"Aproveitar melhor a luz do dia e economizar energia",
+"Mudar as estações",
+"Deixar o dia mais curto",
+"Atrasar o Sol"
+],
+"x": "Ele deixou de ser adotado em 2019.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c123",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌐 O Brasil tem mais de um fuso horário porque:",
+"o": [
+"É um país muito extenso de leste a oeste",
+"Tem muitas praias",
+"Tem muitos rios",
+"Tem muitas montanhas"
+],
+"x": "O Acre tem 2 horas a menos que Brasília.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c124",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🕛 Antes dos fusos horários, cada cidade marcava a hora pelo:",
+"o": [
+"Sol do lugar",
+"Celular",
+"Satélite",
+"Rádio"
+],
+"x": "Os trens tornaram necessária a padronização das horas.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c125",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧮 Quantos anos tem um milênio e meio?",
+"o": [
+"1500",
+"150",
+"15",
+"1050"
+],
+"x": "Um milênio tem 1000 anos e meio milênio, 500.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c126",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "📅 O ano 1 a.C. foi seguido diretamente pelo ano:",
+"o": [
+"1 d.C.",
+"0",
+"2 a.C.",
+"10 d.C."
+],
+"x": "No calendário gregoriano não existe ano zero.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c127",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🗓️ O século 1 vai do ano 1 ao ano:",
+"o": [
+"100",
+"99",
+"10",
+"1000"
+],
+"x": "Por isso o século 21 começou em 2001.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c128",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🌾 No Brasil, as festas juninas acontecem na época da colheita de:",
+"o": [
+"Milho",
+"Uva",
+"Morango",
+"Trigo"
+],
+"x": "O calendário de festas acompanha o tempo da natureza.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c129",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧓 Para os griôs africanos, a história era contada pela memória e pela fala, não por:",
+"o": [
+"Datas escritas em calendários",
+"Músicas",
+"Histórias",
+"Lembranças"
+],
+"x": "A tradição oral organiza o tempo pelos acontecimentos.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c130",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI08",
+"e": "🧭 Ventura comparou a agenda da escola e o calendário de uma aldeia que segue as chuvas. Isso mostra que:",
+"o": [
+"Sociedades diferentes marcam o tempo de jeitos diferentes",
+"Só existe um calendário certo",
+"A aldeia está errada",
+"A escola não tem calendário"
+],
+"x": "Cada forma tem sua lógica.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c131",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "📡 O primeiro satélite artificial, lançado em 1957, se chamava:",
+"o": [
+"Sputnik",
+"Apollo",
+"Hubble",
+"Columbia"
+],
+"x": "Ele marcou o início da era espacial.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c132",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🌕 Em 1969, a chegada de astronautas à Lua foi vista ao vivo pela TV por:",
+"o": [
+"Centenas de milhões de pessoas",
+"Ninguém",
+"Só os astronautas",
+"Uma cidade apenas"
+],
+"x": "A comunicação por satélite permitiu a transmissão.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c133",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🔤 A escrita alfabética facilitou a leitura porque usa:",
+"o": [
+"Poucas letras que representam sons",
+"Milhares de desenhos diferentes",
+"Só números",
+"Cores"
+],
+"x": "Com cerca de 26 letras escrevemos todas as palavras.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c134",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI06",
+"e": "🧑‍💻 Hoje, quem não sabe usar tecnologias digitais pode ficar excluído de:",
+"o": [
+"Serviços, informações e oportunidades",
+"Respirar",
+"Dormir",
+"Andar"
+],
+"x": "A inclusão digital é um desafio social.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c135",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🗿 Os monumentos aos bandeirantes, em São Paulo, hoje são discutidos porque:",
+"o": [
+"Os bandeirantes também capturaram e escravizaram indígenas",
+"Eram feitos de chocolate",
+"São muito pequenos",
+"Ninguém sabe quem foram"
+],
+"x": "A memória é debatida pela sociedade.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c136",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "📜 Uma placa que conta a história de um lugar, como um antigo quilombo ou aldeia, ajuda a:",
+"o": [
+"Tornar visível a memória de grupos esquecidos",
+"Apagar a história",
+"Vender terrenos",
+"Nada"
+],
+"x": "Marcar lugares de memória é uma forma de reconhecimento.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c137",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🎖️ Quem decide quais acontecimentos viram feriado nacional?",
+"o": [
+"O Congresso Nacional, por meio de leis",
+"Cada escola",
+"Um sorteio",
+"Os turistas"
+],
+"x": "Os feriados são marcos de memória escolhidos pela sociedade.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c138",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🗓️ O 7 de Setembro lembra a:",
+"o": [
+"Independência do Brasil, em 1822",
+"Chegada de Cabral",
+"Lei Áurea",
+"Proclamação da República"
+],
+"x": "A data é feriado nacional.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c139",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🏛️ Muitos livros e monumentos lembram Dom Pedro I na Independência. Hoje se estuda também a participação de:",
+"o": [
+"Maria Quitéria, Joana Angélica e o povo da Bahia",
+"Ninguém mais",
+"Só portugueses",
+"Só reis europeus"
+],
+"x": "A independência na Bahia só terminou em 2 de julho de 1823.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c140",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🎖️ Maria Quitéria lutou nas batalhas da Independência na Bahia disfarçada de:",
+"o": [
+"Soldado",
+"Rainha",
+"Comerciante",
+"Padre"
+],
+"x": "Ela é considerada heroína da Independência.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c141",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🧑‍🏫 Por que o 2 de julho é feriado na Bahia?",
+"o": [
+"Lembra a expulsão das tropas portuguesas em 1823",
+"É o dia do Carnaval",
+"É o aniversário do Brasil",
+"Lembra a chegada de Cabral"
+],
+"x": "Cada lugar tem seus próprios marcos de memória.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c142",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "🧑‍🤝‍🧑 Dandara, companheira de Zumbi, é hoje reconhecida como:",
+"o": [
+"Heroína da resistência no Quilombo dos Palmares",
+"Rainha de Portugal",
+"Imigrante japonesa",
+"Astronauta"
+],
+"x": "Seu nome foi incluído no Livro dos Heróis e Heroínas da Pátria.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c143",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI07",
+"e": "📖 O Livro dos Heróis e Heroínas da Pátria, guardado em Brasília, registra:",
+"o": [
+"Pessoas homenageadas pela sua importância para o país",
+"Receitas famosas",
+"Nomes de times",
+"Resultados de jogos"
+],
+"x": "Novos nomes são incluídos por lei.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c144",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧀 A feira livre tradicional, com seus pregões e barracas, pode ser considerada um patrimônio:",
+"o": [
+"Imaterial da cidade",
+"Natural",
+"Mineral",
+"Digital"
+],
+"x": "O jeito de vender e conviver é parte da cultura.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c145",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🎭 O teatro de bonecos de mamulengo, de Pernambuco, é um patrimônio:",
+"o": [
+"Imaterial",
+"Material",
+"Natural",
+"Industrial"
+],
+"x": "Os bonequeiros mantêm viva essa tradição.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c146",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏖️ O Rio de Janeiro foi reconhecido pela Unesco como patrimônio mundial pela sua:",
+"o": [
+"Paisagem cultural entre a montanha e o mar",
+"Neve",
+"Pirâmides",
+"Desertos"
+],
+"x": "O título foi dado em 2012.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c147",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🌳 A Mata Atlântica do Sudeste e a Costa do Descobrimento são patrimônios mundiais:",
+"o": [
+"Naturais",
+"Imateriais",
+"Industriais",
+"Arqueológicos"
+],
+"x": "A Unesco protege áreas de grande biodiversidade.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c148",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🏛️ O Cais do Valongo, no Rio de Janeiro, é patrimônio mundial por ser:",
+"o": [
+"Um lugar de memória da chegada de africanos escravizados",
+"Um shopping",
+"Um estádio",
+"Uma praia de surfe"
+],
+"x": "Foi reconhecido pela Unesco em 2017.",
+"s": true
+},
+{
+"id": "his-5-tempo-memoria:c149",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🎪 O Bumba meu boi do Maranhão é patrimônio imaterial:",
+"o": [
+"Da humanidade, reconhecido pela Unesco",
+"De nenhum lugar",
+"Só de uma família",
+"Proibido"
+],
+"x": "Ele foi reconhecido em 2019.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c150",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🔁 Um patrimônio imaterial permanece vivo quando:",
+"o": [
+"As pessoas continuam praticando e ensinando",
+"Fica guardado numa gaveta",
+"É proibido",
+"Ninguém lembra"
+],
+"x": "Sem gente para praticar, a tradição se perde.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c151",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧱 O casario colonial de Olinda, em Pernambuco, faz parte de um conjunto reconhecido como:",
+"o": [
+"Patrimônio mundial",
+"Área industrial",
+"Rodovia",
+"Porto de cargas"
+],
+"x": "Olinda foi reconhecida pela Unesco em 1982.",
+"s": false
+},
+{
+"id": "his-5-tempo-memoria:c152",
+"topico": "his-5-tempo-memoria",
+"hab": "EF05HI10",
+"e": "🧭 Ventura viu uma casa antiga com placa de tombamento sendo transformada em biblioteca. Isso mostra:",
+"o": [
+"Um novo uso que preserva o patrimônio",
+"A destruição do patrimônio",
+"Uma construção ilegal",
+"Nada"
+],
+"x": "Dar uso a prédios antigos ajuda a conservá-los.",
+"s": false
 }
 ]
 }

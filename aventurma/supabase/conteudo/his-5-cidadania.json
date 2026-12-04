@@ -1289,6 +1289,426 @@
 ],
 "x": "As reservas extrativistas foram inspiradas em sua luta.",
 "s": false
+},
+{
+"id": "his-5-cidadania:c093",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧑‍🤝‍🧑 Uma sociedade que respeita os direitos humanos garante a todos:",
+"o": [
+"Dignidade, liberdade e igualdade",
+"Privilégios para poucos",
+"Medo e silêncio",
+"Nenhum direito"
+],
+"x": "Os direitos humanos protegem cada pessoa.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c094",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🏠 Ter moradia digna é um direito:",
+"o": [
+"Social, previsto na Constituição",
+"Que não existe",
+"Só para ricos",
+"Só para adultos famosos"
+],
+"x": "O Estado deve criar políticas de moradia.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c095",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🍎 A alimentação escolar gratuita nas escolas públicas é um exemplo de:",
+"o": [
+"Direito garantido por política pública",
+"Favor pessoal",
+"Privilégio",
+"Comércio"
+],
+"x": "O programa de alimentação escolar atende milhões de estudantes.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c096",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🚌 O transporte escolar gratuito para quem mora longe garante o direito:",
+"o": [
+"À educação",
+"À herança",
+"À fama",
+"Ao turismo"
+],
+"x": "Sem transporte, muitos não chegariam à escola.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c097",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧒 Toda criança tem direito a um nome e a um registro de nascimento. Esse documento é a:",
+"o": [
+"Certidão de nascimento",
+"Carteira de motorista",
+"Passaporte",
+"Título de eleitor"
+],
+"x": "A certidão é o primeiro documento de cidadania.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c098",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🪪 O documento que permite votar nas eleições é o:",
+"o": [
+"Título de eleitor",
+"Certidão de nascimento",
+"Carteira do clube",
+"Boletim escolar"
+],
+"x": "Pode ser tirado a partir dos 15 anos, para votar aos 16.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c099",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧑‍⚖️ Quando alguém tem um direito desrespeitado, pode procurar a:",
+"o": [
+"Defensoria Pública, que oferece advogado gratuito",
+"Loja de roupas",
+"Academia",
+"Padaria"
+],
+"x": "O acesso à Justiça é um direito de todos.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c100",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🫱🏾‍🫲🏻 A igualdade racial é:",
+"o": [
+"O direito de pessoas de todas as cores terem as mesmas oportunidades",
+"Separar as pessoas pela cor",
+"Dar direitos a só um grupo",
+"Ignorar o racismo"
+],
+"x": "O Estatuto da Igualdade Racial é de 2010.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c101",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧑‍🦯 A bengala branca indica que a pessoa:",
+"o": [
+"Tem deficiência visual",
+"Está machucada no braço",
+"É idosa sempre",
+"É turista"
+],
+"x": "Saber isso ajuda a oferecer ajuda adequada.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c102",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🤲 Se uma pessoa com deficiência visual precisa atravessar a rua, a melhor atitude é:",
+"o": [
+"Perguntar se ela quer ajuda e como ajudar",
+"Puxar pelo braço sem perguntar",
+"Ignorar",
+"Gritar com ela"
+],
+"x": "Respeitar a autonomia é parte da inclusão.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c103",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧑‍🤝‍🧑 Ser solidário com quem passa por dificuldade é uma atitude de:",
+"o": [
+"Cidadania",
+"Fraqueza",
+"Desrespeito",
+"Competição"
+],
+"x": "A solidariedade fortalece a comunidade.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c104",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🎒 Uma turma que adapta uma brincadeira para que um colega cadeirante também participe está praticando:",
+"o": [
+"Inclusão",
+"Exclusão",
+"Competição",
+"Desrespeito"
+],
+"x": "Todos têm direito de brincar.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c105",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🧏 Aprender alguns sinais de Libras na escola ajuda a:",
+"o": [
+"Incluir colegas surdos",
+"Excluir colegas",
+"Não se comunicar",
+"Atrapalhar a aula"
+],
+"x": "A comunicação acessível aproxima as pessoas.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c106",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "🌍 Uma pessoa que pede refúgio no Brasil tem direito a:",
+"o": [
+"Proteção, documentos, escola e trabalho",
+"Nenhum direito",
+"Ser mandada de volta sempre",
+"Ficar sem documento"
+],
+"x": "O Brasil tem uma lei de refúgio desde 1997.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c107",
+"topico": "his-5-cidadania",
+"hab": "EF05HI04",
+"e": "📜 Cidadania também é:",
+"o": [
+"Conhecer e cumprir os próprios deveres",
+"Só exigir direitos",
+"Não ter deveres",
+"Desrespeitar regras"
+],
+"x": "Direitos e deveres andam juntos.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c108",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🏛️ A Constituição de 1824 foi feita no tempo do Império e dava muito poder ao:",
+"o": [
+"Imperador",
+"Povo",
+"Vereador",
+"Cacique"
+],
+"x": "Ela criou o Poder Moderador.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c109",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧑‍🏭 No passado, crianças trabalhavam em fábricas no Brasil. O trabalho infantil foi proibido com:",
+"o": [
+"Leis conquistadas por lutas sociais",
+"Um acaso",
+"Ordem de um rei estrangeiro",
+"Nenhuma lei"
+],
+"x": "Hoje o ECA e a Constituição protegem as crianças.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c110",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📚 A escola pública gratuita para todos foi uma conquista porque, antes:",
+"o": [
+"Poucas crianças, principalmente pobres, tinham acesso",
+"Todas estudavam",
+"Ninguém queria estudar",
+"Não existia escola"
+],
+"x": "O acesso à educação foi ampliado no século 20.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c111",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "👩‍🔬 Nísia Floresta, no século 19, escreveu e lutou pelo direito das mulheres à:",
+"o": [
+"Educação",
+"Herança de terras",
+"Mineração",
+"Navegação"
+],
+"x": "Ela é considerada uma das primeiras feministas do Brasil.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c112",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🗳️ A primeira prefeita eleita no Brasil e na América Latina foi Alzira Soriano, em 1928, no estado do:",
+"o": [
+"Rio Grande do Norte",
+"Paraná",
+"Amazonas",
+"Rio de Janeiro"
+],
+"x": "O Rio Grande do Norte permitiu o voto feminino antes do resto do país.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c113",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧭 Ventura leu que no Império só homens com renda podiam votar. Hoje, quem pode votar no Brasil?",
+"o": [
+"Brasileiros a partir de 16 anos",
+"Só homens ricos",
+"Só quem sabe ler",
+"Só quem tem mais de 50 anos"
+],
+"x": "O voto se tornou universal.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c114",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "✊ André Rebouças, engenheiro negro do século 19, foi importante na luta:",
+"o": [
+"Abolicionista",
+"Pela volta da monarquia absoluta",
+"Contra as escolas",
+"Pela escravidão"
+],
+"x": "Ele defendia também a distribuição de terras aos libertos.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c115",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "📰 José do Patrocínio usou os jornais para lutar pela:",
+"o": [
+"Abolição da escravidão",
+"Construção de estádios",
+"Volta de Portugal",
+"Proibição do voto"
+],
+"x": "A imprensa foi um instrumento importante do movimento abolicionista.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c116",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧑‍🌾 A luta pela reforma agrária busca:",
+"o": [
+"Distribuir melhor as terras para quem trabalha nelas",
+"Juntar todas as terras num só dono",
+"Acabar com a agricultura",
+"Proibir plantações"
+],
+"x": "O acesso à terra é um tema histórico no Brasil.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c117",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🌳 Os seringueiros do Acre conquistaram as reservas extrativistas, que são áreas onde:",
+"o": [
+"Comunidades usam a floresta sem destruí-la",
+"Tudo pode ser desmatado",
+"Ninguém pode morar",
+"Só empresas podem entrar"
+],
+"x": "A primeira foi criada em 1990.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c118",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧑‍🦽 Em 1981, a ONU declarou o Ano Internacional das Pessoas Deficientes, o que ajudou a:",
+"o": [
+"Fortalecer a luta por acessibilidade",
+"Proibir rampas",
+"Fechar escolas",
+"Esquecer o tema"
+],
+"x": "A partir daí, muitos direitos foram conquistados.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c119",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧓 A aposentadoria é um direito conquistado para que os trabalhadores:",
+"o": [
+"Possam descansar na velhice com renda",
+"Trabalhem para sempre",
+"Percam o salário",
+"Fiquem sem direitos"
+],
+"x": "Os trabalhadores contribuem durante a vida de trabalho.",
+"s": true
+},
+{
+"id": "his-5-cidadania:c120",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🏛️ Por que dizemos que a democracia precisa ser cuidada todos os dias?",
+"o": [
+"Porque direitos conquistados podem ser perdidos",
+"Porque ela nunca muda",
+"Porque é eterna sozinha",
+"Não precisa"
+],
+"x": "A participação dos cidadãos mantém a democracia viva.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c121",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🎓 O ProUni e as cotas nas universidades são políticas que buscam:",
+"o": [
+"Ampliar o acesso de grupos que tinham menos oportunidades",
+"Fechar universidades",
+"Diminuir estudantes",
+"Só aceitar ricos"
+],
+"x": "São ações para reduzir desigualdades.",
+"s": false
+},
+{
+"id": "his-5-cidadania:c122",
+"topico": "his-5-cidadania",
+"hab": "EF05HI05",
+"e": "🧭 Ventura fez uma linha do tempo dos direitos no Brasil. Qual veio primeiro?",
+"o": [
+"Voto feminino (1932)",
+"ECA (1990)",
+"Lei Brasileira de Inclusão (2015)",
+"Estatuto da Pessoa Idosa (2003)"
+],
+"x": "Os direitos foram conquistados em momentos diferentes.",
+"s": false
 }
 ]
 }

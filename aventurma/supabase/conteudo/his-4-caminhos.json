@@ -1667,6 +1667,258 @@
 ],
 "x": "O Atlântico ligava a colônia a Portugal.",
 "s": false
+},
+{
+"id": "his-4-caminhos:c120",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏙️ A turma de Ventura comparou o mapa do bairro em 1970 e hoje. Apareceram um viaduto e um terminal de ônibus. Isso mudou a vida dos moradores porque:",
+"o": [
+"Ficou mais fácil se deslocar, mas o barulho aumentou",
+"Nada mudou",
+"Todos se mudaram",
+"O bairro sumiu"
+],
+"x": "Toda mudança tem efeitos diferentes para os moradores.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c121",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🚿 Hoje temos água encanada, luz e coleta de lixo. Esses serviços mudaram a cidade porque:",
+"o": [
+"Melhoraram a saúde e o conforto dos moradores",
+"Pioraram a vida",
+"Não fizeram diferença",
+"Acabaram com as ruas"
+],
+"x": "Os serviços urbanos transformaram o dia a dia.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c122",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🏘️ Por que alguns bairros antigos ainda têm ruas estreitas e tortas?",
+"o": [
+"Foram construídos antes dos carros, para pedestres e carroças",
+"Por erro de mapa",
+"Por causa da neve",
+"Por acaso"
+],
+"x": "As ruas guardam marcas do tempo em que foram feitas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c123",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🛒 O comércio de rua, com camelôs e ambulantes, é uma permanência que mostra:",
+"o": [
+"Formas antigas de vender que continuam até hoje",
+"Que não existe comércio",
+"Que tudo é online",
+"Que é proibido vender"
+],
+"x": "Os vendedores ambulantes existem desde o período colonial.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c124",
+"topico": "his-4-caminhos",
+"hab": "EF04HI03",
+"e": "🧓 Uma moradora antiga diz que antes todos se conheciam no bairro. Hoje, com mais gente, isso mudou. Isso mostra que o crescimento da cidade:",
+"o": [
+"Muda as relações entre os vizinhos",
+"Não muda nada",
+"Acaba com a cidade",
+"Diminui a população"
+],
+"x": "O modo de vida acompanha as mudanças urbanas.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c125",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚆 O trem-bala, que existe no Japão e na Europa, é muito mais rápido que o trem comum porque:",
+"o": [
+"Usa tecnologia moderna e trilhos especiais",
+"É puxado por cavalos",
+"Anda na água",
+"Não tem motor"
+],
+"x": "O transporte continua se transformando.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c126",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🛴 Patinetes e bicicletas compartilhadas nas cidades são um exemplo de:",
+"o": [
+"Novas formas de deslocamento urbano",
+"Transporte colonial",
+"Transporte de carga pesada",
+"Transporte marítimo"
+],
+"x": "A mobilidade urbana muda com a tecnologia.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c127",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🧑‍🦽 Um trabalhador que usa cadeira de rodas e não consegue entrar no ônibus fica:",
+"o": [
+"Excluído do direito de ir e vir",
+"Mais rápido",
+"Mais confortável",
+"Sem problema"
+],
+"x": "A acessibilidade combate a marginalização.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c128",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🏚️ Quando a estação de trem de uma cidade fechou, o comércio em volta:",
+"o": [
+"Perdeu clientes e muitas lojas fecharam",
+"Cresceu muito",
+"Virou aeroporto",
+"Não sentiu nada"
+],
+"x": "Mudanças no transporte afetam a economia local.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c129",
+"topico": "his-4-caminhos",
+"hab": "EF04HI06",
+"e": "🚌 Uma linha de ônibus noturna ajuda trabalhadores que:",
+"o": [
+"Voltam para casa tarde da noite",
+"Moram ao lado do trabalho",
+"Não trabalham",
+"Viajam de avião"
+],
+"x": "O transporte deve atender a todos os horários.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c130",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🏝️ No período colonial, as vilas do litoral cresceram mais que as do interior porque:",
+"o": [
+"Estavam perto dos portos e do comércio com a Europa",
+"O interior era proibido",
+"No litoral não chovia",
+"O interior não tinha rios"
+],
+"x": "O comércio marítimo atraía moradores.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c131",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "⛵ As caravelas usadas pelos portugueses tinham velas especiais que permitiam:",
+"o": [
+"Navegar até contra o vento, em zigue-zague",
+"Voar",
+"Navegar sem água",
+"Andar em terra"
+],
+"x": "As velas triangulares davam mais manobra.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c132",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🧭 A bússola e o astrolábio ajudaram os navegadores portugueses a:",
+"o": [
+"Saber a direção e a posição no mar",
+"Pescar baleias",
+"Construir casas",
+"Plantar cana"
+],
+"x": "Instrumentos de navegação tornaram as viagens possíveis.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c133",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🐂 As feiras de gado, como a de Feira de Santana, na Bahia, surgiram em:",
+"o": [
+"Pontos de encontro dos caminhos do gado",
+"Praias de turismo",
+"Portos de navio",
+"Aeroportos"
+],
+"x": "A cidade cresceu com o comércio de gado.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c134",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🧂 No sertão, o sal chegava em lombo de animais e era:",
+"o": [
+"Muito valorizado",
+"Desperdiçado",
+"Sem valor",
+"Proibido"
+],
+"x": "O transporte difícil encarecia os produtos.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c135",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🛳️ O porto de Belém, no Pará, foi muito importante no ciclo da borracha porque:",
+"o": [
+"Exportava a borracha da Amazônia para o mundo",
+"Recebia neve",
+"Exportava trigo",
+"Era um porto de lazer"
+],
+"x": "Belém e Manaus enriqueceram com a borracha.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c136",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🌉 O Brasil tem poucas hidrovias usadas em comparação ao tamanho de seus rios. Uma hidrovia importante é a:",
+"o": [
+"Tietê-Paraná",
+"Tâmisa",
+"Danúbio",
+"Mississippi"
+],
+"x": "Ela leva grãos pelo interior de São Paulo e do Paraná.",
+"s": false
+},
+{
+"id": "his-4-caminhos:c137",
+"topico": "his-4-caminhos",
+"hab": "EF04HI07",
+"e": "🧭 Ventura notou que a cidade dela nasceu onde uma estrada cruzava um rio. Isso acontece porque:",
+"o": [
+"Encontros de caminhos favorecem trocas e paradas",
+"Era proibido morar longe",
+"O rio pedia",
+"Por acaso sempre"
+],
+"x": "Muitas cidades nasceram em cruzamentos.",
+"s": false
 }
 ]
 }

@@ -1597,6 +1597,230 @@
 ],
 "x": "A internet acelerou o ritmo das notícias.",
 "s": false
+},
+{
+"id": "his-4-comunicacao:c115",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🗺️ No período colonial, uma carta de Portugal ao Brasil chegava em:",
+"o": [
+"Semanas ou meses",
+"Segundos",
+"Uma hora",
+"Um dia"
+],
+"x": "As cartas viajavam de navio.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c116",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📯 Antigamente, mensageiros a cavalo levavam ordens do governo. Esses mensageiros se chamavam:",
+"o": [
+"Estafetas",
+"Influenciadores",
+"Repórteres de TV",
+"Pilotos"
+],
+"x": "Eles percorriam longas distâncias.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c117",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🗣️ Os pregoeiros eram pessoas que, nas praças, anunciavam:",
+"o": [
+"Notícias e avisos em voz alta",
+"Receitas pela TV",
+"Mensagens por e-mail",
+"Filmes"
+],
+"x": "A voz era um meio de comunicação público.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c118",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📜 Os editais eram avisos oficiais pregados em:",
+"o": [
+"Paredes e portas de prédios públicos",
+"Telas de celular",
+"Satélites",
+"Rádios"
+],
+"x": "Era assim que a população sabia das novas regras.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c119",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧑‍🤝‍🧑 Para quem não sabia ler, uma forma de receber as notícias do jornal era:",
+"o": [
+"Ouvir alguém ler em voz alta",
+"Ver no celular",
+"Assistir na TV",
+"Ouvir podcast"
+],
+"x": "A leitura em voz alta era comum.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c120",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📺 O primeiro telejornal da TV brasileira foi transmitido em:",
+"o": [
+"1950",
+"1900",
+"1822",
+"2010"
+],
+"x": "O Repórter Esso, que vinha do rádio, também foi para a TV.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c121",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🎙️ O Repórter Esso ficou famoso no rádio por dar as notícias:",
+"o": [
+"Mais importantes do dia",
+"Só de futebol",
+"Só de receitas",
+"Só do tempo"
+],
+"x": "Ele marcou a Era do Rádio.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c122",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🛰️ O primeiro satélite brasileiro, lançado em 1993, servia para coletar:",
+"o": [
+"Dados ambientais",
+"Cartas",
+"Pizzas",
+"Pessoas"
+],
+"x": "Ele foi desenvolvido pelo Inpe.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c123",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "💾 Os disquetes eram usados nos anos 1990 para:",
+"o": [
+"Guardar arquivos de computador",
+"Tocar música no carro",
+"Tirar fotos",
+"Fazer ligações"
+],
+"x": "Eles guardavam pouquíssima informação comparados aos atuais.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c124",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "☁️ Hoje, muitos arquivos ficam guardados na nuvem, que é:",
+"o": [
+"Um conjunto de computadores na internet que armazenam dados",
+"Uma nuvem de chuva",
+"Um disquete",
+"Uma gaveta"
+],
+"x": "A nuvem permite acessar arquivos de qualquer lugar.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c125",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📷 As câmeras de filme fotográfico precisavam que o filme fosse:",
+"o": [
+"Revelado num laboratório",
+"Apagado",
+"Enviado por e-mail",
+"Postado"
+],
+"x": "Só depois dava para ver as fotos.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c126",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧑‍🏫 Na escola, o quadro-negro com giz foi muito usado antes de:",
+"o": [
+"Lousas brancas e telas digitais",
+"Cadernos",
+"Lápis",
+"Livros"
+],
+"x": "As formas de ensinar também mudaram.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c127",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🌐 Hoje, uma aula pode ser assistida de casa porque existe:",
+"o": [
+"Internet e computadores ou celulares",
+"Telégrafo",
+"Mimeógrafo",
+"Pombo-correio"
+],
+"x": "O ensino a distância cresceu muito.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c128",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧩 Que meio de comunicação NÃO precisa de eletricidade?",
+"o": [
+"Carta escrita à mão",
+"Televisão",
+"Celular",
+"Computador"
+],
+"x": "A carta depende só do papel e do correio.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c129",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "📻 Rádios comunitárias são importantes porque:",
+"o": [
+"Dão voz aos moradores e às notícias do bairro",
+"Só tocam música estrangeira",
+"São proibidas",
+"Não falam do bairro"
+],
+"x": "Elas aproximam a comunidade.",
+"s": false
+},
+{
+"id": "his-4-comunicacao:c130",
+"topico": "his-4-comunicacao",
+"hab": "EF04HI08",
+"e": "🧭 Ventura gravou um vídeo contando a história do bairro com entrevistas de moradores. Ela usou:",
+"o": [
+"Tecnologia digital para registrar a tradição oral",
+"Só o telégrafo",
+"Um mimeógrafo",
+"Sinais de fumaça"
+],
+"x": "Tecnologias novas podem preservar memórias antigas.",
+"s": false
 }
 ]
 }

@@ -1555,6 +1555,622 @@
 ],
 "x": "Muitos iorubás foram trazidos à força ao Brasil.",
 "s": true
+},
+{
+"id": "his-5-povos:c112",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🧭 A Babilônia, uma das cidades mais famosas da Mesopotâmia, ficou conhecida pelos seus:",
+"o": [
+"Jardins suspensos, segundo relatos antigos",
+"Arranha-céus de vidro",
+"Metrôs",
+"Estádios de futebol"
+],
+"x": "Os Jardins Suspensos estão entre as sete maravilhas do mundo antigo.",
+"s": false
+},
+{
+"id": "his-5-povos:c113",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏛️ O Partenon, templo na Acrópole de Atenas, foi construído principalmente com:",
+"o": [
+"Mármore",
+"Plástico",
+"Aço",
+"Bambu"
+],
+"x": "Ele foi erguido no século 5 antes de Cristo.",
+"s": false
+},
+{
+"id": "his-5-povos:c114",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "⚱️ Os gregos antigos pintavam cenas do dia a dia e de histórias em:",
+"o": [
+"Vasos de cerâmica",
+"Telas de celular",
+"Paredes de vidro",
+"Camisetas"
+],
+"x": "Esses vasos são fontes históricas valiosas.",
+"s": false
+},
+{
+"id": "his-5-povos:c115",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🌋 A cidade romana de Pompeia ficou soterrada pelas cinzas do vulcão:",
+"o": [
+"Vesúvio",
+"Etna de outro país",
+"Fuji",
+"Kilimanjaro"
+],
+"x": "As escavações mostram como era a vida romana.",
+"s": false
+},
+{
+"id": "his-5-povos:c116",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🛁 Os romanos construíram grandes casas de banho públicas chamadas:",
+"o": [
+"Termas",
+"Pirâmides",
+"Pagodes",
+"Ocas"
+],
+"x": "As termas eram locais de encontro.",
+"s": false
+},
+{
+"id": "his-5-povos:c117",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏟️ O Coliseu, em Roma, tinha capacidade para cerca de:",
+"o": [
+"50 mil pessoas",
+"500 pessoas",
+"5 pessoas",
+"5 milhões de pessoas"
+],
+"x": "Era um dos maiores anfiteatros do mundo antigo.",
+"s": false
+},
+{
+"id": "his-5-povos:c118",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🐫 Os povos nômades da Arábia atravessavam o deserto em caravanas de:",
+"o": [
+"Camelos",
+"Elefantes",
+"Cavalos-marinhos",
+"Bicicletas"
+],
+"x": "O camelo aguenta dias sem beber água.",
+"s": false
+},
+{
+"id": "his-5-povos:c119",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏺 Os fenícios ficaram famosos por produzir uma tinta roxa retirada de:",
+"o": [
+"Moluscos do mar",
+"Flores do deserto",
+"Carvão",
+"Petróleo"
+],
+"x": "O tecido roxo era muito valioso.",
+"s": false
+},
+{
+"id": "his-5-povos:c120",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🌾 Os sumérios inventaram uma ferramenta que ajudou muito a agricultura:",
+"o": [
+"O arado puxado por animais",
+"O trator",
+"A colheitadeira",
+"O drone"
+],
+"x": "O arado revolvia a terra para o plantio.",
+"s": false
+},
+{
+"id": "his-5-povos:c121",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🛞 A roda, que mudou o transporte, foi usada muito cedo pelos povos da:",
+"o": [
+"Mesopotâmia",
+"Antártida",
+"Austrália",
+"Groenlândia"
+],
+"x": "Ela aparece em carroças de mais de 5 mil anos.",
+"s": false
+},
+{
+"id": "his-5-povos:c122",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🧵 A seda foi um tecido inventado pelos:",
+"o": [
+"Chineses",
+"Romanos",
+"Maias",
+"Egípcios"
+],
+"x": "O segredo da seda foi guardado por séculos.",
+"s": false
+},
+{
+"id": "his-5-povos:c123",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏯 Os guerreiros de terracota são milhares de estátuas de barro encontradas na:",
+"o": [
+"China",
+"Grécia",
+"Brasil",
+"Peru"
+],
+"x": "Elas foram feitas há mais de 2 mil anos.",
+"s": false
+},
+{
+"id": "his-5-povos:c124",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🗿 As grandes estátuas de pedra da Ilha de Páscoa, no Pacífico, se chamam:",
+"o": [
+"Moais",
+"Esfinges",
+"Totens",
+"Obeliscos"
+],
+"x": "A ilha pertence ao Chile.",
+"s": false
+},
+{
+"id": "his-5-povos:c125",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🦁 A Esfinge de Gizé, no Egito, tem corpo de leão e cabeça de:",
+"o": [
+"Pessoa",
+"Águia",
+"Cobra",
+"Cavalo"
+],
+"x": "Ela fica perto das grandes pirâmides.",
+"s": false
+},
+{
+"id": "his-5-povos:c126",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏞️ Os povos do vale do Indo construíram cidades com uma novidade para a época:",
+"o": [
+"Sistemas de esgoto e banheiros",
+"Elevadores",
+"Luz elétrica",
+"Internet"
+],
+"x": "Mohenjo-Daro era muito planejada.",
+"s": false
+},
+{
+"id": "his-5-povos:c127",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🌎 Os olmecas, no México, são conhecidos pelas enormes:",
+"o": [
+"Cabeças esculpidas em pedra",
+"Pirâmides de vidro",
+"Muralhas de gelo",
+"Pontes de aço"
+],
+"x": "Eles são uma das culturas mais antigas da América.",
+"s": false
+},
+{
+"id": "his-5-povos:c128",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🏹 Os povos guaranis, antes da chegada dos europeus, viviam em grande parte do atual:",
+"o": [
+"Sul do Brasil, Paraguai e norte da Argentina",
+"Alasca",
+"Japão",
+"Egito"
+],
+"x": "A língua guarani é falada até hoje.",
+"s": false
+},
+{
+"id": "his-5-povos:c129",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🛖 Os povos jês, como os Kayapó e os Xavante, vivem tradicionalmente:",
+"o": [
+"No Brasil Central, em áreas de cerrado",
+"Nos Andes",
+"No Ártico",
+"No deserto do Saara"
+],
+"x": "As aldeias jês costumam ser circulares.",
+"s": false
+},
+{
+"id": "his-5-povos:c130",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "⭕ Muitas aldeias de povos jês têm forma de:",
+"o": [
+"Círculo, com um pátio no centro",
+"Quadrado de arranha-céus",
+"Linha reta",
+"Labirinto"
+],
+"x": "O pátio central é lugar de reuniões e cerimônias.",
+"s": false
+},
+{
+"id": "his-5-povos:c131",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏛️ No Brasil, o Congresso Nacional é formado por:",
+"o": [
+"Câmara dos Deputados e Senado Federal",
+"Prefeitos e vereadores",
+"Juízes e advogados",
+"Reis e rainhas"
+],
+"x": "Ele faz as leis do país.",
+"s": false
+},
+{
+"id": "his-5-povos:c132",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏢 O Supremo Tribunal Federal, o STF, faz parte do poder:",
+"o": [
+"Judiciário",
+"Executivo",
+"Legislativo",
+"Municipal"
+],
+"x": "Ele cuida para que a Constituição seja respeitada.",
+"s": false
+},
+{
+"id": "his-5-povos:c133",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏛️ A sede do governo federal, onde trabalha o presidente, é o Palácio do:",
+"o": [
+"Planalto",
+"Catete",
+"Buckingham",
+"Versalhes"
+],
+"x": "Ele fica em Brasília.",
+"s": false
+},
+{
+"id": "his-5-povos:c134",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "👑 Antes da República, o Brasil foi governado por dois imperadores:",
+"o": [
+"Dom Pedro I e Dom Pedro II",
+"Zumbi e Ganga Zumba",
+"Tiradentes e Cabral",
+"Vargas e Lula"
+],
+"x": "O Império durou de 1822 a 1889.",
+"s": false
+},
+{
+"id": "his-5-povos:c135",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🗳️ Hoje, no Brasil, o presidente é eleito para um mandato de:",
+"o": [
+"4 anos",
+"1 ano",
+"10 anos",
+"A vida toda"
+],
+"x": "Pode haver uma reeleição seguida.",
+"s": false
+},
+{
+"id": "his-5-povos:c136",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏘️ Na esfera do município, quem faz as leis são os:",
+"o": [
+"Vereadores",
+"Senadores",
+"Deputados federais",
+"Juízes"
+],
+"x": "Eles se reúnem na Câmara Municipal.",
+"s": false
+},
+{
+"id": "his-5-povos:c137",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏛️ No estado, quem governa é o:",
+"o": [
+"Governador",
+"Prefeito",
+"Presidente",
+"Vereador"
+],
+"x": "Ele é eleito pela população do estado.",
+"s": false
+},
+{
+"id": "his-5-povos:c138",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "⚖️ Por que dividir o poder em três ajuda a proteger os cidadãos?",
+"o": [
+"Um poder fiscaliza o outro e ninguém manda sozinho",
+"Para ter mais festas",
+"Para confundir",
+"Não ajuda"
+],
+"x": "A ideia foi defendida por Montesquieu.",
+"s": false
+},
+{
+"id": "his-5-povos:c139",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🦅 Os astecas cobravam tributos dos povos que dominavam em forma de:",
+"o": [
+"Produtos como cacau, tecidos e plumas",
+"Dinheiro digital",
+"Cartões",
+"Ações da bolsa"
+],
+"x": "O cacau era muito valioso.",
+"s": false
+},
+{
+"id": "his-5-povos:c140",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🏰 O Império Romano era governado por um:",
+"o": [
+"Imperador",
+"Faraó",
+"Cacique",
+"Presidente eleito"
+],
+"x": "Augusto foi o primeiro imperador romano.",
+"s": false
+},
+{
+"id": "his-5-povos:c141",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🧑‍🤝‍🧑 Nas sociedades sem Estado, como muitos povos indígenas, as decisões costumam ser tomadas:",
+"o": [
+"Em conversas e conselhos com a comunidade",
+"Por um rei distante",
+"Por sorteio",
+"Por estrangeiros"
+],
+"x": "Há outras formas de organizar a vida social além do Estado.",
+"s": false
+},
+{
+"id": "his-5-povos:c142",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "🪙 Os impostos que pagamos hoje servem para:",
+"o": [
+"Manter escolas, hospitais, estradas e outros serviços",
+"Enfeitar palácios apenas",
+"Nada",
+"Pagar só festas"
+],
+"x": "O dinheiro público deve atender a população.",
+"s": false
+},
+{
+"id": "his-5-povos:c143",
+"topico": "his-5-povos",
+"hab": "EF05HI02",
+"e": "📣 Na democracia, quando o povo discorda de uma lei, pode:",
+"o": [
+"Protestar pacificamente, pedir mudanças e votar diferente",
+"Desobedecer sem consequência",
+"Ficar sempre calado",
+"Nada"
+],
+"x": "Há caminhos democráticos para mudar as leis.",
+"s": false
+},
+{
+"id": "his-5-povos:c144",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🌞 Para os incas, o Sol era chamado de:",
+"o": [
+"Inti",
+"Rá",
+"Zeus",
+"Tupã"
+],
+"x": "Inti era muito importante para a cultura inca.",
+"s": true
+},
+{
+"id": "his-5-povos:c145",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🌊 Na cultura iorubá, Iemanjá está ligada:",
+"o": [
+"Ao mar",
+"Ao deserto",
+"Ao fogo",
+"À montanha"
+],
+"x": "Ela é celebrada em festas no litoral brasileiro.",
+"s": true
+},
+{
+"id": "his-5-povos:c146",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "⛈️ Na tradição tupi, Tupã está associado:",
+"o": [
+"Ao trovão",
+"Ao mar calmo",
+"À Lua",
+"Ao deserto"
+],
+"x": "Os jesuítas usaram esse nome ao traduzir ideias cristãs.",
+"s": true
+},
+{
+"id": "his-5-povos:c147",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🏺 Os egípcios escreviam com hieróglifos nas paredes dos templos e em:",
+"o": [
+"Papiros",
+"Telas",
+"Placas de plástico",
+"Folhas de alumínio"
+],
+"x": "Os hieróglifos foram decifrados no século 19.",
+"s": false
+},
+{
+"id": "his-5-povos:c148",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🪨 A Pedra de Roseta ajudou a decifrar os hieróglifos porque tinha o mesmo texto em:",
+"o": [
+"Três tipos de escrita",
+"Uma só língua",
+"Nenhuma língua",
+"Números apenas"
+],
+"x": "Champollion decifrou a escrita em 1822.",
+"s": false
+},
+{
+"id": "his-5-povos:c149",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🎎 No Japão, a arte de dobrar papel para fazer figuras se chama:",
+"o": [
+"Origami",
+"Ikebana",
+"Sushi",
+"Karatê"
+],
+"x": "É uma tradição cultural muito antiga.",
+"s": false
+},
+{
+"id": "his-5-povos:c150",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🦉 A filosofia, que busca respostas para grandes perguntas pelo pensamento, foi desenvolvida na:",
+"o": [
+"Grécia antiga",
+"China moderna",
+"Amazônia",
+"Austrália"
+],
+"x": "Sócrates, Platão e Aristóteles são filósofos gregos.",
+"s": false
+},
+{
+"id": "his-5-povos:c151",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🏃 A maratona tem esse nome por causa de uma lenda grega sobre um mensageiro que correu de:",
+"o": [
+"Maratona até Atenas",
+"Roma até Paris",
+"Cairo até Londres",
+"Lima até Cusco"
+],
+"x": "A distância oficial hoje é de 42 quilômetros e 195 metros.",
+"s": false
+},
+{
+"id": "his-5-povos:c152",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🥁 Para muitos povos, as festas e rituais servem para:",
+"o": [
+"Reforçar a união e a identidade do grupo",
+"Separar as pessoas",
+"Esquecer o passado",
+"Nada"
+],
+"x": "A cultura se renova nas celebrações.",
+"s": false
+},
+{
+"id": "his-5-povos:c153",
+"topico": "his-5-povos",
+"hab": "EF05HI03",
+"e": "🧑‍🤝‍🧑 A diversidade de crenças no Brasil mostra que:",
+"o": [
+"O país foi formado por muitos povos e culturas",
+"Todos acreditam igual",
+"Só existe uma crença",
+"Ninguém tem crença"
+],
+"x": "A Constituição protege essa diversidade.",
+"s": true
+},
+{
+"id": "his-5-povos:c154",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🧭 Ventura chegou a uma cidade com termas, estradas de pedra e um grande anfiteatro. Ela está na:",
+"o": [
+"Roma antiga",
+"China antiga",
+"Asteca",
+"Mesopotâmia"
+],
+"x": "Roma é famosa por suas obras públicas.",
+"s": false
+},
+{
+"id": "his-5-povos:c155",
+"topico": "his-5-povos",
+"hab": "EF05HI01",
+"e": "🧭 Ventura chegou a uma cidade africana famosa por manuscritos e estudiosos, à beira do deserto. Ela está em:",
+"o": [
+"Tombuctu",
+"Atenas",
+"Cusco",
+"Tenochtitlán"
+],
+"x": "Tombuctu foi um grande centro de saber.",
+"s": false
 }
 ]
 }
