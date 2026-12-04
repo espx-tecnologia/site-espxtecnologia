@@ -1049,6 +1049,21 @@ Aprovar só se:
 
 Reprove se o tom for frio, irônico, competitivo ou publicitário.', 60)
 on conflict (id) do nothing;
+-- regra do administrador de 04/12/2026 (duplo sentido)
+insert into public.governanca_docs (id, titulo, conteudo, versao, ativo, ordem) values ('linguagem-clara', 'Linguagem clara, sem duplo sentido',
+'Regra do administrador (04/12/2026). Vale para quem gera e para quem revisa. Pergunta que fere esta regra é reprovada com o motivo "linguagem: duplo sentido".
+
+Caso que originou a regra: "Cadeia do brejo: capim → gafanhoto → sapo → cobra. Quem come o gafanhoto?" foi reprovada. Com "come", a frase admite duas leituras (quem come o gafanhoto ou o que o gafanhoto come) e o verbo tem um sentido vulgar conhecido ("um come o outro"), impróprio para 9 a 11 anos.
+
+1. Cada frase do enunciado, das alternativas e da explicação tem uma única leitura possível. Se uma criança ou um adulto puder entender de dois jeitos, reprove ou reescreva.
+2. Não use o verbo "comer" em nenhuma forma (come, comem, comeu, comer, comendo...). Em cadeias alimentares e relações entre seres vivos, escreva "se alimenta de", "serve de alimento para" ou "é caçado por", sempre com quem age no começo da frase: "O sapo se alimenta do gafanhoto." Para pessoas, use "se alimentar", "lanchar", "consumir", "provar".
+3. Escreva na ordem direta (quem faz + o que faz + o quê). Evite perguntas em que quem faz e quem sofre a ação possam trocar de lugar ("Quem persegue o rato?"); prefira "Qual animal se alimenta do rato?".
+4. Não use palavras que tenham sentido vulgar, sexual ou ofensivo conhecido no Brasil, mesmo que a intenção seja inocente: perereca, pinto, pintinho, rola, rolinha, pau (sozinho), saco, chupar, veado, bicha, periquita, pica-pau, gozar, cacete. Troque: rã, filhote de galinha, pomba, galho ou madeira, sacola ou pacote, cervo. "Pau-brasil", nome histórico da árvore, pode.
+5. Pronomes (ele, ela, dele, isso) só quando for óbvio a quem se referem. Na dúvida, repita o nome.
+6. Pergunta e alternativas combinam na gramática: se o enunciado pergunta "quem", as alternativas são seres; se termina em "é:", cada alternativa completa a frase.
+7. Expressões com sentido figurado só aparecem quando o assunto é justamente o sentido figurado (Língua Portuguesa), e a pergunta deixa claro qual sentido é pedido.
+8. Nada de rótulos como "pegadinha" ou "casca de banana": a pergunta é um desafio honesto, não uma armadilha.', 1, true, 15)
+on conflict (id) do nothing;
 insert into public.governanca_historico (doc_id, versao, titulo, conteudo)
   select id, versao, titulo, conteudo from public.governanca_docs on conflict do nothing;
 insert into public.auditoria (ator, acao, alvo, detalhes)

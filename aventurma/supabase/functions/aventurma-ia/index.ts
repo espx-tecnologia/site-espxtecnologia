@@ -153,6 +153,7 @@ Regras de saída:
 - Cada pergunta exercita uma das habilidades listadas e informa o código dela em "habilidade".
 - "certa" é a única alternativa correta; "erradas" tem de 2 a 4 alternativas plausíveis e claramente incorretas.
 - Nada de dados pessoais, nada sobre a vida da própria criança, nada de marcas, nada de "olimpíada" ou "gincana".
+- Linguagem sem duplo sentido (regra do administrador): cada frase tem uma única leitura. Nunca use o verbo "comer" em nenhuma forma; em cadeias alimentares escreva "X se alimenta de Y", com quem age no começo. Nada de palavras com sentido vulgar conhecido no Brasil (ex.: perereca, pinto, rola, saco, veado). A pergunta "Quem come o gafanhoto?" foi reprovada por isso.
 - Não repita nem parafraseie perguntas que já existem.
 - Responda só com o JSON pedido.`;
   const usuario = `Assunto: ${t.titulo} (${t.materia}, ${t.anos.join('º e ')}º ano). ${t.resumo || ''}
@@ -208,7 +209,8 @@ Como responder:
 - "comentario": uma frase curta explicando.
 - "sensivel": true se a pergunta toca em qualquer tema listado como sensível pela psicóloga.
 - "sugestao": se algum perfil reprovou, como corrigir em uma ou duas frases; senão, vazio.
-- Confira de verdade se a alternativa marcada como certa está certa e se é a única certa.`;
+- Confira de verdade se a alternativa marcada como certa está certa e se é a única certa.
+- Reprove (perfil psicopedagoga, regra "linguagem-clara") qualquer frase com duas leituras possíveis, o verbo "comer" ou palavra com sentido vulgar conhecido no Brasil, mesmo que o resto esteja certo.`;
   const usuario = `Assunto: ${t.titulo} (${t.materia}, ${t.anos.join('º e ')}º ano; risco ${t.risco}).
 Habilidades do assunto:
 ${(ctx.habilidades || []).map((h: any) => `- ${h.codigo}: ${h.texto}`).join('\n')}

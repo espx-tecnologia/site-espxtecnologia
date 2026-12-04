@@ -1027,7 +1027,7 @@ insert into public.config (chave, valor) values
            "precos": {"claude-opus-5-5": [4, 20], "claude-sonnet-5-5": [2, 10], "claude-haiku-5-5": [0.1, 0.5]},
            "saldo": {"anthropic": null, "openai": null},
            "rotina": {"ligada": false, "por_dia": 20}}'),
-  ('palavras_proibidas', '["matar", "arma", "droga", "cigarro", "cerveja", "bebida alcoólica", "aposta", "sexo", "burro", "burra", "idiota", "gordo", "gorda", "seu endereço", "seu telefone", "sua escola", "seu sobrenome", "sua senha", "whatsapp", "instagram", "tiktok", "compre já"]')
+  ('palavras_proibidas', '["matar", "arma", "droga", "cigarro", "cerveja", "bebida alcoólica", "aposta", "sexo", "burro", "burra", "idiota", "gordo", "gorda", "seu endereço", "seu telefone", "sua escola", "seu sobrenome", "sua senha", "whatsapp", "instagram", "tiktok", "compre já", "come", "comem", "comeu", "comeram", "comer", "comia", "comiam", "comendo", "perereca", "pinto", "pintinho", "rola", "rolinha", "saco", "sacos", "chupar", "chupa", "chupou", "veado", "bicha", "periquita", "pica-pau", "gozar", "cacete", "gincana", "olimpíada", "olimpíadas", "pegadinha"]')
 on conflict (chave) do nothing;
 update public.config set valor = jsonb_set(valor, '{calibracao_desde}', to_jsonb(now()))
   where chave = 'revisor' and valor->>'calibracao_desde' is null;
@@ -2109,3 +2109,5 @@ begin
     execute format('grant execute on function %s to service_role', f.sig);
   end loop;
 end $$;
+
+-- importação de lotes curados (perguntas escritas e revisadas por Claude, 04/12/2026): ver importar-lotes.sql
