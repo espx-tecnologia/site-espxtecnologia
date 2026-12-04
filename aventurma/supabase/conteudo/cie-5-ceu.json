@@ -1,0 +1,1658 @@
+{
+"topico": "cie-5-ceu",
+"autor": "claude",
+"itens": [
+{
+"id": "cie-5-ceu:c001",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "✨ O Cruzeiro do Sul tem a forma parecida com:",
+"o": [
+"Uma cruz ou pipa",
+"Um círculo",
+"Um triângulo perfeito",
+"Uma linha reta"
+],
+"x": "Suas estrelas principais formam uma cruz.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c002",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🇧🇷 Qual constelação aparece na bandeira do Brasil?",
+"o": [
+"Cruzeiro do Sul",
+"Ursa Maior",
+"Órion",
+"Leão"
+],
+"x": "A bandeira mostra o céu do Rio de Janeiro na manhã de 15 de novembro de 1889, com o Cruzeiro do Sul.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c003",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🗺️ Mapa celeste é:",
+"o": [
+"Um mapa das estrelas e constelações do céu",
+"Um mapa das ruas",
+"Um mapa do fundo do mar",
+"Um mapa das nuvens de amanhã"
+],
+"x": "Ele ajuda a encontrar constelações.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c004",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "📱 Aplicativos de astronomia podem ajudar a:",
+"o": [
+"Identificar constelações apontando para o céu",
+"Mudar a posição das estrelas",
+"Fazer chover",
+"Acender estrelas"
+],
+"x": "Eles mostram o nome das estrelas que estão naquela direção.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c005",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🏹 As \"Três Marias\" ficam na constelação de:",
+"o": [
+"Órion",
+"Cruzeiro do Sul",
+"Escorpião",
+"Ursa Menor"
+],
+"x": "São três estrelas alinhadas no cinturão de Órion.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c006",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🌌 Por que vemos constelações diferentes no começo da noite em junho e em dezembro?",
+"o": [
+"A Terra muda de posição ao redor do Sol durante o ano",
+"As estrelas fogem",
+"O céu troca de estrelas",
+"A Lua esconde metade das estrelas"
+],
+"x": "Com a translação, o lado noturno da Terra aponta para partes diferentes do céu.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c007",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🦂 No Brasil, a constelação de Escorpião aparece bem no começo da noite principalmente em:",
+"o": [
+"Meados do ano, por volta de junho e julho",
+"Só em janeiro",
+"Todas as noites do ano no mesmo lugar",
+"Nunca"
+],
+"x": "O Escorpião é típico das noites do meio do ano.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c008",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🏹 No Brasil, Órion e as Três Marias se destacam no começo da noite principalmente em:",
+"o": [
+"Dezembro a fevereiro",
+"Junho a agosto",
+"Só em setembro",
+"Nunca"
+],
+"x": "Órion é marca das noites do começo do ano.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c009",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "✨ Constelação é:",
+"o": [
+"Um grupo de estrelas que forma um desenho imaginado no céu",
+"Um planeta grande",
+"Uma nuvem de chuva",
+"Uma estrela cadente"
+],
+"x": "Povos diferentes imaginaram figuras ligando estrelas.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c010",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🦤 Os povos indígenas brasileiros enxergam no céu figuras como:",
+"o": [
+"A Ema e a Anta",
+"Um carro e um prédio",
+"Um computador",
+"Uma bicicleta"
+],
+"x": "Cada cultura tem suas próprias constelações.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c011",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🌌 As estrelas de uma constelação estão todas à mesma distância da Terra?",
+"o": [
+"Não, só parecem juntas vistas daqui",
+"Sim, sempre",
+"Sim, estão encostadas",
+"Só as brilhantes"
+],
+"x": "Elas podem estar muito longe umas das outras no espaço.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c012",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🌠 Estrela cadente é, na verdade:",
+"o": [
+"Um pedacinho de rocha queimando ao entrar na atmosfera",
+"Uma estrela caindo",
+"Um avião",
+"Um satélite piscando"
+],
+"x": "O rastro de luz é um meteoro.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c013",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🔭 Em noites de céu limpo, longe das luzes da cidade, vemos:",
+"o": [
+"Muito mais estrelas",
+"Menos estrelas",
+"Nenhuma estrela",
+"Só a Lua"
+],
+"x": "A poluição luminosa das cidades esconde estrelas fracas.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c014",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "💡 O excesso de luzes da cidade que atrapalha ver as estrelas se chama:",
+"o": [
+"Poluição luminosa",
+"Eclipse",
+"Neblina",
+"Aurora"
+],
+"x": "Luzes mal direcionadas clareiam o céu e apagam estrelas fracas.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c015",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "⭐ Alfa Centauro, uma das estrelas mais brilhantes do céu do sul, fica perto de qual constelação conhecida?",
+"o": [
+"Cruzeiro do Sul",
+"Ursa Maior",
+"Órion",
+"Touro"
+],
+"x": "As estrelas Alfa e Beta do Centauro \"apontam\" para o Cruzeiro.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c016",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🧭 Prolongando o braço maior do Cruzeiro do Sul cerca de quatro vezes e meia, chegamos perto do:",
+"o": [
+"Polo Sul celeste",
+"Polo Norte celeste",
+"Sol",
+"Planeta Marte"
+],
+"x": "Esse truque ajuda a achar o sul à noite.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c017",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🗓️ Por que os povos antigos usavam constelações como calendário?",
+"o": [
+"Certas constelações aparecem em épocas certas do ano",
+"As constelações mudam de cor todo dia",
+"As constelações dizem o dia da semana",
+"Elas só aparecem no aniversário"
+],
+"x": "O céu muda de forma regular ao longo do ano.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c018",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🌌 A Via Láctea, faixa clara que atravessa o céu escuro, é:",
+"o": [
+"A nossa galáxia vista por dentro",
+"Uma nuvem de chuva",
+"Um rio no céu",
+"Fumaça de avião"
+],
+"x": "Ela é formada por bilhões de estrelas.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c019",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "✨ Quantas estrelas principais formam o desenho da cruz no Cruzeiro do Sul?",
+"o": [
+"4, mais uma menor",
+"2",
+"10",
+"20"
+],
+"x": "Quatro estrelas brilhantes formam a cruz e a Intrometida fica perto.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c020",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🦤 Para os Guarani, quando a constelação da Ema aparece no começo da noite, no Sul do Brasil, é sinal de:",
+"o": [
+"Chegada do inverno",
+"Chegada do verão",
+"Lua cheia",
+"Fim do dia"
+],
+"x": "A Ema aparece no começo da noite em junho.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c021",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🔭 Antes de usar um mapa celeste, é importante saber:",
+"o": [
+"A data e a direção para onde estamos olhando",
+"O sabor da comida",
+"A cor da camiseta",
+"O nome do vizinho"
+],
+"x": "O céu muda com a data, a hora e a direção.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c022",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🌃 Qual é a melhor hora para observar constelações?",
+"o": [
+"À noite, com céu sem nuvens",
+"Ao meio-dia",
+"Num dia nublado",
+"Durante a chuva"
+],
+"x": "Estrelas aparecem no céu escuro e limpo.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c023",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "⭐ O Sol também é uma estrela?",
+"o": [
+"Sim, a estrela mais próxima da Terra",
+"Não, é um planeta",
+"Não, é uma lua",
+"Só no verão"
+],
+"x": "O Sol é uma estrela de tamanho médio.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c024",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🪐 Planetas, como Vênus, no céu da noite:",
+"o": [
+"Não piscam tanto e mudam de posição entre as estrelas",
+"Formam constelações fixas",
+"Brilham com luz própria",
+"Só aparecem de dia"
+],
+"x": "Planetas refletem a luz do Sol e se movem diante das estrelas.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c025",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🌅 Vênus é chamado de \"estrela-d'alva\" porque:",
+"o": [
+"Aparece brilhante perto do amanhecer",
+"É uma estrela de verdade",
+"É azul",
+"Fica sempre no meio do céu"
+],
+"x": "Na verdade é um planeta muito brilhante.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c026",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🦁 Constelações do zodíaco, como Leão e Escorpião, ficam:",
+"o": [
+"Na faixa do céu por onde o Sol parece passar ao longo do ano",
+"No Polo Sul",
+"Embaixo da Terra",
+"Dentro do Sol"
+],
+"x": "O caminho aparente do Sol cruza essas constelações.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c027",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🧪 Na noite de observação da escola, a turma desenhou o Cruzeiro do Sul às 20h e às 23h. Ele mudou de posição porque:",
+"o": [
+"A Terra gira",
+"O Cruzeiro voou",
+"As estrelas andaram sozinhas",
+"O desenho estava errado"
+],
+"x": "A rotação da Terra faz o céu parecer girar.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c028",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🌌 Uma constelação que aparece no Brasil e quase não aparece na Europa é:",
+"o": [
+"Cruzeiro do Sul",
+"Órion",
+"Leão",
+"Escorpião"
+],
+"x": "O Cruzeiro é típico do céu do hemisfério sul.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c029",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "✨ As estrelas piscam no céu principalmente porque:",
+"o": [
+"O ar em movimento desvia a luz que chega até nós",
+"Elas acendem e apagam",
+"Estão cansadas",
+"Têm pilhas fracas"
+],
+"x": "A atmosfera agitada faz a luz tremeluzir.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c030",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🌞 O Sol parece nascer no leste e se pôr no oeste por causa:",
+"o": [
+"Da rotação da Terra",
+"Do Sol girando ao redor da Terra",
+"Das nuvens",
+"Da Lua"
+],
+"x": "A Terra gira de oeste para leste, e o Sol parece andar ao contrário.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c031",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🌍 A Terra gira em torno de si mesma de:",
+"o": [
+"Oeste para leste",
+"Leste para oeste",
+"Norte para sul",
+"Não gira"
+],
+"x": "Por isso o Sol e as estrelas parecem nascer a leste.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c032",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🌃 As estrelas também parecem nascer no leste e se pôr no oeste porque:",
+"o": [
+"A Terra gira",
+"As estrelas giram em volta da Terra",
+"O vento empurra as estrelas",
+"A Lua arrasta as estrelas"
+],
+"x": "O movimento aparente do céu é reflexo da rotação.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c033",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🕐 Quanto tempo leva uma rotação completa da Terra?",
+"o": [
+"Cerca de 24 horas",
+"Cerca de 1 semana",
+"Cerca de 1 mês",
+"Cerca de 1 ano"
+],
+"x": "Por isso o dia tem 24 horas.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c034",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🎠 No carrossel girando, as coisas de fora parecem passar para trás. Isso é parecido com:",
+"o": [
+"O Sol parecendo andar no céu enquanto a Terra gira",
+"A chuva caindo",
+"A Lua mudando de fase",
+"O vento soprando"
+],
+"x": "Quem gira vê o resto parecer se mover.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c035",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🚗 No carro andando, as árvores parecem correr para trás. O que isso tem a ver com o céu?",
+"o": [
+"Parece que o céu se move, mas quem se move somos nós, com a Terra",
+"As árvores correm de verdade",
+"O céu realmente gira ao redor da Terra",
+"Nada a ver"
+],
+"x": "O movimento aparente acontece quando o observador se move.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c036",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🔦 Na experiência, Leo girou uma bola com um ponto desenhado diante de uma lanterna. O ponto ficou iluminado e depois no escuro. Isso representa:",
+"o": [
+"O dia e a noite",
+"As estações",
+"As fases da Lua",
+"Os eclipses"
+],
+"x": "A bola girando é a Terra; a lanterna é o Sol.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c037",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🌗 Por que, enquanto é dia num lado da Terra, é noite do outro?",
+"o": [
+"A Terra é uma esfera e só metade fica virada para o Sol",
+"O Sol desliga metade do tempo",
+"As nuvens cobrem metade",
+"A Lua tampa metade"
+],
+"x": "A metade virada para o Sol tem dia.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c038",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "📸 Fotos de longa exposição do céu noturno mostram as estrelas fazendo círculos. Isso acontece porque:",
+"o": [
+"A Terra gira durante a foto",
+"As estrelas dançam",
+"A câmera estava torta",
+"O céu é uma bola girando"
+],
+"x": "O giro da Terra faz as estrelas deixarem rastros circulares.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c039",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🧭 No Brasil, os círculos das estrelas nessas fotos giram em volta de um ponto do céu na direção:",
+"o": [
+"Sul",
+"Norte",
+"Leste",
+"Oeste"
+],
+"x": "No hemisfério sul, o centro do giro aparente é o polo sul celeste.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c040",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "⏰ O Sol está mais alto no céu perto de:",
+"o": [
+"Meio-dia",
+"Meia-noite",
+"6 da manhã",
+"6 da tarde"
+],
+"x": "Ao meio-dia, o Sol chega ao ponto mais alto do seu caminho aparente.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c041",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🌅 Se a Terra parasse de girar, o que aconteceria com o dia e a noite?",
+"o": [
+"Um lado ficaria muito tempo em dia e o outro em noite",
+"Seria dia o tempo todo em todo lugar",
+"Seria noite em todo lugar",
+"Nada mudaria"
+],
+"x": "O dia e a noite dependem da rotação.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c042",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🌏 Quando é meio-dia no Brasil, no Japão costuma ser:",
+"o": [
+"Madrugada",
+"Meio-dia também",
+"Fim da tarde do mesmo dia",
+"Manhã"
+],
+"x": "O Japão fica do outro lado do planeta.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c043",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🗺️ Por que existem fusos horários?",
+"o": [
+"Porque, com a rotação, o Sol ilumina lugares diferentes em horas diferentes",
+"Porque cada país escolhe o horário que quer sem razão",
+"Porque os relógios atrasam",
+"Porque a Lua manda"
+],
+"x": "O horário acompanha a posição de cada lugar em relação ao Sol.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c044",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🕰️ Antigamente, o horário do meio-dia era marcado quando:",
+"o": [
+"A sombra do relógio de sol ficava mais curta",
+"O galo cantava",
+"A Lua aparecia",
+"Chovia"
+],
+"x": "A sombra mais curta indica o Sol mais alto.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c045",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "⭐ Uma estrela que nasce no leste às 20h vai estar mais alta no céu às 23h porque:",
+"o": [
+"A Terra continuou girando",
+"A estrela subiu sozinha",
+"O céu encolheu",
+"A estrela cresceu"
+],
+"x": "O movimento aparente acompanha a rotação.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c046",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🌍 Os antigos achavam que o Sol girava ao redor da Terra porque:",
+"o": [
+"É o que parece quando olhamos o céu daqui",
+"Eles tinham telescópios",
+"O Sol avisou",
+"Viam a Terra de fora"
+],
+"x": "O movimento aparente engana; só depois se entendeu a rotação.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c047",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🔭 O astrônomo que defendeu que a Terra gira em torno do Sol, há cerca de 500 anos, foi:",
+"o": [
+"Nicolau Copérnico",
+"Pedro Álvares Cabral",
+"Santos Dumont",
+"Tiradentes"
+],
+"x": "Copérnico propôs o Sol no centro do sistema.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c048",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🌄 As cidades do leste do Brasil, como João Pessoa, veem o Sol nascer:",
+"o": [
+"Antes das cidades do oeste, como Rio Branco",
+"Depois das do oeste",
+"Ao mesmo tempo",
+"Nunca"
+],
+"x": "O Sol aparece primeiro no lado leste do país.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c049",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🧑‍🔬 Na escola, a turma marcou de hora em hora a posição do Sol na janela. Ele foi:",
+"o": [
+"Do leste para o oeste",
+"Do oeste para o leste",
+"Do sul para o norte",
+"Ficou parado"
+],
+"x": "O caminho aparente do Sol vai de leste a oeste.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c050",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🌙 A Lua também parece nascer no leste e se pôr no oeste porque:",
+"o": [
+"A Terra gira",
+"A Lua corre ao redor da Terra em um dia",
+"O vento leva a Lua",
+"A Lua é puxada pelo Sol"
+],
+"x": "Todo o céu parece girar por causa da rotação.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c051",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🪐 A Terra gira mesmo, mas não sentimos porque:",
+"o": [
+"Giramos junto com ela, de um jeito suave e constante",
+"Ela gira só à noite",
+"Ela gira devagar demais para existir",
+"Estamos colados no chão com cola"
+],
+"x": "Tudo à nossa volta gira junto.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c052",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🕛 À meia-noite, onde está o Sol em relação a nós?",
+"o": [
+"Do outro lado da Terra",
+"Bem em cima",
+"No leste",
+"Apagado"
+],
+"x": "À meia-noite, estamos no lado oposto ao Sol.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c053",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🌅 O nascer do Sol acontece quando o nosso lugar na Terra:",
+"o": [
+"Gira e começa a ficar de frente para o Sol",
+"Para de girar",
+"Se afasta do Sol",
+"Entra na sombra da Lua"
+],
+"x": "Com a rotação, nosso lado passa da noite para o dia.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c054",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌙 Quantos dias, mais ou menos, dura o ciclo completo das fases da Lua?",
+"o": [
+"Cerca de 29 dias e meio",
+"Cerca de 7 dias",
+"Cerca de 365 dias",
+"Cerca de 2 dias"
+],
+"x": "Depois desse tempo, as fases se repetem.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c055",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌑 Qual é a fase em que a Lua quase não aparece no céu?",
+"o": [
+"Lua nova",
+"Lua cheia",
+"Quarto crescente",
+"Quarto minguante"
+],
+"x": "Na lua nova, a face iluminada está voltada para o Sol, não para nós.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c056",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌕 Na lua cheia, vemos:",
+"o": [
+"Toda a face da Lua voltada para nós iluminada",
+"Só metade iluminada",
+"Nada iluminado",
+"Uma Lua quadrada"
+],
+"x": "A Terra está entre o Sol e a Lua, e vemos o lado iluminado inteiro.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c057",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "📓 Para concluir que as fases da Lua se repetem, a turma registrou a forma da Lua por:",
+"o": [
+"Pelo menos dois meses",
+"Uma noite só",
+"Uma hora",
+"Um dia de sol"
+],
+"x": "Observar por mais de um ciclo mostra a repetição.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c058",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌙 Se hoje é lua cheia, daqui a cerca de uma semana será:",
+"o": [
+"Quarto minguante",
+"Lua nova",
+"Quarto crescente",
+"Lua cheia de novo"
+],
+"x": "Cada fase principal dura cerca de uma semana.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c059",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌑 Se hoje é lua nova, daqui a cerca de duas semanas será:",
+"o": [
+"Lua cheia",
+"Lua nova",
+"Quarto minguante",
+"Quarto crescente"
+],
+"x": "De nova a cheia passam cerca de 15 dias.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c060",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🔄 A ordem das fases da Lua é:",
+"o": [
+"Nova, quarto crescente, cheia, quarto minguante",
+"Cheia, nova, crescente, minguante",
+"Crescente, minguante, nova, cheia",
+"Minguante, cheia, crescente, nova"
+],
+"x": "Depois do minguante, volta a nova.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c061",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌙 A Lua muda de fase porque:",
+"o": [
+"Ela gira ao redor da Terra e vemos partes diferentes iluminadas pelo Sol",
+"A sombra da Terra cobre a Lua todo dia",
+"A Lua encolhe e cresce",
+"As nuvens recortam a Lua"
+],
+"x": "A posição da Lua em relação ao Sol e à Terra muda ao longo do mês.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c062",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌗 Na experiência, Duda andou em volta de Bia segurando uma bola, com uma lâmpada acesa na sala. Bia viu a bola iluminada de jeitos diferentes. Ela simulou:",
+"o": [
+"As fases da Lua",
+"O dia e a noite",
+"As estações",
+"Os fusos horários"
+],
+"x": "A bola é a Lua; Bia é a Terra; a lâmpada é o Sol.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c063",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌝 A lua cheia nasce mais ou menos quando:",
+"o": [
+"O Sol se põe",
+"O Sol nasce",
+"É meio-dia",
+"Nunca nasce"
+],
+"x": "Na cheia, a Lua fica do lado oposto ao Sol no céu.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c064",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "☀️ É possível ver a Lua de dia?",
+"o": [
+"Sim, em várias fases ela aparece de dia",
+"Nunca",
+"Só no eclipse",
+"Só na lua nova"
+],
+"x": "Em muitas fases, a Lua fica acima do horizonte durante o dia.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c065",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌘 No quarto minguante, a Lua costuma aparecer bem visível:",
+"o": [
+"De madrugada e pela manhã",
+"No começo da noite",
+"Ao pôr do sol só",
+"Nunca"
+],
+"x": "O minguante nasce por volta da meia-noite.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c066",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "📆 Ao longo de um ano, quantas luas cheias acontecem, mais ou menos?",
+"o": [
+"12 ou 13",
+"1",
+"52",
+"365"
+],
+"x": "Um ciclo de cerca de 29,5 dias cabe 12 ou 13 vezes no ano.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c067",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌙 A face da Lua que vemos daqui é:",
+"o": [
+"Sempre a mesma",
+"Diferente a cada noite",
+"Sempre a escondida",
+"Uma por mês"
+],
+"x": "A Lua mostra sempre o mesmo lado para a Terra.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c068",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌕 Desafio: Lua cheia no dia 1. Em que dia, mais ou menos, será a próxima lua cheia?",
+"o": [
+"Dia 30",
+"Dia 8",
+"Dia 15",
+"Dia 60"
+],
+"x": "O ciclo dura cerca de 29 dias e meio.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c069",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌒 Entre a lua nova e o quarto crescente, a Lua aparece como:",
+"o": [
+"Uma fatia fina, ficando mais grossa a cada dia",
+"Um círculo inteiro",
+"Nada",
+"Uma estrela"
+],
+"x": "A parte iluminada vai crescendo.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c070",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌖 Entre a lua cheia e o quarto minguante, a parte iluminada:",
+"o": [
+"Vai diminuindo",
+"Vai aumentando",
+"Fica igual",
+"Some de repente"
+],
+"x": "Depois da cheia, a Lua mingua.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c071",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌑 Eclipse do Sol só pode acontecer na fase de:",
+"o": [
+"Lua nova",
+"Lua cheia",
+"Quarto crescente",
+"Quarto minguante"
+],
+"x": "Na lua nova, a Lua passa entre a Terra e o Sol.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c072",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌕 Eclipse da Lua só pode acontecer na fase de:",
+"o": [
+"Lua cheia",
+"Lua nova",
+"Quarto crescente",
+"Quarto minguante"
+],
+"x": "Na lua cheia, a Terra fica entre o Sol e a Lua.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c073",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🕶️ Nunca se deve olhar diretamente para o Sol, nem num eclipse, porque:",
+"o": [
+"A luz forte pode machucar os olhos",
+"O Sol fica com vergonha",
+"A Lua não deixa",
+"O Sol é frio"
+],
+"x": "Só se observa o Sol com filtros próprios ou projeção.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c074",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌊 Na lua cheia e na lua nova, as marés costumam ser:",
+"o": [
+"Mais fortes",
+"Mais fracas",
+"Iguais",
+"Inexistentes"
+],
+"x": "Sol e Lua alinhados puxam mais a água do mar.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c075",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌙 Calendários lunares contam os meses:",
+"o": [
+"De uma lua nova até a próxima",
+"De um aniversário ao outro",
+"De um eclipse ao outro",
+"De uma chuva a outra"
+],
+"x": "O mês lunar segue o ciclo das fases.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c076",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🎣 Pescadores observam as fases da Lua porque:",
+"o": [
+"Elas têm relação com as marés",
+"A Lua dá peixes",
+"A Lua acende o mar",
+"A Lua decide o tempo de chuva sempre"
+],
+"x": "As marés mudam com as fases da Lua.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c077",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌓 \"Quarto\" no nome da fase quer dizer que:",
+"o": [
+"A Lua completou um quarto do seu ciclo",
+"A Lua tem quatro lados",
+"A Lua está num quarto",
+"A Lua está a quatro dias da Terra"
+],
+"x": "Crescente e minguante marcam um quarto e três quartos do ciclo.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c078",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌝 A Lua tem luz própria?",
+"o": [
+"Não, ela reflete a luz do Sol",
+"Sim, como uma lâmpada",
+"Sim, só na cheia",
+"Sim, quando está fria"
+],
+"x": "Toda a luz da Lua é a do Sol refletida.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c079",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🧑‍🔬 No diário da Lua de Malu, ela anotou: dia 3 fina, dia 10 metade, dia 17 inteira. O que ela deve ver por volta do dia 24?",
+"o": [
+"Metade iluminada de novo, minguante",
+"Inteira de novo",
+"Nada",
+"Uma fatia fina crescente"
+],
+"x": "Depois da cheia vem o quarto minguante, cerca de uma semana depois.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c080",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🔭 A luneta serve para:",
+"o": [
+"Ver objetos distantes com mais detalhes",
+"Ver micróbios",
+"Medir temperatura",
+"Ouvir sons longe"
+],
+"x": "Lentes da luneta aproximam a imagem de coisas distantes.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c081",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🔬 O microscópio serve para:",
+"o": [
+"Ver coisas muito pequenas, ampliadas",
+"Ver planetas",
+"Ver atrás de muros",
+"Medir o peso"
+],
+"x": "O microscópio amplia células e microrganismos.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c082",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🔍 A lupa é uma lente que:",
+"o": [
+"Aumenta o tamanho aparente do que está perto",
+"Diminui tudo",
+"Mostra planetas",
+"Escurece a imagem"
+],
+"x": "A lupa é uma lente de aumento simples.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c083",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🚢 O periscópio de submarino usa:",
+"o": [
+"Espelhos para ver por cima de obstáculos",
+"Ímãs",
+"Pilhas e som",
+"Água"
+],
+"x": "Dois espelhos inclinados desviam a imagem.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c084",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🧪 Para montar um periscópio caseiro, você precisa principalmente de:",
+"o": [
+"Uma caixa comprida e dois espelhos inclinados",
+"Um ímã e um prego",
+"Uma lanterna e água",
+"Um copo e areia"
+],
+"x": "Os espelhos levam a imagem de cima para baixo.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c085",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "📷 A câmera fotográfica registra imagens usando:",
+"o": [
+"Uma lente e um sensor (ou filme) que recebe a luz",
+"Um ímã",
+"Água",
+"Som"
+],
+"x": "A lente forma a imagem e o sensor a guarda.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c086",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🧑‍🔬 Galileu Galilei ficou famoso há mais de 400 anos por:",
+"o": [
+"Usar uma luneta para observar o céu",
+"Inventar o avião",
+"Descobrir o Brasil",
+"Criar a internet"
+],
+"x": "Ele viu crateras na Lua e luas de Júpiter.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c087",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🌕 Com uma luneta simples, Galileu viu na Lua:",
+"o": [
+"Crateras e montanhas",
+"Cidades",
+"Rios de água",
+"Árvores"
+],
+"x": "A Lua tem relevo, com crateras e montanhas.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c088",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🪐 Com sua luneta, Galileu viu que Júpiter tem:",
+"o": [
+"Luas girando ao seu redor",
+"Anéis de gelo",
+"Água corrente",
+"Florestas"
+],
+"x": "Ele descobriu quatro luas de Júpiter.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c089",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🔬 Com o microscópio, os cientistas descobriram:",
+"o": [
+"Os microrganismos e as células",
+"As estrelas",
+"Os planetas",
+"As montanhas da Lua"
+],
+"x": "O microscópio revelou um mundo invisível a olho nu.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c090",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🛰️ Telescópios no espaço, longe do ar da Terra, conseguem:",
+"o": [
+"Imagens mais nítidas do universo",
+"Ver o fundo do mar",
+"Ver micróbios",
+"Medir a chuva"
+],
+"x": "Sem a atmosfera atrapalhando, as imagens ficam mais nítidas.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c091",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🧭 Qual destes instrumentos NÃO é de observação ampliada?",
+"o": [
+"Termômetro",
+"Lupa",
+"Microscópio",
+"Luneta"
+],
+"x": "O termômetro mede temperatura.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c092",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🏥 O microscópio é usado em laboratórios de saúde para:",
+"o": [
+"Examinar amostras e identificar microrganismos",
+"Ver estrelas",
+"Medir o tamanho do hospital",
+"Pesar pessoas"
+],
+"x": "Ele ajuda a investigar o que não vemos.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c093",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🦋 Um biólogo de campo usa um binóculo para:",
+"o": [
+"Observar animais de longe sem assustá-los",
+"Ver bactérias",
+"Ouvir pássaros",
+"Medir árvores"
+],
+"x": "O binóculo aproxima a imagem.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c094",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "📸 Satélites com câmeras ajudam a:",
+"o": [
+"Acompanhar desmatamento, queimadas e o tempo",
+"Ver dentro das casas",
+"Fazer chover",
+"Ver micróbios no solo"
+],
+"x": "Imagens de satélite mostram grandes áreas da Terra.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c095",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🔍 Com uma lupa, Theo observou uma formiga. A formiga pareceu:",
+"o": [
+"Maior",
+"Menor",
+"Invisível",
+"De outra cor sempre"
+],
+"x": "A lupa amplia o que está perto.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c096",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "💧 Uma gota de água sobre um plástico transparente funciona como:",
+"o": [
+"Uma lupa simples",
+"Um espelho",
+"Um ímã",
+"Uma bússola"
+],
+"x": "A gota curva desvia a luz como uma lente.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c097",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🔭 A diferença principal entre luneta e microscópio é que:",
+"o": [
+"A luneta é para longe; o microscópio, para muito pequeno e perto",
+"Os dois servem só para estrelas",
+"Os dois servem só para micróbios",
+"A luneta usa ímã"
+],
+"x": "Cada um amplia de um jeito.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c098",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🪞 Espelhos são usados em periscópios porque:",
+"o": [
+"Refletem a luz e mudam a direção da imagem",
+"Absorvem a luz",
+"Aumentam o som",
+"São magnéticos"
+],
+"x": "A luz bate no espelho e é desviada.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c099",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🎥 Câmeras de segurança e de celulares têm em comum:",
+"o": [
+"Uma lente que forma a imagem",
+"Um microscópio",
+"Uma bússola",
+"Um periscópio"
+],
+"x": "A lente concentra a luz no sensor.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c100",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🌞 Para observar o Sol com segurança, uma solução é:",
+"o": [
+"Projetar a imagem do Sol num papel, sem olhar direto",
+"Olhar com binóculo",
+"Olhar com óculos escuros comuns",
+"Olhar pela luneta sem filtro"
+],
+"x": "Projeção ou filtros especiais protegem os olhos.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c101",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🔬 A primeira pessoa a ver bactérias num microscópio, há mais de 300 anos, foi o holandês:",
+"o": [
+"Antonie van Leeuwenhoek",
+"Galileu Galilei",
+"Isaac Newton",
+"Albert Einstein"
+],
+"x": "Ele construiu microscópios simples e viu \"animálculos\".",
+"s": false
+},
+{
+"id": "cie-5-ceu:c102",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "👓 Os óculos de grau também usam:",
+"o": [
+"Lentes, que ajudam a enxergar melhor",
+"Espelhos",
+"Ímãs",
+"Prismas de vidro colorido"
+],
+"x": "Lentes corrigem o foco da luz nos olhos.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c103",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🛰️ Os satélites de imagem do Brasil ajudam a vigiar a Amazônia porque:",
+"o": [
+"Fotografam grandes áreas e mostram onde a floresta foi derrubada",
+"Plantam árvores",
+"Fazem chover",
+"Apagam incêndios"
+],
+"x": "Com as imagens, é possível agir rápido para proteger a floresta.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c104",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🧑‍🚀 Uma das utilidades das lunetas antigas para os navegadores era:",
+"o": [
+"Avistar terra e outros navios ao longe",
+"Medir a profundidade do mar",
+"Pescar",
+"Ver micróbios na água"
+],
+"x": "A luneta aproximava o horizonte.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c105",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🔦 Na feira de ciências, Pedro fez uma câmara escura com caixa de sapato e um furinho. A imagem apareceu:",
+"o": [
+"De cabeça para baixo",
+"De lado",
+"Colorida e maior sempre",
+"Não apareceu"
+],
+"x": "A luz atravessa o furo e forma a imagem invertida.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c106",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🔭 Uma luneta simples precisa de:",
+"o": [
+"Duas lentes dentro de um tubo",
+"Dois espelhos e um ímã",
+"Uma pilha e um fio",
+"Água e sal"
+],
+"x": "Uma lente forma a imagem e a outra a amplia.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c107",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🧫 No microscópio, Lia viu que a casca da cebola é formada por:",
+"o": [
+"Muitas células",
+"Areia",
+"Plástico",
+"Nada"
+],
+"x": "As células aparecem como pequenos \"tijolinhos\".",
+"s": false
+},
+{
+"id": "cie-5-ceu:c108",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🏔️ Os grandes observatórios astronômicos ficam no alto de montanhas e em lugares secos porque:",
+"o": [
+"O ar é mais limpo e há menos nuvens e luzes",
+"Ficam mais perto do Sol",
+"Lá é mais quente",
+"Lá tem mais estrelas"
+],
+"x": "Céu limpo e escuro facilita a observação.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c109",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "📸 Uma utilidade social das câmeras é:",
+"o": [
+"Registrar acontecimentos e guardar memórias",
+"Fazer chover",
+"Ampliar micróbios",
+"Medir temperatura"
+],
+"x": "Fotos e vídeos documentam fatos e momentos.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c110",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🔬 O microscópio ajuda a medicina porque permite:",
+"o": [
+"Ver células e microrganismos em exames",
+"Ver planetas",
+"Ouvir o coração",
+"Medir a altura"
+],
+"x": "Muitos exames dependem do microscópio.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c111",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🧑‍🔬 Instrumentos de observação ampliaram o conhecimento humano porque:",
+"o": [
+"Mostraram coisas muito distantes ou muito pequenas que os olhos não veem",
+"Substituíram os olhos",
+"Criaram estrelas",
+"Mudaram o tamanho das coisas"
+],
+"x": "Lunetas e microscópios revelaram novos mundos.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c112",
+"topico": "cie-5-ceu",
+"hab": "EF05CI13",
+"e": "🌕 Para ver as crateras da Lua de pertinho, o melhor instrumento é:",
+"o": [
+"Um telescópio",
+"Um microscópio",
+"Uma lupa de bolso",
+"Um periscópio"
+],
+"x": "O telescópio aproxima objetos distantes como a Lua.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c113",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "🌠 Chuva de meteoros é quando:",
+"o": [
+"Muitos meteoros aparecem no céu na mesma época do ano",
+"Chove pedra de verdade",
+"As estrelas caem",
+"A Lua solta pedras"
+],
+"x": "A Terra passa por restos deixados por cometas.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c114",
+"topico": "cie-5-ceu",
+"hab": "EF05CI10",
+"e": "☄️ Cometas são:",
+"o": [
+"Corpos de gelo e poeira que formam cauda perto do Sol",
+"Estrelas cadentes",
+"Planetas",
+"Nuvens"
+],
+"x": "A cauda aparece quando o gelo esquenta perto do Sol.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c115",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🌞 Ao longo do ano, o ponto do horizonte onde o Sol nasce:",
+"o": [
+"Muda um pouco, entre o nordeste e o sudeste",
+"Fica sempre exatamente no mesmo lugar",
+"Pula para o oeste",
+"Fica no sul"
+],
+"x": "O nascer do Sol varia um pouco de lugar ao longo das estações.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c116",
+"topico": "cie-5-ceu",
+"hab": "EF05CI11",
+"e": "🌍 Mesmo girando muito rápido, a Terra não nos joga para fora porque:",
+"o": [
+"A gravidade nos mantém presos ao chão",
+"Usamos sapatos",
+"O ar nos empurra",
+"A Lua segura"
+],
+"x": "A gravidade puxa tudo para o centro da Terra.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c117",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌙 A turma de Caio registrou a Lua por dois meses e percebeu que as formas:",
+"o": [
+"Se repetem em ciclos de cerca de um mês",
+"Nunca se repetem",
+"Mudam aleatoriamente",
+"Ficam iguais todos os dias"
+],
+"x": "Os registros mostram a periodicidade das fases.",
+"s": false
+},
+{
+"id": "cie-5-ceu:c118",
+"topico": "cie-5-ceu",
+"hab": "EF05CI12",
+"e": "🌕 Na lua cheia, a Lua está:",
+"o": [
+"Do lado da Terra oposto ao Sol",
+"Entre a Terra e o Sol",
+"Dentro da sombra da Terra sempre",
+"Atrás do Sol"
+],
+"x": "Assim vemos toda a face iluminada.",
+"s": false
+}
+]
+}
