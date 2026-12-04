@@ -1,0 +1,1952 @@
+{
+"topico": "geo-4-territorio",
+"autor": "claude",
+"itens": [
+{
+"id": "geo-4-territorio:c001",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado da Bahia?",
+"o": [
+"Salvador",
+"Recife",
+"Fortaleza",
+"Aracaju"
+],
+"x": "Salvador é a capital da Bahia.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c002",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado de Minas Gerais?",
+"o": [
+"Belo Horizonte",
+"Uberlândia",
+"Juiz de Fora",
+"Vitória"
+],
+"x": "Belo Horizonte é a capital mineira.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c003",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado do Amazonas?",
+"o": [
+"Manaus",
+"Belém",
+"Porto Velho",
+"Macapá"
+],
+"x": "Manaus é a capital do Amazonas.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c004",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado do Pará?",
+"o": [
+"Belém",
+"Manaus",
+"Santarém",
+"São Luís"
+],
+"x": "Belém é a capital do Pará.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c005",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado do Rio Grande do Sul?",
+"o": [
+"Porto Alegre",
+"Florianópolis",
+"Curitiba",
+"Pelotas"
+],
+"x": "Porto Alegre é a capital gaúcha.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c006",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🚌 Na viagem de férias, Bia chegou a Curitiba. Ela está na capital de qual estado?",
+"o": [
+"Paraná",
+"Santa Catarina",
+"São Paulo",
+"Rio Grande do Sul"
+],
+"x": "Curitiba é a capital do Paraná.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c007",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado de Santa Catarina?",
+"o": [
+"Florianópolis",
+"Joinville",
+"Blumenau",
+"Curitiba"
+],
+"x": "Florianópolis fica numa ilha e é a capital catarinense.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c008",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado de Pernambuco?",
+"o": [
+"Recife",
+"Olinda",
+"Salvador",
+"João Pessoa"
+],
+"x": "Recife é a capital pernambucana.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c009",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🏖️ Léo vai visitar a capital cearense, famosa pelas praias e jangadas. Para qual cidade ele vai?",
+"o": [
+"Fortaleza",
+"Natal",
+"Teresina",
+"Juazeiro do Norte"
+],
+"x": "Fortaleza é a capital do Ceará.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c010",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado de Goiás?",
+"o": [
+"Goiânia",
+"Anápolis",
+"Brasília",
+"Palmas"
+],
+"x": "Goiânia é a capital de Goiás.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c011",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado do Tocantins?",
+"o": [
+"Palmas",
+"Araguaína",
+"Goiânia",
+"Porto Nacional"
+],
+"x": "Palmas é a capital mais nova do Brasil, fundada em 1989.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c012",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado do Mato Grosso?",
+"o": [
+"Cuiabá",
+"Campo Grande",
+"Rondonópolis",
+"Porto Velho"
+],
+"x": "Cuiabá é a capital mato-grossense.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c013",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🐊 No Pantanal sul-mato-grossense, a turma pesquisou o mapa. A capital desse estado é:",
+"o": [
+"Campo Grande",
+"Cuiabá",
+"Dourados",
+"Corumbá"
+],
+"x": "Campo Grande é a capital do Mato Grosso do Sul.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c014",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado do Maranhão?",
+"o": [
+"São Luís",
+"Teresina",
+"Imperatriz",
+"Belém"
+],
+"x": "São Luís fica numa ilha e é a capital maranhense.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c015",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado do Piauí?",
+"o": [
+"Teresina",
+"São Luís",
+"Parnaíba",
+"Fortaleza"
+],
+"x": "Teresina é a capital piauiense.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c016",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧩 Complete a dupla certa: o Rio Grande do Norte tem como capital a cidade de…",
+"o": [
+"Natal",
+"Mossoró",
+"João Pessoa",
+"Fortaleza"
+],
+"x": "Natal é a capital potiguar.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c017",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado da Paraíba?",
+"o": [
+"João Pessoa",
+"Campina Grande",
+"Natal",
+"Recife"
+],
+"x": "João Pessoa é a capital paraibana.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c018",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado de Alagoas?",
+"o": [
+"Maceió",
+"Aracaju",
+"Arapiraca",
+"Recife"
+],
+"x": "Maceió é a capital alagoana.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c019",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado de Sergipe?",
+"o": [
+"Aracaju",
+"Maceió",
+"Salvador",
+"Itabaiana"
+],
+"x": "Aracaju é a capital sergipana.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c020",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado do Espírito Santo?",
+"o": [
+"Vitória",
+"Vila Velha",
+"Serra",
+"Belo Horizonte"
+],
+"x": "Vitória fica numa ilha e é a capital capixaba.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c021",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado do Acre?",
+"o": [
+"Rio Branco",
+"Cruzeiro do Sul",
+"Porto Velho",
+"Boa Vista"
+],
+"x": "Rio Branco é a capital acreana.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c022",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado de Rondônia?",
+"o": [
+"Porto Velho",
+"Ji-Paraná",
+"Rio Branco",
+"Cuiabá"
+],
+"x": "Porto Velho é a capital de Rondônia.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c023",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado de Roraima?",
+"o": [
+"Boa Vista",
+"Macapá",
+"Manaus",
+"Rio Branco"
+],
+"x": "Boa Vista é a capital de Roraima.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c024",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado do Amapá?",
+"o": [
+"Macapá",
+"Boa Vista",
+"Belém",
+"Santana"
+],
+"x": "Macapá é a capital do Amapá, cortada pela linha do Equador.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c025",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado de São Paulo?",
+"o": [
+"São Paulo",
+"Campinas",
+"Santos",
+"Rio de Janeiro"
+],
+"x": "A capital paulista tem o mesmo nome do estado.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c026",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a capital do estado do Rio de Janeiro?",
+"o": [
+"Rio de Janeiro",
+"Niterói",
+"Petrópolis",
+"São Paulo"
+],
+"x": "A capital fluminense tem o mesmo nome do estado.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c027",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 A Bahia faz parte de qual grande região do Brasil?",
+"o": [
+"Nordeste",
+"Sudeste",
+"Norte",
+"Centro-Oeste"
+],
+"x": "A Bahia é o maior estado do Nordeste.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c028",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 O Paraná faz parte de qual grande região?",
+"o": [
+"Sul",
+"Sudeste",
+"Centro-Oeste",
+"Nordeste"
+],
+"x": "A região Sul tem Paraná, Santa Catarina e Rio Grande do Sul.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c029",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Goiás faz parte de qual grande região?",
+"o": [
+"Centro-Oeste",
+"Norte",
+"Sudeste",
+"Nordeste"
+],
+"x": "O Centro-Oeste tem Goiás, Mato Grosso, Mato Grosso do Sul e o Distrito Federal.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c030",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 O Espírito Santo faz parte de qual grande região?",
+"o": [
+"Sudeste",
+"Nordeste",
+"Sul",
+"Centro-Oeste"
+],
+"x": "O Sudeste tem São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c031",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 O Tocantins faz parte de qual grande região?",
+"o": [
+"Norte",
+"Centro-Oeste",
+"Nordeste",
+"Sudeste"
+],
+"x": "O Tocantins foi criado em 1988 e ficou na região Norte.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c032",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 São Luís é a capital do Maranhão. Em qual grande região do IBGE esse estado está?",
+"o": [
+"Nordeste",
+"Norte",
+"Centro-Oeste",
+"Sudeste"
+],
+"x": "O Nordeste tem nove estados, incluindo o Maranhão.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c033",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Quantos estados formam a região Sul?",
+"o": [
+"3",
+"4",
+"5",
+"2"
+],
+"x": "Paraná, Santa Catarina e Rio Grande do Sul.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c034",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🔢 São Paulo, Rio de Janeiro, Minas Gerais e mais um formam o Sudeste. Ao todo, são quantos estados?",
+"o": [
+"4",
+"3",
+"5",
+"6"
+],
+"x": "O quarto estado do Sudeste é o Espírito Santo.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c035",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🔢 A região com mais estados do Brasil é o Nordeste. Quantos estados ela tem?",
+"o": [
+"9",
+"7",
+"5",
+"4"
+],
+"x": "Nordeste: MA, PI, CE, RN, PB, PE, AL, SE e BA.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c036",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🌳 Contando Acre, Amapá, Amazonas, Pará, Rondônia, Roraima e Tocantins, a região Norte soma:",
+"o": [
+"7 estados",
+"9 estados",
+"3 estados",
+"5 estados"
+],
+"x": "São sete estados na região Norte.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c037",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é a maior região do Brasil em tamanho?",
+"o": [
+"Norte",
+"Sul",
+"Sudeste",
+"Nordeste"
+],
+"x": "A região Norte ocupa quase metade do território, com a Amazônia.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c038",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual é o maior estado do Brasil em tamanho?",
+"o": [
+"Amazonas",
+"Pará",
+"Mato Grosso",
+"Minas Gerais"
+],
+"x": "O Amazonas é o maior estado brasileiro em área.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c039",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "📏 Se a gente comparar as áreas no mapa, o estado brasileiro com o menor território é:",
+"o": [
+"Sergipe",
+"Alagoas",
+"Rio de Janeiro",
+"Espírito Santo"
+],
+"x": "Sergipe é o menor estado em área.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c040",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🏙️ Qual é o estado com mais habitantes no Brasil?",
+"o": [
+"São Paulo",
+"Minas Gerais",
+"Rio de Janeiro",
+"Bahia"
+],
+"x": "São Paulo tem a maior população entre os estados.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c041",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧩 Do menor para o maior: qual ordem está certa?",
+"o": [
+"Bairro, município, estado, país",
+"País, estado, bairro, município",
+"Estado, bairro, país, município",
+"Município, país, bairro, estado"
+],
+"x": "O bairro fica no município, que fica no estado, que fica no país.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c042",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🏘️ Um município pode ter, além da cidade, uma área rural e também:",
+"o": [
+"Distritos",
+"Estados",
+"Países",
+"Regiões"
+],
+"x": "Distritos são partes do município, às vezes com vilas próprias.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c043",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🏡 A sede do município, onde fica a prefeitura, costuma ser chamada de:",
+"o": [
+"Cidade",
+"Distrito Federal",
+"Região",
+"País"
+],
+"x": "A cidade é a sede do município.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c044",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ O Distrito Federal é diferente dos estados porque:",
+"o": [
+"Não se divide em municípios e abriga a capital do país",
+"É um país",
+"Fica no mar",
+"Tem prefeito e vereadores"
+],
+"x": "O DF é dividido em regiões administrativas e é governado por um governador.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c045",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Quantas unidades da federação tem o Brasil?",
+"o": [
+"27",
+"26",
+"25",
+"5"
+],
+"x": "São 26 estados mais o Distrito Federal.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c046",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧱 Na Geografia, fronteira é:",
+"o": [
+"O limite entre o território de um país e o de outro país",
+"Um rio qualquer",
+"Uma estrada",
+"O centro da cidade"
+],
+"x": "Entre países falamos em fronteira; entre estados, em divisa.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c047",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🌎 Quantos países fazem fronteira com o Brasil?",
+"o": [
+"10",
+"5",
+"12",
+"3"
+],
+"x": "O Brasil faz fronteira com quase todos os países da América do Sul, menos Chile e Equador.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c048",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🌎 Quais países da América do Sul NÃO fazem fronteira com o Brasil?",
+"o": [
+"Chile e Equador",
+"Argentina e Uruguai",
+"Peru e Bolívia",
+"Colômbia e Venezuela"
+],
+"x": "Todos os outros países sul-americanos são vizinhos do Brasil.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c049",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ O Rio Grande do Sul faz fronteira com dois países. Quais?",
+"o": [
+"Argentina e Uruguai",
+"Chile e Peru",
+"Bolívia e Paraguai",
+"Colômbia e Venezuela"
+],
+"x": "O estado gaúcho fica no extremo sul do Brasil.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c050",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual estado brasileiro faz fronteira com a Guiana Francesa?",
+"o": [
+"Amapá",
+"Roraima",
+"Pará",
+"Amazonas"
+],
+"x": "O Amapá fica no extremo norte e é vizinho da Guiana Francesa.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c051",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual destes estados NÃO tem litoral, ou seja, não é banhado pelo mar?",
+"o": [
+"Minas Gerais",
+"Bahia",
+"Santa Catarina",
+"Pernambuco"
+],
+"x": "Minas Gerais fica no interior.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c052",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual destes estados é banhado pelo oceano Atlântico?",
+"o": [
+"Ceará",
+"Goiás",
+"Mato Grosso",
+"Tocantins"
+],
+"x": "O Ceará tem um litoral famoso por praias e dunas.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c053",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🏛️ A capital do Brasil, Brasília, fica no:",
+"o": [
+"Distrito Federal",
+"Estado de Goiás",
+"Estado de São Paulo",
+"Estado de Minas Gerais"
+],
+"x": "Brasília está no DF, no Centro-Oeste.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c054",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "📅 Brasília foi inaugurada como capital em:",
+"o": [
+"1960",
+"1500",
+"1822",
+"2000"
+],
+"x": "Antes, a capital era o Rio de Janeiro.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c055",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🏛️ Antes de Brasília, qual cidade foi a capital do Brasil?",
+"o": [
+"Rio de Janeiro",
+"São Paulo",
+"Belo Horizonte",
+"Curitiba"
+],
+"x": "O Rio de Janeiro foi capital até 1960.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c056",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🏛️ A primeira capital do Brasil, na época colonial, foi:",
+"o": [
+"Salvador",
+"Rio de Janeiro",
+"Brasília",
+"Recife"
+],
+"x": "Salvador foi capital de 1549 a 1763.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c057",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗂️ Quem divide o Brasil em grandes regiões para organizar dados e estudos?",
+"o": [
+"O IBGE",
+"A prefeitura",
+"A escola",
+"O Corpo de Bombeiros"
+],
+"x": "O IBGE é o instituto oficial de geografia e estatística.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c058",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Onde mora uma pessoa, ela está ao mesmo tempo num município, num estado e:",
+"o": [
+"Num país",
+"Num oceano",
+"Num continente só, sem país",
+"Em lugar nenhum"
+],
+"x": "Os territórios se encaixam uns dentro dos outros.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c059",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Joana mora em Campinas. Campinas é um município do estado de:",
+"o": [
+"São Paulo",
+"Minas Gerais",
+"Paraná",
+"Goiás"
+],
+"x": "Campinas fica no interior paulista.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c060",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Davi mora em Juazeiro do Norte. Esse município fica no estado do:",
+"o": [
+"Ceará",
+"Bahia",
+"Pernambuco",
+"Piauí"
+],
+"x": "Juazeiro do Norte fica no sul do Ceará.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c061",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Malu mora em Parintins, famosa pelo festival de bois-bumbás. Parintins fica no estado do:",
+"o": [
+"Amazonas",
+"Pará",
+"Maranhão",
+"Acre"
+],
+"x": "Parintins fica numa ilha do rio Amazonas.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c062",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Caio mora em Foz do Iguaçu, perto das famosas cataratas. Foz do Iguaçu fica no estado do:",
+"o": [
+"Paraná",
+"Santa Catarina",
+"Mato Grosso do Sul",
+"Rio Grande do Sul"
+],
+"x": "Foz fica no Paraná, na fronteira com Argentina e Paraguai.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c063",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Lia mora em Ouro Preto, cidade histórica. Ouro Preto fica no estado de:",
+"o": [
+"Minas Gerais",
+"Bahia",
+"São Paulo",
+"Goiás"
+],
+"x": "Ouro Preto é uma cidade histórica mineira.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c064",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Theo mora em Bonito, famosa pelos rios de água cristalina. Bonito fica no estado do:",
+"o": [
+"Mato Grosso do Sul",
+"Mato Grosso",
+"Goiás",
+"Tocantins"
+],
+"x": "Bonito é destino de ecoturismo sul-mato-grossense.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c065",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Gabi mora em Gramado, cidade da serra gaúcha. Gramado fica no estado do:",
+"o": [
+"Rio Grande do Sul",
+"Santa Catarina",
+"Paraná",
+"São Paulo"
+],
+"x": "Gramado fica na Serra Gaúcha.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c066",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Nina mora em Petrolina, às margens do rio São Francisco. Petrolina fica no estado de:",
+"o": [
+"Pernambuco",
+"Bahia",
+"Alagoas",
+"Sergipe"
+],
+"x": "Petrolina fica em Pernambuco, vizinha de Juazeiro, na Bahia.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c067",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual destas é uma cidade e NÃO um estado?",
+"o": [
+"Campinas",
+"Paraná",
+"Bahia",
+"Goiás"
+],
+"x": "Campinas é um município de São Paulo.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c068",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🕵️ Missão detetive: só um destes nomes é de uma unidade da federação, não de um município. Qual?",
+"o": [
+"Tocantins",
+"Manaus",
+"Recife",
+"Curitiba"
+],
+"x": "Tocantins é um estado da região Norte.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c069",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Os estados com nome igual ao da capital são:",
+"o": [
+"São Paulo e Rio de Janeiro",
+"Bahia e Salvador",
+"Paraná e Curitiba",
+"Ceará e Fortaleza"
+],
+"x": "Só esses dois estados têm capitais com o mesmo nome.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c070",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Três capitais brasileiras ficam em ilhas. Qual destas é uma delas?",
+"o": [
+"Florianópolis",
+"Curitiba",
+"Goiânia",
+"Belo Horizonte"
+],
+"x": "Florianópolis, Vitória e São Luís ficam em ilhas.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c071",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual capital é cortada pela linha do Equador?",
+"o": [
+"Macapá",
+"Manaus",
+"Belém",
+"Boa Vista"
+],
+"x": "A linha do Equador passa por Macapá, no Amapá.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c072",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ A região Centro-Oeste é formada por Goiás, Mato Grosso, Mato Grosso do Sul e:",
+"o": [
+"O Distrito Federal",
+"Tocantins",
+"Minas Gerais",
+"Bahia"
+],
+"x": "O DF também faz parte do Centro-Oeste.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c073",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual região do Brasil NÃO tem litoral?",
+"o": [
+"Centro-Oeste",
+"Nordeste",
+"Sudeste",
+"Sul"
+],
+"x": "Os estados do Centro-Oeste não são banhados pelo mar.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c074",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 O Pantanal fica principalmente em quais estados?",
+"o": [
+"Mato Grosso e Mato Grosso do Sul",
+"Bahia e Sergipe",
+"Paraná e São Paulo",
+"Pará e Amapá"
+],
+"x": "O Pantanal é uma grande planície alagável do Centro-Oeste.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c075",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 O Arquipélago de Fernando de Noronha pertence ao estado de:",
+"o": [
+"Pernambuco",
+"Rio Grande do Norte",
+"Ceará",
+"Bahia"
+],
+"x": "Noronha é um distrito estadual de Pernambuco.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c076",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Para um mapa mostrar os municípios de um estado, ele precisa:",
+"o": [
+"Mostrar as linhas de limite entre os municípios",
+"Mostrar só os oceanos",
+"Mostrar só as estrelas",
+"Mostrar só o país inteiro sem divisões"
+],
+"x": "Os limites desenham cada município no mapa.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c077",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🏞️ Às vezes, um rio serve de limite entre estados. Por exemplo, o rio Paraná separa:",
+"o": [
+"São Paulo e Mato Grosso do Sul",
+"Bahia e Sergipe",
+"Ceará e Piauí",
+"Acre e Rondônia"
+],
+"x": "Muitos limites seguem rios.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c078",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧩 Qual destas palavras indica a menor unidade administrativa entre estas?",
+"o": [
+"Distrito",
+"Município",
+"Estado",
+"Região"
+],
+"x": "O distrito é uma parte do município.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c079",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🏛️ Quem administra o município, cuidando de serviços como coleta de lixo e postos de saúde?",
+"o": [
+"O prefeito, com a prefeitura",
+"O presidente",
+"O governador",
+"O juiz"
+],
+"x": "A prefeitura cuida dos serviços do município.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c080",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "📜 Quem faz as leis do município?",
+"o": [
+"Os vereadores, na Câmara Municipal",
+"O prefeito sozinho",
+"Os deputados federais",
+"O diretor da escola"
+],
+"x": "A Câmara Municipal cria leis e fiscaliza a prefeitura.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c081",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🗳️ Como o prefeito e os vereadores são escolhidos?",
+"o": [
+"Pelo voto da população nas eleições",
+"Por sorteio",
+"Pelo presidente",
+"Pela escola"
+],
+"x": "Os eleitores votam a cada quatro anos.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c082",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "📅 De quantos em quantos anos acontecem eleições para prefeito e vereador?",
+"o": [
+"4 anos",
+"1 ano",
+"2 anos",
+"10 anos"
+],
+"x": "O mandato municipal dura 4 anos.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c083",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🔎 Uma das funções da Câmara de Vereadores é:",
+"o": [
+"Fiscalizar o trabalho da prefeitura",
+"Prender pessoas",
+"Dar aulas",
+"Plantar árvores na praça sozinha"
+],
+"x": "Os vereadores acompanham como o dinheiro público é usado.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c084",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🏫 As escolas municipais são mantidas por quem?",
+"o": [
+"Pela prefeitura",
+"Pelo governo de outro país",
+"Pelos alunos",
+"Pelo clube do bairro"
+],
+"x": "A prefeitura cuida da educação infantil e de parte do ensino fundamental.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c085",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🛣️ Quem cuida da maioria das ruas de um bairro, como o asfalto e a iluminação?",
+"o": [
+"A prefeitura",
+"O governo federal",
+"A escola",
+"O supermercado"
+],
+"x": "Ruas municipais são responsabilidade da prefeitura.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c086",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🗣️ Conselhos municipais, como o de educação e o de meio ambiente, servem para:",
+"o": [
+"A população participar das decisões",
+"Escolher o presidente",
+"Vender produtos",
+"Fazer festas"
+],
+"x": "Neles, moradores e governo discutem juntos.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c087",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🧑‍🤝‍🧑 Uma audiência pública na Câmara serve para:",
+"o": [
+"Ouvir a população sobre um assunto importante",
+"Fechar a cidade",
+"Fazer provas",
+"Escolher o time da escola"
+],
+"x": "É um canal de participação social.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c088",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🏛️ O prédio onde trabalham o prefeito e sua equipe se chama:",
+"o": [
+"Prefeitura",
+"Câmara Municipal",
+"Palácio do Planalto",
+"Assembleia Legislativa"
+],
+"x": "A prefeitura é a sede do poder executivo municipal.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c089",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🏛️ O prédio onde os vereadores se reúnem se chama:",
+"o": [
+"Câmara Municipal",
+"Prefeitura",
+"Fórum",
+"Congresso Nacional"
+],
+"x": "Na Câmara, os vereadores votam as leis da cidade.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c090",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "💰 De onde vem boa parte do dinheiro que a prefeitura usa?",
+"o": [
+"Dos impostos pagos pela população e empresas",
+"Das lojas de brinquedo",
+"Das escolas",
+"De um cofre mágico"
+],
+"x": "Impostos financiam escolas, ruas e postos de saúde.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c091",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🌳 Um grupo de moradores quer uma praça nova no bairro. Um bom caminho é:",
+"o": [
+"Levar o pedido à Câmara ou à prefeitura",
+"Construir sozinho na rua",
+"Esquecer o assunto",
+"Reclamar só com os amigos"
+],
+"x": "A participação social começa levando a ideia aos órgãos públicos.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c092",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🧒 Algumas cidades têm Câmara Mirim, onde estudantes:",
+"o": [
+"Discutem e propõem ideias para a cidade",
+"Mandam no prefeito",
+"Fazem as leis sozinhos",
+"Ganham salário"
+],
+"x": "É uma forma de crianças aprenderem a participar.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c093",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🚌 O transporte público municipal, como os ônibus urbanos, é organizado pela:",
+"o": [
+"Prefeitura",
+"Presidência da República",
+"Escola",
+"Igreja"
+],
+"x": "A prefeitura organiza linhas e horários.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c094",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🌱 A secretaria municipal de meio ambiente cuida de:",
+"o": [
+"Praças, árvores e proteção da natureza no município",
+"Aviões",
+"Navios no oceano",
+"Presídios federais"
+],
+"x": "Cada secretaria cuida de uma área.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c095",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "📢 Um jeito de a população acompanhar como o dinheiro público é gasto é:",
+"o": [
+"Consultar o portal da transparência da prefeitura",
+"Perguntar ao vizinho",
+"Adivinhar",
+"Olhar as nuvens"
+],
+"x": "O portal mostra receitas e despesas públicas.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c096",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🗳️ Para votar no Brasil, é obrigatório a partir de qual idade?",
+"o": [
+"18 anos",
+"10 anos",
+"12 anos",
+"50 anos"
+],
+"x": "Dos 16 aos 17 anos o voto é opcional; de 18 a 70, obrigatório.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c097",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🗳️ A partir de que idade um jovem já pode escolher votar, se quiser?",
+"o": [
+"16 anos",
+"10 anos",
+"14 anos",
+"21 anos"
+],
+"x": "Aos 16 e 17 anos, o voto é facultativo.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c098",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🏛️ Na Bahia, quem foi eleito para administrar o estado inteiro tem o cargo de:",
+"o": [
+"Governador",
+"Prefeito",
+"Vereador",
+"Síndico"
+],
+"x": "O governador administra o estado; o prefeito, o município.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c099",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🏛️ Quem governa o país?",
+"o": [
+"O presidente da República",
+"O governador",
+"O prefeito",
+"O vereador"
+],
+"x": "O presidente chefia o governo federal.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c100",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "📜 As leis do estado são feitas pelos:",
+"o": [
+"Deputados estaduais, na Assembleia Legislativa",
+"Vereadores",
+"Prefeitos",
+"Senadores da escola"
+],
+"x": "Cada nível de governo tem seu próprio legislativo.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c101",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🧩 Associe certo: prefeito está para município, assim como governador está para:",
+"o": [
+"Estado",
+"País",
+"Bairro",
+"Escola"
+],
+"x": "Cada um administra seu território.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c102",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🚒 Um buraco grande na rua do bairro deve ser informado:",
+"o": [
+"À prefeitura, pelos canais de atendimento",
+"Ao presidente",
+"À escola",
+"A ninguém"
+],
+"x": "A prefeitura cuida da manutenção das ruas municipais.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c103",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🏥 Os postos de saúde do bairro costumam ser cuidados pela:",
+"o": [
+"Prefeitura",
+"Escola",
+"Câmara Municipal",
+"Empresa de ônibus"
+],
+"x": "A atenção básica à saúde é responsabilidade municipal.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c104",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🌧️ Em caso de enchentes, a Defesa Civil do município ajuda a:",
+"o": [
+"Proteger as pessoas e orientar sobre riscos",
+"Fazer chover",
+"Fechar escolas para sempre",
+"Vender guarda-chuvas"
+],
+"x": "A Defesa Civil atua na prevenção e no socorro.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c105",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🗣️ Orçamento participativo é quando:",
+"o": [
+"A população ajuda a decidir onde a prefeitura vai investir",
+"O prefeito gasta sem perguntar",
+"Os vereadores ganham presentes",
+"A escola decide tudo"
+],
+"x": "Moradores votam obras prioritárias para o bairro.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c106",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🧑‍⚖️ A Câmara Municipal pode aprovar uma lei que:",
+"o": [
+"Cria um parque ou muda regras da cidade",
+"Muda a capital do país",
+"Cria uma moeda nova",
+"Muda a bandeira do Brasil"
+],
+"x": "Leis municipais tratam de assuntos do município.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c107",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🗳️ No dia da eleição, o eleitor vota:",
+"o": [
+"Em segredo, na urna eletrônica",
+"Em voz alta",
+"Num papel colado na parede",
+"Pela televisão"
+],
+"x": "O voto é secreto.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c108",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🧑‍🏫 Na escola, o grêmio estudantil é parecido com qual instituição da cidade?",
+"o": [
+"Câmara de Vereadores, porque representa e propõe ideias",
+"Prefeitura de outro estado",
+"Corpo de Bombeiros",
+"Banco"
+],
+"x": "O grêmio representa os estudantes, como os vereadores representam os moradores.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c109",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🌳 A turma quer mais lixeiras no parque. Qual atitude é participação cidadã?",
+"o": [
+"Escrever uma carta à prefeitura com o pedido",
+"Riscar as paredes do parque",
+"Jogar lixo no chão",
+"Não fazer nada"
+],
+"x": "Pedidos organizados mostram a necessidade aos governantes.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c110",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🏛️ Quantos vereadores uma cidade tem depende:",
+"o": [
+"Do número de habitantes",
+"Da cor da bandeira",
+"Do tamanho das praças",
+"Da vontade do prefeito"
+],
+"x": "Cidades com mais moradores têm mais vereadores.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c111",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "📞 Muitas prefeituras têm um telefone de atendimento ao cidadão, como o 156. Ele serve para:",
+"o": [
+"Pedir serviços e fazer reclamações sobre a cidade",
+"Chamar a polícia federal",
+"Pedir pizza",
+"Falar com o presidente"
+],
+"x": "É um canal direto entre moradores e prefeitura.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c112",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🌉 Uma estrada que liga dois estados costuma ser cuidada pelo governo:",
+"o": [
+"Federal ou estadual",
+"Municipal só",
+"Da escola",
+"Do bairro"
+],
+"x": "Rodovias que atravessam estados têm administração estadual ou federal.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c113",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "💡 A iluminação das ruas de uma cidade é responsabilidade da:",
+"o": [
+"Prefeitura",
+"Escola",
+"Igreja",
+"Família de cada rua"
+],
+"x": "A prefeitura organiza a iluminação pública.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c114",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🧹 A limpeza das praças e ruas é feita por trabalhadores ligados à:",
+"o": [
+"Prefeitura",
+"Presidência",
+"Câmara dos Deputados",
+"Polícia Federal"
+],
+"x": "O serviço de limpeza urbana é municipal.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c115",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "👥 Em uma democracia, o poder vem:",
+"o": [
+"Do povo, que escolhe seus representantes",
+"De uma só pessoa",
+"Do mais forte",
+"Do sorteio"
+],
+"x": "Na democracia, os cidadãos votam e participam.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c116",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "📋 Abaixo-assinado é:",
+"o": [
+"Um documento com assinaturas de muitas pessoas pedindo algo",
+"Um tipo de imposto",
+"Uma lei federal",
+"Uma eleição"
+],
+"x": "É uma forma de mostrar apoio a um pedido.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c117",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🗺️ Por que o prefeito precisa conhecer bem os bairros e a zona rural do município?",
+"o": [
+"Para saber o que cada lugar precisa",
+"Para mudar o nome deles",
+"Para fechar as estradas",
+"Para escolher a cor das casas"
+],
+"x": "Conhecer o território ajuda a planejar os serviços.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c118",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🧑‍🌾 Estradas de terra que levam às comunidades rurais do município são cuidadas pela:",
+"o": [
+"Prefeitura",
+"Escola",
+"Polícia",
+"Empresa de ônibus de outro estado"
+],
+"x": "O município também cuida da sua área rural.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c119",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🧑‍💼 O vice-prefeito tem a função de:",
+"o": [
+"Substituir o prefeito quando ele não pode exercer o cargo",
+"Fazer as leis sozinho",
+"Mandar nos vereadores",
+"Fechar a Câmara"
+],
+"x": "O vice assume se o prefeito se afastar.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c120",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "📢 Um morador pode assistir às sessões da Câmara Municipal?",
+"o": [
+"Sim, as sessões são públicas",
+"Não, nunca",
+"Só os vereadores",
+"Só às escondidas"
+],
+"x": "As sessões são abertas e muitas são transmitidas.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c121",
+"topico": "geo-4-territorio",
+"hab": "EF04GE03",
+"e": "🏙️ A Lei Orgânica é a lei mais importante de:",
+"o": [
+"Cada município",
+"Cada escola",
+"Cada família",
+"Cada clube"
+],
+"x": "Ela organiza o funcionamento do município.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c122",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ O Brasil fica em qual continente?",
+"o": [
+"América do Sul",
+"Europa",
+"África",
+"Ásia"
+],
+"x": "O Brasil é o maior país da América do Sul.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c123",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ O Brasil ocupa cerca de quanto da América do Sul?",
+"o": [
+"Quase metade",
+"Um décimo",
+"Quase tudo",
+"Um pedacinho só"
+],
+"x": "O Brasil é o maior país do continente.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c124",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ O ponto mais ao norte do Brasil fica no estado de:",
+"o": [
+"Roraima",
+"Amapá",
+"Amazonas",
+"Pará"
+],
+"x": "O Monte Caburaí, em Roraima, é o ponto extremo norte.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c125",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Lá no extremo sul do país fica o arroio Chuí. Esse ponto está em qual estado?",
+"o": [
+"Rio Grande do Sul",
+"Santa Catarina",
+"Paraná",
+"São Paulo"
+],
+"x": "O arroio Chuí, no Rio Grande do Sul, é o extremo sul.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c126",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ O ponto mais a leste do Brasil continental fica no estado da:",
+"o": [
+"Paraíba",
+"Bahia",
+"Pernambuco",
+"Rio Grande do Norte"
+],
+"x": "A Ponta do Seixas, em João Pessoa, é o extremo leste.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c127",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Bem no extremo oeste do país fica a nascente do rio Moa. Esse ponto está em qual estado?",
+"o": [
+"Acre",
+"Amazonas",
+"Rondônia",
+"Mato Grosso"
+],
+"x": "A nascente do rio Moa, no Acre, é o extremo oeste.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c128",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Se você viaja de Porto Alegre para Manaus, está indo mais ou menos para o:",
+"o": [
+"Norte",
+"Sul",
+"Leste",
+"Oeste só"
+],
+"x": "Manaus fica bem ao norte de Porto Alegre.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c129",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Se você viaja de Cuiabá para Salvador, está indo mais ou menos para o:",
+"o": [
+"Leste",
+"Oeste",
+"Norte só",
+"Sul"
+],
+"x": "Salvador fica a leste de Cuiabá, no litoral.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c130",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual destes estados faz parte da região Norte?",
+"o": [
+"Pará",
+"Piauí",
+"Paraíba",
+"Paraná"
+],
+"x": "O Pará é um dos sete estados do Norte.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c131",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🌵 Ana mora em Teresina e diz que o estado dela é nordestino. De qual estado ela fala?",
+"o": [
+"Piauí",
+"Pará",
+"Paraná",
+"Mato Grosso"
+],
+"x": "Teresina é a capital do Piauí, um dos nove estados do Nordeste.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c132",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "❄️ A turma vai conhecer um estado sulista que fica entre o Paraná e o Rio Grande do Sul. Qual é?",
+"o": [
+"Santa Catarina",
+"Espírito Santo",
+"Sergipe",
+"Goiás"
+],
+"x": "Santa Catarina é um dos três estados do Sul.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c133",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "⛰️ Belo Horizonte é capital de um estado do Sudeste. Que estado é esse?",
+"o": [
+"Minas Gerais",
+"Mato Grosso",
+"Rondônia",
+"Alagoas"
+],
+"x": "Minas Gerais é o estado com mais municípios do Brasil.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c134",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual destes estados faz parte da região Centro-Oeste?",
+"o": [
+"Mato Grosso do Sul",
+"Maranhão",
+"Amapá",
+"Rio de Janeiro"
+],
+"x": "O MS fica no Centro-Oeste.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c135",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🏙️ Qual é a cidade mais populosa do Brasil?",
+"o": [
+"São Paulo",
+"Rio de Janeiro",
+"Brasília",
+"Salvador"
+],
+"x": "A capital paulista tem mais de 11 milhões de habitantes.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c136",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🏘️ O Brasil tem mais de quantos municípios?",
+"o": [
+"5 mil",
+"50",
+"500",
+"50 mil"
+],
+"x": "São cerca de 5.570 municípios.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c137",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Qual estado tem o maior número de municípios?",
+"o": [
+"Minas Gerais",
+"São Paulo",
+"Bahia",
+"Amazonas"
+],
+"x": "Minas Gerais tem 853 municípios.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c138",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🗺️ Os estados do Sul fazem divisa com qual estado do Sudeste?",
+"o": [
+"São Paulo",
+"Bahia",
+"Espírito Santo",
+"Rio de Janeiro"
+],
+"x": "O Paraná faz divisa com São Paulo.",
+"s": false
+},
+{
+"id": "geo-4-territorio:c139",
+"topico": "geo-4-territorio",
+"hab": "EF04GE05",
+"e": "🧭 Qual destas é uma grande região oficial do Brasil?",
+"o": [
+"Centro-Oeste",
+"Centro-Leste",
+"Sul-Oeste",
+"Norte-Sul"
+],
+"x": "As cinco são Norte, Nordeste, Centro-Oeste, Sudeste e Sul.",
+"s": false
+}
+]
+}
