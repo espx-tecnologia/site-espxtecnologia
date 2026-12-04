@@ -1,0 +1,1602 @@
+{
+"topico": "geo-5-cidades",
+"autor": "claude",
+"itens": [
+{
+"id": "geo-5-cidades:c001",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "👥 Quando nascem mais pessoas do que morrem e chegam migrantes, a população de uma cidade tende a:",
+"o": [
+"Crescer",
+"Diminuir",
+"Ficar igual sempre",
+"Sumir"
+],
+"x": "Nascimentos e chegadas de migrantes aumentam a população.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c002",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "📊 O órgão que conta a população do Brasil no Censo é o:",
+"o": [
+"IBGE",
+"Detran",
+"Banco Central",
+"Receita de bolo"
+],
+"x": "O Censo é feito pelo IBGE, normalmente a cada dez anos.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c003",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🗓️ O Censo Demográfico costuma ser feito no Brasil a cada:",
+"o": [
+"10 anos",
+"1 ano",
+"2 anos",
+"50 anos"
+],
+"x": "O último Censo foi realizado em 2022.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c004",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🏙️ Hoje, a maior parte dos brasileiros mora:",
+"o": [
+"Nas cidades",
+"No campo",
+"Em ilhas",
+"Em barcos"
+],
+"x": "Mais de 80% da população brasileira é urbana.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c005",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🌆 Qual é a cidade mais populosa do Brasil?",
+"o": [
+"São Paulo",
+"Rio de Janeiro",
+"Brasília",
+"Salvador"
+],
+"x": "São Paulo tem mais de 11 milhões de habitantes.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c006",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🗺️ Qual é a região mais populosa do Brasil?",
+"o": [
+"Sudeste",
+"Norte",
+"Centro-Oeste",
+"Sul"
+],
+"x": "O Sudeste concentra cerca de 4 em cada 10 brasileiros.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c007",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🌳 Qual região tem a menor densidade de pessoas por quilômetro quadrado?",
+"o": [
+"Norte",
+"Sudeste",
+"Sul",
+"Nordeste"
+],
+"x": "A região Norte é enorme e tem poucos habitantes por área.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c008",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🧮 Densidade demográfica é:",
+"o": [
+"O número de habitantes por área",
+"O tamanho dos prédios",
+"A quantidade de carros",
+"O peso das pessoas"
+],
+"x": "Calcula-se dividindo a população pela área.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c009",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "➗ Uma cidade tem 1000 habitantes e 10 km² de área. Qual é a densidade?",
+"o": [
+"100 habitantes por km²",
+"10 habitantes por km²",
+"1000 habitantes por km²",
+"1 habitante por km²"
+],
+"x": "1000 dividido por 10 dá 100.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c010",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🏘️ Um bairro com muitos prédios e pessoas em pouco espaço é:",
+"o": [
+"Densamente povoado",
+"Despovoado",
+"Rural",
+"Desabitado"
+],
+"x": "Muita gente em pouca área significa alta densidade.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c011",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🌾 Por que o campo tem menos pessoas por área do que a cidade?",
+"o": [
+"As casas ficam distantes, entre plantações e pastos",
+"Lá é proibido morar",
+"As pessoas são menores",
+"Não há casas"
+],
+"x": "As atividades rurais ocupam grandes áreas.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c012",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "📈 Entre 1950 e 2000, as cidades brasileiras cresceram muito. Um dos motivos foi:",
+"o": [
+"A chegada de pessoas vindas do campo",
+"A falta de estradas",
+"O fim das fábricas",
+"A proibição de morar no campo"
+],
+"x": "O êxodo rural acelerou a urbanização.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c013",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🏭 A instalação de fábricas numa cidade costuma atrair:",
+"o": [
+"Trabalhadores de outros lugares",
+"Menos gente",
+"Só turistas",
+"Nenhuma mudança"
+],
+"x": "Indústrias geram empregos e atraem migrantes.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c014",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🔄 A urbanização é:",
+"o": [
+"O crescimento da população que vive nas cidades",
+"O aumento das florestas",
+"A volta para o campo",
+"O fim das cidades"
+],
+"x": "O Brasil se urbanizou rapidamente no século 20.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c015",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "👶 Uma pirâmide de população com base larga mostra que há muitos:",
+"o": [
+"Jovens e crianças",
+"Idosos",
+"Carros",
+"Prédios"
+],
+"x": "A base da pirâmide representa as idades mais novas.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c016",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "👴 Quando o topo da pirâmide de idades fica mais largo, aumenta o número de:",
+"o": [
+"Idosos",
+"Bebês",
+"Estudantes",
+"Recém-nascidos"
+],
+"x": "A população brasileira está envelhecendo.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c017",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🧓 A população brasileira está envelhecendo porque as pessoas:",
+"o": [
+"Vivem mais e as famílias têm menos filhos",
+"Vivem menos",
+"Têm muitos filhos",
+"Não envelhecem"
+],
+"x": "A expectativa de vida aumentou.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c018",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🏥 Com mais idosos na população, a cidade precisa de mais:",
+"o": [
+"Serviços de saúde e acessibilidade",
+"Parques aquáticos só",
+"Escolas de bebês só",
+"Rodovias de terra"
+],
+"x": "As cidades precisam se adaptar ao envelhecimento.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c019",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🚸 Uma cidade com muitas crianças precisa de mais:",
+"o": [
+"Escolas e creches",
+"Asilos apenas",
+"Aeroportos",
+"Portos"
+],
+"x": "A estrutura da cidade acompanha sua população.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c020",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🧭 Brasília foi construída para levar a capital para o interior e ocupar o:",
+"o": [
+"Centro-Oeste",
+"Litoral do Sul",
+"Extremo Norte",
+"Exterior"
+],
+"x": "A capital foi inaugurada em 1960.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c021",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🗓️ Brasília foi inaugurada como capital do Brasil em:",
+"o": [
+"1960",
+"1500",
+"1822",
+"2000"
+],
+"x": "Antes, a capital era o Rio de Janeiro.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c022",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🏛️ Antes de Brasília, a capital do Brasil era:",
+"o": [
+"Rio de Janeiro",
+"São Paulo",
+"Belo Horizonte",
+"Recife"
+],
+"x": "O Rio foi capital de 1763 a 1960.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c023",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🛣️ Cidades que surgem ao longo de rodovias mostram que as estradas:",
+"o": [
+"Atraem moradores e comércio",
+"Espantam pessoas",
+"Não mudam nada",
+"Fecham cidades"
+],
+"x": "As vias de transporte influenciam onde as cidades crescem.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c024",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🌊 Por que tantas cidades brasileiras ficam no litoral?",
+"o": [
+"A colonização começou pela costa e os portos ligavam ao exterior",
+"O interior é proibido",
+"No litoral não chove",
+"O mar é doce"
+],
+"x": "A ocupação do Brasil começou pelo litoral.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c025",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "🎨 A população brasileira é formada por pessoas:",
+"o": [
+"De muitas origens e cores",
+"Todas iguais",
+"De uma só origem",
+"Só europeias"
+],
+"x": "Indígenas, africanos, europeus, asiáticos e outros formam o povo brasileiro.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c026",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "📋 No Censo, o IBGE pergunta a cor ou raça. A resposta é dada:",
+"o": [
+"Pela própria pessoa",
+"Pelo recenseador sem perguntar",
+"Pelo vizinho",
+"Por sorteio"
+],
+"x": "É a autodeclaração.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c027",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "✊ Tratar alguém mal por causa da cor da pele é:",
+"o": [
+"Racismo, e é crime no Brasil",
+"Brincadeira aceitável",
+"Normal",
+"Permitido"
+],
+"x": "A lei pune o racismo.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c028",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "⚖️ Todas as pessoas têm os mesmos direitos, sem diferença de cor, origem ou religião. Isso está na:",
+"o": [
+"Constituição Federal",
+"Lista de compras",
+"Regra do jogo",
+"Agenda escolar"
+],
+"x": "A igualdade de direitos é garantida pela Constituição.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c029",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "🏘️ Num mesmo município, há bairros com saneamento completo e outros sem esgoto. Isso mostra:",
+"o": [
+"Desigualdade social",
+"Igualdade total",
+"Falta de população",
+"Excesso de árvores"
+],
+"x": "A desigualdade aparece no acesso a serviços.",
+"s": true
+},
+{
+"id": "geo-5-cidades:c030",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "🚰 Ter água tratada e esgoto em casa é um direito que:",
+"o": [
+"Todos deveriam ter, mas ainda falta para muitos",
+"Só os ricos têm direito",
+"Ninguém precisa",
+"É proibido"
+],
+"x": "O acesso ao saneamento é desigual no Brasil.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c031",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "🧑‍🦽 Uma cidade acessível tem:",
+"o": [
+"Rampas, calçadas largas e piso tátil",
+"Escadas em todo lugar",
+"Calçadas esburacadas",
+"Ônibus sem elevador"
+],
+"x": "A acessibilidade garante o direito de ir e vir a todos.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c032",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "🦮 O piso com relevo amarelo na calçada serve para:",
+"o": [
+"Orientar pessoas com deficiência visual",
+"Enfeitar",
+"Indicar estacionamento",
+"Mostrar a direção do vento"
+],
+"x": "É o piso tátil.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c033",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "👩‍🏫 Por que é importante ter escolas em todos os bairros?",
+"o": [
+"Para que todas as crianças possam estudar perto de casa",
+"Para diminuir as crianças",
+"Para fechar praças",
+"Para aumentar o trânsito"
+],
+"x": "A educação é direito de todos.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c034",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "🤝 Uma cidade mais justa é aquela em que:",
+"o": [
+"Todos têm acesso a serviços básicos",
+"Só alguns bairros têm escola",
+"Há ruas só para uns",
+"Ninguém tem hospital"
+],
+"x": "Reduzir desigualdades melhora a vida de todos.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c035",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "🧩 Respeitar as diferenças entre as pessoas da turma é:",
+"o": [
+"Valorizar a diversidade",
+"Fingir que todos são iguais em tudo",
+"Excluir quem é diferente",
+"Fazer piada"
+],
+"x": "Cada pessoa tem sua história e merece respeito.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c036",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "🗣️ Mulheres e homens devem receber o mesmo salário quando fazem o mesmo trabalho. Isso é:",
+"o": [
+"Igualdade de direitos",
+"Um privilégio",
+"Uma regra só de jogo",
+"Algo proibido"
+],
+"x": "A lei garante igualdade salarial.",
+"s": true
+},
+{
+"id": "geo-5-cidades:c037",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏛️ Uma cidade que é sede do governo do estado é chamada de:",
+"o": [
+"Capital",
+"Vila",
+"Distrito rural",
+"Aldeia"
+],
+"x": "Cada estado tem sua capital.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c038",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "⛪ Muitas cidades do Brasil nasceram em volta de:",
+"o": [
+"Uma igreja, uma praça ou um porto",
+"Um shopping",
+"Um aeroporto",
+"Uma rodovia moderna"
+],
+"x": "A praça central era o ponto de encontro das vilas.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c039",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "⛏️ Ouro Preto e Diamantina cresceram por causa da:",
+"o": [
+"Mineração de ouro e diamantes",
+"Pesca de baleia",
+"Indústria de carros",
+"Plantação de soja"
+],
+"x": "Essas cidades surgiram no ciclo do ouro, no século 18.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c040",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "⚓ Santos, em São Paulo, é conhecida por seu grande:",
+"o": [
+"Porto",
+"Deserto",
+"Vulcão",
+"Geleira"
+],
+"x": "O porto de Santos é um dos maiores da América Latina.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c041",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏖️ Cidades como Porto Seguro e Gramado vivem muito do:",
+"o": [
+"Turismo",
+"Petróleo",
+"Mineração de ferro",
+"Pesca industrial"
+],
+"x": "O turismo movimenta comércio e serviços.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c042",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏭 Cubatão, em São Paulo, ficou famosa por ser uma cidade:",
+"o": [
+"Industrial",
+"Turística de praia",
+"Rural sem fábricas",
+"Indígena"
+],
+"x": "O polo industrial de Cubatão tem muitas fábricas.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c043",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🎓 Uma cidade com universidades e escolas importantes tem função:",
+"o": [
+"Educacional",
+"Mineradora",
+"Pesqueira",
+"Portuária"
+],
+"x": "Cidades universitárias atraem estudantes de fora.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c044",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏛️ Brasília tem como função principal ser o centro:",
+"o": [
+"Político e administrativo do país",
+"Industrial do Brasil",
+"Pesqueiro",
+"Mineral"
+],
+"x": "Lá ficam o Congresso, o Planalto e o STF.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c045",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "✈️ Uma cidade com grande aeroporto, rodovias e porto tem a função de:",
+"o": [
+"Ligar e distribuir pessoas e mercadorias",
+"Isolar a região",
+"Plantar café",
+"Criar gado"
+],
+"x": "É um centro de transporte.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c046",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏢 O centro de uma grande cidade costuma ter:",
+"o": [
+"Muitos escritórios, lojas e bancos",
+"Fazendas e pastos",
+"Florestas fechadas",
+"Lavouras de soja"
+],
+"x": "É a área de comércio e serviços.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c047",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏡 Bairros mais afastados do centro, com muitas casas, são chamados de áreas:",
+"o": [
+"Residenciais ou periféricas",
+"Centrais comerciais",
+"Industriais pesadas",
+"Portuárias"
+],
+"x": "Muita gente mora longe do centro e se desloca todo dia.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c048",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏭 Uma área da cidade reservada para fábricas é o:",
+"o": [
+"Distrito industrial",
+"Centro histórico",
+"Parque florestal",
+"Bairro residencial"
+],
+"x": "Separar fábricas das casas reduz barulho e poluição.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c049",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏚️ Um casarão antigo que vira centro cultural mostra que as cidades:",
+"o": [
+"Mudam e dão novos usos aos espaços",
+"Nunca mudam",
+"Apagam a história",
+"Não têm prédios antigos"
+],
+"x": "As funções dos lugares se transformam.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c050",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏗️ Arranha-céus construídos onde havia casas térreas mostram:",
+"o": [
+"A verticalização da cidade",
+"O êxodo rural",
+"O desmatamento da Amazônia",
+"A volta ao campo"
+],
+"x": "A cidade cresce para cima.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c051",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🛤️ Uma linha de metrô nova pode mudar o bairro porque:",
+"o": [
+"Facilita o acesso e atrai comércio e moradores",
+"Afasta todo mundo",
+"Acaba com as ruas",
+"Fecha as escolas"
+],
+"x": "O transporte transforma a cidade.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c052",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "📐 Plano Diretor é:",
+"o": [
+"O plano de como a cidade deve crescer e se organizar",
+"Um tipo de régua",
+"Um jogo de tabuleiro",
+"O mapa do tesouro"
+],
+"x": "Todo município com mais de 20 mil habitantes deve ter um.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c053",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🗺️ Belo Horizonte, Goiânia e Brasília são cidades:",
+"o": [
+"Planejadas antes de serem construídas",
+"Que surgiram sem plano",
+"Que não existem mais",
+"Indígenas antigas"
+],
+"x": "As três foram desenhadas antes da construção.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c054",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🌀 Cidades que crescem sem planejamento podem ter:",
+"o": [
+"Trânsito, falta de saneamento e ocupação de áreas de risco",
+"Mais áreas verdes sempre",
+"Menos problemas",
+"Ruas largas e organizadas"
+],
+"x": "O planejamento evita problemas urbanos.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c055",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🚦 Um problema comum das grandes cidades é:",
+"o": [
+"O congestionamento no trânsito",
+"Falta de prédios",
+"Excesso de florestas",
+"Pouca gente"
+],
+"x": "Muitos carros causam engarrafamentos.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c056",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🚲 Uma solução para melhorar o trânsito é:",
+"o": [
+"Investir em transporte coletivo e ciclovias",
+"Ter um carro por pessoa",
+"Fechar o metrô",
+"Acabar com as calçadas"
+],
+"x": "Mais gente no ônibus e na bicicleta, menos carros na rua.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c057",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🔊 Buzinas, obras e motores causam um problema urbano chamado:",
+"o": [
+"Poluição sonora",
+"Poluição do solo",
+"Erosão",
+"Seca"
+],
+"x": "O barulho excessivo prejudica a saúde e o sono.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c058",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🌳 Por que as praças e parques são importantes para a cidade?",
+"o": [
+"Oferecem lazer, sombra e convivência",
+"Aumentam o trânsito",
+"Deixam o ar mais sujo",
+"Atrapalham o comércio"
+],
+"x": "Espaços públicos melhoram a qualidade de vida.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c059",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🕰️ Para entender como a cidade mudou, podemos comparar:",
+"o": [
+"Fotos antigas e atuais do mesmo lugar",
+"Previsões do tempo",
+"Cardápios",
+"Placas de carro"
+],
+"x": "As imagens mostram as transformações.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c060",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏘️ No mesmo bairro, há casas com piscina e casas sem esgoto. Isso mostra:",
+"o": [
+"Diferenças de condição de vida na cidade",
+"Que todos vivem igual",
+"Que não há cidade",
+"Que é zona rural"
+],
+"x": "A desigualdade aparece na paisagem urbana.",
+"s": true
+},
+{
+"id": "geo-5-cidades:c061",
+"topico": "geo-5-cidades",
+"hab": "EF05GE04",
+"e": "🛒 Quem mora numa cidade pequena e vai à cidade vizinha maior para fazer compras mostra que:",
+"o": [
+"As cidades se relacionam e dependem umas das outras",
+"Cada cidade vive sozinha",
+"Não existem estradas",
+"Cidades pequenas não têm lojas"
+],
+"x": "As cidades formam uma rede.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c062",
+"topico": "geo-5-cidades",
+"hab": "EF05GE04",
+"e": "🥬 A cidade compra alimentos do campo, e o campo compra máquinas da cidade. Isso é:",
+"o": [
+"Interdependência entre campo e cidade",
+"Isolamento",
+"Competição sem troca",
+"Separação total"
+],
+"x": "Um precisa do outro.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c063",
+"topico": "geo-5-cidades",
+"hab": "EF05GE04",
+"e": "🚜 A agroindústria é:",
+"o": [
+"Uma indústria que transforma produtos do campo",
+"Uma fazenda sem plantação",
+"Um shopping no campo",
+"Uma escola rural"
+],
+"x": "Exemplos: laticínios, frigoríficos e usinas de açúcar.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c064",
+"topico": "geo-5-cidades",
+"hab": "EF05GE04",
+"e": "🧃 Uma fábrica de sucos instalada perto dos laranjais mostra a ligação entre:",
+"o": [
+"Agricultura e indústria",
+"Pesca e mineração",
+"Turismo e aviação",
+"Esporte e música"
+],
+"x": "A agroindústria aproveita a produção próxima.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c065",
+"topico": "geo-5-cidades",
+"hab": "EF05GE04",
+"e": "💼 Muitas pessoas moram numa cidade e trabalham em outra vizinha, indo e voltando todo dia. Isso é o movimento:",
+"o": [
+"Pendular",
+"Sazonal",
+"Internacional",
+"De retorno"
+],
+"x": "O vai e vem diário é chamado de migração pendular.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c066",
+"topico": "geo-5-cidades",
+"hab": "EF05GE04",
+"e": "🍇 Trabalhadores que vão para outra região só na época da colheita fazem uma migração:",
+"o": [
+"Sazonal",
+"Pendular",
+"Definitiva",
+"Internacional"
+],
+"x": "Sazonal quer dizer que depende da estação.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c067",
+"topico": "geo-5-cidades",
+"hab": "EF05GE04",
+"e": "📶 Hoje, com internet e celular, o campo e a cidade:",
+"o": [
+"Trocam informações mais rápido",
+"Ficaram mais distantes",
+"Não se comunicam",
+"Perderam contato"
+],
+"x": "A tecnologia aproxima os espaços.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c068",
+"topico": "geo-5-cidades",
+"hab": "EF05GE04",
+"e": "🏞️ Pessoas da cidade compram sítios para descansar no fim de semana. Esse movimento leva para o campo:",
+"o": [
+"Lazer, construções e serviços",
+"Fábricas pesadas",
+"Grandes portos",
+"Arranha-céus"
+],
+"x": "O turismo rural muda a paisagem do campo.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c069",
+"topico": "geo-5-cidades",
+"hab": "EF05GE04",
+"e": "🌽 A produção do campo pode chegar ao exterior. Para isso, ela passa por:",
+"o": [
+"Estradas, ferrovias e portos",
+"Só por trilhas a pé",
+"Só por canoas",
+"Por nenhum caminho"
+],
+"x": "A logística liga o campo ao mundo.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c070",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🕸️ Rede urbana é:",
+"o": [
+"O conjunto de cidades ligadas por transportes, comércio e serviços",
+"Um jogo de pesca",
+"Uma teia de aranha da cidade",
+"Um tipo de internet só"
+],
+"x": "As cidades trocam pessoas, mercadorias e informações.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c071",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🏙️ Uma cidade enorme que influencia o país inteiro é chamada de:",
+"o": [
+"Metrópole nacional",
+"Vila",
+"Povoado",
+"Cidade local"
+],
+"x": "São Paulo é a grande metrópole nacional do Brasil.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c072",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🏘️ Uma cidade pequena que atende só os moradores do próprio município é uma cidade:",
+"o": [
+"Local",
+"Global",
+"Metrópole nacional",
+"Megacidade"
+],
+"x": "Ela tem comércio e serviços básicos.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c073",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🏢 Uma cidade média que atende várias cidades menores ao redor é um:",
+"o": [
+"Centro regional",
+"Povoado",
+"Distrito rural",
+"Sítio"
+],
+"x": "Ela oferece hospitais, universidades e lojas maiores.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c074",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🪜 A hierarquia urbana organiza as cidades pela sua:",
+"o": [
+"Importância e área de influência",
+"Altura dos prédios",
+"Cor das casas",
+"Idade dos moradores"
+],
+"x": "Cidades maiores oferecem serviços mais especializados.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c075",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🔬 Por que um paciente de uma cidade pequena viaja para a capital para fazer um exame especial?",
+"o": [
+"Serviços especializados ficam nas cidades maiores",
+"A cidade pequena não tem ruas",
+"A capital é mais fria",
+"É proibido fazer exame perto de casa"
+],
+"x": "Isso mostra a hierarquia entre as cidades.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c076",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🌆 Quando duas ou mais cidades crescem tanto que se juntam, forma-se uma:",
+"o": [
+"Conurbação",
+"Planície",
+"Ilha",
+"Floresta"
+],
+"x": "Não dá para ver onde termina uma cidade e começa outra.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c077",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🗺️ Região metropolitana é:",
+"o": [
+"Um grupo de municípios ligados a uma grande cidade",
+"Um bairro só",
+"Uma fazenda",
+"Um parque nacional"
+],
+"x": "Exemplos: Grande São Paulo, Grande Recife.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c078",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🚇 A Grande São Paulo reúne a capital e dezenas de municípios vizinhos. Isso é uma:",
+"o": [
+"Região metropolitana",
+"Comunidade quilombola",
+"Terra indígena",
+"Zona rural"
+],
+"x": "São 39 municípios na Região Metropolitana de São Paulo.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c079",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🧭 Manaus atende muitas cidades do Amazonas que dependem de barco para chegar até ela. Manaus é uma:",
+"o": [
+"Metrópole regional",
+"Cidade local pequena",
+"Vila rural",
+"Aldeia"
+],
+"x": "Ela é o principal centro da Amazônia Ocidental.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c080",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🛳️ Na Amazônia, muitas cidades se ligam por:",
+"o": [
+"Rios, usando barcos",
+"Metrô",
+"Trem-bala",
+"Bicicletas apenas"
+],
+"x": "Os rios são as estradas da região.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c081",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🏙️ Qual destas é uma metrópole do Nordeste?",
+"o": [
+"Recife",
+"Gramado",
+"Ouro Preto",
+"Parintins"
+],
+"x": "Recife, Salvador e Fortaleza são as metrópoles nordestinas.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c082",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🌉 Rio de Janeiro e Niterói, ligadas por uma ponte, fazem parte da mesma:",
+"o": [
+"Região metropolitana",
+"Terra indígena",
+"Zona rural",
+"Reserva extrativista"
+],
+"x": "A ponte Rio-Niterói liga as duas cidades.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c083",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "📦 Uma loja de uma cidade pequena compra mercadorias de um distribuidor da cidade grande. Isso mostra:",
+"o": [
+"A ligação entre cidades na rede urbana",
+"Que a cidade pequena produz tudo",
+"Que não há transporte",
+"Que as cidades não se relacionam"
+],
+"x": "As cidades maiores abastecem as menores.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c084",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🌍 Cidades como Nova York, Londres e Tóquio, que influenciam o mundo todo, são chamadas de:",
+"o": [
+"Cidades globais",
+"Vilas",
+"Povoados",
+"Cidades locais"
+],
+"x": "Elas concentram grandes empresas e serviços mundiais.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c085",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🧮 Megacidade é a cidade com mais de quantos habitantes?",
+"o": [
+"10 milhões",
+"10 mil",
+"100 mil",
+"1 milhão"
+],
+"x": "São Paulo é uma megacidade.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c086",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🛣️ As rodovias que ligam várias cidades formam:",
+"o": [
+"Os caminhos da rede urbana",
+"Uma floresta",
+"Uma praia",
+"Um rio"
+],
+"x": "Por elas circulam pessoas e mercadorias.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c087",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "📺 Uma emissora de TV da capital transmite notícias para todo o estado. Isso é um fluxo de:",
+"o": [
+"Informação na rede urbana",
+"Água",
+"Gado",
+"Areia"
+],
+"x": "Informações também circulam pela rede de cidades.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c088",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🧑‍🤝‍🧑 Depois de muitos anos, os migrantes que chegaram a uma cidade:",
+"o": [
+"Passam a fazer parte dela e de sua cultura",
+"Continuam sempre estrangeiros",
+"Precisam ir embora",
+"Ficam proibidos de votar para sempre"
+],
+"x": "A cidade é formada também pelos que chegaram.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c089",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🏡 Na turma de Ventura, metade dos avós nasceu em outro estado. Isso mostra a importância da:",
+"o": [
+"Migração na formação da cidade",
+"Seca do mar",
+"Pesca de baleia",
+"Indústria do gelo"
+],
+"x": "Muitas cidades brasileiras cresceram com migrantes.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c090",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "📉 Quando muitas pessoas saem de uma cidade e poucas chegam, a população:",
+"o": [
+"Diminui",
+"Aumenta sempre",
+"Dobra",
+"Fica com mais crianças"
+],
+"x": "A saída de moradores reduz a população.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c091",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🏚️ Algumas cidades pequenas do interior estão perdendo moradores porque os jovens:",
+"o": [
+"Vão estudar e trabalhar em cidades maiores",
+"Mudam para a Lua",
+"Ficam todos em casa",
+"Viram turistas"
+],
+"x": "A falta de emprego local leva à saída dos jovens.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c092",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🏞️ Algumas pessoas estão saindo das metrópoles para cidades médias em busca de:",
+"o": [
+"Mais tranquilidade e custo de vida menor",
+"Mais trânsito",
+"Mais poluição",
+"Menos serviços"
+],
+"x": "As cidades médias têm crescido no Brasil.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c093",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🎡 A praça central de muitas cidades do interior costuma ter:",
+"o": [
+"Igreja, coreto e comércio em volta",
+"Aeroporto e porto",
+"Fábricas pesadas",
+"Lavouras"
+],
+"x": "A praça é o coração das cidades antigas.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c094",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🛍️ Por que os shoppings costumam ficar perto de avenidas grandes?",
+"o": [
+"Para facilitar a chegada de muitas pessoas",
+"Para ficarem escondidos",
+"Para evitar clientes",
+"Para ficar longe de tudo"
+],
+"x": "O acesso fácil atrai consumidores.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c095",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏗️ Um terreno vazio no centro pode virar:",
+"o": [
+"Moradia, praça ou equipamento público",
+"Floresta virgem no mesmo dia",
+"Lago natural",
+"Montanha"
+],
+"x": "O uso do solo urbano é planejado pelo município.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c096",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🗺️ O zoneamento da cidade define:",
+"o": [
+"Onde pode haver casas, comércio e indústrias",
+"A cor das casas",
+"O nome das pessoas",
+"O horário do sol"
+],
+"x": "Cada área tem usos permitidos.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c097",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🌧️ Morar em encostas íngremes ou beira de córregos é perigoso porque:",
+"o": [
+"Há risco de deslizamento e enchente",
+"O sol é mais forte",
+"Não chove",
+"É longe do mar"
+],
+"x": "São áreas de risco.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c098",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏘️ Programas de moradia popular ajudam famílias a:",
+"o": [
+"Ter uma casa segura e com serviços básicos",
+"Morar em áreas de risco",
+"Pagar mais aluguel",
+"Ficar sem água"
+],
+"x": "Moradia digna é um direito.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c099",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "🍲 Um restaurante popular que oferece refeições baratas é uma ação para reduzir:",
+"o": [
+"A fome e a desigualdade",
+"O trânsito",
+"A chuva",
+"O número de escolas"
+],
+"x": "Políticas públicas ajudam quem mais precisa.",
+"s": true
+},
+{
+"id": "geo-5-cidades:c100",
+"topico": "geo-5-cidades",
+"hab": "EF05GE02",
+"e": "🚌 Por que o transporte público barato é importante numa cidade desigual?",
+"o": [
+"Para todos poderem chegar ao trabalho e à escola",
+"Para lotar as ruas",
+"Para fechar empregos",
+"Para aumentar a distância"
+],
+"x": "A mobilidade é um direito do cidadão.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c101",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🔎 Ventura quer ver um show internacional. Provavelmente ele vai acontecer numa:",
+"o": [
+"Metrópole",
+"Vila rural",
+"Aldeia",
+"Povoado"
+],
+"x": "Eventos grandes acontecem nas cidades do topo da rede urbana.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c102",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🏥 Um hospital especializado em coração atende pacientes de vários estados. Ele provavelmente fica numa:",
+"o": [
+"Metrópole",
+"Cidade local muito pequena",
+"Fazenda",
+"Ilha deserta"
+],
+"x": "Serviços raros ficam nos grandes centros.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c103",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🌉 Por que as cidades costumam ter muitas pontes e viadutos?",
+"o": [
+"Para atravessar rios, vales e outras vias",
+"Para enfeitar",
+"Para fechar caminhos",
+"Para guardar água"
+],
+"x": "Essas obras facilitam a circulação.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c104",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏟️ Um estádio novo construído num bairro pode trazer:",
+"o": [
+"Mais movimento, comércio e mudanças no trânsito",
+"Nenhuma mudança",
+"Menos gente",
+"Florestas"
+],
+"x": "Grandes obras transformam o entorno.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c105",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🏬 Uma rua que antes tinha só casas e agora tem lojas mostra que:",
+"o": [
+"O uso do espaço urbano mudou",
+"A rua sumiu",
+"Ninguém mora mais na cidade",
+"Nada mudou"
+],
+"x": "As funções dos lugares mudam com o tempo.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c106",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🕍 O centro histórico de Salvador, com casarões coloridos, se chama:",
+"o": [
+"Pelourinho",
+"Liberdade",
+"Copacabana",
+"Moinhos de Vento"
+],
+"x": "É patrimônio mundial reconhecido pela Unesco.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c107",
+"topico": "geo-5-cidades",
+"hab": "EF05GE03",
+"e": "🌴 A cidade de Paraty, no Rio de Janeiro, é famosa pelo seu:",
+"o": [
+"Centro histórico colonial",
+"Grande porto de petróleo",
+"Polo industrial de carros",
+"Deserto"
+],
+"x": "Paraty preserva ruas de pedra e casarões antigos.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c108",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🏙️ Curitiba, Porto Alegre e Belo Horizonte são exemplos de:",
+"o": [
+"Metrópoles regionais",
+"Cidades locais pequenas",
+"Vilas rurais",
+"Aldeias"
+],
+"x": "Elas comandam grandes áreas ao redor.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c109",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "🗺️ Uma cidade que liga outras pelo transporte e pelo comércio funciona como um:",
+"o": [
+"Nó da rede urbana",
+"Ponto isolado",
+"Lugar sem estrada",
+"Campo de futebol"
+],
+"x": "Cidades importantes concentram ligações.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c110",
+"topico": "geo-5-cidades",
+"hab": "EF05GE09",
+"e": "📈 Quanto maior a cidade na hierarquia urbana, mais ela oferece serviços:",
+"o": [
+"Especializados",
+"Básicos apenas",
+"Nenhum",
+"Só de pesca"
+],
+"x": "Hospitais e universidades maiores ficam nas cidades grandes.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c111",
+"topico": "geo-5-cidades",
+"hab": "EF05GE04",
+"e": "🍎 Uma rede de supermercados que compra direto de cooperativas do campo fortalece:",
+"o": [
+"A ligação entre produtores rurais e consumidores urbanos",
+"O isolamento do campo",
+"A falta de alimentos",
+"A poluição dos rios"
+],
+"x": "Campo e cidade ganham com essa relação.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c112",
+"topico": "geo-5-cidades",
+"hab": "EF05GE04",
+"e": "🏫 Alunos do campo que estudam no instituto técnico da cidade e voltam para aplicar o que aprenderam mostram:",
+"o": [
+"A troca de conhecimento entre campo e cidade",
+"Que o campo não precisa estudar",
+"Que a cidade não ensina",
+"Nada"
+],
+"x": "O conhecimento circula entre os espaços.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c113",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🧮 Uma cidade com 20 mil habitantes e área de 100 km² tem densidade de:",
+"o": [
+"200 habitantes por km²",
+"20 habitantes por km²",
+"2 mil habitantes por km²",
+"120 habitantes por km²"
+],
+"x": "20 000 dividido por 100 dá 200.",
+"s": false
+},
+{
+"id": "geo-5-cidades:c114",
+"topico": "geo-5-cidades",
+"hab": "EF05GE01",
+"e": "🗓️ Os dados do Censo ajudam o governo a planejar:",
+"o": [
+"Escolas, hospitais e transporte",
+"O resultado do futebol",
+"A cor das casas",
+"O clima"
+],
+"x": "Saber quantas pessoas vivem em cada lugar orienta os serviços.",
+"s": false
+}
+]
+}
