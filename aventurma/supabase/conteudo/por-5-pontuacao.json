@@ -1,0 +1,776 @@
+{
+"topico": "por-5-pontuacao",
+"autor": "claude",
+"itens": [
+{
+"id": "por-5-pontuacao:c001",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🧭 Ventura escreveu no diário: \"Subi a trilha e lá do alto vi... o mar inteiro!\" O que as reticências mostram nessa frase?",
+"o": [
+"Uma pausa que cria expectativa",
+"Que a frase é uma pergunta",
+"Que alguém começou a falar",
+"Que existe uma lista de itens"
+],
+"x": "As reticências marcam pausa, suspense ou hesitação.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c002",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🎒 \"Para o passeio, leve três coisas: boné, garrafa de água e protetor solar.\" Para que servem os dois-pontos aqui?",
+"o": [
+"Anunciar a lista que vem a seguir",
+"Encerrar a frase",
+"Mostrar uma pergunta",
+"Indicar que alguém ficou bravo"
+],
+"x": "Os dois-pontos anunciam uma enumeração ou explicação.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c003",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "💬 Num conto, a professora disse: \"Hoje tem aula no jardim\". Para que servem as aspas?",
+"o": [
+"Mostrar as palavras exatas que alguém falou",
+"Indicar uma pergunta",
+"Separar itens de uma lista",
+"Mostrar uma pausa longa"
+],
+"x": "As aspas marcam a fala ou citação de alguém.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c004",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🌵 \"O cacto (planta que guarda água) vive bem no sertão.\" O que o trecho entre parênteses faz?",
+"o": [
+"Acrescenta uma explicação",
+"Faz uma pergunta",
+"Mostra uma emoção forte",
+"Indica a fala de um personagem"
+],
+"x": "Os parênteses trazem uma informação extra, explicativa.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c005",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🐢 Qual frase usa a vírgula para chamar alguém pelo nome?",
+"o": [
+"Lia, venha ver a tartaruga!",
+"Lia venha, ver a tartaruga!",
+"Lia venha ver, a tartaruga!",
+"Lia venha ver a, tartaruga!"
+],
+"x": "O nome de quem é chamado (vocativo) fica separado por vírgula.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c006",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🍋 Compare: \"Vamos fazer limonada, Pedro?\" e \"Vamos fazer limonada Pedro?\". Qual mostra que Pedro é a pessoa chamada?",
+"o": [
+"A primeira, com vírgula antes de Pedro",
+"A segunda, sem vírgula",
+"As duas mostram igual",
+"Nenhuma das duas"
+],
+"x": "A vírgula separa o vocativo e deixa claro quem está sendo chamado.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c007",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "📅 \"No sábado de manhã, a turma plantou mudas na praça.\" Por que há vírgula depois de \"manhã\"?",
+"o": [
+"Separa a indicação de tempo deslocada para o início",
+"Separa o sujeito do verbo",
+"Indica uma pergunta",
+"Marca o fim da frase"
+],
+"x": "Expressões de tempo no começo da frase costumam vir com vírgula.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c008",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🚲 Qual frase está pontuada corretamente?",
+"o": [
+"Rafa, Bia e Caio andaram de bicicleta.",
+"Rafa Bia, e Caio andaram de bicicleta.",
+"Rafa, Bia, e, Caio andaram de bicicleta.",
+"Rafa Bia e Caio, andaram de bicicleta."
+],
+"x": "Vírgula separa os nomes da lista; antes do \"e\" final não se usa.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c009",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🌧️ \"Choveu muito; mesmo assim, o jogo aconteceu.\" Que sinal aparece depois de \"muito\"?",
+"o": [
+"Ponto e vírgula",
+"Dois-pontos",
+"Reticências",
+"Travessão"
+],
+"x": "O ponto e vírgula faz uma pausa maior que a vírgula entre partes da frase.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c010",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🎈 \"Que balão enorme!\" Que efeito o ponto de exclamação dá à frase?",
+"o": [
+"Mostra admiração ou surpresa",
+"Mostra dúvida",
+"Mostra que a frase continua",
+"Mostra uma lista"
+],
+"x": "A exclamação expressa emoção: admiração, alegria, susto.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c011",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🤔 \"Será que vai dar tempo...?\" O que a mistura de reticências e interrogação mostra?",
+"o": [
+"Dúvida com hesitação",
+"Uma ordem firme",
+"Uma lista de itens",
+"Uma fala exata de outra pessoa"
+],
+"x": "As reticências reforçam a dúvida da pergunta.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c012",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🐶 Num diálogo de história, o que costuma vir antes da fala do personagem, em nova linha?",
+"o": [
+"Travessão",
+"Parênteses",
+"Ponto e vírgula",
+"Reticências"
+],
+"x": "O travessão abre a fala do personagem no diálogo.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c013",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "📢 Qual frase é uma ordem ou pedido forte?",
+"o": [
+"Feche a porta agora!",
+"Você fechou a porta?",
+"A porta está fechada.",
+"Será que fechei a porta..."
+],
+"x": "A exclamação reforça ordens e pedidos enfáticos.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c014",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🧁 Leia: \"A receita pede: farinha, ovos, leite e açúcar.\" Quantos ingredientes a lista tem?",
+"o": [
+"Quatro",
+"Três",
+"Cinco",
+"Dois"
+],
+"x": "As vírgulas e o \"e\" separam quatro itens.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c015",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🌻 Em \"O girassol, flor amarela e alta, segue o sol.\", o que está entre as vírgulas?",
+"o": [
+"Uma explicação sobre o girassol",
+"O nome de quem é chamado",
+"Uma pergunta",
+"Uma fala de personagem"
+],
+"x": "Entre vírgulas pode vir uma explicação (aposto) sobre o termo anterior.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c016",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🛶 \"Ventura remou, remou, remou... e chegou à ilha.\" O que a repetição com vírgulas e reticências sugere?",
+"o": [
+"Que o esforço foi longo e cansativo",
+"Que ela chegou rapidinho",
+"Que ela fez uma pergunta",
+"Que ela não saiu do lugar"
+],
+"x": "A pontuação ajuda a mostrar a duração da ação.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c017",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "❓ Qual destas frases é uma pergunta?",
+"o": [
+"Onde fica a biblioteca?",
+"Onde fica a biblioteca.",
+"A biblioteca fica ali!",
+"A biblioteca fica ali."
+],
+"x": "A interrogação indica pergunta direta.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c018",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🧩 Qual sinal está faltando? \"Vovó perguntou ___ Quem quer bolo de milho?\"",
+"o": [
+"Dois-pontos",
+"Ponto final",
+"Reticências",
+"Parênteses"
+],
+"x": "Os dois-pontos anunciam a fala que vem depois.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c019",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "📝 Em um bilhete: \"Cheguei tarde (o ônibus atrasou) e perdi o começo do filme.\" Se tirarmos os parênteses e o que está dentro, a frase:",
+"o": [
+"Continua fazendo sentido",
+"Fica sem sentido",
+"Vira uma pergunta",
+"Perde o verbo principal"
+],
+"x": "O conteúdo entre parênteses é informação extra.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c020",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🎭 Leia: \"— Quem está aí? — perguntou o menino.\" O segundo travessão separa:",
+"o": [
+"A fala do comentário do narrador",
+"Duas perguntas",
+"Itens de uma lista",
+"Duas palavras repetidas"
+],
+"x": "O travessão separa a fala do personagem da voz do narrador.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c021",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🔔 \"Atenção, turma: o recreio vai começar.\" O que os dois-pontos introduzem?",
+"o": [
+"O aviso propriamente dito",
+"Uma lista de nomes",
+"Uma pergunta",
+"Uma pausa de dúvida"
+],
+"x": "Depois dos dois-pontos vem o conteúdo do aviso.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c022",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🐝 Qual frase usa aspas para destacar uma palavra diferente?",
+"o": [
+"Ele chamou o gato de \"Trovão\".",
+"Ele chamou o gato de Trovão?",
+"Ele chamou: o gato de Trovão.",
+"Ele, chamou o gato de Trovão."
+],
+"x": "As aspas podem destacar nomes, apelidos ou palavras especiais.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c023",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🌙 \"A noite estava silenciosa... de repente, um barulho!\" O que as reticências preparam?",
+"o": [
+"Uma surpresa",
+"Uma lista",
+"Uma explicação entre parênteses",
+"O fim da história"
+],
+"x": "As reticências criam suspense antes do susto.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c024",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🏃 Qual frase está pontuada de forma correta?",
+"o": [
+"Depois da corrida, bebi água e descansei.",
+"Depois, da corrida bebi água e descansei.",
+"Depois da corrida bebi, água e descansei.",
+"Depois da corrida bebi água, e, descansei."
+],
+"x": "A vírgula separa a expressão de tempo do início; as outras vírgulas quebram a frase.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c025",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🍉 \"Mãe, posso levar melancia para o piquenique?\" Quem está sendo chamada nessa frase?",
+"o": [
+"A mãe",
+"A melancia",
+"O piquenique",
+"Ninguém"
+],
+"x": "Vocativo separado por vírgula: Mãe.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c026",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🎶 Na frase \"Que música linda!\", trocar o ponto de exclamação por ponto final faz a frase parecer:",
+"o": [
+"Mais calma, sem tanta emoção",
+"Uma pergunta",
+"Uma lista",
+"Uma fala de outra pessoa"
+],
+"x": "A pontuação muda a emoção transmitida.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c027",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🔍 Qual sinal usamos para indicar que uma frase ficou interrompida ou incompleta?",
+"o": [
+"Reticências",
+"Ponto de interrogação",
+"Dois-pontos",
+"Aspas"
+],
+"x": "As reticências mostram interrupção ou pensamento incompleto.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c028",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🏠 \"Moro em Recife (Pernambuco) há três anos.\" Por que \"Pernambuco\" está entre parênteses?",
+"o": [
+"Para explicar onde fica Recife",
+"Porque é uma pergunta",
+"Porque é uma fala",
+"Porque é uma emoção"
+],
+"x": "A informação entre parênteses complementa e explica.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c029",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🐠 \"No aquário havia peixes vermelhos, amarelos e azuis.\" As vírgulas separam:",
+"o": [
+"As cores dos peixes",
+"Os aquários",
+"Duas falas",
+"Uma pergunta e uma resposta"
+],
+"x": "A vírgula separa elementos de uma enumeração.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c030",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "📚 \"Ana leu o livro; Davi, o gibi.\" Qual é a função da vírgula depois de \"Davi\"?",
+"o": [
+"Substituir o verbo \"leu\", que ficou subentendido",
+"Chamar o Davi",
+"Indicar uma pergunta",
+"Separar itens de uma lista de compras"
+],
+"x": "A vírgula pode marcar a omissão de uma palavra já dita.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c031",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "⚽ Escolha a frase com pontuação adequada para um grito de torcida.",
+"o": [
+"Gol do nosso time!",
+"Gol do nosso time?",
+"Gol, do nosso time.",
+"Gol do nosso time;"
+],
+"x": "O grito de alegria pede ponto de exclamação.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c032",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🗺️ \"Siga estes passos: ande dez metros, vire à direita e procure a árvore.\" Depois dos dois-pontos vêm:",
+"o": [
+"As instruções",
+"Uma fala de personagem",
+"Uma pergunta",
+"Uma explicação entre parênteses"
+],
+"x": "Os dois-pontos anunciam a sequência de passos.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c033",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🧃 Qual frase mostra hesitação, como quem não tem certeza?",
+"o": [
+"Eu... acho que esqueci o suco.",
+"Eu acho que esqueci o suco!",
+"Eu acho que esqueci o suco.",
+"Eu acho: que esqueci o suco."
+],
+"x": "As reticências após \"Eu\" mostram hesitação.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c034",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🏫 Leia: \"Diretora, a quadra está molhada.\" e \"A diretora, a quadra está molhada.\" Qual frase está bem pontuada para falar COM a diretora?",
+"o": [
+"Diretora, a quadra está molhada.",
+"A diretora, a quadra está molhada.",
+"As duas",
+"Nenhuma"
+],
+"x": "No vocativo, chama-se a pessoa pelo cargo ou nome, seguido de vírgula.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c035",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🦜 \"O papagaio repetiu: 'Bom dia!'\" Por que \"Bom dia!\" está entre aspas?",
+"o": [
+"São as palavras exatas que o papagaio falou",
+"É o título de um livro",
+"É uma lista",
+"É uma explicação"
+],
+"x": "Aspas marcam a reprodução exata de uma fala.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c036",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🌈 Qual sinal combina com a frase \"Que arco-íris bonito ___\"?",
+"o": [
+"Ponto de exclamação",
+"Ponto de interrogação",
+"Dois-pontos",
+"Ponto e vírgula"
+],
+"x": "\"Que ... bonito\" expressa admiração.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c037",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "✉️ Num e-mail: \"Olá, Júlia! Tudo bem?\" A vírgula depois de \"Olá\" separa:",
+"o": [
+"A saudação do nome de quem recebe",
+"Duas perguntas",
+"Uma lista",
+"Uma explicação"
+],
+"x": "No cumprimento, o nome da pessoa vem separado por vírgula.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c038",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🧪 \"Misture a água e o sal, depois observe.\" A vírgula separa:",
+"o": [
+"Duas ações em sequência",
+"Dois nomes de pessoas",
+"Uma pergunta da resposta",
+"Uma fala do narrador"
+],
+"x": "A vírgula pode separar etapas de uma instrução.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c039",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🐌 Qual frase usa reticências para mostrar que algo demorou muito?",
+"o": [
+"O caracol foi andando... andando... até chegar à folha.",
+"O caracol foi andando, até chegar à folha!",
+"O caracol foi andando?",
+"O caracol: foi andando até a folha."
+],
+"x": "As reticências repetidas sugerem lentidão e duração.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c040",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🎤 Em uma entrevista escrita, as perguntas do repórter terminam com:",
+"o": [
+"Ponto de interrogação",
+"Reticências",
+"Dois-pontos",
+"Parênteses"
+],
+"x": "Toda pergunta direta termina com interrogação.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c041",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🍞 \"Comprei pão, leite, queijo.\" Para completar a lista com elegância, é melhor escrever:",
+"o": [
+"Comprei pão, leite e queijo.",
+"Comprei pão leite e, queijo.",
+"Comprei, pão, leite, e queijo.",
+"Comprei pão e leite, e queijo."
+],
+"x": "Na enumeração, o último item costuma vir com \"e\" e sem vírgula antes.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c042",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🌊 \"O rio, que estava calmo, de repente ficou agitado.\" O trecho entre vírgulas:",
+"o": [
+"Dá uma característica do rio",
+"Indica quem fala",
+"Faz uma pergunta",
+"Encerra a frase"
+],
+"x": "Entre vírgulas, uma informação a mais sobre o rio.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c043",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🎁 Qual frase usa dois-pontos para explicar algo?",
+"o": [
+"Ventura ficou feliz: ganhou um mapa novo.",
+"Ventura: ficou feliz ganhou um mapa novo.",
+"Ventura ficou: feliz ganhou um mapa novo.",
+"Ventura ficou feliz ganhou: um mapa novo."
+],
+"x": "Depois dos dois-pontos vem a explicação do motivo.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c044",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🔦 Leia: \"— Tem alguém aí? — sussurrou Lia.\" Que palavra mostra como Lia falou?",
+"o": [
+"sussurrou",
+"alguém",
+"aí",
+"tem"
+],
+"x": "O verbo depois do travessão indica o modo da fala.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c045",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🐸 Qual pontuação mostra susto?",
+"o": [
+"Ai! Um sapo na janela!",
+"Ai. Um sapo na janela.",
+"Ai? Um sapo na janela?",
+"Ai, um sapo, na janela."
+],
+"x": "A exclamação transmite susto e emoção.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c046",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "📖 Num livro, a frase \"Era uma vez... um dragão que tinha medo do escuro.\" Por que as reticências aparecem depois de \"Era uma vez\"?",
+"o": [
+"Para criar suspense antes de apresentar o personagem",
+"Para fazer uma pergunta",
+"Para indicar uma lista",
+"Para mostrar a fala de alguém"
+],
+"x": "As reticências prendem a atenção do leitor.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c047",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🛝 Qual frase mostra que a pessoa está chamando o amigo Leo?",
+"o": [
+"Leo, vem brincar no escorregador!",
+"Leo vem, brincar no escorregador!",
+"Leo vem brincar, no escorregador!",
+"Leo vem brincar no, escorregador!"
+],
+"x": "O vocativo \"Leo\" fica separado do resto por vírgula.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c048",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🧮 \"Resultado da votação: 12 votos para o parque, 8 para o museu.\" Os dois-pontos introduzem:",
+"o": [
+"O resultado",
+"Uma fala",
+"Uma emoção",
+"Uma pergunta"
+],
+"x": "Os dois-pontos anunciam o que será informado.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c049",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🌽 \"A pamonha (doce feito de milho verde) é típica das festas juninas.\" A explicação entre parênteses ajuda quem:",
+"o": [
+"Não sabe o que é pamonha",
+"Já é cozinheiro",
+"Quer fazer uma pergunta",
+"Está lendo em voz alta uma lista"
+],
+"x": "Parênteses explicam palavras que o leitor pode não conhecer.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c050",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🎨 Qual destas frases tem um erro de pontuação?",
+"o": [
+"Eu gosto, de pintar.",
+"Eu gosto de pintar.",
+"Você gosta de pintar?",
+"Que pintura bonita!"
+],
+"x": "Não se separa o verbo do seu complemento com vírgula.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c051",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🏰 \"O castelo tinha torres altas; o jardim, flores de todas as cores.\" O ponto e vírgula separa:",
+"o": [
+"Duas partes da descrição",
+"Duas falas de personagens",
+"Uma pergunta e uma resposta",
+"Um nome de quem é chamado"
+],
+"x": "O ponto e vírgula separa partes mais longas de uma frase.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c052",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🦉 A coruja disse \"Uh-uh\" a noite toda. Se o texto fosse um diálogo com travessão, como ficaria?",
+"o": [
+"— Uh-uh — fez a coruja.",
+"Uh-uh: fez a coruja?",
+"(Uh-uh) fez a coruja.",
+"Uh-uh; fez a coruja."
+],
+"x": "No diálogo, o travessão abre a fala e separa a voz do narrador.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c053",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "☀️ Qual frase ganha sentido de dúvida só pela pontuação?",
+"o": [
+"Vai fazer sol amanhã?",
+"Vai fazer sol amanhã.",
+"Vai fazer sol amanhã!",
+"Vai fazer sol amanhã:"
+],
+"x": "A interrogação transforma a afirmação em pergunta.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c054",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "🗣️ Na frase \"Bom trabalho, equipe!\", a palavra \"equipe\" está separada por vírgula porque:",
+"o": [
+"É quem está sendo chamado",
+"É um item de lista",
+"É uma explicação",
+"É uma pergunta"
+],
+"x": "Vocativo: a equipe é chamada diretamente.",
+"s": false
+},
+{
+"id": "por-5-pontuacao:c055",
+"topico": "por-5-pontuacao",
+"hab": "EF05LP04",
+"e": "📌 Que sinal separa uma informação extra, como em \"Ventura ___ a exploradora ___ chegou.\"?",
+"o": [
+"Vírgulas",
+"Pontos de interrogação",
+"Dois-pontos",
+"Reticências"
+],
+"x": "O aposto \"a exploradora\" vem entre vírgulas.",
+"s": false
+}
+]
+}

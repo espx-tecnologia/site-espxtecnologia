@@ -1,0 +1,776 @@
+{
+"topico": "por-5-verbos",
+"autor": "claude",
+"itens": [
+{
+"id": "por-5-verbos:c001",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "⏰ \"Ontem, Ventura ___ uma caverna escondida.\" Qual verbo completa a frase no tempo certo?",
+"o": [
+"encontrou",
+"encontra",
+"encontrará",
+"encontrar"
+],
+"x": "\"Ontem\" pede o passado: encontrou.",
+"s": false
+},
+{
+"id": "por-5-verbos:c002",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🚀 \"Amanhã, a turma ___ o planetário.\" Qual forma combina com \"amanhã\"?",
+"o": [
+"visitará",
+"visitou",
+"visitava",
+"visita-se"
+],
+"x": "\"Amanhã\" indica futuro: visitará.",
+"s": false
+},
+{
+"id": "por-5-verbos:c003",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🌳 \"Agora, os pássaros ___ na árvore.\" Qual verbo está no presente?",
+"o": [
+"cantam",
+"cantaram",
+"cantarão",
+"cantavam"
+],
+"x": "\"Agora\" pede o presente: cantam.",
+"s": false
+},
+{
+"id": "por-5-verbos:c004",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🧸 \"Quando eu era pequeno, eu ___ com carrinhos todo dia.\" Qual forma mostra um hábito do passado?",
+"o": [
+"brincava",
+"brinquei",
+"brincarei",
+"brinco"
+],
+"x": "O pretérito imperfeito (brincava) indica ação repetida no passado.",
+"s": false
+},
+{
+"id": "por-5-verbos:c005",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "📆 Em qual frase o verbo está no futuro?",
+"o": [
+"Nós plantaremos girassóis na escola.",
+"Nós plantamos girassóis ontem.",
+"Nós plantávamos girassóis.",
+"Nós plantar girassóis."
+],
+"x": "\"Plantaremos\" indica algo que ainda vai acontecer.",
+"s": false
+},
+{
+"id": "por-5-verbos:c006",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🦕 \"Há milhões de anos, os dinossauros ___ a Terra.\" Qual verbo completa melhor?",
+"o": [
+"habitavam",
+"habitam",
+"habitarão",
+"habitarem"
+],
+"x": "Fato do passado distante, que durou muito tempo: habitavam.",
+"s": false
+},
+{
+"id": "por-5-verbos:c007",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🍰 Qual frase conta algo que já terminou?",
+"o": [
+"Vovó assou um bolo de fubá.",
+"Vovó assa um bolo de fubá.",
+"Vovó assará um bolo de fubá.",
+"Vovó vai assar um bolo de fubá."
+],
+"x": "\"Assou\" está no passado: a ação já aconteceu.",
+"s": false
+},
+{
+"id": "por-5-verbos:c008",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🛤️ \"Daqui a uma semana, nós ___ de férias.\" Complete com o futuro:",
+"o": [
+"estaremos",
+"estávamos",
+"estivemos",
+"estamos ontem"
+],
+"x": "\"Daqui a uma semana\" pede o futuro.",
+"s": false
+},
+{
+"id": "por-5-verbos:c009",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "📻 Em \"Eu vou viajar no sábado\", a expressão \"vou viajar\" indica:",
+"o": [
+"Futuro",
+"Passado",
+"Hábito antigo",
+"Ordem"
+],
+"x": "\"Ir + verbo\" é um jeito comum de falar do futuro.",
+"s": false
+},
+{
+"id": "por-5-verbos:c010",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🦋 \"A lagarta ___ em borboleta na semana passada.\" Qual verbo completa?",
+"o": [
+"se transformou",
+"se transforma",
+"se transformará",
+"se transformando"
+],
+"x": "\"Semana passada\" pede o passado.",
+"s": false
+},
+{
+"id": "por-5-verbos:c011",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🧭 Qual palavra indica que a ação acontece no presente?",
+"o": [
+"hoje",
+"ontem",
+"amanhã",
+"antigamente"
+],
+"x": "\"Hoje\" situa a ação no presente.",
+"s": false
+},
+{
+"id": "por-5-verbos:c012",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🏺 Num texto sobre o passado: \"Os povos indígenas ___ cerâmica há muito tempo.\"",
+"o": [
+"produziam",
+"produzirão",
+"produzem amanhã",
+"produzir"
+],
+"x": "Narrativa histórica usa o passado: produziam.",
+"s": false
+},
+{
+"id": "por-5-verbos:c013",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "👫 \"Os meninos ___ futebol no recreio.\" Qual forma concorda com o sujeito?",
+"o": [
+"jogam",
+"joga",
+"jogo",
+"jogas"
+],
+"x": "Sujeito no plural (os meninos) pede verbo no plural.",
+"s": false
+},
+{
+"id": "por-5-verbos:c014",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🐱 \"A gata ___ no sofá.\" Qual verbo concorda?",
+"o": [
+"dorme",
+"dormem",
+"dormimos",
+"dormes"
+],
+"x": "Sujeito no singular (a gata) pede verbo no singular.",
+"s": false
+},
+{
+"id": "por-5-verbos:c015",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🎒 \"Eu e minha irmã ___ para a escola a pé.\" Qual forma está certa?",
+"o": [
+"vamos",
+"vai",
+"vão",
+"vou"
+],
+"x": "\"Eu e minha irmã\" equivale a \"nós\": vamos.",
+"s": false
+},
+{
+"id": "por-5-verbos:c016",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🍎 Qual frase tem a concordância correta?",
+"o": [
+"As crianças colheram maçãs.",
+"As crianças colheu maçãs.",
+"A criança colheram maçãs.",
+"As criança colheram maçãs."
+],
+"x": "Sujeito plural, verbo plural: crianças colheram.",
+"s": false
+},
+{
+"id": "por-5-verbos:c017",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🎨 \"Tu ___ muito bem!\" Qual forma combina com \"tu\"?",
+"o": [
+"desenhas",
+"desenha",
+"desenham",
+"desenhamos"
+],
+"x": "Com \"tu\", o verbo termina em -s: desenhas.",
+"s": false
+},
+{
+"id": "por-5-verbos:c018",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🐝 \"As abelhas ___ mel.\" Qual forma completa?",
+"o": [
+"produzem",
+"produz",
+"produzo",
+"produzimos"
+],
+"x": "Plural: as abelhas produzem.",
+"s": false
+},
+{
+"id": "por-5-verbos:c019",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🏊 \"Nós ___ na piscina ontem.\" Qual forma está correta?",
+"o": [
+"nadamos",
+"nadou",
+"nadaram",
+"nadei"
+],
+"x": "Com \"nós\", o verbo termina em -mos.",
+"s": false
+},
+{
+"id": "por-5-verbos:c020",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🎤 Qual frase precisa de correção?",
+"o": [
+"Os alunos canta no coral.",
+"Os alunos cantam no coral.",
+"O aluno canta no coral.",
+"Nós cantamos no coral."
+],
+"x": "\"Os alunos\" pede \"cantam\", no plural.",
+"s": false
+},
+{
+"id": "por-5-verbos:c021",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🌟 \"Ventura e Tito ___ o mapa juntos.\" Complete:",
+"o": [
+"leram",
+"leu",
+"li",
+"lemos"
+],
+"x": "Dois nomes formam sujeito plural: leram.",
+"s": false
+},
+{
+"id": "por-5-verbos:c022",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🍦 \"Você ___ sorvete de quê?\" Qual forma combina com \"você\"?",
+"o": [
+"gosta",
+"gostas",
+"gostam",
+"gostamos"
+],
+"x": "\"Você\" leva o verbo na mesma forma de \"ele\": gosta.",
+"s": false
+},
+{
+"id": "por-5-verbos:c023",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🐟 \"A turma toda ___ o aquário.\" Qual forma é a recomendada?",
+"o": [
+"visitou",
+"visitaram",
+"visitamos",
+"visitei"
+],
+"x": "\"A turma\" é um substantivo no singular: visitou.",
+"s": false
+},
+{
+"id": "por-5-verbos:c024",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🎵 \"Vocês ___ a música nova?\" Complete:",
+"o": [
+"ouviram",
+"ouviu",
+"ouvimos",
+"ouviste"
+],
+"x": "\"Vocês\" pede verbo no plural: ouviram.",
+"s": false
+},
+{
+"id": "por-5-verbos:c025",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🌧️ Qual frase fala de algo que vai acontecer?",
+"o": [
+"Vai chover à tarde.",
+"Choveu à tarde.",
+"Chovia à tarde.",
+"Chove toda tarde."
+],
+"x": "\"Vai chover\" indica futuro.",
+"s": false
+},
+{
+"id": "por-5-verbos:c026",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "📖 Transforme para o passado: \"Eu leio um gibi.\"",
+"o": [
+"Eu li um gibi.",
+"Eu lerei um gibi.",
+"Eu lendo um gibi.",
+"Eu leremos um gibi."
+],
+"x": "Passado de \"leio\" é \"li\".",
+"s": false
+},
+{
+"id": "por-5-verbos:c027",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🚌 Transforme para o futuro: \"O ônibus chegou.\"",
+"o": [
+"O ônibus chegará.",
+"O ônibus chegava.",
+"O ônibus chega ontem.",
+"O ônibus chegaram."
+],
+"x": "Futuro de \"chegou\" é \"chegará\".",
+"s": false
+},
+{
+"id": "por-5-verbos:c028",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🌻 Transforme para o presente: \"As flores abriram.\"",
+"o": [
+"As flores abrem.",
+"As flores abrirão.",
+"As flores abria.",
+"As flores abriu."
+],
+"x": "Presente: as flores abrem.",
+"s": false
+},
+{
+"id": "por-5-verbos:c029",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🐾 \"Antigamente, meu avô ___ a pé até a escola.\" Qual forma completa melhor?",
+"o": [
+"ia",
+"irá",
+"vai",
+"iremos"
+],
+"x": "Hábito passado: ia.",
+"s": false
+},
+{
+"id": "por-5-verbos:c030",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🏆 Em qual frase o verbo está no passado?",
+"o": [
+"O time venceu o campeonato.",
+"O time vence o campeonato.",
+"O time vencerá o campeonato.",
+"O time vai vencer o campeonato."
+],
+"x": "\"Venceu\" indica ação concluída.",
+"s": false
+},
+{
+"id": "por-5-verbos:c031",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "📝 Em uma notícia: \"O prefeito inaugurou a biblioteca ontem.\" O verbo \"inaugurou\" está no:",
+"o": [
+"Passado",
+"Presente",
+"Futuro",
+"Infinitivo"
+],
+"x": "Notícias costumam contar fatos já ocorridos.",
+"s": false
+},
+{
+"id": "por-5-verbos:c032",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🔮 Em uma previsão do tempo: \"Amanhã a temperatura ___.\" Qual verbo combina?",
+"o": [
+"subirá",
+"subiu",
+"subia",
+"subindo"
+],
+"x": "Previsão fala do futuro: subirá.",
+"s": false
+},
+{
+"id": "por-5-verbos:c033",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🎬 \"Enquanto eu ___ o filme, minha mãe fazia pipoca.\" Qual forma combina?",
+"o": [
+"assistia",
+"assistirei",
+"assisto amanhã",
+"assistiremos"
+],
+"x": "Duas ações ao mesmo tempo no passado: assistia / fazia.",
+"s": false
+},
+{
+"id": "por-5-verbos:c034",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🐘 \"O elefante e a girafa ___ no zoológico.\" Complete:",
+"o": [
+"vivem",
+"vive",
+"vivo",
+"vivemos"
+],
+"x": "Dois animais formam sujeito plural: vivem.",
+"s": false
+},
+{
+"id": "por-5-verbos:c035",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "📚 \"Ninguém ___ a resposta.\" Qual forma está certa?",
+"o": [
+"sabia",
+"sabiam",
+"sabíamos",
+"sabias"
+],
+"x": "\"Ninguém\" pede verbo no singular.",
+"s": false
+},
+{
+"id": "por-5-verbos:c036",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🍕 \"A gente ___ pizza no sábado.\" Na escrita cuidada, qual forma combina com \"a gente\"?",
+"o": [
+"comprou",
+"compramos",
+"compraram",
+"compraste"
+],
+"x": "\"A gente\" leva verbo no singular: comprou.",
+"s": false
+},
+{
+"id": "por-5-verbos:c037",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🦆 \"Os patos ___ no lago.\" Qual forma combina?",
+"o": [
+"nadam",
+"nada",
+"nado",
+"nadas"
+],
+"x": "Sujeito plural pede verbo plural.",
+"s": false
+},
+{
+"id": "por-5-verbos:c038",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🎯 Qual frase está com o verbo concordando corretamente?",
+"o": [
+"Eu e você vamos ao museu.",
+"Eu e você vai ao museu.",
+"Eu e você vão ao museu.",
+"Eu e você vou ao museu."
+],
+"x": "\"Eu e você\" equivale a \"nós\": vamos.",
+"s": false
+},
+{
+"id": "por-5-verbos:c039",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🌍 \"Cada aluno ___ sua garrafinha.\" Complete:",
+"o": [
+"trouxe",
+"trouxeram",
+"trouxemos",
+"trouxeste"
+],
+"x": "\"Cada aluno\" é singular: trouxe.",
+"s": false
+},
+{
+"id": "por-5-verbos:c040",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🦒 \"Fui eu que ___ o bilhete.\" Qual forma concorda com \"eu\"?",
+"o": [
+"escrevi",
+"escreveu",
+"escreveram",
+"escrevemos"
+],
+"x": "Com \"eu que\", o verbo concorda com \"eu\": escrevi.",
+"s": false
+},
+{
+"id": "por-5-verbos:c041",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🏕️ \"Os escoteiros e a monitora ___ a barraca.\" Complete:",
+"o": [
+"montaram",
+"montou",
+"montei",
+"montamos"
+],
+"x": "Sujeito com vários elementos fica no plural.",
+"s": false
+},
+{
+"id": "por-5-verbos:c042",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🐞 Ventura achou um erro no caderno de ciências. Qual frase tem o verbo fora de concordância?",
+"o": [
+"As joaninhas pousou na folha.",
+"As joaninhas pousaram na folha.",
+"A joaninha pousou na folha.",
+"Elas pousaram na folha."
+],
+"x": "\"As joaninhas\" pede \"pousaram\".",
+"s": false
+},
+{
+"id": "por-5-verbos:c043",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🧊 \"Se esquentar, o gelo ___.\" Qual verbo completa com sentido de futuro?",
+"o": [
+"derreterá",
+"derreteu",
+"derretia",
+"derretendo"
+],
+"x": "A consequência acontecerá depois: derreterá.",
+"s": false
+},
+{
+"id": "por-5-verbos:c044",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🛫 Qual frase conta um plano para o futuro?",
+"o": [
+"No ano que vem, vou aprender a nadar.",
+"No ano passado, aprendi a nadar.",
+"Aprendi a nadar ontem.",
+"Eu aprendia a nadar."
+],
+"x": "\"No ano que vem\" + \"vou aprender\" indicam futuro.",
+"s": false
+},
+{
+"id": "por-5-verbos:c045",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🧑‍🍳 \"O cozinheiro ___ o feijão todo domingo.\" Qual forma indica hábito no presente?",
+"o": [
+"prepara",
+"preparou ontem",
+"preparará",
+"preparando"
+],
+"x": "O presente pode indicar hábito: prepara.",
+"s": false
+},
+{
+"id": "por-5-verbos:c046",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🗿 \"Os povos antigos ___ grandes estátuas de pedra.\" Qual forma completa um texto histórico?",
+"o": [
+"construíram",
+"constroem amanhã",
+"construirão",
+"construir"
+],
+"x": "Fato passado e concluído: construíram.",
+"s": false
+},
+{
+"id": "por-5-verbos:c047",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "✈️ Leia: \"Eu viajei, eu viajo, eu viajarei.\" Qual verbo está no presente?",
+"o": [
+"viajo",
+"viajei",
+"viajarei",
+"viajar"
+],
+"x": "\"Viajo\" é a forma do presente.",
+"s": false
+},
+{
+"id": "por-5-verbos:c048",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🌊 Em \"As ondas batiam nas pedras\", o verbo indica:",
+"o": [
+"Ação que se repetia no passado",
+"Ação que vai acontecer",
+"Uma ordem",
+"Uma pergunta"
+],
+"x": "\"Batiam\" é passado com ideia de continuidade.",
+"s": false
+},
+{
+"id": "por-5-verbos:c049",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🐶 \"Meus cachorros ___ quando a campainha toca.\" Complete:",
+"o": [
+"latem",
+"late",
+"lato",
+"latimos"
+],
+"x": "Sujeito plural: latem.",
+"s": false
+},
+{
+"id": "por-5-verbos:c050",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "⛵ \"Tu e eu ___ o barco de papel.\" Complete:",
+"o": [
+"fizemos",
+"fez",
+"fizeram",
+"fizeste"
+],
+"x": "\"Tu e eu\" incluem o \"eu\": nós fizemos.",
+"s": false
+},
+{
+"id": "por-5-verbos:c051",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🍌 \"Os macacos do zoológico ___ banana.\" Qual frase fica correta?",
+"o": [
+"ganharam",
+"ganhou",
+"ganhei",
+"ganhamos"
+],
+"x": "Plural: os macacos ganharam.",
+"s": false
+},
+{
+"id": "por-5-verbos:c052",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🌸 \"Floresceram os ipês da praça.\" Com qual palavra o verbo \"floresceram\" concorda?",
+"o": [
+"ipês",
+"praça",
+"da",
+"os"
+],
+"x": "O sujeito \"os ipês\" está depois do verbo, mas a concordância continua.",
+"s": false
+},
+{
+"id": "por-5-verbos:c053",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "📮 \"Chegaram as cartas da vovó.\" Por que o verbo está no plural?",
+"o": [
+"Porque concorda com \"as cartas\"",
+"Porque a vovó é uma só",
+"Porque fala do passado",
+"Porque é uma pergunta"
+],
+"x": "Mesmo depois do verbo, o sujeito plural pede verbo plural.",
+"s": false
+},
+{
+"id": "por-5-verbos:c054",
+"topico": "por-5-verbos",
+"hab": "EF05LP06",
+"e": "🦊 Qual frase está correta?",
+"o": [
+"Faltam dois dias para a viagem.",
+"Falta dois dias para a viagem.",
+"Faltamos dois dias para a viagem.",
+"Falto dois dias para a viagem."
+],
+"x": "\"Dois dias\" é o sujeito no plural: faltam.",
+"s": false
+},
+{
+"id": "por-5-verbos:c055",
+"topico": "por-5-verbos",
+"hab": "EF05LP05",
+"e": "🖍️ Qual palavra é um verbo no infinitivo, a forma que aparece no dicionário?",
+"o": [
+"desenhar",
+"desenhou",
+"desenhava",
+"desenharemos"
+],
+"x": "O infinitivo termina em -ar, -er ou -ir.",
+"s": false
+}
+]
+}

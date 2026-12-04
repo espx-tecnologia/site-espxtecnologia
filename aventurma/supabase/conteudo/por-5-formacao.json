@@ -1,0 +1,776 @@
+{
+"topico": "por-5-formacao",
+"autor": "claude",
+"itens": [
+{
+"id": "por-5-formacao:c001",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🔓 Ventura colocou \"des-\" antes de \"fazer\" e formou \"desfazer\". O que o prefixo \"des-\" acrescentou?",
+"o": [
+"A ideia de oposição, de desmanchar",
+"A ideia de repetir",
+"A ideia de lugar",
+"A ideia de tamanho grande"
+],
+"x": "\"Des-\" indica ação contrária.",
+"s": false
+},
+{
+"id": "por-5-formacao:c002",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🔁 Em \"reler\", o prefixo \"re-\" dá a ideia de:",
+"o": [
+"Fazer de novo",
+"Fazer pela metade",
+"Não fazer",
+"Fazer antes"
+],
+"x": "Reler é ler outra vez.",
+"s": false
+},
+{
+"id": "por-5-formacao:c003",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🙅 Qual palavra tem um prefixo com sentido de negação?",
+"o": [
+"infeliz",
+"felicidade",
+"felizmente",
+"felizes"
+],
+"x": "\"In-\" nega: infeliz é o contrário de feliz.",
+"s": false
+},
+{
+"id": "por-5-formacao:c004",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🌱 Qual palavra foi formada a partir de \"flor\"?",
+"o": [
+"floricultura",
+"fogueira",
+"folha",
+"foguete"
+],
+"x": "Floricultura vem de flor + cultura.",
+"s": false
+},
+{
+"id": "por-5-formacao:c005",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🏡 De qual palavra vem \"casinha\"?",
+"o": [
+"casa",
+"caso",
+"casca",
+"caixa"
+],
+"x": "O sufixo \"-inha\" forma o diminutivo de casa.",
+"s": false
+},
+{
+"id": "por-5-formacao:c006",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🐘 Qual palavra indica algo muito grande, formada com sufixo?",
+"o": [
+"casarão",
+"casinha",
+"caseiro",
+"casar"
+],
+"x": "O sufixo \"-ão\" forma o aumentativo.",
+"s": false
+},
+{
+"id": "por-5-formacao:c007",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🧑‍🌾 \"Pedreiro\", \"padeiro\" e \"sapateiro\" têm o mesmo sufixo. Qual é a ideia desse sufixo?",
+"o": [
+"Profissão de quem trabalha com algo",
+"Lugar onde se guarda algo",
+"Coisa pequena",
+"Ação repetida"
+],
+"x": "O sufixo \"-eiro\" pode indicar profissão.",
+"s": false
+},
+{
+"id": "por-5-formacao:c008",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "⚡ Qual palavra é formada por duas palavras juntas?",
+"o": [
+"guarda-chuva",
+"chuvoso",
+"chuvisco",
+"chuvarada"
+],
+"x": "Guarda + chuva formam uma palavra composta.",
+"s": false
+},
+{
+"id": "por-5-formacao:c009",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🌻 \"Girassol\" é formada por:",
+"o": [
+"gira + sol",
+"giro + solar",
+"girar + solo",
+"gira + sola"
+],
+"x": "Composição: duas palavras viram uma.",
+"s": false
+},
+{
+"id": "por-5-formacao:c010",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🎨 Qual palavra tem o mesmo radical de \"pintar\"?",
+"o": [
+"pintura",
+"pinheiro",
+"pingo",
+"pipoca"
+],
+"x": "Pintura e pintar compartilham \"pint-\".",
+"s": false
+},
+{
+"id": "por-5-formacao:c011",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🦷 Qual palavra é da mesma família de \"dente\"?",
+"o": [
+"dentista",
+"dentro",
+"diente",
+"dança"
+],
+"x": "Dentista vem de dente.",
+"s": false
+},
+{
+"id": "por-5-formacao:c012",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🔤 Qual sufixo transforma \"feliz\" em uma palavra que indica modo, como em \"agiu ___\"?",
+"o": [
+"-mente",
+"-eiro",
+"-inho",
+"-ção"
+],
+"x": "Felizmente: o sufixo \"-mente\" indica modo.",
+"s": false
+},
+{
+"id": "por-5-formacao:c013",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🎈 Qual palavra tem o prefixo \"pré-\", com ideia de \"antes\"?",
+"o": [
+"pré-escola",
+"prato",
+"presente",
+"prego"
+],
+"x": "Pré-escola é a etapa antes da escola.",
+"s": false
+},
+{
+"id": "por-5-formacao:c014",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🔄 Em \"refazer\", \"reconstruir\" e \"reabrir\", o que se repete?",
+"o": [
+"O prefixo re-, que indica repetição",
+"O sufixo -ir",
+"A palavra fazer",
+"A ideia de tamanho"
+],
+"x": "Todas têm o prefixo \"re-\".",
+"s": false
+},
+{
+"id": "por-5-formacao:c015",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🍞 Qual destas palavras NÃO é da família de \"pão\"?",
+"o": [
+"panela",
+"padaria",
+"padeiro",
+"pãozinho"
+],
+"x": "Panela não vem de pão.",
+"s": false
+},
+{
+"id": "por-5-formacao:c016",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🌊 Ventura viu um barco no porto. Qual palavra da tripulação vem de \"mar\"?",
+"o": [
+"marinheiro",
+"marmelada",
+"martelo",
+"março"
+],
+"x": "Marinheiro vem de mar.",
+"s": false
+},
+{
+"id": "por-5-formacao:c017",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "💧 \"Desobedecer\" significa:",
+"o": [
+"Não obedecer",
+"Obedecer de novo",
+"Obedecer antes",
+"Obedecer muito"
+],
+"x": "\"Des-\" traz a ideia de negação.",
+"s": false
+},
+{
+"id": "por-5-formacao:c018",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🎶 Qual palavra é formada com o sufixo \"-ista\", que indica quem faz algo?",
+"o": [
+"violinista",
+"violeta",
+"violência",
+"violão"
+],
+"x": "Violinista é quem toca violino.",
+"s": false
+},
+{
+"id": "por-5-formacao:c019",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🚲 Qual destas é uma palavra composta?",
+"o": [
+"beija-flor",
+"florzinha",
+"floricultura",
+"florido"
+],
+"x": "Beija + flor formam o nome do pássaro.",
+"s": false
+},
+{
+"id": "por-5-formacao:c020",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🏙️ \"Passatempo\" é formado por:",
+"o": [
+"passa + tempo",
+"passo + tempero",
+"passe + templo",
+"pasta + tempo"
+],
+"x": "Passatempo: algo que faz o tempo passar.",
+"s": false
+},
+{
+"id": "por-5-formacao:c021",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🌧️ A palavra \"chuvoso\" foi formada com o sufixo \"-oso\". Que ideia ele traz?",
+"o": [
+"Cheio de, com muito",
+"Pequeno",
+"Sem",
+"Antes de"
+],
+"x": "Chuvoso: com muita chuva.",
+"s": false
+},
+{
+"id": "por-5-formacao:c022",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🧸 Qual é o diminutivo de \"urso\"?",
+"o": [
+"ursinho",
+"ursão",
+"ursada",
+"ursal"
+],
+"x": "O sufixo \"-inho\" indica tamanho pequeno ou carinho.",
+"s": false
+},
+{
+"id": "por-5-formacao:c023",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🦶 Qual palavra é da família de \"pé\"?",
+"o": [
+"pedestre",
+"pedra",
+"pedido",
+"pena"
+],
+"x": "Pedestre é quem anda a pé.",
+"s": false
+},
+{
+"id": "por-5-formacao:c024",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "✂️ Qual palavra tem o prefixo \"in-\" com ideia de negação?",
+"o": [
+"incapaz",
+"inverno",
+"inseto",
+"ingrediente"
+],
+"x": "Incapaz é o contrário de capaz.",
+"s": false
+},
+{
+"id": "por-5-formacao:c025",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🎁 \"Embrulho\" e \"embrulhar\" pertencem à mesma:",
+"o": [
+"família de palavras",
+"sílaba",
+"frase",
+"estrofe"
+],
+"x": "Palavras com o mesmo radical formam uma família.",
+"s": false
+},
+{
+"id": "por-5-formacao:c026",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🌙 Qual palavra é formada a partir de \"lua\"?",
+"o": [
+"luar",
+"lugar",
+"luva",
+"lula"
+],
+"x": "Luar é a luz da lua.",
+"s": false
+},
+{
+"id": "por-5-formacao:c027",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🔍 Qual é o radical comum em \"terreno\", \"terremoto\" e \"enterrar\"?",
+"o": [
+"terr-",
+"ter-",
+"-eno",
+"enter-"
+],
+"x": "Todas vêm de \"terra\".",
+"s": false
+},
+{
+"id": "por-5-formacao:c028",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🎯 \"Imperfeito\" significa:",
+"o": [
+"Que não é perfeito",
+"Muito perfeito",
+"Perfeito de novo",
+"Quase perfeito demais"
+],
+"x": "O prefixo \"im-\" nega.",
+"s": false
+},
+{
+"id": "por-5-formacao:c029",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🐟 Na feira, Ventura procurou a banca de peixe. Qual palavra nomeia o lugar que vende peixe?",
+"o": [
+"peixaria",
+"pente",
+"peito",
+"pêssego"
+],
+"x": "Peixaria: lugar onde se vende peixe.",
+"s": false
+},
+{
+"id": "por-5-formacao:c030",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🏫 Qual sufixo forma o nome de um lugar em \"livraria\" e \"sorveteria\"?",
+"o": [
+"-aria / -eria",
+"-inho",
+"-mente",
+"-ista"
+],
+"x": "Esses sufixos podem indicar estabelecimento.",
+"s": false
+},
+{
+"id": "por-5-formacao:c031",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "⛱️ Qual destas palavras compostas tem hífen?",
+"o": [
+"arco-íris",
+"girassol",
+"passatempo",
+"pontapé"
+],
+"x": "Arco-íris é escrita com hífen.",
+"s": false
+},
+{
+"id": "por-5-formacao:c032",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🧊 \"Descongelar\" é:",
+"o": [
+"Fazer deixar de estar congelado",
+"Congelar muito",
+"Congelar de novo",
+"Congelar antes"
+],
+"x": "\"Des-\" indica o contrário.",
+"s": false
+},
+{
+"id": "por-5-formacao:c033",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🎬 Qual palavra vem de \"cinema\"?",
+"o": [
+"cinéfilo",
+"cinza",
+"cinco",
+"cinto"
+],
+"x": "Cinéfilo: quem gosta muito de cinema.",
+"s": false
+},
+{
+"id": "por-5-formacao:c034",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🌳 Qual palavra é formada a partir de \"árvore\"?",
+"o": [
+"arvoredo",
+"arvoar",
+"arroio",
+"arroz"
+],
+"x": "Arvoredo é um conjunto de árvores.",
+"s": false
+},
+{
+"id": "por-5-formacao:c035",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🔔 \"Sino\" e \"sineiro\" pertencem à mesma família. Quem é o sineiro?",
+"o": [
+"Quem toca o sino",
+"Um sino pequeno",
+"Um sino grande",
+"O lugar do sino"
+],
+"x": "O sufixo \"-eiro\" indica quem faz a atividade.",
+"s": false
+},
+{
+"id": "por-5-formacao:c036",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🧩 Qual palavra tem prefixo E sufixo?",
+"o": [
+"infelizmente",
+"felizes",
+"feliz",
+"felicidade"
+],
+"x": "In- + feliz + -mente.",
+"s": false
+},
+{
+"id": "por-5-formacao:c037",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🏃 Qual palavra é derivada de \"correr\"?",
+"o": [
+"corrida",
+"coração",
+"cortina",
+"coruja"
+],
+"x": "Corrida é a ação de correr.",
+"s": false
+},
+{
+"id": "por-5-formacao:c038",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "☁️ \"Nublado\" vem de:",
+"o": [
+"nuvem",
+"nulo",
+"número",
+"nunca"
+],
+"x": "Céu nublado é cheio de nuvens.",
+"s": false
+},
+{
+"id": "por-5-formacao:c039",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🐝 \"Apicultor\" é quem cria abelhas. O que \"apis\" significa?",
+"o": [
+"Abelha, em latim",
+"Flor",
+"Mel",
+"Árvore"
+],
+"x": "Muitas palavras vêm do latim: apis = abelha.",
+"s": false
+},
+{
+"id": "por-5-formacao:c040",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🦕 \"Dinossauro\" vem do grego e significa:",
+"o": [
+"Lagarto terrível",
+"Animal pequeno",
+"Pássaro antigo",
+"Peixe gigante"
+],
+"x": "Deinos (terrível) + sauros (lagarto).",
+"s": false
+},
+{
+"id": "por-5-formacao:c041",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🔭 O prefixo \"tele-\", como em \"telescópio\" e \"telefone\", dá a ideia de:",
+"o": [
+"Longe, à distância",
+"Perto",
+"Pequeno",
+"Barulho"
+],
+"x": "Tele- vem do grego e significa longe.",
+"s": false
+},
+{
+"id": "por-5-formacao:c042",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🚴 O prefixo \"bi-\", como em \"bicicleta\", indica:",
+"o": [
+"Dois",
+"Um",
+"Três",
+"Muitos"
+],
+"x": "Bicicleta tem duas rodas.",
+"s": false
+},
+{
+"id": "por-5-formacao:c043",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🛺 O prefixo \"tri-\", como em \"triciclo\", indica:",
+"o": [
+"Três",
+"Dois",
+"Quatro",
+"Cem"
+],
+"x": "Triciclo tem três rodas.",
+"s": false
+},
+{
+"id": "por-5-formacao:c044",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🧑‍🔬 Qual sufixo forma \"ciência\" → \"cientista\"?",
+"o": [
+"-ista",
+"-oso",
+"-inho",
+"-ção"
+],
+"x": "-ista indica quem se dedica a algo.",
+"s": false
+},
+{
+"id": "por-5-formacao:c045",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "📝 De \"escrever\" formamos \"escrita\", \"escritor\" e \"escrivaninha\". Essas palavras têm em comum:",
+"o": [
+"O radical escr-",
+"O prefixo es-",
+"O sufixo -or",
+"Nada em comum"
+],
+"x": "Família de palavras com o mesmo radical.",
+"s": false
+},
+{
+"id": "por-5-formacao:c046",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🌟 \"Estrelado\" significa:",
+"o": [
+"Cheio de estrelas",
+"Sem estrelas",
+"Uma estrela pequena",
+"Uma estrela cadente"
+],
+"x": "O sufixo \"-ado\" pode indicar \"cheio de\".",
+"s": false
+},
+{
+"id": "por-5-formacao:c047",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🏊 Na competição da piscina, quem é o \"nadador\"?",
+"o": [
+"Quem nada",
+"O lugar onde se nada",
+"A ação de nadar",
+"Uma piscina pequena"
+],
+"x": "O sufixo \"-dor\" indica quem faz a ação.",
+"s": false
+},
+{
+"id": "por-5-formacao:c048",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🧲 \"Ventura reorganizou a mochila.\" O que ela fez?",
+"o": [
+"Organizou de novo",
+"Desorganizou",
+"Organizou pela primeira vez",
+"Não organizou"
+],
+"x": "\"Re-\" indica repetição.",
+"s": false
+},
+{
+"id": "por-5-formacao:c049",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🦁 Qual palavra indica uma leoa pequena, usando sufixo?",
+"o": [
+"leoazinha",
+"leoão",
+"leonino",
+"leoada"
+],
+"x": "Diminutivo com \"-zinha\".",
+"s": false
+},
+{
+"id": "por-5-formacao:c050",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🍯 \"Açucareiro\" é:",
+"o": [
+"O recipiente onde se guarda açúcar",
+"Quem fabrica doces",
+"Um doce de açúcar",
+"Uma cana pequena"
+],
+"x": "O sufixo \"-eiro\" pode indicar recipiente.",
+"s": false
+},
+{
+"id": "por-5-formacao:c051",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🔇 \"Silencioso\" vem de:",
+"o": [
+"silêncio",
+"silvar",
+"sílaba",
+"selo"
+],
+"x": "Silêncio + \"-oso\" = silencioso.",
+"s": false
+},
+{
+"id": "por-5-formacao:c052",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🧭 Em \"submarino\", o prefixo \"sub-\" significa:",
+"o": [
+"Embaixo de",
+"Em cima de",
+"Ao lado de",
+"Longe de"
+],
+"x": "Submarino navega embaixo da água do mar.",
+"s": false
+},
+{
+"id": "por-5-formacao:c053",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🛸 Em \"extraterrestre\", o prefixo \"extra-\" indica:",
+"o": [
+"Fora de",
+"Dentro de",
+"Antes de",
+"Contra"
+],
+"x": "Extraterrestre: de fora da Terra.",
+"s": false
+},
+{
+"id": "por-5-formacao:c054",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "🎪 Qual palavra foi formada juntando duas palavras e perdendo uma letra?",
+"o": [
+"planalto",
+"pontapé",
+"guarda-roupa",
+"couve-flor"
+],
+"x": "Plano + alto = planalto.",
+"s": false
+},
+{
+"id": "por-5-formacao:c055",
+"topico": "por-5-formacao",
+"hab": "EF05LP08",
+"e": "📦 Qual palavra é derivada de \"caixa\"?",
+"o": [
+"caixote",
+"queixo",
+"faixa",
+"baixo"
+],
+"x": "Caixote: caixa grande de madeira.",
+"s": false
+}
+]
+}
