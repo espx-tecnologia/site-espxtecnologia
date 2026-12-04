@@ -47,6 +47,24 @@ for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
  assert.deepEqual(errors,[]);
  console.log('PASS viewport '+viewport.width+' — proposal, purchase order, customer history');
 
+
+ // Exercise partial purchase and outstanding technical questions in the live browser.
+ const partial=await p.evaluate(()=>{
+  mode='manage';person='u3';
+  const q=normalizeRFQ({id:'QA-PARTIAL',cid:'c1',items:Array.from({length:5},(_,n)=>({name:'QA material '+n,qty:4,unit:'UN',answers:{},state:'Pronto para cotar',price:50,lead:'5 dias'})),stage:1,owner:'u1',created:date(),msgs:[],events:[],value:0,partial:'Não informado'});
+  S.quotes.push(q);let i=q.items[4];recordClarification(q,i.lineId,'Confirme a medida');
+  const blocked=!!offerCheck(q).error;const key=q.clarifications[0].id;
+  const denied=!recordClarificationAnswer(q,'c2',key,'50 mm');const answered=recordClarificationAnswer(q,'c1',key,'50 mm');
+  q.partial='Sim';q.partialEvidence='Confirmação fictícia QA';let ready=offerCheck(q).ready;
+  q.revisions.push({n:1,date:date(),lines:ready.map(i=>({...structuredClone(i),priorConfirmed:0}))});
+  const r=q.revisions[0],d={'Número do PO':'QA-PARTIAL-PO','Data do PO':'2026-12-04','Confirmar 0':4,'Confirmar 1':4};
+  const c=orderCheck(q,r,d);q.orders.push({ref:c.ref,date:d['Data do PO'],lines:c.lines,owner:q.owner,revision:1});
+  const duplicate=!!orderCheck(q,r,d).error;const excess=!!orderCheck(q,r,{...d,'Número do PO':'QA-EXCESS'}).error;
+  return {blocked,denied,answered,ready:ready.length,confirmed:buyerProgress(q).confirmed,closed:fullyOrdered(q),duplicate,excess};
+ });
+ assert.deepEqual(partial,{blocked:true,denied:true,answered:true,ready:4,confirmed:2,closed:false,duplicate:true,excess:true});
+ console.log('PASS viewport '+viewport.width+' — partial PO 2/5, clarification, duplicate/excess guards');
+
  await ctx.close();console.log('PASS viewport '+viewport.width+' — request, file, language, management');
 }
 }finally{await browser.close();server.close()}
