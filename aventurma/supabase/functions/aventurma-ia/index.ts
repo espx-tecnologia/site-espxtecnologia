@@ -29,23 +29,75 @@ async function rpc(fn: string, args: Record<string, unknown> = {}) {
 
 // ---------------------------------------------------------------- chamada ao provedor, com teto e registro de custo
 type Tarefa = 'gerar' | 'revisar';
-async function chamar(tarefa: Tarefa, topico: string | null, sistema: string, usuario: string, schema: Record<string, unknown>) {
+// mensagens claras quando o provedor recusa (chave errada, permissão faltando, sem crédito, modelo fora do projeto)
+function erroProvedor(provedor: string, status: number, j: any, oQue: 'listar' | 'chamar', modelo = ''): Erro {
+  const msg = String(j?.error?.message || ''), tipo = String(j?.error?.code || j?.error?.type || '');
+  const nome = provedor === 'openai' ? 'OpenAI' : 'Anthropic';
+  if (status === 401) return new Erro('chave_recusada', `A ${nome} recusou a chave (inválida, revogada ou de outro projeto). Cole a chave de novo.`);
+  if (status === 403 || /scope|permission/i.test(msg)) {
+    if (provedor === 'openai') return new Erro('chave_sem_permissao', oQue === 'listar'
+      ? 'A chave da OpenAI não tem permissão para listar modelos. Em platform.openai.com > API keys, edite a chave e dê "Read" em "List models" (ou escolha "All").'
+      : 'A chave da OpenAI não tem permissão para usar modelos. Em platform.openai.com > API keys, edite a chave e dê "Write" em "Model capabilities" (ou escolha "All").');
+    return new Erro('chave_sem_permissao', `A ${nome} negou acesso a esta chave: ${msg}`);
+  }
+  if (status === 404 || tipo === 'model_not_found') return new Erro('modelo_indisponivel', `O modelo ${modelo} não existe ou não está liberado para esta chave na ${nome}.`);
+  if (tipo === 'insufficient_quota' || /credit balance|quota/i.test(msg)) return new Erro('sem_credito', `A conta da ${nome} está sem crédito. Adicione saldo na página de cobrança do provedor.`);
+  return new Erro('provedor', `${nome} ${status}: ${msg}`);
+}
+
+// lista os modelos de texto que a chave de API pode usar, direto do provedor
+async function modelos(provedor: string) {
+  if (provedor !== 'anthropic' && provedor !== 'openai') throw new Erro('provedor_invalido');
+  const chave = await rpc('_ia_chave', { p_provedor: provedor, p_tipo: 'api' });
+  if (!chave) throw new Erro('sem_chave', `Cole a chave de API de ${provedor === 'openai' ? 'OpenAI' : 'Anthropic'} no console.`);
+  if (provedor === 'openai') {
+    const r = await fetch(`${BASE_OPENAI}/v1/models`, { headers: { authorization: `Bearer ${chave}` } });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw erroProvedor('openai', r.status, j, 'listar');
+    // só modelos de conversa que respondem em chat/completions; fora áudio, imagem, embeddings, versões datadas etc.
+    const fora = /(audio|realtime|transcribe|tts|whisper|dall-e|image|embedding|moderation|search|instruct|codex|computer-use|deep-research|-pro\b|babbage|davinci|\d{4}-\d{2}-\d{2})/i;
+    const lista = (j.data || []).filter((m: any) => /^(gpt-|o\d|chatgpt-)/.test(m.id) && !fora.test(m.id))
+      .sort((a: any, b: any) => (b.created || 0) - (a.created || 0)).map((m: any) => ({ id: m.id, nome: m.id }));
+    return { provedor, modelos: lista };
+  }
+  const lista: unknown[] = [];
+  let depois: string | null = null;
+  for (let i = 0; i < 5; i++) {
+    const u = new URL(`${BASE_ANTHROPIC || 'https://api.anthropic.com'}/v1/models`); u.searchParams.set('limit', '100');
+    if (depois) u.searchParams.set('after_id', depois);
+    const r = await fetch(u, { headers: { 'x-api-key': chave, 'anthropic-version': '2023-06-01' } });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw erroProvedor('anthropic', r.status, j, 'listar');
+    for (const m of j.data || []) lista.push({ id: m.id, nome: m.display_name || m.id });
+    if (!j.has_more) break; depois = j.last_id;
+  }
+  return { provedor, modelos: lista };
+}
+
+// escolha: permite testar o provedor/modelo que está na tela antes de salvar
+type Escolha = { provedor?: string, modelo?: string, preco?: unknown };
+async function chamar(tarefa: Tarefa, topico: string | null, sistema: string, usuario: string, schema: Record<string, unknown>, escolha: Escolha = {}) {
   const cfg = await rpc('_ia_config');
-  const { provedor, modelo } = cfg[tarefa] || {};
+  const usar = escolha.provedor && escolha.modelo ? escolha : (cfg[tarefa] || {});
+  const provedor = usar.provedor, modelo = usar.modelo;
   if (Number(cfg.gasto_mes) >= Number(cfg.teto_usd)) throw new Erro('teto_atingido', `Gasto do mês (US$ ${Number(cfg.gasto_mes).toFixed(2)}) chegou ao teto de US$ ${cfg.teto_usd}.`);
-  const preco = cfg.precos?.[modelo];
+  const precoTela = Array.isArray(escolha.preco) && escolha.preco.length === 2 && escolha.preco.every(x => Number.isFinite(Number(x)) && Number(x) >= 0) ? escolha.preco.map(Number) : null;
+  const preco = precoTela || cfg.precos?.[modelo];
   if (!Array.isArray(preco) || preco.length !== 2) throw new Erro('sem_preco', `Cadastre o preço do modelo ${modelo} no console antes de usar.`);
   const chave = await rpc('_ia_chave', { p_provedor: provedor, p_tipo: 'api' });
-  if (!chave) throw new Erro('sem_chave', `Cole a chave de API de ${provedor} no console.`);
+  if (!chave) throw new Erro('sem_chave', `Cole a chave de API de ${provedor === 'openai' ? 'OpenAI' : 'Anthropic'} no console.`);
   let entrada = 0, saida = 0, texto = '';
   try {
     if (provedor === 'anthropic') {
       const cli = new Anthropic({ apiKey: chave, baseURL: BASE_ANTHROPIC, maxRetries: 2, timeout: 120_000 });
-      const r = await cli.messages.create({
-        model: modelo, max_tokens: 16000, system: sistema,
-        messages: [{ role: 'user', content: usuario }],
-        output_config: { format: { type: 'json_schema', schema } },
-      } as any);
+      let r: any;
+      try {
+        r = await cli.messages.create({
+          model: modelo, max_tokens: 16000, system: sistema,
+          messages: [{ role: 'user', content: usuario }],
+          output_config: { format: { type: 'json_schema', schema } },
+        } as any);
+      } catch (e: any) { if (e?.status) throw erroProvedor('anthropic', e.status, e.error, 'chamar', modelo); throw e }
       entrada = r.usage?.input_tokens || 0; saida = r.usage?.output_tokens || 0;
       if (r.stop_reason === 'refusal') throw new Erro('recusa', 'O modelo recusou o pedido.');
       if (r.stop_reason === 'max_tokens') throw new Erro('resposta_cortada', 'A resposta passou do limite de tamanho.');
@@ -57,8 +109,8 @@ async function chamar(tarefa: Tarefa, topico: string | null, sistema: string, us
           messages: [{ role: 'system', content: sistema }, { role: 'user', content: usuario }],
           response_format: { type: 'json_schema', json_schema: { name: 'saida', strict: true, schema } } }),
       });
-      const j = await r.json();
-      if (!r.ok) throw new Erro('provedor', `OpenAI ${r.status}: ${j?.error?.message || ''}`);
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw erroProvedor('openai', r.status, j, 'chamar', modelo);
       entrada = j.usage?.prompt_tokens || 0; saida = j.usage?.completion_tokens || 0;
       const m = j.choices?.[0]?.message;
       if (m?.refusal) throw new Erro('recusa', 'O modelo recusou o pedido.');
@@ -222,9 +274,9 @@ async function custos(provedor: string) {
 }
 
 // teste de conexão: uma chamada mínima, que também é registrada no consumo
-async function testar(tarefa: Tarefa) {
+async function testar(tarefa: Tarefa, escolha: Escolha) {
   const schema = { type: 'object', additionalProperties: false, required: ['ok'], properties: { ok: { type: 'boolean' } } };
-  const { json, modelo, provedor } = await chamar(tarefa, null, 'Responda só com o JSON pedido.', 'Responda {"ok": true}.', schema);
+  const { json, modelo, provedor } = await chamar(tarefa, null, 'Responda só com o JSON pedido.', 'Responda {"ok": true}.', schema, escolha);
   return { ok: json.ok === true, modelo, provedor };
 }
 
@@ -275,7 +327,12 @@ Deno.serve(async req => {
         }
         return resposta({ revisadas: out });
       }
-      case 'testar': return resposta(await testar(corpo.tarefa === 'revisar' ? 'revisar' : 'gerar'));
+      case 'testar': {
+        const prov = ['anthropic', 'openai'].includes(corpo.provedor) ? corpo.provedor : undefined;
+        const mod = typeof corpo.modelo === 'string' && /^[\w.:\-/]{1,100}$/.test(corpo.modelo) ? corpo.modelo : undefined;
+        return resposta(await testar(corpo.tarefa === 'revisar' ? 'revisar' : 'gerar', { provedor: prov, modelo: mod, preco: corpo.preco }));
+      }
+      case 'modelos': return resposta(await modelos(String(corpo.provedor || '')));
       case 'custos': return resposta(await custos(String(corpo.provedor || '')));
       case 'rotina': return resposta(await rotina(inicio));
       default: return resposta({ erro: 'acao_invalida' }, 400);
