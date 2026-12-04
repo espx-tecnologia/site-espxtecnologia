@@ -30,6 +30,7 @@
     conteudo_curto: 'O documento está curto demais.', habilidade_inexistente: 'Algum código de habilidade não existe.', nunca_aprovada: 'Essa pergunta nunca foi aprovada; aprove uma versão primeiro.',
     sem_chave_admin: 'Para confirmar o custo no provedor, cole a chave de administrador dele.', idade_invalida: 'Idades inválidas.', chave_invalida: 'Essa chave parece incompleta.'
   };
+  const aviso = m => Object.assign(new Error(m), { amigavel: true });   // mensagem pronta para a pessoa, sem prefixo
   const msgErro = e => { if (e && e.amigavel) return e.message; const m = (e && (e.message || e.erro || e)) + ''; const k = Object.keys(ERROS).find(k => m.includes(k)); return k ? ERROS[k] : 'Algo deu errado: ' + m };
   function toast(t, tipo = 'ok') { const el = $('#toast'); el.innerHTML = `<div class="aviso ${tipo}">${h(t)}</div>`; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => el.hidden = true, 4200) }
   async function rpc(fn, args = {}) { const { data, error } = await sb.rpc(fn, args); if (error) throw error; return data }
@@ -441,13 +442,30 @@
   };
 
   // ---------------------------------------------------------------- IA: provedores, chaves, modelos, teto e consumo
+  // Preço de tabela (US$ por milhão de tokens: entrada, saída), conferido em 04/12/2026. Só preenche a tabela de preços
+  // quando o modelo é escolhido; quem vale é o que está salvo no console, e o administrador pode ajustar.
+  const PRECO_PADRAO = {
+    'claude-opus-5-5': [4, 20], 'claude-sonnet-5-5': [2, 10], 'claude-haiku-5-5': [0.1, 0.5],
+    'gpt-6.2-astra': [8, 40], 'gpt-6-astra': [10, 50], 'gpt-6.2-sol': [2, 10], 'gpt-6.1-sol': [2, 10], 'gpt-6-sol': [2, 10],
+    'gpt-6.1-terra': [1, 5], 'gpt-6-luna': [0.1, 0.5], 'gpt-5.6-sol': [5, 30], 'gpt-5.6-terra': [2, 12], 'gpt-5.6-luna': [0.2, 1.2],
+    'gpt-5.5': [5, 30], 'gpt-5.4': [2.5, 15], 'gpt-5.4-mini': [0.75, 4.5], 'gpt-5.4-nano': [0.2, 1.25], 'gpt-5.2': [1.75, 14],
+    'gpt-5.1': [1.25, 10], 'gpt-5': [1.25, 10], 'gpt-5-mini': [0.25, 2], 'gpt-5-nano': [0.05, 0.4],
+    'gpt-4.1': [2, 8], 'gpt-4.1-mini': [0.4, 1.6], 'gpt-4o': [2.5, 10], 'gpt-4o-mini': [0.15, 0.6], 'o3': [2, 8],
+  };
+  // ordem sugerida na lista (o primeiro que a chave puder usar vira o padrão ao trocar de provedor)
+  const PREFERIDOS = {
+    anthropic: ['claude-opus-5-5', 'claude-sonnet-5-5', 'claude-haiku-5-5'],
+    openai: ['gpt-6.2-sol', 'gpt-6.2-astra', 'gpt-6.1-sol', 'gpt-6-sol', 'gpt-6-astra', 'gpt-6.1-terra', 'gpt-6-luna', 'gpt-5.6-sol', 'gpt-5.6-terra', 'gpt-5.6-luna', 'gpt-5.5', 'gpt-5.4', 'gpt-5.4-mini', 'gpt-5.4-nano', 'gpt-5.2', 'gpt-5.1', 'gpt-5', 'gpt-5-mini', 'gpt-5-nano'],
+  };
   ROTAS.ia = async el => {
     const d = await rpc('admin_ia'), c = d.config;
     const chave = (p, t) => d.chaves.find(k => k.provedor === p && k.tipo === t);
     const PROV = { anthropic: ['Anthropic (Claude)', 'https://console.anthropic.com/settings/billing'], openai: ['OpenAI (ChatGPT)', 'https://platform.openai.com/settings/organization/billing/overview'] };
-    const modelos = Object.keys(c.precos || {});
-    const escolha = (k, t) => `<div><label class="r">${t}</label><div class="lado"><select data-prov="${k}" style="width:auto">${Object.entries(PROV).map(([p, [n]]) => `<option value="${p}" ${c[k]?.provedor === p ? 'selected' : ''}>${n}</option>`).join('')}</select>
-      <input type="text" data-mod="${k}" list="lmod" value="${h(c[k]?.modelo || '')}" style="width:220px"></div></div>`;
+    const temChave = p => !!chave(p, 'api');
+    // um provedor sem chave de API aparece desligado (a não ser que já esteja escolhido, para ficar visível)
+    const escolha = (k, t) => `<div><label class="r">${t}</label><div class="lado"><select data-prov="${k}" style="width:auto">${Object.entries(PROV).map(([p, [n]]) => `<option value="${p}" ${c[k]?.provedor === p ? 'selected' : ''} ${!temChave(p) && c[k]?.provedor !== p ? 'disabled' : ''}>${n}${temChave(p) ? '' : ' (sem chave)'}</option>`).join('')}</select>
+      <select data-mod="${k}" style="width:260px"><option value="${h(c[k]?.modelo || '')}">${h(c[k]?.modelo || '')}</option></select>
+      <input type="text" data-mod-livre="${k}" placeholder="nome exato do modelo" style="width:220px" hidden></div><div class="peq" data-mod-aviso="${k}"></div></div>`;
     el.innerHTML = `<h1>IA e consumo</h1>
       <div class="grade"><div class="card"><div class="muted">Gasto neste mês (calculado pelo console)</div><div class="num">${usd(d.gasto_mes)}</div><div class="barra" style="margin-top:8px"><i style="width:${Math.min(100, 100 * d.gasto_mes / (c.teto_usd || 1))}%;background:${d.gasto_mes >= c.teto_usd * (c.alerta_pct || 80) / 100 ? 'var(--coral)' : 'var(--verde2)'}"></i></div><div class="peq muted">teto ${usd(c.teto_usd)}</div></div>
         ${Object.entries(PROV).map(([p, [n, link]]) => `<div class="card"><div class="muted">${n}</div><div class="num" style="font-size:22px">${d.saldo_estimado?.[p] == null ? '—' : usd(d.saldo_estimado[p])}</div>
@@ -455,11 +473,10 @@
       <div class="card pilha"><h2>Chaves</h2><p class="muted peq">As chaves ficam no cofre do Supabase. Esta tela só mostra os 4 últimos caracteres. A chave de API faz as chamadas; a chave de administrador (opcional) só lê o custo no provedor.</p>
         <table><tr><th>Provedor</th><th>Chave de API</th><th>Chave de administrador</th></tr>${Object.entries(PROV).map(([p, [n]]) => `<tr><td>${n}</td>${['api', 'admin'].map(t => { const k = chave(p, t);
           return `<td>${k ? `<span class="cod">…${h(k.final)}</span> <span class="peq muted">${dt(k.atualizado_em)}</span> <button class="link btn sec" data-chave="${p}/${t}">Trocar</button> <button class="btn sec" data-apagar="${p}/${t}">Apagar</button>` : `<button class="btn sec" data-chave="${p}/${t}">Colar chave</button>`}</td>` }).join('')}</tr>`).join('')}</table></div>
-      <div class="card pilha"><h2>Modelos</h2><p class="muted peq">Você pode usar um provedor para gerar e outro para revisar. Trocar o modelo do revisor recomeça a calibragem.</p>
-        <datalist id="lmod">${modelos.map(m => `<option value="${h(m)}">`).join('')}</datalist>
+      <div class="card pilha"><h2>Modelos</h2><p class="muted peq">Escolha o provedor (só aparecem os que têm chave) e o modelo: a lista vem direto do provedor. Você pode usar um provedor para gerar e outro para revisar. Os testes usam o que está na tela, mesmo antes de salvar. Trocar o modelo do revisor recomeça a calibragem.</p>
         ${escolha('gerar', 'Gerar rascunhos')}${escolha('revisar', 'Revisor automático')}
         <div class="lado"><button class="btn sec" data-testar="gerar">Testar geração</button><button class="btn sec" data-testar="revisar">Testar revisor</button></div>
-        <h3>Preços (US$ por milhão de tokens: entrada, saída)</h3><p class="muted peq">Um modelo sem preço não é chamado. Confira os valores na página de preços do provedor.</p>
+        <h3>Preços (US$ por milhão de tokens: entrada, saída)</h3><p class="muted peq">Um modelo sem preço não é chamado (o preço é o que conta para o teto). Ao escolher um modelo, o console preenche o preço de tabela que conhece; confira na <a href="https://openai.com/api/pricing/" target="_blank" rel="noopener">página da OpenAI</a> ou da <a href="https://claude.com/pricing#api" target="_blank" rel="noopener">Anthropic</a> e ajuste se mudou.</p>
         <table id="precos"><tr><th>Modelo</th><th>Entrada</th><th>Saída</th><th></th></tr>${Object.entries(c.precos || {}).map(([m, [a, b]]) => `<tr><td><input type="text" value="${h(m)}" data-pm></td><td><input type="number" step="0.01" min="0" value="${a}" data-pa></td><td><input type="number" step="0.01" min="0" value="${b}" data-pb></td><td><button class="btn sec" data-rm>×</button></td></tr>`).join('')}</table>
         <button class="btn sec" id="maispreco">Adicionar modelo</button></div>
       <div class="card pilha"><h2>Teto, alerta e geração agendada</h2>
@@ -480,18 +497,68 @@
       }) });
     $$('[data-apagar]', el).forEach(b => b.onclick = () => { const [p, t] = b.dataset.apagar.split('/'); if (!confirm('Apagar esta chave do cofre?')) return;
       ocupado(b, async () => { await rpc('admin_ia_chave', { p_provedor: p, p_tipo: t, p_chave: '' }); toast('Chave apagada.'); ROTAS.ia(el) }) });
-    $$('[data-testar]', el).forEach(b => b.onclick = () => ocupado(b, async () => { const r = await ia({ acao: 'testar', tarefa: b.dataset.testar }); toast(r.ok ? `Conexão ok: ${r.provedor} / ${r.modelo}.` : 'O modelo respondeu, mas fora do formato.', r.ok ? 'ok' : 'erro'); ROTAS.ia(el) }));
+    // ---- escolha de provedor e modelo: a lista vem do provedor (ação "modelos" da função do servidor)
+    const modeloDe = k => { const l = $(`[data-mod-livre=${k}]`, el), sel = $(`[data-mod=${k}]`, el);
+      if (l.hidden && sel.disabled) throw aviso('Espere a lista de modelos carregar.');
+      return (l.hidden ? sel.value : l.value).trim() };
+    const linhaDoPreco = m => $$('#precos tr', el).slice(1).find(tr => $('[data-pm]', tr).value.trim() === m);
+    const garantirPreco = (k, m) => {
+      const aviso = $(`[data-mod-aviso=${k}]`, el); aviso.textContent = ''; aviso.className = 'peq';
+      if (!m || linhaDoPreco(m)) return;
+      const tr = linhaPreco(); $('[data-pm]', tr).value = m;
+      const pd = PRECO_PADRAO[m];
+      if (pd) { $('[data-pa]', tr).value = pd[0]; $('[data-pb]', tr).value = pd[1]; aviso.textContent = `Preço de tabela de ${m} preenchido abaixo (US$ ${pd[0]} / ${pd[1]} por milhão). Confira e salve.`; aviso.className = 'peq muted' }
+      else { aviso.textContent = `Não conheço o preço de ${m}. Preencha entrada e saída na tabela de preços abaixo antes de testar ou salvar.`; aviso.className = 'peq erro-txt'; $('[data-pa]', tr).focus() }
+    };
+    const cacheModelos = {};
+    const carregarModelos = async (k, manter) => {
+      const p = $(`[data-prov=${k}]`, el).value, sel = $(`[data-mod=${k}]`, el), livre = $(`[data-mod-livre=${k}]`, el), aviso = $(`[data-mod-aviso=${k}]`, el);
+      const atual = manter ? (c[k]?.provedor === p ? c[k]?.modelo : '') : '';
+      sel.disabled = true; sel.innerHTML = '<option>carregando modelos…</option>'; livre.hidden = true; aviso.textContent = '';
+      let lista;
+      try { lista = (cacheModelos[p] ||= ia({ acao: 'modelos', provedor: p }).then(r => r.modelos)); lista = await lista }
+      catch (e) {
+        delete cacheModelos[p];
+        sel.hidden = true; livre.hidden = false; livre.value = atual || PREFERIDOS[p][0];
+        aviso.className = 'peq erro-txt'; aviso.textContent = `Não consegui carregar a lista: ${msgErro(e)} Digite o nome do modelo.`;
+        garantirPreco(k, livre.value.trim()); return;
+      }
+      // os que têm preço conhecido vêm primeiro, na ordem de preferência; depois o resto, do mais novo ao mais antigo
+      const ids = lista.map(m => m.id), nomes = Object.fromEntries(lista.map(m => [m.id, m.nome]));
+      const ordem = [...PREFERIDOS[p].filter(m => ids.includes(m)), ...ids.filter(m => !PREFERIDOS[p].includes(m))];
+
+      if (!ordem.length) { sel.hidden = true; livre.hidden = false; aviso.className = 'peq erro-txt'; aviso.textContent = 'O provedor não devolveu nenhum modelo de texto para esta chave. Digite o nome do modelo.'; return }
+      sel.hidden = false; sel.disabled = false;
+      sel.innerHTML = ordem.map(m => `<option value="${h(m)}">${h(m)}${nomes[m] && nomes[m] !== m ? ' · ' + h(nomes[m]) : ''}${PRECO_PADRAO[m] || linhaDoPreco(m) ? '' : ' (sem preço)'}</option>`).join('');
+      sel.value = atual && ordem.includes(atual) ? atual : ordem[0];
+      garantirPreco(k, sel.value);
+    };
+    for (const k of ['gerar', 'revisar']) {
+      $(`[data-prov=${k}]`, el).onchange = () => carregarModelos(k, false);   // trocou o provedor: o modelo volta para um modelo desse provedor
+      $(`[data-mod=${k}]`, el).onchange = e => garantirPreco(k, e.target.value);
+      $(`[data-mod-livre=${k}]`, el).onchange = e => garantirPreco(k, e.target.value.trim());
+      if (temChave($(`[data-prov=${k}]`, el).value)) carregarModelos(k, true);
+      else { const a = $(`[data-mod-aviso=${k}]`, el); a.className = 'peq erro-txt'; a.textContent = 'Este provedor está sem chave de API. Cole a chave acima ou escolha o outro provedor.' }
+    }
+    const precoNaTela = m => { const tr = linhaDoPreco(m); if (!tr) return null; const a = $('[data-pa]', tr).value, b = $('[data-pb]', tr).value; return a !== '' && b !== '' ? [+a, +b] : null };
+    $$('[data-testar]', el).forEach(b => b.onclick = () => ocupado(b, async () => {
+      const k = b.dataset.testar, provedor = $(`[data-prov=${k}]`, el).value, modelo = modeloDe(k);
+      if (!temChave(provedor)) throw aviso(`Cole a chave de API de ${PROV[provedor][0]} antes de testar.`);
+      const preco = precoNaTela(modelo); if (!preco) throw aviso(`Preencha o preço de ${modelo || '(vazio)'} na tabela antes de testar.`);
+      const r = await ia({ acao: 'testar', tarefa: k, provedor, modelo, preco });
+      toast(r.ok ? `Conexão ok: ${PROV[r.provedor]?.[0] || r.provedor} / ${r.modelo}. Lembre de salvar.` : 'O modelo respondeu, mas fora do formato.', r.ok ? 'ok' : 'erro') }));
     $$('[data-custo]', el).forEach(b => b.onclick = () => ocupado(b, async () => { const r = await ia({ acao: 'custos', provedor: b.dataset.custo });
       $(`[data-custo-out="${b.dataset.custo}"]`, el).innerHTML = `Custo informado pelo provedor neste mês: <b>${usd(r.custo_usd)}</b> (console calculou ${usd(d.por_provedor.filter(x => x.provedor === r.provedor).reduce((s, x) => s + Number(x.custo), 0))}). ${h(r.observacao || '')}` }));
-    const linhaPreco = () => { const tr = document.createElement('tr'); tr.innerHTML = '<td><input type="text" data-pm placeholder="nome-do-modelo"></td><td><input type="number" step="0.01" min="0" data-pa></td><td><input type="number" step="0.01" min="0" data-pb></td><td><button class="btn sec" data-rm>×</button></td>'; $('#precos tbody', el).append(tr); tr.querySelector('[data-rm]').onclick = () => tr.remove() };
-    $('#maispreco').onclick = linhaPreco; $$('[data-rm]', el).forEach(b => b.onclick = () => b.closest('tr').remove());
+    const linhaPreco = () => { const tr = document.createElement('tr'); tr.innerHTML = '<td><input type="text" data-pm placeholder="nome-do-modelo"></td><td><input type="number" step="0.01" min="0" data-pa></td><td><input type="number" step="0.01" min="0" data-pb></td><td><button class="btn sec" data-rm>×</button></td>'; $('#precos tbody', el).append(tr); tr.querySelector('[data-rm]').onclick = () => tr.remove(); return tr };
+    $('#maispreco').onclick = () => linhaPreco(); $$('[data-rm]', el).forEach(b => b.onclick = () => b.closest('tr').remove());
     $('#salvar').onclick = e => ocupado(e.target, async () => {
       const precos = {}; for (const tr of $$('#precos tr', el).slice(1)) { const m = $('[data-pm]', tr).value.trim(), a = $('[data-pa]', tr).value, b = $('[data-pb]', tr).value; if (m && a !== '' && b !== '') precos[m] = [+a, +b] }
       const saldo = {}; for (const i of $$('[data-saldo]', el)) { const p = i.dataset.saldo, val = i.value === '' ? null : +i.value; if (val !== (c.saldo?.[p]?.valor ?? null)) saldo[p] = val === null ? null : { valor: val, em: new Date().toISOString() } }
-      const cfg = { gerar: { provedor: $('[data-prov=gerar]').value, modelo: $('[data-mod=gerar]').value.trim() }, revisar: { provedor: $('[data-prov=revisar]').value, modelo: $('[data-mod=revisar]').value.trim() },
+      const cfg = { gerar: { provedor: $('[data-prov=gerar]').value, modelo: modeloDe('gerar') }, revisar: { provedor: $('[data-prov=revisar]').value, modelo: modeloDe('revisar') },
         teto_usd: +$('#teto').value, alerta_pct: +$('#alerta').value, precos, rotina: { ligada: $('#rotina').checked, por_dia: +$('#pordia').value } };
       if (Object.keys(saldo).length) cfg.saldo = saldo;
-      for (const k of ['gerar', 'revisar']) if (!precos[cfg[k].modelo]) throw new Error(`Cadastre o preço do modelo ${cfg[k].modelo || '(vazio)'} antes de salvar.`);
+      for (const k of ['gerar', 'revisar']) if (!temChave(cfg[k].provedor)) throw aviso(`Cole a chave de API de ${PROV[cfg[k].provedor][0]} antes de salvar.`);
+      for (const k of ['gerar', 'revisar']) if (!precos[cfg[k].modelo]) throw aviso(`Cadastre o preço do modelo ${cfg[k].modelo || '(vazio)'} antes de salvar.`);
       if ((c.revisar?.provedor !== cfg.revisar.provedor || c.revisar?.modelo !== cfg.revisar.modelo) && !confirm('Trocar o modelo do revisor recomeça a calibragem dele (e desliga a aprovação automática até calibrar de novo). Continuar?')) return;
       await rpc('admin_ia_salvar', { p_cfg: cfg }); toast('Configurações de IA salvas.'); ROTAS.ia(el) });
   };
