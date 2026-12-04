@@ -1751,6 +1751,118 @@
 ],
 "x": "Porto Alegre está no extremo sul do país.",
 "s": false
+},
+{
+"id": "geo-4-mapas:c126",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🧭 Ventura desenhou o mapa da praça, mas esqueceu a legenda. Qual problema isso causa?",
+"o": [
+"Ninguém sabe o que cada símbolo quer dizer",
+"O mapa fica maior",
+"O Norte muda de lugar",
+"A praça some"
+],
+"x": "Sem legenda, os símbolos ficam sem explicação.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c127",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "📏 Ventura mediu 4 cm no mapa entre o museu e o parque. A escala diz que 1 cm vale 500 metros. Qual é a distância real?",
+"o": [
+"2000 metros",
+"504 metros",
+"450 metros",
+"900 metros"
+],
+"x": "4 vezes 500 metros dá 2000 metros, ou 2 km.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c128",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🗺️ Num mapa político da América do Sul, o país que aparece maior é o:",
+"o": [
+"Brasil",
+"Chile",
+"Uruguai",
+"Equador"
+],
+"x": "O Brasil ocupa quase metade da América do Sul.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c129",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🌐 No globo, o polo que fica embaixo, perto da Antártida, é o Polo:",
+"o": [
+"Sul",
+"Norte",
+"Leste",
+"Oeste"
+],
+"x": "A Antártida é o continente do Polo Sul.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c130",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🧊 O Polo Norte fica em qual direção em relação ao Brasil?",
+"o": [
+"Norte",
+"Sul",
+"Leste",
+"Oeste"
+],
+"x": "O Polo Norte é o ponto mais ao norte da Terra.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c131",
+"topico": "geo-4-mapas",
+"hab": "EF04GE10",
+"e": "🏫 Ventura quer mostrar aos colegas o caminho do portão até a biblioteca. O que ela deve desenhar?",
+"o": [
+"Um croqui com o trajeto e pontos de referência",
+"Um planisfério",
+"Um globo",
+"Um mapa do clima"
+],
+"x": "O croqui é ideal para mostrar caminhos curtos.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c132",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🗿 Ponto de referência é:",
+"o": [
+"Um lugar conhecido que ajuda a localizar outro",
+"Um ponto de ônibus só",
+"Uma pontuação de jogo",
+"Um tipo de mapa"
+],
+"x": "Exemplo: a casa fica ao lado da padaria.",
+"s": false
+},
+{
+"id": "geo-4-mapas:c133",
+"topico": "geo-4-mapas",
+"hab": "EF04GE09",
+"e": "🎈 Ventura disse: minha casa fica em frente à escola, ao lado da farmácia. Ela usou:",
+"o": [
+"Pontos de referência",
+"Pontos colaterais",
+"Coordenadas geográficas",
+"Escala"
+],
+"x": "Lugares conhecidos ajudam a explicar a localização.",
+"s": false
 }
 ]
 }
