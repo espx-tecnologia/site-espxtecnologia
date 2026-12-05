@@ -100,6 +100,15 @@ for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
  await nav('Área do cliente');await page.getByText('Materiais já adquiridos',{exact:true}).waitFor();await click('Cotar novamente',page.locator('#app .card').filter({has:page.getByRole('heading',{name:'O-ring QA',exact:true})}));await field('Quantidade').fill('2');await click('Adicionar à nova cotação',dialog);
  assert.equal(await field('E-mail').inputValue(),'comprador@example.test');await dialog.getByRole('checkbox').check();await click('Enviar solicitação',dialog);await dialog.getByText('Solicitação recebida!',{exact:true}).waitFor();
  let repeat=(await state()).quotes.at(-1);assert.equal(repeat.items[0].price,0);assert.equal(repeat.items[0].lead,'');assert.equal(repeat.items[0].qty,2);assert.equal(repeat.items[0].answers['Referência de compra anterior'],'PO-QA-UI');assert.equal(repeat.cid,q.cid);assert.deepEqual(faults,[]);console.log('PASS COM-RC1 journey 3 viewport '+viewport.width);
+
+ // COM-RC1-04: management changes public content, independent PT/EN, persisted after reload.
+ await nav('Gestão · demo');await click('Conhecimento e publicação');
+ const ptTitle=page.locator('[name="Título da experiência inicial"]');const oldPT=await ptTitle.inputValue();await ptTitle.fill('Central técnica QA em português');await click('Salvar configuração pública');
+ await click('Textos da central');const oldEN=await field('uxTitle').inputValue();await field('uxTitle').fill('QA technical centre in English');await click('Salvar conteúdo em inglês',dialog);
+ await nav('Produtos e soluções');assert.ok(await page.getByRole('heading',{name:'Central técnica QA em português',exact:true}).isVisible());await click('EN');assert.ok(await page.getByRole('heading',{name:'QA technical centre in English',exact:true}).isVisible());await page.reload();assert.equal(await page.locator('html').getAttribute('lang'),'en');assert.ok(await page.getByRole('heading',{name:'QA technical centre in English',exact:true}).isVisible());
+ await click('PT');await nav('Gestão · demo');await click('Conhecimento e publicação');await page.locator('[name="Título da experiência inicial"]').fill(oldPT);await click('Salvar configuração pública');await click('Textos da central');await field('uxTitle').fill(oldEN);await click('Salvar conteúdo em inglês',dialog);await nav('Produtos e soluções');assert.ok(await page.getByRole('heading',{name:oldPT,exact:true}).isVisible());
+ assert.deepEqual(faults,[]);console.log('PASS COM-RC1-04 public content PT/EN management persistence and restore viewport '+viewport.width);
+
  await ui.close();
  }
 console.log('PASS viewport '+viewport.width+' — request, file, language, management');
