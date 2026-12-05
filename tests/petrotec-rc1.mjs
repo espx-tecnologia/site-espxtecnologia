@@ -67,6 +67,7 @@ for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
 
  await ctx.close();
 
+ {
  // COM-RC1-02: all transitions through the interface. State reads only for assertions.
  const ui=await browser.newContext({viewport});const page=await ui.newPage();const faults=[];page.on('pageerror',e=>faults.push(e.message));page.on('dialog',d=>d.accept());
  const click=(name,root=page)=>root.getByRole('button',{name,exact:true}).first().click();
@@ -100,6 +101,7 @@ for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
  assert.equal(await field('E-mail').inputValue(),'comprador@example.test');await dialog.getByRole('checkbox').check();await click('Enviar solicitação',dialog);await dialog.getByText('Solicitação recebida!',{exact:true}).waitFor();
  let repeat=(await state()).quotes.at(-1);assert.equal(repeat.items[0].price,0);assert.equal(repeat.items[0].lead,'');assert.equal(repeat.items[0].qty,2);assert.equal(repeat.items[0].answers['Referência de compra anterior'],'PO-QA-UI');assert.equal(repeat.cid,q.cid);assert.deepEqual(faults,[]);console.log('PASS COM-RC1 journey 3 viewport '+viewport.width);
  await ui.close();
+ }
 console.log('PASS viewport '+viewport.width+' — request, file, language, management');
 }
 }finally{await browser.close();server.close()}
