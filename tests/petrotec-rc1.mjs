@@ -65,6 +65,43 @@ for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
  assert.deepEqual(partial,{blocked:true,denied:true,answered:true,ready:4,confirmed:2,closed:false,duplicate:true,excess:true});
  console.log('PASS viewport '+viewport.width+' — partial PO 2/5, clarification, duplicate/excess guards');
 
- await ctx.close();console.log('PASS viewport '+viewport.width+' — request, file, language, management');
+ await ctx.close();
+
+ {
+ // COM-RC1-02: all transitions through the interface. State reads only for assertions.
+ const ui=await browser.newContext({viewport});const page=await ui.newPage();const faults=[];page.on('pageerror',e=>faults.push(e.message));page.on('dialog',d=>d.accept());
+ const click=(name,root=page)=>root.getByRole('button',{name,exact:true}).first().click();
+ const dialog=page.locator('.dialog');const field=(name)=>dialog.locator('[name="'+name+'"]');
+ const state=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('petrotec.v3')));
+ const close=()=>click('Fechar',dialog);
+ const nav=async(name)=>{if(await dialog.count())await close();await click(name)};
+ async function openManage(id,claim=false){await nav('Gestão · demo');await click('Atendimentos e vendas');let card=page.locator('.lane .card').filter({hasText:id+' ·'});if(claim){await click('Assumir',card);if(await dialog.count())await click('Atribuir',dialog)}await click('Abrir',page.locator('.lane .card').filter({hasText:id+' ·'}))}
+ async function openPortal(id){await nav('Área do cliente');if(!(await page.getByText('Acompanhe suas necessidades',{exact:true}).count()))await click('Comprador QA · Empresa Fictícia');await click('Acompanhar e conversar',page.locator('#app .card').filter({has:page.getByText(id,{exact:true})}))}
+ await page.goto('http://127.0.0.1:'+server.address().port);
+ assert.ok(await page.getByText('Dados apenas neste navegador · Sem envio externo, autenticação real ou integração com ERP/WhatsApp',{exact:true}).isVisible());
+ await click('Encaminhar minha necessidade');await field('Sua necessidade').fill('Preciso de uma vedação, não conheço a medida.');await field('Empresa').fill('Empresa Fictícia');await field('Nome').fill('Comprador QA');await field('E-mail').fill('comprador@example.test');await field('intakeFiles').setInputFiles({name:'orientacao.pdf',mimeType:'application/pdf',buffer:Buffer.from('%PDF-1.4\n% fictício para QA')});await click('Encaminhar minha necessidade',dialog);
+ await dialog.getByText('Solicitação registrada na demonstração',{exact:true}).waitFor();let q=(await state()).quotes.at(-1);const first=q.id;assert.equal(q.intake.files[0].saved,true);assert.equal(q.intake.raw,'Preciso de uma vedação, não conheço a medida.');
+ await click('Ativar acesso demonstrativo',dialog);await field('email').fill('comprador@example.test');await click('Ativar acesso',dialog);
+ await openManage(first,true);await click('Solicitar esclarecimento',dialog);await field('Pergunta ao cliente').fill('Qual o diâmetro interno?');await click('Registrar pergunta',dialog);
+ await openPortal(first);await click('Responder',dialog);await field('Resposta').fill('20 mm, medida ilustrativa.');await click('Enviar resposta',dialog);assert.ok(await dialog.getByText('Resposta: 20 mm, medida ilustrativa.',{exact:true}).isVisible());
+ q=(await state()).quotes.find(q=>q.id===first);assert.equal(q.clarifications[0].status,'Respondido — conferir');console.log('PASS COM-RC1 journey 1 viewport '+viewport.width);
+ // Second request: unstructured document, specialist interpretation, partial offer and purchase.
+ await nav('Área do cliente');await click('Nova necessidade');await field('intakeFiles').setInputFiles({name:'lista-ficticia.pdf',mimeType:'application/pdf',buffer:Buffer.from('%PDF-1.4\n% lista fictícia')});await click('Encaminhar minha necessidade',dialog);await dialog.getByText('Solicitação registrada na demonstração',{exact:true}).waitFor();q=(await state()).quotes.at(-1);const second=q.id;
+ await openManage(second,true);await click('Identificar mais materiais',dialog);await field('Materiais identificados').fill('Descrição;Quantidade;Unidade\nO-ring QA;4;UN\nGaxeta QA;4;UN\nJunta QA;4;UN\nRetentor QA;4;UN\nVedação QA;4;UN');await click('Adicionar para conferência',dialog);
+ await click('Conferir interpretação',dialog);for(let n=1;n<=4;n++){await field('Decisão '+n).selectOption('Confirmado')}await click('Salvar conferência',dialog);
+ await click('Solicitar esclarecimento',dialog);await field('Material').selectOption({label:'Vedação QA'});await field('Pergunta ao cliente').fill('Qual a especificação da vedação?');await click('Registrar pergunta',dialog);
+ await openPortal(second);await click('Responder',dialog);await field('Resposta').fill('Ainda não tenho a especificação. Autorizo proposta parcial.');await click('Enviar resposta',dialog);
+ await openManage(second);await click('Conferir documentos e proposta parcial',dialog);await dialog.locator('select[name^="Documento "]').first().selectOption('Conferido');await field('Permite proposta parcial').selectOption('Sim');await field('Evidência da autorização').fill('Resposta do comprador QA nesta solicitação.');await click('Salvar conferência',dialog);
+ await click('Tratar itens',dialog);for(let n=1;n<=4;n++){await field('Status '+n).selectOption('Pronto para cotar');await field('Preço unitário '+n).fill('50');await field('Prazo '+n).fill('5 dias úteis')}await click('Salvar tratamento dos itens',dialog);
+ await click('Emitir proposta',dialog);await field('Validade').fill('2027-01-31');await click('Registrar proposta enviada (simulação)',dialog);
+ await click('Registrar PO',dialog);await field('Número do PO').fill('PO-QA-UI');await field('Confirmar 0').fill('4');await field('Confirmar 1').fill('4');await click('Confirmar pedido',dialog);
+ q=(await state()).quotes.find(q=>q.id===second);assert.equal(q.orders[0].lines.length,2);assert.equal(q.revisions[0].lines.length,4);assert.equal(q.value,400);assert.ok(q.stage<6);assert.ok(q.intake.files[0].saved);assert.ok(q.items[0].referenceOnly);console.log('PASS COM-RC1 journey 2 viewport '+viewport.width);
+ // Third request: re-quote from actual PO history created by the UI.
+ await nav('Área do cliente');await page.getByText('Materiais já adquiridos',{exact:true}).waitFor();await click('Cotar novamente',page.locator('#app .card').filter({has:page.getByRole('heading',{name:'O-ring QA',exact:true})}));await field('Quantidade').fill('2');await click('Adicionar à nova cotação',dialog);
+ assert.equal(await field('E-mail').inputValue(),'comprador@example.test');await dialog.getByRole('checkbox').check();await click('Enviar solicitação',dialog);await dialog.getByText('Solicitação recebida!',{exact:true}).waitFor();
+ let repeat=(await state()).quotes.at(-1);assert.equal(repeat.items[0].price,0);assert.equal(repeat.items[0].lead,'');assert.equal(repeat.items[0].qty,2);assert.equal(repeat.items[0].answers['Referência de compra anterior'],'PO-QA-UI');assert.equal(repeat.cid,q.cid);assert.deepEqual(faults,[]);console.log('PASS COM-RC1 journey 3 viewport '+viewport.width);
+ await ui.close();
+ }
+console.log('PASS viewport '+viewport.width+' — request, file, language, management');
 }
 }finally{await browser.close();server.close()}
