@@ -380,6 +380,27 @@ button.kpi:hover { border-color: var(--ouro); }
 .chart .axis { font-size: 11px; fill: var(--tinta-3); font-family: var(--f-txt); }
 .chart .cross { stroke: var(--tinta-3); stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
 .chart .tip { position: absolute; top: 0; transform: translateX(-50%); background: var(--tinta); color: #fff; border-radius: 10px; padding: 6px 10px; font-size: 12.5px; pointer-events: none; white-space: nowrap; display: grid; }
+
+/* Carteira de clientes */
+.carteira { display: grid; gap: 14px; margin-bottom: 12px; }
+.cli { padding: 0; overflow: hidden; }
+.cli-cab { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 16px; background: var(--vinho-bg); }
+.cli-cab b { font-size: 1.08rem; display: block; }
+.cli-cab small { color: var(--suave, #6b5f5c); }
+.proc { display: grid; gap: 8px; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid var(--linha, #eee); padding: 12px 16px; font: inherit; color: inherit; cursor: pointer; }
+.proc:hover { background: var(--linha-2); }
+.proc-l1 { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.trilha { display: flex; align-items: center; gap: 3px; }
+.trilha span { width: 22px; height: 6px; border-radius: 3px; background: var(--linha, #e6e0dc); }
+.trilha span.f { background: var(--ouro, #b8924a); }
+.trilha span.a { background: var(--vinho); }
+.trilha em { font-style: normal; font-size: .82rem; font-weight: 600; color: var(--vinho); margin-left: 6px; }
+.proc-l3 { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 12px; font-size: .9rem; }
+.proc-l3 small { display: block; font-size: .74rem; text-transform: uppercase; letter-spacing: .04em; color: var(--suave, #7a6d69); margin-bottom: 2px; }
+.proc-l3 em { display: block; font-style: normal; font-size: .82rem; opacity: .85; }
+.sit { font-weight: 600; }
+.sit.erro { color: var(--erro); } .sit.aviso { color: var(--aviso); } .sit.ok { color: var(--ok); }
+@media (max-width: 760px) { .proc-l3 { grid-template-columns: 1fr; gap: 6px; } .trilha span { width: 14px; } }
 </style>
 </head>
 <body>
@@ -393,7 +414,7 @@ button.kpi:hover { border-color: var(--ouro); }
    Nomes de clientes, números de processo e valores são ILUSTRATIVOS.
    ===================================================================== */
 window.CLIENTE = {
-  chave: 'bandolibastos-demo-v1',
+  chave: 'bandolibastos-demo-v1-v3',
   marca: {
     nome: 'Bandoli Bastos Advocacia',
     curto: 'Bandoli Bastos',
@@ -476,8 +497,8 @@ window.SEED = function () {
     { id: 'k5', cliente: 'Rosângela Dias', tel: '(22) 99547-3312', area: 'plano', titulo: 'Medicamento oncológico de alto custo', fase: 'Cumprimento', liminar: 'Deferida', numero: '0803870-90.2025.8.19.0028', vara: '3ª Vara Cível de Macaé', contra: 'Operadora de saúde', resp: 'e1', criado: dc(-260), ultima: { data: du(-6, 14), txt: 'Valor da condenação depositado. Alvará expedido.' }, proxima: 'Repassar valor à cliente', valorCausa: 90000 },
     { id: 'k6', cliente: 'Jorge Almeida', tel: '(22) 99288-1043', area: 'sus', titulo: 'Cirurgia ortopédica: 14 meses na fila', fase: 'Liminar', liminar: 'Pendente', numero: '0801977-35.2026.8.19.0018', vara: 'Vara Única de Casimiro de Abreu', contra: 'Estado do RJ', resp: 'e1', criado: dc(-12), ultima: { data: du(-4, 16), txt: 'Juiz pediu manifestação do Estado em 72 horas antes de decidir a liminar.' }, proxima: 'Cobrar decisão da liminar', valorCausa: 35000 },
     { id: 'k7', cliente: 'Cleide Santana', tel: '(22) 99671-4420', area: 'sus', titulo: 'Insulina e insumos não fornecidos', fase: 'Em andamento', liminar: 'Deferida', numero: '0800321-66.2026.8.19.0018', vara: 'Vara Única de Casimiro de Abreu', contra: 'Estado do RJ', resp: 'e2', criado: dc(-70), ultima: { data: du(-31, 9), txt: 'Estado informou o fornecimento. Aguardando comprovação mensal.' }, proxima: 'Confirmar com a cliente se recebeu este mês', valorCausa: 12000 },
-    { id: 'k8', cliente: 'Davi Mendonça', tel: '(22) 99433-6610', area: 'consumidor', titulo: 'Nome negativado por dívida já paga', fase: 'Distribuído', liminar: null, numero: '0802990-12.2026.8.19.0018', vara: 'Juizado Especial Cível de Casimiro de Abreu', contra: 'Banco', resp: 'e3', criado: dc(-20), ultima: { data: du(-5, 10), txt: 'Audiência de conciliação designada.' }, proxima: 'Audiência de conciliação', valorCausa: 15000 },
-    { id: 'k9', cliente: 'Aline Ferraz', tel: '(22) 99856-0091', area: 'consumidor', titulo: 'Voo cancelado sem reacomodação', fase: 'Em andamento', liminar: null, numero: '0801123-55.2026.8.19.0068', vara: 'Juizado Especial Cível de Rio das Ostras', contra: 'Companhia aérea', resp: 'e3', criado: dc(-85), ultima: { data: du(-34, 15), txt: 'Conclusos para sentença.' }, proxima: 'Acompanhar sentença', valorCausa: 10000 },
+    { id: 'k8', cliente: 'Marta Ribeiro', tel: '(22) 99811-2034', area: 'consumidor', titulo: 'Nome negativado por dívida já paga', fase: 'Distribuído', liminar: null, numero: '0802990-12.2026.8.19.0018', vara: 'Juizado Especial Cível de Casimiro de Abreu', contra: 'Banco', resp: 'e3', criado: dc(-20), ultima: { data: du(-5, 10), txt: 'Audiência de conciliação designada.' }, proxima: 'Audiência de conciliação', valorCausa: 15000 },
+    { id: 'k9', cliente: 'Thiago Nogueira', tel: '(22) 99733-5521', area: 'consumidor', titulo: 'Voo cancelado sem reacomodação', fase: 'Em andamento', liminar: null, numero: '0801123-55.2026.8.19.0068', vara: 'Juizado Especial Cível de Rio das Ostras', contra: 'Companhia aérea', resp: 'e3', criado: dc(-85), ultima: { data: du(-34, 15), txt: 'Conclusos para sentença.' }, proxima: 'Acompanhar sentença', valorCausa: 10000 },
     { id: 'k10', cliente: 'Paulo e Renata Lins', tel: '(22) 99310-7752', area: 'familia', titulo: 'Divórcio consensual com partilha', fase: 'Documentos', liminar: null, numero: '', vara: '', contra: '—', resp: 'e2', criado: dc(-9), ultima: { data: du(-3, 11), txt: 'Falta a matrícula atualizada do imóvel.' }, proxima: 'Receber matrícula do imóvel', valorCausa: 0 },
     { id: 'k11', cliente: 'Família Teixeira', tel: '(22) 99012-4478', area: 'familia', titulo: 'Inventário extrajudicial', fase: 'Em andamento', liminar: null, numero: '', vara: 'Cartório de Barra de São João', contra: '—', resp: 'e1', criado: dc(-120), ultima: { data: du(-12, 14), txt: 'Minuta da escritura enviada ao cartório.' }, proxima: 'Agendar assinatura no cartório', valorCausa: 0 },
     { id: 'k12', cliente: 'Márcia Lopes', tel: '(22) 99765-3389', area: 'plano', titulo: 'Fisioterapia pós-AVC limitada pelo plano', fase: 'Recurso', liminar: 'Deferida', numero: '0800788-24.2025.8.19.0068', vara: 'TJRJ, 5ª Câmara de Direito Privado', contra: 'Operadora de saúde', resp: 'e1', criado: dc(-300), ultima: { data: du(-8, 10), txt: 'Operadora apelou. Contrarrazões apresentadas.' }, proxima: 'Aguardar julgamento da apelação', valorCausa: 30000 },
@@ -539,7 +560,7 @@ window.SEED = function () {
   const parcelas = [];
   // casos já encerrados (não aparecem no quadro): dão histórico ao Financeiro e ao gráfico de recebimentos
   [['k90', 'Wilson Barreto', 'plano', 'Home care para pai com Alzheimer'], ['k91', 'Simone Arruda', 'plano', 'Cirurgia cardíaca negada'], ['k92', 'Gerson Pinto', 'consumidor', 'Cobrança de seguro não contratado'],
-   ['k93', 'Neusa Vieira', 'familia', 'Inventário judicial'], ['k94', 'Rita Moraes', 'sus', 'Medicamento para esclerose múltipla'], ['k95', 'Cláudio Reis', 'plano', 'Reembolso de cirurgia']].forEach(([id, cliente, area, titulo]) =>
+   ['k93', 'Neusa Vieira', 'familia', 'Inventário judicial'], ['k94', 'Rita Moraes', 'sus', 'Medicamento para esclerose múltipla'], ['k95', 'Rosângela Dias', 'plano', 'Reembolso de cirurgia']].forEach(([id, cliente, area, titulo]) =>
     casos.push({ id, cliente, tel: '', area, titulo, fase: 'Encerrado', liminar: null, numero: '', vara: '', contra: '', resp: 'e1', criado: dc(-200), ultima: { data: dc(-20), txt: 'Caso encerrado.' }, proxima: '', valorCausa: 0 }));
   // CONTRATO de honorários de cada caso: tabela da área, desconto concedido, preço cobrado, êxito e custo direto previsto.
   // Como no item de pedido do kit: o que vale é o que foi gravado no contrato, não o texto da conversa.
@@ -946,6 +967,7 @@ const A = {
 
 /* ---------------- ícones (traço único, desenhados à mão) ---------------- */
 const ICONES = {
+  clientes: 'M5 3h14v18H5z M3 7h3 M3 12h3 M3 17h3 M12 11a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z M8.5 16.5a3.5 3.5 0 0 1 7 0',
   hoje: 'M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z',
   triagem: 'M4 4h16v12h-5l-3 3-3-3H4z M8 9h8 M8 12h5',
   whatsapp: 'M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5z',
@@ -1253,7 +1275,7 @@ function useJsonLd(s) {
    A IA prepara; a Dra. Carla (ou a equipe) aprova com um clique.
    ===================================================================== */
 const MODS = [
-  ['hoje', 'Hoje', 'hoje'], ['triagem', 'Triagem', 'triagem'], ['whatsapp', 'WhatsApp', 'whatsapp'], ['casos', 'Casos', 'casos'], ['prazos', 'Prazos e agenda', 'prazos'],
+  ['hoje', 'Hoje', 'hoje'], ['clientes', 'Carteira de clientes', 'clientes'], ['triagem', 'Triagem', 'triagem'], ['whatsapp', 'WhatsApp', 'whatsapp'], ['casos', 'Casos', 'casos'], ['prazos', 'Prazos e agenda', 'prazos'],
   ['areas', 'Áreas e site', 'areas', 'Escritório'], ['custas', 'Custas e despesas', 'custas'], ['financeiro', 'Financeiro', 'fin'], ['equipe', 'Equipe e rotinas', 'equipe'],
   ['ia', 'IA do escritório', 'ia', 'Inteligência'], ['alertas', 'Alertas', 'sino'], ['presenca', 'Google e IAs', 'presenca'],
 ];
@@ -1266,7 +1288,7 @@ function contagens(s) {
 
 function Gestao({ mod, irMod }) {
   const s = useStore(); const c = contagens(s);
-  const M = { hoje: Hoje, triagem: Triagem, whatsapp: WhatsApp, casos: Casos, prazos: Prazos, areas: Areas_, custas: Custas, financeiro: Financeiro, equipe: Equipe, ia: IAMod, alertas: Alertas, presenca: Presenca }[mod] || Hoje;
+  const M = { hoje: Hoje, clientes: Clientes, triagem: Triagem, whatsapp: WhatsApp, casos: Casos, prazos: Prazos, areas: Areas_, custas: Custas, financeiro: Financeiro, equipe: Equipe, ia: IAMod, alertas: Alertas, presenca: Presenca }[mod] || Hoje;
   return html`<div class="gestao">
     <nav class="g-tabs-mob" aria-label="Módulos">${MODS.map(([id, nome, ic]) => html`<button class=${mod === id ? 'on' : ''} onClick=${() => irMod(id)}><${Icon} n=${ic} s=${15} />${nome}${c[id] ? html` <span class="tag erro" style="padding:0 6px">${c[id]}</span>` : ''}</button>`)}</nav>
     <div class="g-shell">
@@ -1295,7 +1317,7 @@ function Hoje({ s, irMod }) {
   ];
   const ev = R.eventosDia(s, hoje);
   return html`<div class="grade">
-    <${Tit} t=${`${saudacao()}, ${C.marca.tratamento}`} sub=${diaLongo(hoje).replace(/^./, c => c.toUpperCase())} />
+    <${Tit} t=${`${saudacao()}, ${C.marca.tratamento}`} sub=${diaLongo(hoje).replace(/^./, c => c.toUpperCase())}><button class="btn btn-l btn-s" onClick=${() => irMod('clientes')}><${Icon} n="clientes" s=${15} /> Carteira de clientes</button></${Tit}>
     <div class="faixa vinho"><${Icon} n="ia" s=${22} /><div class="corpo"><b>${pf ? `Hoje você fica na ${pf.nome} das ${pf.ini}h às ${pf.fim}h.` : 'Hoje você está livre das prefeituras.'} Enquanto isso, a IA trabalhou por você.</b>
       <p>Leu o Diário Oficial, organizou ${feitosHoje.filter(f => /Triagem/.test(f.txt)).length} contatos novos e preparou o que precisa da sua decisão: ${horasTxt(minHoje)} de trabalho que você não precisou fazer. <span class="ilus">Tempos estimados.</span></p></div></div>
     <div class="grade g4">
@@ -1395,6 +1417,52 @@ function WhatsApp({ s, irMod }) {
 }
 
 /* ---------------- CASOS ---------------- */
+/* Carteira de clientes: cada cliente com todos os seus processos, em que pé está cada um e o que fazer agora */
+function situacao(s, k, parados) {
+  const p = R.prazosAbertos(s).filter(p => p.casoId === k.id).sort((a, b) => new Date(a.data) - new Date(b.data))[0];
+  const u = p ? uteisAte(p.data) : null;
+  if (p && u <= 1) return { n: 'erro', ord: 0, t: u < 0 ? 'Prazo vencido' : u === 0 ? 'Prazo hoje' : 'Prazo amanhã', p };
+  if (p && u <= 5) return { n: 'aviso', ord: 1, t: `${p.tipo} em ${u} dias úteis`, p };
+  if (parados.has(k.id)) return { n: 'aviso', ord: 2, t: `Sem movimentação há ${diasDesde(k.ultima.data)} dias`, p };
+  if (k.fase === 'Documentos') return { n: 'aviso', ord: 2, t: 'Esperando documentos do cliente', p };
+  return { n: 'ok', ord: 3, t: 'Em dia', p };
+}
+function Clientes({ s, irMod }) {
+  const [q, setQ] = useState(''); const [f, setF] = useState('todos'); const [aberto, setAberto] = useState(null);
+  const parados = new Set(R.parados(s).map(k => k.id));
+  const mapa = {};
+  s.casos.forEach(k => { (mapa[k.cliente] = mapa[k.cliente] || { nome: k.cliente, tel: k.tel, ativos: [], encerrados: [] })[k.fase === 'Encerrado' ? 'encerrados' : 'ativos'].push(k); if (k.tel) mapa[k.cliente].tel = k.tel; });
+  let cli = Object.values(mapa).filter(c => c.ativos.length).map(c => { const sits = c.ativos.map(k => ({ k, sit: situacao(s, k, parados) })).sort((a, b) => a.sit.ord - b.sit.ord); return { ...c, sits, ord: sits[0].sit.ord }; });
+  const total = cli.length, procs = cli.reduce((t, c) => t + c.ativos.length, 0), multi = cli.filter(c => c.ativos.length > 1).length, acao = cli.filter(c => c.ord <= 2).length;
+  if (f === 'acao') cli = cli.filter(c => c.ord <= 2); if (f === 'multi') cli = cli.filter(c => c.ativos.length > 1);
+  if (q.trim()) { const t = q.trim().toLowerCase(); cli = cli.filter(c => (c.nome + ' ' + c.ativos.map(k => k.titulo + ' ' + k.numero).join(' ')).toLowerCase().includes(t)); }
+  cli.sort((a, b) => a.ord - b.ord || a.nome.localeCompare(b.nome));
+  const k = aberto && R.caso(s, aberto); const nf = n => C.fases.indexOf(n);
+  return html`<div>
+    <${Tit} t="Carteira de clientes" sub="Cada cliente com todos os seus processos: em que pé está cada um, o próximo passo e o próximo prazo. Quem precisa de atenção aparece primeiro." />
+    <div class="grade g4" style="margin-bottom:14px">
+      <${Kpi} r="Clientes ativos" v=${total} d=${`${procs} processos em andamento`} />
+      <${Kpi} r="Com mais de um processo" v=${multi} d="Tudo do cliente num lugar só" onClick=${() => setF('multi')} />
+      <${Kpi} r="Pedem ação esta semana" v=${acao} d="Prazo perto, parado ou esperando documento" alerta=${acao > 0} onClick=${() => setF('acao')} />
+      <${Kpi} r="Já atendidos" v=${Object.values(mapa).filter(c => c.encerrados.length).length} d="Casos encerrados ficam no histórico" />
+    </div>
+    <div class="filtros" style="align-items:center"><input class="inp" style="flex:1;min-width:180px;max-width:320px" placeholder="Buscar cliente, assunto ou nº do processo" value=${q} onInput=${e => setQ(e.target.value)} aria-label="Buscar na carteira" />
+      ${[['todos', 'Todos'], ['acao', 'Pedem ação'], ['multi', 'Mais de um processo']].map(([id, n]) => html`<button class=${cx('filtro', f === id && 'on')} onClick=${() => setF(id)}>${n}</button>`)}</div>
+    <div class="carteira">${cli.length ? cli.map(c => html`<div class="card cli" key=${c.nome}>
+      <div class="cli-cab"><div><b>${c.nome}</b><small>${c.tel || 'sem telefone'} · ${c.ativos.length} ${c.ativos.length === 1 ? 'processo ativo' : 'processos ativos'}${c.encerrados.length ? ` · ${c.encerrados.length} encerrado${c.encerrados.length > 1 ? 's' : ''}` : ''}</small></div>
+        <span class=${'tag ' + c.sits[0].sit.n}>${c.ord <= 2 ? 'Precisa de atenção' : 'Tudo em dia'}</span></div>
+      ${c.sits.map(({ k, sit }) => html`<button class="proc" key=${k.id} onClick=${() => setAberto(k.id)}>
+        <div class="proc-l1"><span class="tag">${R.area(s, k.area).nome}</span><b>${k.titulo}</b></div>
+        <div class="trilha" title=${'Fase: ' + k.fase}>${C.fases.map((x, i) => html`<span class=${i < nf(k.fase) ? 'f' : i === nf(k.fase) ? 'a' : ''}></span>`)}<em>${k.fase}</em></div>
+        <div class="proc-l3"><span><small>Última novidade (${quando(k.ultima.data)})</small>${k.ultima.txt}</span><span><small>Próximo passo · ${R.eq(s, k.resp).nome}</small>${k.proxima || '—'}</span>
+          <span class=${'sit ' + sit.n}><small>Situação</small>${sit.t}${sit.p ? html`<em>${sit.p.titulo}, ${R.rotPrazo(sit.p)}</em>` : ''}</span></div>
+      </button>`)}
+    </div>`) : html`<div class="vazio">Nenhum cliente encontrado.</div>`}</div>
+    <p class="mini">Clique num processo para ver prazos, contrato, parcelas e mandar a atualização ao cliente pelo WhatsApp. <span class="ilus">Clientes e processos ilustrativos.</span></p>
+    ${k && html`<${CasoDet} s=${s} k=${k} fechar=${() => setAberto(null)} irMod=${irMod} />`}
+  </div>`;
+}
+
 function Casos({ s, irMod }) {
   const [area, setArea] = useState('todas'); const [aberto, setAberto] = useState(null);
   const lista = R.ativos(s).filter(k => area === 'todas' || k.area === area); const parados = new Set(R.parados(s).map(k => k.id));
@@ -1660,7 +1728,7 @@ function Entrada() {
         <span class="ir">Abrir o site <${Icon} n="seta" s=${16} /></span></button>
       <button class="ent-card" onClick=${() => irPara_('gestao-hoje')}><span class="kicker">2</span><span class="n">A gestão do escritório</span>
         <p>O operacional organizado, mesmo nos dias de prefeitura.</p>
-        <ul><li>Triagem, casos e prazos do Diário Oficial</li><li>WhatsApp com resposta pronta pela IA</li><li>Honorários, custas e quanto sobra por área</li></ul>
+        <ul><li>Carteira de clientes: cada processo, em que pé está e o próximo passo</li><li>Triagem, prazos do Diário Oficial e agenda com as prefeituras</li><li>WhatsApp com resposta pronta pela IA</li><li>Honorários, custas e quanto sobra por área</li></ul>
         <span class="ir">Abrir a gestão <${Icon} n="seta" s=${16} /></span></button>
     </div>
     <p class="ent-pe">Protótipo feito pela ESPX Tecnologia. Clientes, processos e valores são ilustrativos. ${R.triPendentes(s).length} contatos esperando na triagem.</p>
