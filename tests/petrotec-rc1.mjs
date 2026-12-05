@@ -109,6 +109,27 @@ for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
  await click('PT');await nav('Gestão · demo');await click('Conhecimento e publicação');await page.locator('[name="Título da experiência inicial"]').fill(oldPT);await click('Salvar configuração pública');await click('Textos da central');await field('uxTitle').fill(oldEN);await click('Salvar conteúdo em inglês',dialog);await nav('Produtos e soluções');assert.ok(await page.getByRole('heading',{name:oldPT,exact:true}).isVisible());
  assert.deepEqual(faults,[]);console.log('PASS COM-RC1-04 public content PT/EN management persistence and restore viewport '+viewport.width);
 
+
+ // PET-COM-003: portfolio and account rules through the actual interface.
+ await nav('Gestão · demo');await click('Clientes e CRM');
+ const accountCard=(name)=>page.locator('#app .card').filter({has:page.getByRole('heading',{name,exact:true})});
+ const account=async(name)=>{if(await dialog.count())await close();await click('Relacionamento 360°',accountCard(name))};
+ await account('Atlântico Offshore (fictícia)');await click('Nova unidade',dialog);await field('Unidade').fill('Unidade QA');await click('Salvar unidade',dialog);
+ await click('Novo contato',dialog);await field('Nome').fill('Contato QA');await field('E-mail').fill('carteira@example.test');await field('Unidade').selectOption({label:'Unidade QA'});await click('Salvar contato',dialog);
+ assert.ok(await dialog.getByText('Unidade QA',{exact:true}).isVisible());assert.ok(await dialog.getByText(/Contato QA ·/).isVisible());
+ let crmState=await state();let aa=crmState.crm.accounts.find(a=>a.name==='Atlântico Offshore (fictícia)');let bb=crmState.crm.accounts.find(a=>a.name==='Mares Engenharia (fictícia)');assert.notEqual(aa.segment,bb.segment);assert.equal(crmState.clients.filter(c=>c.aid===aa.id).length,2);
+ await click('Registrar interação',dialog);await field('Contato').selectOption({label:'Contato QA'});await field('Contexto e resultado').fill('Contato recente, sem nova compra.');await click('Salvar interação',dialog);
+ assert.ok(await dialog.getByText('Contato recente, sem nova compra.',{exact:true}).isVisible());await close();
+ await account('Empresa Fictícia');assert.ok(await dialog.getByText(/PO PO-QA-UI/).isVisible());await close();
+ await click('Regras de relacionamento');await click('Nova regra',dialog);await field('Ação sugerida').fill('QA contato segmentado');await field('Evento').selectOption('contact');await field('Segmento').selectOption(bb.segment);await field('Intervalo em dias').fill('1');await click('Salvar regra',dialog);await close();
+ await click('Minha operação');let suggestion=page.locator('.notice').filter({has:page.getByText('QA contato segmentado',{exact:true})});assert.equal(await suggestion.count(),1);await click('Programar ação',suggestion);await click('Programar',dialog);
+ assert.equal(await page.locator('.notice').filter({has:page.getByText('QA contato segmentado',{exact:true})}).count(),1);
+ let action=page.locator('.notice').filter({has:page.getByText('QA contato segmentado',{exact:true})});await click('Adiar',action);await field('Motivo').fill('Aguardar disponibilidade do contato.');await click('Confirmar adiamento',dialog);await click('Registrar resultado',action);await field('Contexto e resultado').fill('QA: oportunidade de conversar sobre aplicações.');await field('Resultado').selectOption('Oportunidade identificada');await click('Salvar interação',dialog);
+ crmState=await state();let rule=crmState.crm.rules.find(r=>r.title==='QA contato segmentado'),acts=crmState.actions.filter(a=>a.ruleBase?.startsWith('crm:'+rule.id+':'));assert.equal(acts.length,1);assert.equal(acts[0].done,true);assert.equal(acts[0].aid,bb.id);assert.equal(acts[0].deferrals.length,1);assert.equal(crmState.crm.interactions.filter(i=>i.actionId===acts[0].id).length,1);
+ // Read-only evaluation of future date: no state manipulation.
+ assert.equal(await page.evaluate(id=>{let r=S.crm.rules.find(x=>x.title==='QA contato segmentado');return crmCandidates(crmAccount(id),r,crmPlus(crmToday(),2)).length},bb.id),1);
+ assert.deepEqual(faults,[]);console.log('PASS PET-COM-003 portfolio, contacts, partial PO, segmented rule, deduplication, deferral, completion, next cycle viewport '+viewport.width);
+
  await ui.close();
  }
 console.log('PASS viewport '+viewport.width+' — request, file, language, management');
