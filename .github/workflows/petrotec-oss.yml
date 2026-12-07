@@ -1,15 +1,15 @@
-name: Petrotec RC1 browser checks
+name: Petrotec One Stop Shop browser checks
 on:
   push:
     paths:
       - 'parcerias/petrotec.html'
-      - 'tests/petrotec-rc1.mjs'
-      - '.github/workflows/petrotec-rc1.yml'
+      - 'tests/petrotec-oss.mjs'
+      - '.github/workflows/petrotec-oss.yml'
   pull_request:
     paths:
       - 'parcerias/petrotec.html'
-      - 'tests/petrotec-rc1.mjs'
-      - '.github/workflows/petrotec-rc1.yml'
+      - 'tests/petrotec-oss.mjs'
+      - '.github/workflows/petrotec-oss.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -24,4 +24,4 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright
       - run: npx playwright install --with-deps chromium
-      - run: node tests/petrotec-rc1.mjs
+      - run: node tests/petrotec-oss.mjs
